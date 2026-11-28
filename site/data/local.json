@@ -37,7 +37,13 @@
           "kind": "library",
           "site": "https://www.midcolumbialibraries.org/branch/othello"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Adams County Emergency Management",
+        "url": "https://www.co.adams.wa.gov/205/Emergency-Management",
+        "alerts": "Notify Me",
+        "alerts_url": "https://www.co.adams.wa.gov/AlertCenter.aspx"
+      }
     },
     "Asotin": {
       "site": "https://www.asotincountywa.gov/",
@@ -74,7 +80,13 @@
           "name": "Asotin-Anatone School District",
           "site": "https://www.aasd.wednet.edu/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Asotin County Emergency Services (Emergency Management)",
+        "url": "https://www.asotincountywa.gov/206/Emergency-Services",
+        "alerts": "Hyper-Reach",
+        "alerts_url": "http://hyper-reach.com/waasotinsignup.html"
+      }
     },
     "Benton": {
       "site": "https://www.bentoncountywa.gov/",
@@ -121,7 +133,13 @@
           "name": "Paterson School District",
           "site": "https://www.patersonschool.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Benton County Emergency Management (Benton County Emergency Services, BCES)",
+        "url": "https://bces.wa.gov/emergency-management",
+        "alerts": "CodeRED",
+        "alerts_url": "https://bces.wa.gov/emergency-management/code-red"
+      }
     },
     "Chelan": {
       "site": "https://co.chelan.wa.us/",
@@ -178,7 +196,16 @@
           "name": "Wenatchee School District",
           "site": "https://www.wenatcheeschools.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Chelan County Emergency Management",
+        "url": "https://chelancountywa.gov/emergency-management",
+        "alerts": "Everbridge",
+        "alerts_url": "https://member.everbridge.net/406411280384261/login",
+        "zones": "Evacuation levels map",
+        "zones_es": "Mapa de niveles de evacuación",
+        "zones_url": "https://chelangis.maps.arcgis.com/apps/instant/media/index.html?appid=ca1e19e4123b4002a9fb176b25434e03"
+      }
     },
     "Clallam": {
       "site": "https://clallamcountywa.gov/",
@@ -220,7 +247,16 @@
           "name": "Crescent School District",
           "site": "https://www.crescentschooldistrict.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Clallam County Division of Emergency Management",
+        "url": "https://www.clallamcountywa.gov/226/Emergency-Management",
+        "alerts": "Everbridge",
+        "alerts_url": "https://member.everbridge.net/1772417038942559/new",
+        "zones": "Tsunami evacuation maps",
+        "zones_es": "Mapas de evacuación por tsunami",
+        "zones_url": "https://www.clallamcountywa.gov/244/Tsunami-Evacuation-Inundation-Maps"
+      }
     },
     "Clark": {
       "site": "https://clark.wa.gov/",
@@ -268,7 +304,13 @@
           "name": "La Center School District",
           "site": "https://lacenterschools.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Clark Regional Emergency Services Agency (CRESA)",
+        "url": "https://www.cresa.wa.gov/services/emergency-management",
+        "alerts": "Clark Public Alerts",
+        "alerts_url": "https://member.everbridge.net/453003085616336/login"
+      }
     },
     "Columbia": {
       "site": "https://www.columbiaco.com/",
@@ -299,7 +341,13 @@
           "kind": "hospital",
           "site": "https://cchd-wa.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Columbia County Emergency Management",
+        "url": "https://www.columbiaco.com/77/Emergency-Management",
+        "alerts": "CodeRED",
+        "alerts_url": "https://www.columbiaco.com/478/CodeRED-Notification-System"
+      }
     },
     "Cowlitz": {
       "site": "https://www.co.cowlitz.wa.us/",
@@ -370,7 +418,13 @@
           "name": "Longview School District",
           "site": "https://www.longviewschools.com/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Cowlitz County Department of Emergency Management",
+        "url": "https://www.co.cowlitz.wa.us/Index.aspx?NID=196",
+        "alerts": "Cowlitz County Community Alerts / ECNS",
+        "alerts_url": "https://signup.hyper-reach.com/hyper_reach/sign_up_page_2/?id=99002"
+      }
     },
     "Douglas": {
       "site": "https://www.douglascountywa.gov/",
@@ -421,7 +475,16 @@
           "name": "Waterville School District",
           "site": "https://www.waterville.wednet.edu/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Douglas County Department of Emergency Management",
+        "url": "https://www.douglascountywa.gov/231/Emergency-Management",
+        "alerts": "Everbridge",
+        "alerts_url": "https://member.everbridge.net/307455233884601/login",
+        "zones": "Active incidents and evacuations map",
+        "zones_es": "Mapa de incidentes y evacuaciones actuales",
+        "zones_url": "https://gis.douglascountywa.gov/portal/apps/dashboards/c5cf2cd144854659a957bcdafb8c5b83"
+      }
     },
     "Ferry": {
       "site": "https://ferry-county.com/",
@@ -463,7 +526,13 @@
           "kind": "hospital",
           "site": "https://www.fcphd.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Ferry County Emergency Management",
+        "url": "https://www.ferrycounty.gov/government/board_of_commissioners/emergency_management.php",
+        "alerts": "Everbridge",
+        "alerts_url": "https://member.everbridge.net/index/453003085618872#/signup"
+      }
     },
     "Franklin": {
       "site": "https://franklincountywa.gov/",
@@ -490,7 +559,13 @@
           "name": "Kahlotus School District",
           "site": "https://www.kahlotussd.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Franklin County Emergency Management (FCEM)",
+        "url": "https://franklinem.org/",
+        "alerts": "CodeRED",
+        "alerts_url": "https://accountportal.onsolve.net/fcemwa"
+      }
     },
     "Garfield": {
       "site": "https://www.garfieldcountywa.gov/",
@@ -523,7 +598,13 @@
           "name": "Pomeroy School District",
           "site": "https://psd.wednet.edu/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Garfield County Emergency Management",
+        "url": "https://www.garfieldcountywa.gov/em",
+        "alerts": "Garfield County MyAlerts",
+        "alerts_url": "https://garfieldcounty-wa.myfreealerts.com/"
+      }
     },
     "Grant": {
       "site": "https://www.grantcountywa.gov/",
@@ -619,7 +700,13 @@
           "name": "Ephrata School District",
           "site": "https://ephrataschools.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Grant County Sheriff's Office Emergency Management",
+        "url": "https://www.grantcountywa.gov/653/Emergency-Management",
+        "alerts": "Everbridge",
+        "alerts_url": "https://member.everbridge.net/1772417038942517/login"
+      }
     },
     "Grays Harbor": {
       "site": "https://www.graysharbor.gov/",
@@ -675,7 +762,16 @@
           "name": "Oakville School District",
           "site": "https://www.oakvilleschools.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Grays Harbor County Emergency Management",
+        "url": "https://www.graysharbor.us/departments/emergency_management/index.php",
+        "alerts": "Smart911",
+        "alerts_url": "https://www.smart911.com/smart911/ref/login.action?pa=graysharbor",
+        "zones": "Tsunami evacuation maps",
+        "zones_es": "Mapas de evacuación por tsunami",
+        "zones_url": "https://www.graysharbor.us/departments/emergency_management/tsunami_evacuation_maps.php"
+      }
     },
     "Island": {
       "site": "https://www.islandcountywa.gov/",
@@ -706,7 +802,16 @@
           "kind": "hospital",
           "site": "https://whidbeyhealth.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Island County Department of Emergency Management",
+        "url": "https://www.islandcountywa.gov/170/Department-of-Emergency-Management",
+        "alerts": "Island County MyAlerts",
+        "alerts_url": "https://islandcounty-wa.myfreealerts.com",
+        "zones": "Tsunami hazard maps",
+        "zones_es": "Mapas de peligro de tsunami",
+        "zones_url": "https://www.islandcountywa.gov/468/Tsunami"
+      }
     },
     "Jefferson": {
       "site": "https://www.co.jefferson.wa.us/",
@@ -752,7 +857,13 @@
           "kind": "library",
           "site": "https://www.cityofpt.us/library"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Jefferson County Department of Emergency Management",
+        "url": "https://www.co.jefferson.wa.us/950/Dept-of-Emergency-Management",
+        "alerts": "Nixle",
+        "alerts_url": "https://local.nixle.com/signup/widget/i/141"
+      }
     },
     "King": {
       "site": "https://kingcounty.gov/",
@@ -798,7 +909,13 @@
           "kind": "hospital",
           "site": "https://vashonhealthcare.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "King County Emergency Management",
+        "url": "https://kingcounty.gov/en/dept/executive-services/health-safety/safety-injury-prevention/emergency-preparedness",
+        "alerts": "ALERT King County",
+        "alerts_url": "https://kingcounty.gov/en/dept/executive-services/health-safety/safety-injury-prevention/emergency-preparedness/alert-king-county"
+      }
     },
     "Kitsap": {
       "site": "https://www.kitsap.gov/",
@@ -860,7 +977,13 @@
           "kind": "port",
           "site": "http://www.portoftracyton.com"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Kitsap County Department of Emergency Management (KCDEM)",
+        "url": "https://www.kitsapdem.com",
+        "alerts": "KitsapALERT",
+        "alerts_url": "https://kcowa.us/alert"
+      }
     },
     "Kittitas": {
       "site": "https://www.co.kittitas.wa.us/",
@@ -903,7 +1026,16 @@
           "name": "Kittitas School District",
           "site": "https://www.ksd403.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Kittitas County Sheriff's Office of Emergency Management",
+        "url": "https://www.co.kittitas.wa.us/sheriff/emergency.aspx",
+        "alerts": "KC Alerts",
+        "alerts_url": "https://member.everbridge.net/337829242601599/login",
+        "zones": "Evacuation levels map",
+        "zones_es": "Mapa de niveles de evacuación",
+        "zones_url": "https://experience.arcgis.com/experience/cbd279e3569d45b4aeb28bc1f0c616ff"
+      }
     },
     "Klickitat": {
       "site": "https://www.klickitatcounty.gov/",
@@ -960,7 +1092,13 @@
           "name": "Trout Lake School District",
           "site": "https://www.troutlake.k12.wa.us/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Klickitat County Department of Emergency Management",
+        "url": "https://klickitatcounty.gov/249",
+        "alerts": "Rave",
+        "alerts_url": "https://www.smart911.com/smart911/ref/login.action?pa=klickitatco"
+      }
     },
     "Lewis": {
       "site": "https://lewiscountywa.gov/",
@@ -1019,7 +1157,13 @@
           "name": "Toledo School District",
           "site": "https://www.toledoschools.us/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Lewis County Department of Emergency Management",
+        "url": "https://lewiscountywa.gov/departments/emergency-management/",
+        "alerts": "Everbridge",
+        "alerts_url": "https://member.everbridge.net/index/453003085613586#/signup"
+      }
     },
     "Lincoln": {
       "site": "https://www.lincolncountywa.com/",
@@ -1093,7 +1237,13 @@
           "name": "Wilbur School District",
           "site": "https://www.wcsd.wednet.edu/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Lincoln County Department of Emergency Management",
+        "url": "https://www.lincolncountywa.com/271/Lincoln-County-Emergency-Plans",
+        "alerts": "AlertSense",
+        "alerts_url": "http://public.alertsense.com/SignUp/public.aspx?regionid=1105"
+      }
     },
     "Mason": {
       "site": "https://www.masoncountywa.gov/",
@@ -1155,7 +1305,13 @@
           "kind": "hospital",
           "site": "https://www.masonhealth.com/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Mason County Division of Emergency Management",
+        "url": "https://masoncountywa.gov/departments/emergency_management/index.php",
+        "alerts": "MC ALERT",
+        "alerts_url": "https://member.everbridge.net/77860777754837/login"
+      }
     },
     "Okanogan": {
       "site": "https://www.okanogancounty.gov/",
@@ -1218,7 +1374,16 @@
           "kind": "hospital",
           "site": "https://threerivershospital.net/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Okanogan County Emergency Management (OCEM)",
+        "url": "https://www.okanogancounty.gov/312/Emergency-Management",
+        "alerts": "Everbridge",
+        "alerts_url": "https://member.everbridge.net/453003085612200/login",
+        "zones": "Live incident map",
+        "zones_es": "Mapa de incidentes en vivo",
+        "zones_url": "https://perimetermap.com/okanogan-cct-wa"
+      }
     },
     "Pacific": {
       "site": "https://www.co.pacific.wa.us/",
@@ -1274,7 +1439,16 @@
           "name": "South Bend School District",
           "site": "https://www.southbendschools.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Pacific County Emergency Management Agency",
+        "url": "https://pcema.info/",
+        "alerts": "Genasys",
+        "alerts_url": "https://pacificcountyemalerts.genasys.com/portal/en",
+        "zones": "Tsunami evacuation zone lookup",
+        "zones_es": "Buscador de zonas de evacuación por tsunami",
+        "zones_url": "https://nvs.nanoos.org/TsunamiEvac"
+      }
     },
     "Pend Oreille": {
       "site": "https://www.pendoreille.gov/",
@@ -1317,7 +1491,13 @@
           "name": "Selkirk School District",
           "site": "https://www.selkirkschools.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Pend Oreille County Department of Emergency Management",
+        "url": "https://www.pendoreille.gov/emergency-management",
+        "alerts": "Nixle",
+        "alerts_url": "https://www.pendoreille.gov/emergency-management/page/nixle"
+      }
     },
     "Pierce": {
       "site": "https://www.piercecountywa.gov/",
@@ -1353,7 +1533,13 @@
           "name": "White River School District",
           "site": "https://www.whiteriver.wednet.edu/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Pierce County Emergency Management",
+        "url": "https://www.piercecountywa.gov/104/Emergency-Management",
+        "alerts": "Pierce County ALERT / PCALERT",
+        "alerts_url": "https://www.piercecountywa.gov/921/Pierce-County-ALERT"
+      }
     },
     "San Juan": {
       "site": "https://www.sanjuancountywa.gov/",
@@ -1399,7 +1585,13 @@
           "name": "Shaw Island School District",
           "site": "http://www.shaw.k12.wa.us/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "San Juan County Department of Emergency Management (Islands Ready)",
+        "url": "https://www.islandsready.org/",
+        "alerts": "Island Alerts",
+        "alerts_url": "https://public.alertsense.com/SignUp/?regionid=1213"
+      }
     },
     "Skagit": {
       "site": "https://www.skagitcountywa.gov/",
@@ -1462,7 +1654,13 @@
           "name": "Anacortes School District",
           "site": "https://www.asd103.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Skagit County Department of Emergency Management",
+        "url": "https://www.skagitcountywa.gov/public-safety/emergency-management/",
+        "alerts": "Skagit Ready Alerts",
+        "alerts_url": "https://www.smart911.com/smart911/ref/reg.action?pa=skagitready"
+      }
     },
     "Skamania": {
       "site": "https://www.skamaniacounty.gov/",
@@ -1496,7 +1694,13 @@
           "name": "Stevenson-Carson School District",
           "site": "https://www.scsd303.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Skamania County Department of Emergency Management",
+        "url": "https://www.skamaniacounty.gov/departments-offices/emergency-management",
+        "alerts": "Hyper-Reach",
+        "alerts_url": "https://signup.hyper-reach.com/hyper_reach/sign_up_page_2/?id=45528"
+      }
     },
     "Snohomish": {
       "site": "https://snohomishcountywa.gov/",
@@ -1568,7 +1772,13 @@
           "name": "Lake Stevens School District",
           "site": "https://www.lkstevens.wednet.edu/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Snohomish County Department of Emergency Management",
+        "url": "https://snohomishcountywa.gov/180/Emergency-Management",
+        "alerts": "SnoCoAlerts",
+        "alerts_url": "https://www.smart911.com/smart911/ref/reg.action?pa=snohomish"
+      }
     },
     "Spokane": {
       "site": "https://www.spokanecounty.gov/",
@@ -1607,7 +1817,13 @@
           "name": "Riverside School District",
           "site": "https://www.riversidesd.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Spokane County Emergency Management",
+        "url": "https://www.spokanecounty.gov/5498/Emergency-Management",
+        "alerts": "ALERT Spokane",
+        "alerts_url": "https://www.spokanecounty.gov/3007/Alert-Spokane"
+      }
     },
     "Stevens": {
       "site": "https://www.stevenscountywa.gov/",
@@ -1635,7 +1851,13 @@
           "kind": "library",
           "site": "https://thelosc.org"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Stevens County Emergency Management",
+        "url": "https://www.stevenscountywa.gov/20859/emergency-management",
+        "alerts": "Hyper-Reach",
+        "alerts_url": "https://secure.hyper-reach.com/comsignupw.jsp?id=41001"
+      }
     },
     "Thurston": {
       "site": "https://www.thurstoncountywa.gov/",
@@ -1657,7 +1879,13 @@
           "kind": "transit",
           "site": "https://www.intercitytransit.com/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Thurston County Emergency Management",
+        "url": "https://www.thurstoncountywa.gov/departments/emergency-management",
+        "alerts": "Thurston Community Alert",
+        "alerts_url": "https://www.smart911.com/smart911/ref/reg.action?pa=tcwa"
+      }
     },
     "Wahkiakum": {
       "site": "https://www.co.wahkiakum.wa.us/",
@@ -1690,7 +1918,13 @@
           "name": "Wahkiakum School District",
           "site": "https://wahksd.k12.wa.us/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Wahkiakum County Department of Emergency Management",
+        "url": "https://www.co.wahkiakum.wa.us/198/Emergency-Management",
+        "alerts": "Hyper-Reach",
+        "alerts_url": "http://hyper-reach.com/wawahkiakumsignup.html"
+      }
     },
     "Walla Walla": {
       "site": "https://www.wwcowa.gov/",
@@ -1722,7 +1956,13 @@
           "kind": "library",
           "site": "https://www.wellerpubliclibrary.com"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Walla Walla County Emergency Management",
+        "url": "https://www.wwcowa.gov/residents/emergency_management/index.php",
+        "alerts": "Everbridge",
+        "alerts_url": "https://member.everbridge.net/892807736724315/new"
+      }
     },
     "Whatcom": {
       "site": "https://www.whatcomcounty.us/",
@@ -1753,7 +1993,13 @@
           "kind": "hospital",
           "site": "https://www.pointrobertsclinic.com/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Whatcom County Sheriff's Office Division of Emergency Management",
+        "url": "https://www.whatcomcounty.us/201/Emergency-Management",
+        "alerts": "AlertSense",
+        "alerts_url": "https://public.alertsense.com/SignUp/?regionid=1189"
+      }
     },
     "Whitman": {
       "site": "https://www.whitmancounty.gov/",
@@ -1816,7 +2062,13 @@
           "name": "St. John School District",
           "site": "https://www.sje.wednet.edu/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Whitman County Department of Emergency Management",
+        "url": "https://www.whitmancounty.gov/264/Emergency-Management",
+        "alerts": "Everbridge",
+        "alerts_url": "https://member.everbridge.net/index/3531635643383919#/login"
+      }
     },
     "Yakima": {
       "site": "https://www.yakimacounty.us/",
@@ -1862,7 +2114,13 @@
           "name": "Zillah School District",
           "site": "https://www.zillahschools.org/"
         }
-      ]
+      ],
+      "emergency": {
+        "office": "Yakima Valley Emergency Management (YVEM)",
+        "url": "https://www.yakimacounty.us/350/Emergency-Management",
+        "alerts": "Alert Yakima",
+        "alerts_url": "https://member.everbridge.net/index/453003085612758#/signup"
+      }
     }
   },
   "cities": {

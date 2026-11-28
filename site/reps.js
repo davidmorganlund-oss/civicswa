@@ -296,6 +296,27 @@
     p.appendChild(document.createTextNode(' · '));
     p.appendChild(outLink(place.boards, place.appoints ? L('Commissioners (they appoint board members)', 'Comisionados (ellos nombran a los miembros de las juntas)') : L('Boards and commissions', 'Juntas y comisiones')));
     card.appendChild(p);
+    emergencyLinks(card, place.emergency);
+  }
+
+  // County emergency management office, alert sign-up and evacuation zone
+  // lookup (data/local.json "emergency"). Links out only.
+  function emergencyLinks(card, em) {
+    var web = /^https?:\/\//i;
+    if (!em || !(web.test(em.url || '') || web.test(em.alerts_url || '') || web.test(em.zones_url || ''))) return;
+    card.appendChild(el('h4', null, L('Emergency management', 'Manejo de emergencias')));
+    var p = el('p');
+    if (web.test(em.url || '')) p.appendChild(outLink(em.url, em.office));
+    if (web.test(em.alerts_url || '')) {
+      if (p.childNodes.length) p.appendChild(document.createTextNode(' · '));
+      p.appendChild(outLink(em.alerts_url, L('Sign up for emergency alerts', 'Inscríbase para recibir alertas de emergencia') + (em.alerts ? ' (' + em.alerts + ')' : '')));
+    }
+    if (web.test(em.zones_url || '')) {
+      if (p.childNodes.length) p.appendChild(document.createTextNode(' · '));
+      p.appendChild(outLink(em.zones_url, L(em.zones || 'Find your evacuation zone', em.zones_es || 'Encuentre su zona de evacuación')));
+    }
+    card.appendChild(p);
+    card.appendChild(el('p', 'muted', L('In a life-threatening emergency, call 911.', 'En una emergencia que ponga en peligro la vida, llame al 911.')));
   }
 
   function localCard(title, name, entry, fallback, place, addOfficials) {

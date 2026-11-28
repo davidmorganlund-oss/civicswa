@@ -63,6 +63,15 @@
     li.appendChild(a);
     list.appendChild(li);
   }
+  // County emergency management office, alert sign-up and evacuation zone
+  // lookup (data/local.json "emergency"). Links out only.
+  function emergency(ul, em) {
+    var web = /^https?:\/\//i;
+    if (!em) return;
+    if (web.test(em.url || '')) item(ul, em.url, em.office, L('County emergency management: disaster planning, evacuations and how to prepare.', 'Manejo de emergencias del condado (emergency management): planes para desastres, evacuaciones y cómo prepararse.'));
+    if (web.test(em.alerts_url || '')) item(ul, em.alerts_url, L('Sign up for emergency alerts', 'Inscríbase para recibir alertas de emergencia') + (em.alerts ? ' (' + em.alerts + ')' : ''), L('Evacuation orders and other urgent warnings by text, call or email.', 'Órdenes de evacuación y otros avisos urgentes por mensaje de texto, llamada o correo electrónico.'));
+    if (web.test(em.zones_url || '')) item(ul, em.zones_url, L(em.zones || 'Find your evacuation zone', em.zones_es || 'Encuentre su zona de evacuación'), L('Evacuation zones or levels from the county. Check where you live before an emergency.', 'Zonas o niveles de evacuación del condado. Revise dónde vive antes de una emergencia.'));
+  }
   function option(select, value, text, selected) {
     var o = el('option', null, text);
     o.value = value;
@@ -87,6 +96,7 @@
       if (kind === 'site') {
         if (city) item(ul, city.site, L('City of ', 'Ciudad de ') + place.city, L('Official website: council, departments and service requests.', 'Sitio web oficial: concejo, departamentos y solicitudes de servicio.'));
         if (county) item(ul, county.site, L(place.county + ' County', 'Condado de ' + place.county), L('Official website: commissioners or council, departments and services.', 'Sitio web oficial: comisionados o concejo, departamentos y servicios.'));
+        emergency(ul, county && county.emergency);
       }
       if (kind === 'schools') {
         if (place.county) item(ul, page('./?cat=school'), L('School board meetings in ' + place.county + ' County', 'Reuniones de juntas escolares en el condado de ' + place.county),

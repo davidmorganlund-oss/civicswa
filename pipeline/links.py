@@ -1,7 +1,8 @@
 """Weekly link check (.github/workflows/links.yml).
 
 Reads every outside link in the pages, the guides, the reps lookup's checked
-council links and the county and city cards (site/data/local.json), and lists
+council links and the county and city cards (site/data/local.json, including
+each county's emergency management links), and lists
 the ones that are clearly broken, so moved pages get fixed.
 
 Only clear failures count as broken: 404 or 410, or a site that doesn't
@@ -39,6 +40,9 @@ def site_links() -> list[str]:
             for key in ("site", "boards", "meetings"):
                 if isinstance(entry.get(key), str):
                     urls.add(entry[key])
+            for key in ("url", "alerts_url", "zones_url"):
+                if isinstance((entry.get("emergency") or {}).get(key), str):
+                    urls.add(entry["emergency"][key])
             for item in entry.get("schools", []) + entry.get("districts", []):
                 if isinstance(item.get("site"), str):
                     urls.add(item["site"])
