@@ -86,20 +86,95 @@
   }
  ],
  "urls": [
-  "https://snohomishcountywa.gov/180/Emergency-Management",
-  "https://pcema.info/",
-  "https://www.canyoncounty.id.gov/emergency-management/",
-  "https://www.josephinecounty.gov/departments/emergency_management/index.php",
-  "https://member.everbridge.net/1332612387832182/ov",
-  "https://protect.genasys.com/search",
-  "https://www.lakecountyor.org/sign_up_for_or-alerts/index.php",
-  "https://www.co.josephine.or.us/",
-  "https://chelancountywa.gov/emergency-management",
-  "https://www.co.chelan.wa.us/emergency-management",
-  "https://bakercountyor.gov/",
-  "http://bakercountyor.gov/emergency/emergency-management.html",
-  "https://www.morrowcountyor.gov/emergency",
-  "https://www.clark-co.id.gov/1216/Emergency-Management",
-  "https://public.coderedweb.com/CNE/BF28E45537FF"
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "https://snohomishcountywa.gov/180/Emergency-Management"
+  },
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "https://pcema.info/"
+  },
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "https://www.canyoncounty.id.gov/emergency-management/"
+  },
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "https://www.josephinecounty.gov/departments/emergency_management/index.php"
+  },
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "https://member.everbridge.net/1332612387832182/ov"
+  },
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "https://protect.genasys.com/search"
+  },
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "https://www.lakecountyor.org/sign_up_for_or-alerts/index.php"
+  },
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "https://www.co.josephine.or.us/"
+  },
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "https://chelancountywa.gov/emergency-management"
+  },
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "https://www.co.chelan.wa.us/emergency-management"
+  },
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "https://bakercountyor.gov/"
+  },
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "http://bakercountyor.gov/emergency/emergency-management.html"
+  },
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "https://www.morrowcountyor.gov/emergency"
+  },
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "https://www.clark-co.id.gov/1216/Emergency-Management"
+  },
+  {
+   "state": "",
+   "county": "",
+   "field": "",
+   "url": "https://public.coderedweb.com/CNE/BF28E45537FF"
+  }
  ]
 }
