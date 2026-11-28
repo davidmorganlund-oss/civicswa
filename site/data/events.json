@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T03:55:40-08:00",
+ "generated": "2026-11-28T15:24:27-08:00",
  "events": [
   {
    "id": "6159cfe76117",
@@ -713,9 +713,15 @@
    "all_day": false,
    "location": "Adams County Courthouse, 210 W. Broadway, Room 202, Ritzville",
    "url": "https://adamscowa.portal.civicclerk.com/event/927/overview",
-   "agenda_url": "",
+   "agenda_url": "https://adamscowa.portal.civicclerk.com/event/927/files/agenda/473",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Resolution No. R-044-2026 - A Resolution of the Board of County Commissioners of Adams County, Washington, Approving and Authorizing the\u2026",
+    "Public Works",
+    "Public Hearing: Six Year Transportation Improvement Plan (2027-2032)"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "9d2db24ea771",
@@ -2420,6 +2426,23 @@
    "cancelled": false
   },
   {
+   "id": "a655c252861f",
+   "title": "Planning Commission Meeting",
+   "host": "City of Fircrest",
+   "source": "fircrest",
+   "area": "Fircrest",
+   "county": "Pierce",
+   "category": "council",
+   "start": "2026-12-01T18:00:00-08:00",
+   "end": "2026-12-01T19:00:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://www.cityoffircrest.net/event/canceled-planning-commission-meeting-4/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
+  },
+  {
    "id": "c75f8f7a8287",
    "title": "City Council Meeting",
    "host": "City of Kelso",
@@ -3167,9 +3190,15 @@
    "all_day": false,
    "location": "Adams County Courthouse, 210 W. Broadway, Room 202, Ritzville",
    "url": "https://adamscowa.portal.civicclerk.com/event/867/overview",
-   "agenda_url": "",
+   "agenda_url": "https://adamscowa.portal.civicclerk.com/event/867/files/agenda/475",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Sandi Duffey - Emergency Management",
+    "Tiffany Cutforth - Coroner",
+    "Andie Lorenz - Building & Planning"
+   ],
+   "highlights_more": 1
   },
   {
    "id": "28b193c01860",
@@ -4449,7 +4478,7 @@
    "all_day": false,
    "location": "Zoom and Burien Community Center at 14700 6th Ave SW",
    "url": "https://burienwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=4605",
-   "agenda_url": "",
+   "agenda_url": "https://burienwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=4605",
    "note": "",
    "cancelled": false
   },
@@ -5087,7 +5116,7 @@
    "all_day": false,
    "location": "Wilburton Instructional Service Center Rainier Room 12241 Main St Bellevue, WA 98005",
    "url": "https://bsd405.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=691",
-   "agenda_url": "",
+   "agenda_url": "https://bsd405.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=691",
    "note": "",
    "cancelled": false
   },
@@ -5813,6 +5842,23 @@
    "cancelled": false
   },
   {
+   "id": "0a794362493d",
+   "title": "Winterfest Tree Lighting Festival",
+   "host": "City of Kent",
+   "source": "kent",
+   "area": "Kent",
+   "county": "King",
+   "category": "council",
+   "start": "2026-12-05T14:00:00-08:00",
+   "end": "2026-12-05T19:00:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://www.kentwa.gov/Home/Components/Calendar/Event/7619/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "63bedd41bfd9",
    "title": "School Board Work Session",
    "host": "Cashmere School District",
@@ -5827,6 +5873,23 @@
    "url": "https://www.cashmere.wednet.edu/",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
+   "id": "ed504052d13f",
+   "title": "Civil Service Commission Meeting",
+   "host": "City of Fircrest",
+   "source": "fircrest",
+   "area": "Fircrest",
+   "county": "Pierce",
+   "category": "council",
+   "start": "2026-12-07T08:00:00-08:00",
+   "end": "2026-12-07T08:30:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://www.cityoffircrest.net/event/civil-service-commission-meeting-3-2-2-3-2/2026-12-07/",
+   "agenda_url": "",
+   "note": "",
    "cancelled": false
   },
   {
@@ -7888,6 +7951,23 @@
    "agenda_url": "",
    "note": "",
    "cancelled": true
+  },
+  {
+   "id": "406b84dd47e3",
+   "title": "City Council Regular Meeting",
+   "host": "City of Fircrest",
+   "source": "fircrest",
+   "area": "Fircrest",
+   "county": "Pierce",
+   "category": "council",
+   "start": "2026-12-08T11:00:00-08:00",
+   "end": "2026-12-08T14:30:00-08:00",
+   "all_day": false,
+   "location": "Fircrest City Hall, 115 Ramsdell Street, Fircrest",
+   "url": "https://www.cityoffircrest.net/event/city-council-regular-meeting-2/2026-12-08/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "dacde8d466cf",
@@ -12243,7 +12323,7 @@
    "cancelled": false
   },
   {
-   "id": "20fc35a0d622",
+   "id": "28131a3c9c6a",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -12254,7 +12334,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -15124,7 +15204,7 @@
    "cancelled": false
   },
   {
-   "id": "026b0a83f417",
+   "id": "6bfa152239d1",
    "title": "School Connections - Vinland Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -15135,7 +15215,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10011",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -20459,6 +20539,23 @@
    "cancelled": false
   },
   {
+   "id": "d8c41dded6e1",
+   "title": "Study Session Meeting",
+   "host": "City of Fircrest",
+   "source": "fircrest",
+   "area": "Fircrest",
+   "county": "Pierce",
+   "category": "council",
+   "start": "2026-12-21T18:00:00-08:00",
+   "end": "2026-12-21T19:00:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://www.cityoffircrest.net/event/canceled-study-session-meeting-2/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
+  },
+  {
    "id": "7cbfad54d1ce",
    "title": "Planning Commission Meeting",
    "host": "City of Napavine",
@@ -21253,6 +21350,23 @@
    "all_day": false,
    "location": "Ocean Shores Library",
    "url": "https://oceanshores.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=12745",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "1e80ab9e4fdf",
+   "title": "City Council Regular Meeting",
+   "host": "City of Fircrest",
+   "source": "fircrest",
+   "area": "Fircrest",
+   "county": "Pierce",
+   "category": "council",
+   "start": "2026-12-22T11:00:00-08:00",
+   "end": "2026-12-22T14:30:00-08:00",
+   "all_day": false,
+   "location": "Fircrest City Hall, 115 Ramsdell Street, Fircrest",
+   "url": "https://www.cityoffircrest.net/event/city-council-regular-meeting-3/2026-12-22/",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -23995,7 +24109,7 @@
    "cancelled": false
   },
   {
-   "id": "df7f65991cd2",
+   "id": "cac5cb08d6da",
    "title": "Board Regular Session Meeting",
    "host": "Naches Valley School District",
    "source": "naches-valley-schools",
@@ -24621,6 +24735,23 @@
    "url": "https://www.cashmere.wednet.edu/",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
+   "id": "1dbb8dfb6407",
+   "title": "Civil Service Commission Meeting",
+   "host": "City of Fircrest",
+   "source": "fircrest",
+   "area": "Fircrest",
+   "county": "Pierce",
+   "category": "council",
+   "start": "2027-01-04T08:00:00-08:00",
+   "end": "2027-01-04T08:30:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://www.cityoffircrest.net/event/civil-service-commission-meeting-3-2-2-3-2/2027-01-04/",
+   "agenda_url": "",
+   "note": "",
    "cancelled": false
   },
   {
@@ -26132,6 +26263,23 @@
    "all_day": false,
    "location": "City Council Chambers, 119 West First Street, Cle Elum",
    "url": "https://cleelumwa.portal.civicclerk.com/event/1280/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "1cfc8d0d449e",
+   "title": "Planning Commission Meeting",
+   "host": "City of Fircrest",
+   "source": "fircrest",
+   "area": "Fircrest",
+   "county": "Pierce",
+   "category": "council",
+   "start": "2027-01-05T18:00:00-08:00",
+   "end": "2027-01-05T19:00:00-08:00",
+   "all_day": false,
+   "location": "Fircrest City Hall, 115 Ramsdell Street, Fircrest",
+   "url": "https://www.cityoffircrest.net/event/planning-commission-meeting-3-2020-06-02-2020-10-06-2-3-3-2-2-3-3/2027-01-05/",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -28772,7 +28920,7 @@
    "cancelled": false
   },
   {
-   "id": "f61c62e4c4d0",
+   "id": "433532923a4a",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28783,7 +28931,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10010",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -29056,6 +29204,23 @@
    "all_day": false,
    "location": "DuPont WA 98327",
    "url": "https://www.dupontwa.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "e8c6d772b7b3",
+   "title": "City Council Regular Meeting",
+   "host": "City of Fircrest",
+   "source": "fircrest",
+   "area": "Fircrest",
+   "county": "Pierce",
+   "category": "council",
+   "start": "2027-01-12T11:00:00-08:00",
+   "end": "2027-01-12T14:30:00-08:00",
+   "all_day": false,
+   "location": "Fircrest City Hall, 115 Ramsdell Street, Fircrest",
+   "url": "https://www.cityoffircrest.net/event/city-council-regular-meeting-2/2027-01-12/",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -35504,7 +35669,7 @@
    "cancelled": false
   },
   {
-   "id": "0013c213e390",
+   "id": "ffb66de137f3",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -35515,7 +35680,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10004",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -37068,7 +37233,7 @@
    "cancelled": false
   },
   {
-   "id": "a8359abb5465",
+   "id": "435412af9da2",
    "title": "Board Regular Session Meeting",
    "host": "Naches Valley School District",
    "source": "naches-valley-schools",
@@ -37437,6 +37602,23 @@
    "all_day": false,
    "location": "In-Person at Bremerton National Airport | Online Via Zoom - Bremerton WA 98312",
    "url": "https://www.portofbremerton.org/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "8b5c8696f58c",
+   "title": "City Council Regular Meeting",
+   "host": "City of Fircrest",
+   "source": "fircrest",
+   "area": "Fircrest",
+   "county": "Pierce",
+   "category": "council",
+   "start": "2027-01-26T11:00:00-08:00",
+   "end": "2027-01-26T14:30:00-08:00",
+   "all_day": false,
+   "location": "Fircrest City Hall, 115 Ramsdell Street, Fircrest",
+   "url": "https://www.cityoffircrest.net/event/city-council-regular-meeting-3/2027-01-26/",
    "agenda_url": "",
    "note": "",
    "cancelled": false
