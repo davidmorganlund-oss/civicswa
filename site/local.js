@@ -70,7 +70,7 @@
     if (!em) return;
     if (web.test(em.url || '')) item(ul, em.url, em.office, L('County emergency management: disaster planning, evacuations and how to prepare.', 'Manejo de emergencias del condado (emergency management): planes para desastres, evacuaciones y cómo prepararse.'));
     if (web.test(em.alerts_url || '')) item(ul, em.alerts_url, L('Sign up for emergency alerts', 'Inscríbase para recibir alertas de emergencia') + (em.alerts ? ' (' + em.alerts + ')' : ''), L('Evacuation orders and other urgent warnings by text, call or email.', 'Órdenes de evacuación y otros avisos urgentes por mensaje de texto, llamada o correo electrónico.'));
-    if (web.test(em.zones_url || '')) item(ul, em.zones_url, L(em.zones || 'Find your evacuation zone', em.zones_es || 'Encuentre su zona de evacuación'), L('Evacuation zones or levels from the county. Check where you live before an emergency.', 'Zonas o niveles de evacuación del condado. Revise dónde vive antes de una emergencia.'));
+    if (web.test(em.zones_url || '')) item(ul, em.zones_url, L(em.zones || 'Find your evacuation zone', em.zones_es || 'Encuentre su zona de evacuación'), L('Evacuation zones or levels for your area. Check where you live before an emergency.', 'Zonas o niveles de evacuación para su área. Revise dónde vive antes de una emergencia.'));
   }
   function option(select, value, text, selected) {
     var o = el('option', null, text);
