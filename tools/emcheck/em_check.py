@@ -25,6 +25,13 @@ def get(u):
     try:
         r = requests.get(u, headers=UA, timeout=25, allow_redirects=True)
         return r.status_code, r.url, r.text if 'html' in r.headers.get('content-type','') else ''
+    except requests.exceptions.SSLError:
+        # Often an incomplete certificate chain that browsers repair; see if the page exists.
+        try:
+            r = requests.get(u, headers=UA, timeout=25, allow_redirects=True, verify=False)
+            return r.status_code, r.url, 'SSL-CHAIN ' + (r.text if 'html' in r.headers.get('content-type','') else '')
+        except Exception as e:
+            return 0, u, 'SSLError+' + type(e).__name__
     except Exception as e:
         return 0, u, type(e).__name__
 
