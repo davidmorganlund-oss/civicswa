@@ -276,7 +276,9 @@ noscript .empty a { font-weight: 600; }
   .when { width: auto; padding: 3px 10px; }
   .event h3 { font-size: 1.0625rem; }
   .what > .actions .share { margin-left: 0; padding-left: 0; }
-  .what > .actions .share::before { content: "·"; display: inline-block; padding: 0 9px; color: var(--muted); text-decoration: none; }
+  /* On a phone the links wrap, so a dot could start a line. Use space instead. */
+  .what > .actions { gap: 0 18px; }
+  .what > .actions a + a::before, .what > .actions .share::before { content: none; }
   /* The main menu stays on one line; on the narrowest phones it swipes sideways
      like the filter chips, so every link stays visible and none is hidden. */
   .top nav { flex: 1 0 100%; flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding-inline: 8px; scrollbar-width: thin; }
