@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T23:15:07-08:00",
+ "generated": "2026-11-28T23:27:35-08:00",
  "events": [
   {
    "id": "6159cfe76117",
@@ -1137,7 +1137,15 @@
    "url": "https://sanjuancowa.portal.civicclerk.com/event/4465/overview",
    "agenda_url": "https://sanjuancowa.portal.civicclerk.com/event/4465/files/agenda/6436",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Review of commissioner terms",
+    "Recruitment of additional commissioners",
+    "Sheriff Elect Staffing Changes"
+   ],
+   "highlights_more": 0,
+   "agenda_read": 1,
+   "agenda_src": "https://sanjuancowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6436,plainText=false)"
   },
   {
    "id": "18cba5b545f8",
@@ -1456,7 +1464,9 @@
    "url": "https://gigharborwa.portal.civicclerk.com/event/885/overview",
    "agenda_url": "https://gigharborwa.portal.civicclerk.com/event/885/files/agenda/2660",
    "note": "This is a sample notice",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 1,
+   "agenda_src": "https://gigharborwa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2660,plainText=false)"
   },
   {
    "id": "e5c902d4ba49",
@@ -1536,7 +1546,14 @@
    "url": "https://clallamcowa.portal.civicclerk.com/event/3639/overview",
    "agenda_url": "https://clallamcowa.portal.civicclerk.com/event/3639/files/agenda/7685",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Spay-neuter clinic",
+    "Community shelter needs/issues"
+   ],
+   "highlights_more": 0,
+   "agenda_read": 1,
+   "agenda_src": "https://clallamcowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7685,plainText=false)"
   },
   {
    "id": "3b179d621aac",
@@ -1651,7 +1668,16 @@
    "url": "https://clallamcowa.portal.civicclerk.com/event/255/overview",
    "agenda_url": "https://clallamcowa.portal.civicclerk.com/event/255/files/agenda/7678",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Position Vacancies",
+    "WA Commerce Notice of Funding Opportunity update \u2013 Sam Schroeder",
+    "2027 - 29 RFP Update"
+   ],
+   "highlights_more": 9,
+   "agenda_text": "Position Vacancies \u00b7 WA Commerce Notice of Funding Opportunity update \u2013 Sam Schroeder \u00b7 2027 - 29 RFP Update \u00b7 Five-year plan update \u00b7 Law & Justice System Representative \u2013 Vote \u00b7 Quileute Tribal Government appointment \u00b7 Future Agenda Items \u00b7 Prevailing Wage presentation - Colleen McAleer \u00b7 Therapeutic Courts presentation 2 \u00b7 Zoom (audio only) \u00b7 Zoom (video): Join here with the same ID and Passcode \u00b7 Live stream: clallamcountywa.gov/meetings",
+   "agenda_read": 1,
+   "agenda_src": "https://clallamcowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7678,plainText=false)"
   },
   {
    "id": "876e5a0ea7a2",
@@ -1800,7 +1826,9 @@
    "url": "https://laceywa.portal.civicclerk.com/event/1318/overview",
    "agenda_url": "https://laceywa.portal.civicclerk.com/event/1318/files/agenda/4355",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 1,
+   "agenda_src": "https://laceywa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4355,plainText=false)"
   },
   {
    "id": "14c839f38a52",
@@ -1945,7 +1973,16 @@
    "url": "https://clallamcowa.portal.civicclerk.com/event/5324/overview",
    "agenda_url": "https://clallamcowa.portal.civicclerk.com/event/5324/files/agenda/7683",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "2027 Proposed Budget Executive Summary",
+    "2027 Proposed Budget Summary\u2014All Funds",
+    "General Fund 4 Year Comparison of 2027 Proposed Budget to Projected/Actual Results for 2026-2023"
+   ],
+   "highlights_more": 34,
+   "agenda_text": "2027 Proposed Budget Executive Summary \u00b7 2027 Proposed Budget Summary\u2014All Funds \u00b7 General Fund 4 Year Comparison of 2027 Proposed Budget to Projected/Actual Results for 2026-2023 \u00b7 General Fund 4 Year Comparison of 2027 Proposed Budget to Adopted Budgets for 2026-2023 \u00b7 General Fund Breakdown Analysis of the Change in Operating Surplus/Deficit between the 2027 Proposed Budget Deficit and 2026 Forecasted\u2026 \u00b7 General Fund Bridge Analysis of Changes Between the 2027 Proposed Budget and Draft Budget \u00b7 2027 Budget Salary Worksheet Breakdown by Department/Fund \u00b7 2027 Budgeted Staffing Schedule 10 Year History \u00b7 2027 Department Requests Over Base Budget \u00b7 2027 Proposed Capital Outlay Budget\u2014by Fund \u00b7 2027 Proposed Capital Outlay Budget--Key Strategic Capital Project \u00b7 2027 Capital Request Excluded from 2026 Budget \u00b7 2027 Budgeted Transfers for All Funds \u00b7 2027 Proposed Budget General Fund Revenue, Expenditure & Staffing Charts by Type and By Program \u00b7 Budget Resolution Adopting the 2027 Clalla",
+   "agenda_read": 1,
+   "agenda_src": "https://clallamcowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7683,plainText=false)"
   },
   {
    "id": "3ed3a440bd7e",
@@ -3203,7 +3240,9 @@
    "url": "https://washougalwa.portal.civicclerk.com/event/502/overview",
    "agenda_url": "https://washougalwa.portal.civicclerk.com/event/502/files/agenda/1289",
    "note": "Washougal City Council will hold a Special Meeting on Wednesday, December 2, 2026, from 8:30 AM to 4:30 PM.",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 1,
+   "agenda_src": "https://washougalwa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1289,plainText=false)"
   },
   {
    "id": "964e0123e633",
@@ -3594,7 +3633,16 @@
    "url": "https://clallamcowa.portal.civicclerk.com/event/5246/overview",
    "agenda_url": "https://clallamcowa.portal.civicclerk.com/event/5246/files/agenda/7689",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Information sharing among members on topics of general interest related to the Olympic Discovery Trail (ODT), Olympic Adventure Trail\u2026",
+    "ODT improvement/expansion project updates",
+    "ODT-Forks to La Push Project Update"
+   ],
+   "highlights_more": 7,
+   "agenda_text": "Information sharing among members on topics of general interest related to the Olympic Discovery Trail (ODT), Olympic Adventure Trail\u2026 \u00b7 ODT improvement/expansion project updates \u00b7 ODT-Forks to La Push Project Update \u00b7 Raise Grant Update \u00b7 County Volunteer ODT/OAT Trail Crew Maintenance Project Reports \u00b7 County ODT/OAT Maintenance Project Reports \u00b7 Other ODT/OAT Reports (All) \u00b7 Members Present: Wendy Clark-Getzin (Chair), Gordon Taylor, Justin Zarzeczny, Andy Stevenson, Grant Herman, Bill Bryant, Jennifer Reandeau\u2026 \u00b7 There was no public comment. Will Habel introduced two new members to the TAC, Ann Livingston of the Peninsula Trails Coalition, and\u2026 \u00b7 Jeff Bohman congratulated Commissioner French on his recent electoral victory",
+   "agenda_read": 1,
+   "agenda_src": "https://clallamcowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7689,plainText=false)"
   },
   {
    "id": "a9d601b7cf0e",
@@ -4906,7 +4954,16 @@
    "url": "https://sanjuancowa.portal.civicclerk.com/event/4417/overview",
    "agenda_url": "https://sanjuancowa.portal.civicclerk.com/event/4417/files/agenda/6437",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Introducing Brandon Andrews, SJC Parks and Fair Director",
+    "NW Straits Commission Updates from Lucas Hart",
+    "Update on SJCC letter to Gov re: Pacific Link Pipeline"
+   ],
+   "highlights_more": 10,
+   "agenda_text": "Introducing Brandon Andrews, SJC Parks and Fair Director \u00b7 NW Straits Commission Updates from Lucas Hart \u00b7 Update on SJCC letter to Gov re: Pacific Link Pipeline \u00b7 MRC Chair and Vice Chair Elections \u00b7 San Juan County Designated Seat on MRC \u00b7 San Juan County representative on PSP Salmon Recovery Council \u00b7 Report on MRC Annual Conference \u00b7 Discussion re: MRC Youth Members Discussion of projects and work areas, Deadlines and key dates \u00b7 Plastic Free Salish Sea \u00b7 Derelict Vessel Prevention Program \u00b7 Eelgrass Protection \u00b7 Oil Spill Prevention and Response Preparedness/ERTV \u00b7 Marine Stewardship Robertson Discussion/Follow-up Items/Announcements",
+   "agenda_read": 1,
+   "agenda_src": "https://sanjuancowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6437,plainText=false)"
   },
   {
    "id": "f255805a9946",
@@ -5105,7 +5162,9 @@
    "url": "https://sanjuancowa.portal.civicclerk.com/event/3745/overview",
    "agenda_url": "https://sanjuancowa.portal.civicclerk.com/event/3745/files/agenda/6438",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 1,
+   "agenda_src": "https://sanjuancowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6438,plainText=false)"
   },
   {
    "id": "b77b7606bb7c",
@@ -5231,7 +5290,9 @@
    "url": "https://gigharborwa.portal.civicclerk.com/event/893/overview",
    "agenda_url": "https://gigharborwa.portal.civicclerk.com/event/893/files/agenda/2672",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 1,
+   "agenda_src": "https://gigharborwa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2672,plainText=false)"
   },
   {
    "id": "d051aa1d85e9",
@@ -5282,7 +5343,16 @@
    "url": "https://clallamcowa.portal.civicclerk.com/event/5217/overview",
    "agenda_url": "https://clallamcowa.portal.civicclerk.com/event/5217/files/agenda/7676",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Capital Improvement Projects, Parks Comprehensive Plan and Planning Team lists \u2013 Anna Plager, Troye Jarmuth",
+    "BOCC gratitude letter update",
+    "Fort Hayden Bunker (Salt Creek Recreation Area) Schedule of March Field Trip"
+   ],
+   "highlights_more": 7,
+   "agenda_text": "Capital Improvement Projects, Parks Comprehensive Plan and Planning Team lists \u2013 Anna Plager, Troye Jarmuth \u00b7 BOCC gratitude letter update \u00b7 Fort Hayden Bunker (Salt Creek Recreation Area) Schedule of March Field Trip \u00b7 Future Months Agenda Items \u2013 \u00b7 Recreation Area Manager Presentations \u00b7 Five-Year Park Capital Plan \u00b7 2027 Park Capital Plan \u00b7 Grant Update Project Prioritization Matrix \u2013 Lindsey Sehmel \u00b7 E-Bike Parks Code \u2013 Rick Burns, Roger Magee \u00b7 No New Business at this time",
+   "agenda_read": 1,
+   "agenda_src": "https://clallamcowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7676,plainText=false)"
   },
   {
    "id": "3fff27cd07b6",
@@ -5316,7 +5386,9 @@
    "url": "https://anacorteswa.portal.civicclerk.com/event/1694/overview",
    "agenda_url": "https://anacorteswa.portal.civicclerk.com/event/1694/files/agenda/4364",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 1,
+   "agenda_src": "https://anacorteswa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4364,plainText=false)"
   },
   {
    "id": "127c6dfc760b",
@@ -5703,7 +5775,16 @@
    "url": "https://clallamcowa.portal.civicclerk.com/event/484/overview",
    "agenda_url": "https://clallamcowa.portal.civicclerk.com/event/484/files/agenda/7688",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "2027 Legislative Agenda Meeting",
+    "Road to Housing Act Workplans vII. NEW BUSINESS",
+    "Affordable Housing Advisory Board Update"
+   ],
+   "highlights_more": 12,
+   "agenda_text": "2027 Legislative Agenda Meeting \u00b7 Road to Housing Act Workplans vII. NEW BUSINESS \u00b7 Affordable Housing Advisory Board Update \u00b7 HB L974land Banking \u00b7 Janualy Housing Solutions Gommittee Meeting VIil. il. x. xI. REPORTS \u00b7 3.d QTR Clallam Housing Report - Bruce Emery, Director of Community Development presented 3'd Qtr. Housing Report as generated by the Tyler\u2026 \u00b7 Housing WA Review - Timothy several seminars from Housing WA including Legislative Roundtable with Sen. Alvarez(Vice Chair Senate Housing)\u2026 \u00b7 Nathan West gave update on the housing permits, and financial funding. Nathan also spoke to the waivers and Multifamily \u00b7 Colleen McAleer spoke about Opportunity Zone and the benefits \u00b7 Commissioner Johnson spoke about the YMCA and the YM on including Joe Rantz \u00b7 Wendy Sisk spoke about Northview and 30 out of 36 units rented. She said the residents say changing the 590 and NICE was have PUBLIC COMMENT \u00b7 Danny Steiger, Port Angeles, three units available; and they had \u00b7 Nancy Stephanz spoke ",
+   "agenda_read": 1,
+   "agenda_src": "https://clallamcowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7688,plainText=false)"
   },
   {
    "id": "f5abdbb4c3eb",
@@ -6690,7 +6771,15 @@
    "url": "https://clallamcowa.portal.civicclerk.com/event/5045/overview",
    "agenda_url": "https://clallamcowa.portal.civicclerk.com/event/5045/files/agenda/7664",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Grant Application reminder \u2013 Due January 13, 2027 by 12 p.m",
+    "Next historical courthouse tour scheduled for April 5, 2027",
+    "HAB time capsule dedication ceremony"
+   ],
+   "highlights_more": 0,
+   "agenda_read": 1,
+   "agenda_src": "https://clallamcowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7664,plainText=false)"
   },
   {
    "id": "889b27d51c9c",
@@ -12368,7 +12457,7 @@
    "cancelled": false
   },
   {
-   "id": "5bc8f84f1903",
+   "id": "1693c29407ed",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -12379,7 +12468,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10007",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10016",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -24158,7 +24247,7 @@
    "cancelled": false
   },
   {
-   "id": "9d58a216aa0a",
+   "id": "cac5cb08d6da",
    "title": "Board Regular Session Meeting",
    "host": "Naches Valley School District",
    "source": "naches-valley-schools",
@@ -35718,7 +35807,7 @@
    "cancelled": false
   },
   {
-   "id": "bae6b60d6d98",
+   "id": "bb3a9f02d70a",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -35729,7 +35818,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10014",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10009",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -37282,7 +37371,7 @@
    "cancelled": false
   },
   {
-   "id": "abf3f625bf47",
+   "id": "435412af9da2",
    "title": "Board Regular Session Meeting",
    "host": "Naches Valley School District",
    "source": "naches-valley-schools",
