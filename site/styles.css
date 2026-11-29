@@ -72,7 +72,9 @@ h2 { margin: 0; font-family: var(--display); font-weight: 700; font-size: 1.75re
 .chip { min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid var(--chip-line); background: var(--card); color: var(--ink); font: inherit; font-size: 15px; font-weight: 500; cursor: pointer; }
 .chip[aria-pressed="true"] { border-color: var(--petrol); background: var(--petrol); color: var(--ground); font-weight: 600; }
 
-.day { margin: 12px 0 0; font-family: inherit; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.day { margin: 4px 0 -4px; padding: 8px 0; font-family: inherit; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+/* The day stays at the top of the screen while its meetings scroll by. */
+.day { position: sticky; top: 0; z-index: 2; background: var(--ground); }
 .list { display: flex; flex-direction: column; gap: 12px; }
 .event { display: flex; flex-wrap: wrap; gap: 16px 20px; padding: 20px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
 .when { width: 84px; flex-shrink: 0; align-self: flex-start; padding: 10px 6px; border-radius: 10px; background: var(--tint); text-align: center; font-weight: 600; font-size: 15px; }
@@ -85,6 +87,10 @@ h2 { margin: 0; font-family: var(--display); font-weight: 700; font-size: 1.75re
 .event p { margin: 0; font-size: 15px; } .event .meta { color: var(--muted); }
 .actions { display: flex; flex-direction: column; gap: 4px; justify-content: center; flex-shrink: 0; }
 .actions a, .link { padding: 6px 4px; font-weight: 600; font-size: 15px; }
+/* A meeting's links: one row under its text, "Copy link" small at the end */
+.what > .actions { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 0; margin-top: 4px; }
+.what > .actions a { padding: 6px 0; }
+.what > .actions a + a::before { content: "·"; display: inline-block; padding: 0 9px; color: var(--muted); font-weight: 400; text-decoration: none; }
 .empty { margin: 0; padding: 28px 20px; background: var(--card); border: 1px dashed var(--chip-line); border-radius: 14px; color: var(--muted); }
 .more { align-self: flex-start; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid var(--petrol); background: transparent; color: var(--petrol); font: inherit; font-weight: 600; cursor: pointer; }
 
@@ -168,7 +174,17 @@ footer p { margin: 0; flex: 1 1 320px; }
 .find label { font-weight: 600; font-size: 15px; }
 .find input { height: 48px; padding: 0 14px; border-radius: 10px; border: 2px solid var(--chip-line); background: var(--card); color: var(--ink); font: inherit; font-size: 16px; }
 .tag.schedule { background: var(--tint); color: var(--petrol); margin-left: 6px; }
-.actions .share { background: none; border: 0; padding: 6px 4px; font: inherit; font-weight: 600; font-size: 15px; color: var(--petrol); text-decoration: underline; cursor: pointer; text-align: left; }
+.what > .actions .share { margin-left: auto; background: none; border: 0; padding: 6px 0 6px 12px; font: inherit; font-weight: 500; font-size: 13px; color: var(--muted); text-decoration: underline; cursor: pointer; text-align: left; }
+.event .quiet-note { color: var(--muted); font-size: 14px; }
+/* Executive sessions: closed to the public, and labeled so */
+.tag.closed { background: var(--ink); color: var(--card); margin-left: 6px; }
+.event.is-closed { background: transparent; border-style: dashed; }
+.event.is-closed .when { background: transparent; border: 1px dashed var(--line); }
+/* This week's highlights, shown before a county is picked */
+.view-note { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 14px 16px; background: var(--tint); border-radius: 12px; }
+.view-note[hidden] { display: none; }
+.view-note p { margin: 0; flex: 1 1 260px; font-size: 15px; }
+.view-note .more { background: var(--card); }
 .event.is-focus { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 12px; }
 
 /* Coverage page */
@@ -255,6 +271,12 @@ noscript .empty a { font-weight: 600; }
   /* Filter chips in one swipeable row instead of three stacked ones. */
   #chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; margin-inline: -16px; padding-inline: 16px; scrollbar-width: thin; }
   #chips .chip { flex: 0 0 auto; }
+  /* Shorter meeting cards: the time sits on one line above the name */
+  .event { padding: 14px 16px; gap: 8px; }
+  .when { width: auto; padding: 3px 10px; }
+  .event h3 { font-size: 1.0625rem; }
+  .what > .actions .share { margin-left: 0; padding-left: 0; }
+  .what > .actions .share::before { content: "·"; display: inline-block; padding: 0 9px; color: var(--muted); text-decoration: none; }
   /* The main menu stays on one line; on the narrowest phones it swipes sideways
      like the filter chips, so every link stays visible and none is hidden. */
   .top nav { flex: 1 0 100%; flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding-inline: 8px; scrollbar-width: thin; }
