@@ -22,7 +22,7 @@
     'Nothing of this type is listed for these dates. Try another filter or show more weeks.':
       'No hay nada de este tipo para estas fechas. Pruebe otro filtro o muestre más semanas.',
     'No events are loaded yet. The calendar fills in after its first nightly run.': 'Todavía no hay reuniones cargadas.',
-    'All of Washington': 'Todo Washington', 'Choose a county first': 'Primero elija un condado',
+    'All of Washington': 'Todo Washington', 'Pick your county': 'Elija su condado', 'Choose a county first': 'Primero elija un condado',
     'The county posts its meetings and agendas on its own website. Until we can add them here, that’s the place to check.':
       'El condado publica sus reuniones y agendas en su propio sitio web. Hasta que podamos agregarlas aquí, consulte ese sitio.',
     'See what the calendar covers': 'Vea qué cubre el calendario',
@@ -336,7 +336,15 @@
     box.hidden = !on;
   }
 
+  // Before a county is picked, the county menu asks for one. Once a county
+  // is picked, the same first choice reads as the way back to the whole state.
+  function labelAll() {
+    var o = $('county') && $('county').options[0];
+    if (o && o.value === '') o.text = state.county ? T('All of Washington') : T('Pick your county');
+  }
+
   function render() {
+    labelAll();
     var list = $('list');
     list.textContent = '';
     var highlightsOnly = showingPicks(), chosen = highlightsOnly ? picks() : null;
@@ -481,6 +489,7 @@
     var sel = $('county');
     sel.textContent = '';
     sel.appendChild(new Option(T('All of Washington'), ''));
+    labelAll();
     all.sort().forEach(function (c) {
       sel.appendChild(new Option((LANG === 'es' ? 'Condado de ' + c + (counties[c] ? '' : ' (solo enlaces)') : c + ' County' + (counties[c] ? '' : ' (links only)')), c, false, c === state.county));
     });
