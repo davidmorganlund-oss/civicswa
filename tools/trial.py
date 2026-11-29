@@ -24,8 +24,8 @@ _seen = threading.local()
 _real_get = build.get
 
 
-def _noting_get(url, params=None):
-    r = _real_get(url, params)
+def _noting_get(url, params=None, robots=False):
+    r = _real_get(url, params, robots)
     getattr(_seen, "log", []).append([r.url[:160], r.status_code, len(r.content)])
     _seen.peek = " ".join(r.text[:700].split())
     return r
@@ -39,6 +39,7 @@ def trial(src):
     _seen.log, _seen.peek = [], ""
     try:
         raw = build.CONNECTORS[src["type"]](src, today, today + timedelta(days=60), TZ)
+        pdfs = build.pdf_highlights(raw, [], today)
         events = build.apply_source_rules(src, raw)
         cats = collections.Counter(e["category"] for e in events)
         dropped = sorted({e["title"] for e in raw} - {e["title"] for e in events})
@@ -47,6 +48,8 @@ def trial(src):
                 "dropped": dropped[:8],
                 "span": [min((e["start"][:10] for e in events), default=""), max((e["start"][:10] for e in events), default="")],
                 "loc": next((e["location"] for e in events if e["location"]), ""),
+                "pdfs": pdfs, "agendas": [[e["title"], e["start"][:10], e.get("highlights"), e.get("highlights_more")]
+                                          for e in raw if e.get("highlights") or e.get("_agenda_pdf")][:6],
                 "fetched": _seen.log[:4], **({} if raw else {"peek": getattr(_seen, "peek", "")})}
     except Exception as e:  # report and move on
         return {"id": src["id"], "err": f"{type(e).__name__}: {str(e)[:160]}", "fetched": _seen.log[:4]}

@@ -144,8 +144,61 @@ def host_slot(url):
         return _host_slots.setdefault(host, threading.BoundedSemaphore(PER_HOST))
 
 
-def get(url, params=None):
+# ---------- robots.txt ----------
+# The agenda readers below honor each host's robots.txt: a host that asks
+# automated readers to stay out is skipped, and its meetings go without items.
+
+ROBOTS_AGENT = "CivicsWA"
+_robots_cache: dict = {}
+_robots_guard = threading.Lock()
+
+
+class RobotsBlocked(Exception):
+    pass
+
+
+def robots_rules(host_url):
+    """The parsed robots.txt for a site, a short reason it couldn't be read,
+    or None when every path is allowed."""
+    from urllib.robotparser import RobotFileParser
     import requests
+    parts = urlsplit(host_url)
+    key = f"{parts.scheme}://{parts.netloc}".lower()
+    with _robots_guard:
+        if key in _robots_cache:
+            return _robots_cache[key]
+    rules = None
+    try:
+        resp = requests.get(key + "/robots.txt", headers={"User-Agent": UA}, timeout=20)
+        if resp.status_code >= 500:
+            rules = f"server error {resp.status_code}"  # RFC 9309: stay out for now
+        elif resp.ok and "html" not in resp.headers.get("Content-Type", "").lower():
+            rp = RobotFileParser()
+            rp.parse(resp.text.lower().splitlines())
+            rules = rp
+    except requests.RequestException as exc:
+        rules = type(exc).__name__
+    with _robots_guard:
+        _robots_cache[key] = rules
+    return rules
+
+
+def check_robots(url):
+    rules = robots_rules(url)
+    if rules is None:
+        return
+    parts = urlsplit(url)
+    if isinstance(rules, str):
+        raise RobotsBlocked(f"couldn't read robots.txt at {parts.netloc} ({rules})")
+    path = (parts.path or "/") + ("?" + parts.query if parts.query else "")
+    if not rules.can_fetch(ROBOTS_AGENT.lower(), path.lower()):
+        raise RobotsBlocked(f"robots.txt at {parts.netloc} asks automated readers not to read {parts.path}")
+
+
+def get(url, params=None, robots=False):
+    import requests
+    if robots:
+        check_robots(url)
     with host_slot(url):
         resp = requests.get(url, params=params, headers={"User-Agent": UA}, timeout=TIMEOUT)
     resp.raise_for_status()
@@ -215,6 +268,118 @@ def add_highlights(event, titles):
             event["agenda_text"] = " · ".join(items)[:AGENDA_TEXT_MAX]
 
 
+# ---------- agenda PDFs ----------
+# Some portals post the agenda only as a PDF: CivicClerk meetings whose items
+# are just section headings ("Action Items", "Discussion Items") with the
+# real items in the posted agenda file. For soon meetings with nothing else,
+# read the first pages of that file and pull out the items.
+
+PDF_DAYS = 14          # how far ahead to read agendas
+PDF_MAX = 45           # agendas read per night, at most
+PDF_SECONDS = 300      # and no more than five minutes on it
+PDF_BYTES = 8_000_000  # skip anything bigger: a packet, not an agenda
+PDF_PAGES = 4
+PDF_READER = 1         # bump when the item rules change, so agendas are read again
+ITEM_MARK = re.compile(r"^\s*(?:(?P<mark>[IVX]{1,5}|[A-Za-z]|\d{1,2}(?:\.\d{1,2})?)[.)]|\((?:[A-Za-z]|\d{1,2})\)|[–•*-])\s+(?P<text>\S.*)$")
+TIME_ITEM = re.compile(r"^\s*\d{1,2}:\d{2}\s*(?:[ap]\.?m\.?)?\s*[–-]\s*(?P<text>\S.*)$", re.I)
+ITEM_TAIL = re.compile(r"\s*[\(\[](?:action(?: item)?|discussion(?:/action)?|information(?:al)?|possible action|decision|motion)[\)\]]\s*$", re.I)
+ITEM_HEAD = re.compile(r"^(?:(?:action item|discussion item|information item|for possible action)\s*[:\-–]|discussion/(?:decision|action) (?:regarding|on))\s*", re.I)
+# Sections whose items are routine bookkeeping, not decisions to show.
+SECTION_SKIP = re.compile(r"consent|minutes|payables|claims|vouchers|signatures|roll call|public comment|"
+                          r"executive session|adjourn|reports?$|announcements|correspondence", re.I)
+SECTION_FIRST = re.compile(r"business|action|hearing|ordinance|resolution|new|old", re.I)
+PDF_SKIP = re.compile(r"^(moment of silence|invocation|prayer|changes to (the )?agenda|amend(ments)? to (the )?agenda|"
+                      r"approv\w* .*(minutes|agenda|payables|claims|vouchers|consent)|.*\bminutes$|(approve |sign and approve )?claims|"
+                      r"payables|consent (calendar|agenda)|(enter|go) into executive session|executive session|"
+                      r"commissioner reports?|approve time records|business and/or administrative matters|"
+                      r"old business|new business|legal counsel|(meeting )?(open|opening)\b.*|open: call to order|"
+                      r"(notice|agenda) (pursuant|of)\b.*|.*\bminutes\b.*|.*\brcw 42\.30\b.*|"
+                      r"changes (or|and) additions to (the )?agenda|guest welcome|introductions?|action items?\b.*|"
+                      r"next meeting\b.*)", re.I)
+
+
+def pdf_agenda_items(text):
+    """The items on a PDF agenda, as plain lines: numbered, lettered or
+    bulleted lines, with wrapped lines joined back on. Items in routine
+    sections (consent agenda, minutes, vouchers) are left out, and items under
+    business, action or hearing headings come first."""
+    rows, section = [], ""
+    for raw in (text or "").splitlines():
+        line = " ".join(raw.split())
+        if not line or re.match(r"^page \d+( of \d+)?$", line, re.I):
+            continue
+        timed = TIME_ITEM.match(line)
+        m = timed or ITEM_MARK.match(line)
+        if not m:
+            # A continuation of the item above, while it's short of a full line.
+            # A line with its own label ("Staff contact: ...") is not one.
+            if rows and rows[-1][2] and len(rows[-1][1]) < 300 and not rows[-1][1].endswith(")") and ":" not in line:
+                rows[-1][1] += " " + line
+            continue
+        item = m.group("text").strip().lstrip("*").strip()
+        words = item.rstrip(":").split()
+        if timed:
+            section = ""  # a time slot is its own item, not under the heading above
+        heading = not timed and (item.endswith(":") and len(words) <= 5) or (len(words) <= 4 and not re.search(r"\d", item)
+                   and (item.isupper() or HEADING.match(item.rstrip(":")) or SECTION_SKIP.search(item)
+                        or re.match(r"^(\w+ )?(business|items|concerns|matters)$", item, re.I)))
+        if heading:
+            section = item.rstrip(":")
+            rows.append([section, "", False])
+            continue
+        rows.append([section, item, True])
+    out = []
+    for section, item, _ in rows:
+        if not item or (section and SECTION_SKIP.search(section)):
+            continue
+        while ITEM_HEAD.match(item):
+            item = ITEM_HEAD.sub("", item, count=1)
+        item = ITEM_TAIL.sub("", re.sub(r"^\d{1,2}[.)]\s+", "", item)).strip()
+        # "Red Ridge Village: DF Development LLC is requesting..." -> the name.
+        head, sep, rest = item.partition(": ")
+        if sep and len(head.split()) >= 3 and len(rest) > 60:
+            item = head
+        if PDF_SKIP.match(item) or re.match(r"^[\w ]+\(\d+\)$", item):
+            continue
+        out.append((0 if section and SECTION_FIRST.search(section) else 1, item))
+    return [item for _, item in sorted(out, key=lambda r: r[0])]
+
+
+def pdf_highlights(events, old_events, start_day):
+    """Agenda items from posted agenda PDFs (`_agenda_pdf`), for soon meetings
+    that have none yet. An agenda read on an earlier night is reused while its
+    file is unchanged, and at most PDF_MAX new ones are read a night."""
+    import io
+    import pypdf
+    before = {(e["id"], e.get("agenda_src")): e for e in old_events if e.get("agenda_read") == PDF_READER}
+    deadline, read = stopwatch.monotonic() + PDF_SECONDS, 0
+    for e in events:
+        url = e.get("_agenda_pdf") or ""
+        if not url or e.get("highlights") or e.get("cancelled"):
+            continue
+        if datetime.fromisoformat(e["start"]).date() > start_day + timedelta(days=PDF_DAYS):
+            continue
+        old = before.get((e["id"], url))
+        if old:
+            for k in ("highlights", "highlights_more", "agenda_text", "agenda_read", "agenda_src"):
+                if k in old:
+                    e[k] = old[k]
+            continue
+        if read >= PDF_MAX or stopwatch.monotonic() > deadline:
+            continue
+        read += 1
+        try:
+            body = get(url, robots=True).content
+            if len(body) > PDF_BYTES or not body.startswith(b"%PDF"):
+                continue
+            pages = pypdf.PdfReader(io.BytesIO(body)).pages[:PDF_PAGES]
+            add_highlights(e, pdf_agenda_items("\n".join(pg.extract_text() or "" for pg in pages)))
+            e["agenda_read"], e["agenda_src"] = PDF_READER, url
+        except Exception as exc:  # an unreadable agenda just goes without items
+            print(f"[info] agenda {url}: {type(exc).__name__}: {exc}"[:300], file=sys.stderr)
+    return read
+
+
 def soon(event, start_day):
     return datetime.fromisoformat(event["start"]).date() <= start_day + timedelta(days=HIGHLIGHT_WINDOW_DAYS)
 
@@ -242,7 +407,8 @@ def civicclerk_highlights(src, events, start_day):
         if e["cancelled"] or not soon(e, start_day) or not e.get("_agenda"):
             continue
         try:
-            meeting = get(f"https://{src['tenant']}.api.civicclerk.com/v1/Meetings/{e['_agenda']}").json()
+            meeting = get(f"https://{src['tenant']}.api.civicclerk.com/v1/Meetings/{e['_agenda']}",
+                          robots=True).json()
         except Exception as exc:
             print(f"[info] {src['id']}: no agenda for {e['_agenda']}: {exc}", file=sys.stderr)
             continue
@@ -356,6 +522,11 @@ def normalize_civicclerk(src, rows, tz):
             uid=str(r["id"]),
         ))
         events[-1]["_agenda"] = r.get("agendaId")
+        if agenda:
+            # The posted agenda file itself, read when the portal's items are
+            # only section headings.
+            events[-1]["_agenda_pdf"] = (f"https://{tenant}.api.civicclerk.com/v1/Meetings/"
+                                         f"GetMeetingFileStream(fileId={agenda['fileId']},plainText=false)")
     return events
 
 
@@ -1280,7 +1451,7 @@ def slim_events(events: list[dict]) -> list[dict]:
     out = []
     for e in events:
         slim = {k: v for k, v in e.items()
-                if k != "source" and not (k in SLIM_DEFAULTS and v == SLIM_DEFAULTS[k])}
+                if k not in ("source", "agenda_read", "agenda_src") and not (k in SLIM_DEFAULTS and v == SLIM_DEFAULTS[k])}
         if slim.get("end") is not None and slim.get("end") == slim.get("start"):
             del slim["end"]
         out.append(slim)
@@ -1428,6 +1599,8 @@ def main() -> int:
             all_events.extend(found)
             statuses.append(status)
 
+    read = pdf_highlights(all_events, old_events, start_day)
+    print(f"[info] read {read} agenda PDFs", file=sys.stderr)
     for e in all_events:
         for k in [k for k in e if k.startswith("_")]:
             del e[k]
