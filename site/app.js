@@ -30,7 +30,17 @@
     'No committee agenda lists bills right now. Bill hearings show up here once the Legislature schedules them, mostly during the session that starts each January.':
       'Ninguna agenda de comité incluye proyectos de ley en este momento. Las audiencias aparecerán aquí cuando la Legislatura las programe, sobre todo durante la sesión que comienza cada enero.',
     'Look up any bill on the Legislature’s site': 'Busque cualquier proyecto de ley en el sitio de la Legislatura (en inglés)',
-    'bill': 'proyecto de ley', 'bills': 'proyectos de ley', 'on this agenda': 'en esta agenda'
+    'bill': 'proyecto de ley', 'bills': 'proyectos de ley', 'on this agenda': 'en esta agenda',
+    'Closed to the public': 'Cerrada al público', 'Includes a closed session': 'Incluye una sesión cerrada',
+    'An executive session: the board meets in private on matters the law allows, such as personnel or legal advice. Any final decision has to be made in an open meeting.':
+      'Sesión ejecutiva: la junta se reúne en privado sobre los asuntos que la ley permite, como personal o asesoría legal. Cualquier decisión final tiene que tomarse en una reunión abierta.',
+    'Part of this meeting is a closed executive session. The rest is open as usual, and any final decision has to be made in open session.':
+      'Parte de esta reunión es una sesión ejecutiva cerrada. El resto está abierto como siempre, y cualquier decisión final tiene que tomarse en sesión abierta.',
+    'Agenda not posted here yet. Check back closer to the date.': 'La agenda todavía no está publicada aquí. Vuelva a revisar cerca de la fecha.',
+    'This week across Washington': 'Esta semana en todo Washington',
+    'A few meetings worth knowing about across Washington this week. Pick your county above to see everything near you.':
+      'Algunas reuniones que vale la pena conocer en Washington esta semana. Elija su condado arriba para ver todo lo que hay cerca de usted.',
+    'See every meeting across Washington': 'Ver todas las reuniones de Washington'
   };
   function T(s) { return LANG === 'es' && ES[s] ? ES[s] : s; }
   // Spanish pages link to the Spanish guides in es/guides/.
@@ -54,7 +64,7 @@
   function savePlace(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) { /* private mode */ } }
   function slug(c) { return c.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, ''); }
 
-  var state = { events: [], sources: [], local: {}, connected: null, cat: 'all', county: '', city: '', days: 14, q: '', focus: '' };
+  var state = { events: [], sources: [], local: {}, connected: null, cat: 'all', county: '', city: '', extra: 0, full: false, q: '', focus: '' };
   var $ = function (id) { return document.getElementById(id); };
 
   function el(tag, cls, text) {
@@ -88,8 +98,19 @@
     return d.toISOString().slice(0, 10);
   }
 
+  // A county view opens on this week; the statewide list on two weeks.
+  // "Show more" adds two weeks at a time.
+  function span() { return (state.county ? 7 : 14) + state.extra; }
+  // Executive sessions are closed to the public. A title that is only an
+  // executive session is closed; one that adds it to a regular meeting is partly closed.
+  var EXEC = /\bexecutive sessions?\b/i;
+  function closedKind(e) {
+    if (!EXEC.test(e.title || '')) return '';
+    return /^\s*executive sessions?\b/i.test(e.title) || !/\b(meeting|with|followed by|regular|work session|public hearing)\b/i.test(e.title) ? 'closed' : 'part';
+  }
+
   function visible(cat) {
-    var from = todayKey(), to = addDays(from, state.days);
+    var from = todayKey(), to = addDays(from, span());
     cat = cat || state.cat;
     return state.events.filter(function (e) {
       var key = e.start.slice(0, 10);
@@ -108,7 +129,7 @@
   // Search looks at the meeting name, the host, the place and agenda items.
   function matches(e, q) {
     var bills = (e.bills || []).map(function (b) { return b.id + ' ' + b.id.replace(/\s+/g, '') + ' ' + b.about; }).join(' ');
-    var hay = [e.title, e.host, e.location, (e.highlights || []).join(' '), e.area, bills].join(' ').toLowerCase();
+    var hay = [e.title, e.host, e.location, (e.highlights || []).join(' '), e.agenda_text || '', e.area, bills].join(' ').toLowerCase();
     return q.toLowerCase().split(/\s+/).filter(Boolean).every(function (w) { return hay.indexOf(w) !== -1; });
   }
   var SCHEDULE_PREFIX = 'From the regular meeting schedule';
@@ -209,13 +230,16 @@
 
   function card(e) {
     var p = parts(e.start);
-    var art = el('article', 'event' + (e.cancelled ? ' is-cancelled' : '') + (state.focus === e.id ? ' is-focus' : ''));
+    var closed = closedKind(e);
+    var art = el('article', 'event' + (e.cancelled ? ' is-cancelled' : '') + (closed === 'closed' ? ' is-closed' : '') + (state.focus === e.id ? ' is-focus' : ''));
     art.id = 'm-' + e.id;
     art.appendChild(el('div', 'when', e.all_day ? T('Time not listed') : clock(p)));
 
     var what = el('div', 'what');
     what.appendChild(el('span', 'tag' + (e.cancelled ? ' cancelled' : ''), e.cancelled ? T('Cancelled') : T(LABELS[e.category] || 'Other')));
-    if (!e.cancelled && (e.note || '').indexOf(SCHEDULE_PREFIX) === 0) what.appendChild(el('span', 'tag schedule', T('Regular schedule: confirm first')));
+    if (!e.cancelled && closed) what.appendChild(el('span', 'tag closed', T(closed === 'closed' ? 'Closed to the public' : 'Includes a closed session')));
+    var scheduled = (e.note || '').indexOf(SCHEDULE_PREFIX) === 0;
+    if (!e.cancelled && scheduled) what.appendChild(el('span', 'tag schedule', T('Regular schedule: confirm first')));
     what.appendChild(el('h3', null, e.title));
     what.appendChild(el('p', 'meta', e.host + (e.location ? ' · ' + e.location : '')));
     if (e.highlights && e.highlights.length) {
@@ -228,10 +252,19 @@
       what.appendChild(box);
     }
     if (e.bills && e.bills.length) what.appendChild(billList(e));
+    if (closed && !e.cancelled) what.appendChild(el('p', 'note quiet-note', T(closed === 'closed'
+      ? 'An executive session: the board meets in private on matters the law allows, such as personnel or legal advice. Any final decision has to be made in an open meeting.'
+      : 'Part of this meeting is a closed executive session. The rest is open as usual, and any final decision has to be made in open session.')));
     if (e.note) what.appendChild(noteNode(e.note));
-    art.appendChild(what);
+    // Meetings that take decisions post an agenda first. Say so when we don't
+    // have one yet, so a missing link reads as "not yet", not as broken.
+    var hasItems = (e.highlights && e.highlights.length) || (e.bills && e.bills.length);
+    if (!e.cancelled && !closed && !scheduled && !hasItems && !safeUrl(e.agenda_url) && e.category !== 'library' && e.category !== 'other') {
+      what.appendChild(el('p', 'note quiet-note', T('Agenda not posted here yet. Check back closer to the date.')));
+    }
 
-    var actions = el('div', 'actions');
+    // The links sit on one row under the text; "Copy link" is the small one at the end.
+    var actions = el('p', 'actions');
     var link = function (href, text, download) {
       var a = el('a', null, text);
       a.href = href;
@@ -242,9 +275,9 @@
     // When the agenda lives on the meeting's own page, one link is enough.
     if (safeUrl(e.agenda_url)) link(safeUrl(e.agenda_url), T('Read the agenda'));
     if (safeUrl(e.url) && e.url !== e.agenda_url) link(safeUrl(e.url), T('Details from the host'));
-    if (!e.cancelled) link(icsLink(e), T('Add to my calendar'), 'civicswa-event.ics');
+    if (!e.cancelled && closed !== 'closed') link(icsLink(e), T('Add to my calendar'), 'civicswa-event.ics');
     if (!e.cancelled && e.category === 'legislature' && /public hearing/i.test(e.note || '')) link('https://app.leg.wa.gov/csi', T('Testify or sign in'));
-    if (!e.cancelled) link(guide(e.category === 'legislature' ? 'weigh-in-on-a-state-bill' : 'speak-at-a-public-meeting'), T('How to take part'));
+    if (!e.cancelled && closed !== 'closed') link(guide(e.category === 'legislature' ? 'weigh-in-on-a-state-bill' : 'speak-at-a-public-meeting'), T('How to take part'));
     var share = el('button', 'share', T('Copy link'));
     share.type = 'button';
     share.setAttribute('aria-label', T('Copy link') + ': ' + e.title + ', ' + dayLabel(p));
@@ -255,23 +288,76 @@
       else prompt(T('Copy this link:'), url);
     });
     actions.appendChild(share);
-    art.appendChild(actions);
+    what.appendChild(actions);
+    art.appendChild(what);
     return art;
+  }
+
+  // With no county picked and nothing searched, the list opens on a handful of
+  // this week's meetings from across the state instead of all of them: ones
+  // with agenda items, bills or public hearings first, no more than one per host.
+  function picks() {
+    var from = todayKey(), to = addDays(from, 7);
+    var score = function (e) {
+      return (e.highlights && e.highlights.length ? 4 : 0) + (e.bills && e.bills.length ? 4 : 0) + (e.category === 'hearing' ? 3 : 0) +
+        (safeUrl(e.agenda_url) ? 1 : 0) + (e.category === 'council' || e.category === 'school' || e.category === 'legislature' ? 1 : 0) -
+        ((e.note || '').indexOf(SCHEDULE_PREFIX) === 0 ? 2 : 0) - (e.all_day ? 1 : 0);
+    };
+    var pool = state.events.filter(function (e) {
+      var key = e.start.slice(0, 10);
+      return key >= from && key <= to && !e.cancelled && !closedKind(e) && e.category !== 'library' && e.category !== 'other';
+    }).sort(function (a, b) { return score(b) - score(a) || (a.start < b.start ? -1 : 1); });
+    var hosts = {}, counties = {}, out = [];
+    pool.forEach(function (e) {
+      if (out.length >= 6 || hosts[e.host] || (counties[e.county] || 0) >= 2) return;
+      hosts[e.host] = true; counties[e.county] = (counties[e.county] || 0) + 1;
+      out.push(e);
+    });
+    return out;
+  }
+  function showingPicks() { return !state.county && !state.q && state.cat === 'all' && !state.full && !state.focus; }
+
+  // The line above the highlights, with the way to the full statewide list.
+  function viewNote(on) {
+    var box = $('view-note');
+    if (!box) {
+      box = el('div', 'view-note');
+      box.id = 'view-note';
+      box.appendChild(el('p', null, T('A few meetings worth knowing about across Washington this week. Pick your county above to see everything near you.')));
+      var all = el('button', 'more', T('See every meeting across Washington'));
+      all.type = 'button';
+      all.addEventListener('click', function () {
+        state.full = true; render();
+        var h = $('heading'); h.setAttribute('tabindex', '-1'); h.focus();
+      });
+      box.appendChild(all);
+      $('list').parentNode.insertBefore(box, $('list'));
+    }
+    box.hidden = !on;
   }
 
   function render() {
     var list = $('list');
     list.textContent = '';
-    var rows = visible();
-    var from = todayKey(), to = addDays(from, state.days);
+    var highlightsOnly = showingPicks(), chosen = highlightsOnly ? picks() : null;
+    // Too few to be worth a highlights view: show the full list instead.
+    if (chosen && chosen.length < 3) { highlightsOnly = false; chosen = null; }
+    var rows = chosen ? chosen.sort(function (a, b) { return a.start < b.start ? -1 : a.start > b.start ? 1 : 0; }) : visible();
+    var from = todayKey(), to = addDays(from, highlightsOnly ? 7 : span());
+    var week = state.county && !state.q && !state.extra;
     var fmt = function (k) { return new Date(k + 'T12:00:00').toLocaleDateString(LOCALE, { month: 'short', day: 'numeric' }); };
     if (LANG === 'es') {
-      $('range').textContent = fmt(from) + ' a ' + fmt(to) + ' · ' + rows.length + (rows.length === 1 ? ' reunión' : ' reuniones');
-      $('heading').textContent = 'Próximamente ' + (state.city ? 'en ' + state.city + ' y alrededores' : state.county ? 'en el condado de ' + state.county : 'en todo Washington');
+      $('range').textContent = highlightsOnly ? 'Algunas reuniones destacadas, del ' + fmt(from) + ' al ' + fmt(to)
+        : fmt(from) + ' a ' + fmt(to) + ' · ' + rows.length + (rows.length === 1 ? ' reunión' : ' reuniones');
+      $('heading').textContent = highlightsOnly ? T('This week across Washington')
+        : (week ? 'Esta semana ' : 'Próximamente ') + (state.city ? 'en ' + state.city + ' y alrededores' : state.county ? 'en el condado de ' + state.county : 'en todo Washington');
     } else {
-      $('range').textContent = fmt(from) + ' to ' + fmt(to) + ' · ' + rows.length + (rows.length === 1 ? ' event' : ' events');
-      $('heading').textContent = 'Coming up ' + (state.city ? 'in and around ' + state.city : state.county ? 'in ' + state.county + ' County' : 'across Washington');
+      $('range').textContent = highlightsOnly ? 'A few highlights, ' + fmt(from) + ' to ' + fmt(to)
+        : fmt(from) + ' to ' + fmt(to) + ' · ' + rows.length + (rows.length === 1 ? ' event' : ' events');
+      $('heading').textContent = highlightsOnly ? 'This week across Washington'
+        : (week ? 'This week ' : 'Coming up ') + (state.city ? 'in and around ' + state.city : state.county ? 'in ' + state.county + ' County' : 'across Washington');
     }
+    viewNote(highlightsOnly);
     // One county is the useful subscription. With no county picked, offer the
     // Legislature, which matters to everyone.
     var sub = $('subscribe'), connected = state.county && (!state.connected || state.connected[state.county]);
@@ -302,10 +388,10 @@
       list.appendChild(card(e));
     });
 
-    structuredData(rows.slice(0, 40));
+    structuredData((highlightsOnly ? visible() : rows).slice(0, 40));
 
     var lastKey = state.events.length ? state.events[state.events.length - 1].start.slice(0, 10) : from;
-    $('more').hidden = to >= lastKey;
+    $('more').hidden = highlightsOnly || to >= lastKey;
     // Only offer filters that have meetings for this place right now.
     Array.prototype.forEach.call($('chips').children, function (b) {
       var c = b.dataset.cat;
@@ -374,9 +460,9 @@
       b.addEventListener('click', function () { state.cat = c.id; syncUrl(); render(); });
       $('chips').appendChild(b);
     });
-    $('more').addEventListener('click', function () { state.days += 14; render(); });
+    $('more').addEventListener('click', function () { state.extra += 14; render(); });
     $('county').addEventListener('change', function () {
-      state.county = $('county').value; state.city = '';
+      state.county = $('county').value; state.city = ''; state.extra = 0;
       savePlace({ county: state.county }); fillCities(); syncUrl(); render();
     });
     $('city').addEventListener('change', function () {
@@ -477,8 +563,8 @@
       state.focus = hit.id; state.cat = 'all';
       state.county = hit.county === 'Statewide' ? '' : hit.county;
       state.city = hit.area !== 'countywide' ? hit.area : '';
-      var span = Math.ceil((new Date(hit.start.slice(0, 10) + 'T12:00:00Z') - new Date(todayKey() + 'T12:00:00Z')) / 864e5);
-      if (span > state.days) state.days = span;
+      var ahead = Math.ceil((new Date(hit.start.slice(0, 10) + 'T12:00:00Z') - new Date(todayKey() + 'T12:00:00Z')) / 864e5);
+      if (ahead > span()) state.extra = ahead - span() + state.extra;
       $('county').value = state.county;
     }
     fillCities();

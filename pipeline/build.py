@@ -201,11 +201,18 @@ def pick_highlights(titles):
     return picked
 
 
+AGENDA_TEXT_MAX = 1000
+
+
 def add_highlights(event, titles):
     items = pick_highlights(titles)
     if items:
         event["highlights"] = items[:HIGHLIGHT_COUNT]
         event["highlights_more"] = max(0, len(items) - HIGHLIGHT_COUNT)
+        # Every item, for the search box, so a search finds a meeting by
+        # anything on its agenda, not only the few shown on the card.
+        if len(items) > HIGHLIGHT_COUNT:
+            event["agenda_text"] = " · ".join(items)[:AGENDA_TEXT_MAX]
 
 
 def soon(event, start_day):
