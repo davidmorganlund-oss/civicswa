@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T22:26:07-08:00",
+ "generated": "2026-11-28T22:40:48-08:00",
  "events": [
   {
    "id": "6159cfe76117",
@@ -12368,7 +12368,7 @@
    "cancelled": false
   },
   {
-   "id": "b386fb8cce31",
+   "id": "a3ae37f46feb",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -12379,7 +12379,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10006",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10011",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -15252,7 +15252,7 @@
    "cancelled": false
   },
   {
-   "id": "a35a6c522f47",
+   "id": "b23a7f77a74b",
    "title": "School Connections - Vinland Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -15263,7 +15263,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -28969,7 +28969,7 @@
    "cancelled": false
   },
   {
-   "id": "da1c742bb842",
+   "id": "43ad207c60d0",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28980,7 +28980,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10007",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10002",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -35718,7 +35718,7 @@
    "cancelled": false
   },
   {
-   "id": "6108e0efd020",
+   "id": "63ec28b31021",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -35729,7 +35729,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10016",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false
