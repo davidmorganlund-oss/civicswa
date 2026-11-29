@@ -36,7 +36,7 @@ def tiny_pdf(lines):
 
 AGENDA = ["CLALLAM COUNTY MARINE RESOURCES COMMITTEE", "AGENDA",
           "1. Call to Order and Welcome/Introductions", "2. Roll Call", "3. Public Comment",
-          "4. Agenda - Approval or Modifications",
+          "4. REQUEST FOR MODIFICATIONS/APPROVAL OF AGENDA",
           "5. Action Items",
           "a. Approve the October meeting minutes",
           "b. Adopt the 2027 MRC work plan and budget",
@@ -45,7 +45,8 @@ AGENDA = ["CLALLAM COUNTY MARINE RESOURCES COMMITTEE", "AGENDA",
           "Department of Health",
           "b. Kelp monitoring results for the Strait of Juan de Fuca",
           "7. Information Items", "a. Derelict vessel removal grant",
-          "8. Other Concerns", "9. Public Comment", "10. Adjourn"]
+          "8. Position Vacancies o Tribal government representatives o Healthcare Provider",
+          "9. 2027 Proposed Budget Summary;", "10. Other Concerns", "11. Public Comment", "12. Adjourn"]
 
 
 class Resp:
@@ -78,6 +79,8 @@ def test_pdf_items_skip_procedure_and_lead_with_actions():
                          "Dungeness Bay shellfish closure update from the Department of Health",
                          "Kelp monitoring results for the Strait of Juan de Fuca"]
     assert "Derelict vessel removal grant" in items
+    assert "Position Vacancies" in items and "2027 Proposed Budget Summary" in items
+    assert not any("agenda" in i.lower() for i in items)
     assert not any("minutes" in i.lower() or "roll call" in i.lower() or "adjourn" in i.lower() for i in items)
 
 
@@ -103,7 +106,7 @@ def test_pdf_highlights_read_reuse_and_cap(monkeypatch):
     events = [fresh, kept, changed, has_items, far, over_cap]
     assert build.pdf_highlights(events, [old, old3], TODAY) == 2
     assert fresh["highlights"][0] == "Adopt the 2027 MRC work plan and budget"
-    assert fresh["highlights_more"] == 1 and "Derelict vessel" in fresh["agenda_text"]
+    assert fresh["highlights_more"] == 3 and "Derelict vessel" in fresh["agenda_text"]
     assert fresh["agenda_src"] == fresh["_agenda_pdf"]
     assert kept["highlights"] == ["From last night"]
     assert changed["highlights"][0] != "Stale"

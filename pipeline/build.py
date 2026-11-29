@@ -295,6 +295,7 @@ PDF_SKIP = re.compile(r"^(moment of silence|invocation|prayer|changes to (the )?
                       r"old business|new business|legal counsel|(meeting )?(open|opening)\b.*|open: call to order|"
                       r"(notice|agenda) (pursuant|of)\b.*|.*\bminutes\b.*|.*\brcw 42\.30\b.*|"
                       r"changes (or|and) additions to (the )?agenda|guest welcome|introductions?|action items?\b.*|"
+                      r".*\b(approv|modif)\w*\b.*\bagenda\b.*|the purpose of this meeting\b.*|"
                       r"next meeting\b.*)", re.I)
 
 
@@ -335,6 +336,9 @@ def pdf_agenda_items(text):
         while ITEM_HEAD.match(item):
             item = ITEM_HEAD.sub("", item, count=1)
         item = ITEM_TAIL.sub("", re.sub(r"^\d{1,2}[.)]\s+", "", item)).strip()
+        # Sub-points run on with "o" bullets ("Vacancies o Tribal seats o ..."):
+        # the item is the part before them.
+        item = re.split(r"\s+[o•▪]\s+(?=[A-Z0-9])", item)[0].rstrip(" ;,")
         # "Red Ridge Village: DF Development LLC is requesting..." -> the name.
         head, sep, rest = item.partition(": ")
         if sep and len(head.split()) >= 3 and len(rest) > 60:
