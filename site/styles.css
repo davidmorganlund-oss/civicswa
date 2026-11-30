@@ -159,6 +159,7 @@ footer p { margin: 0; flex: 1 1 320px; }
 .notice-card { margin-top: 12px; }
 .notice-card h3 { margin: 0 0 8px; font-family: var(--display); font-size: 1.15rem; }
 .notice-card p { margin: 0 0 12px; }
+.portal-links { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 2px; }
 
 /* Numbered steps in guides */
 .guide ol.steps { counter-reset: step; list-style: none; padding-left: 0; }

@@ -963,8 +963,12 @@ def normalize_civicweb(src, rows, tz):
 
 
 def fetch_civicweb(src, start_day, end_day, tz):
+    # CivicWeb and Diligent Community portals ask automated readers to stay
+    # out (robots.txt). We honor that: the source is then listed as a link to
+    # its portal instead of having its meetings copied (main(), state "link").
     rows = get(f"{civicweb_base(src)}/Services/MeetingsService.svc/meetings",
-               {"from": start_day.isoformat(), "to": end_day.isoformat(), "loadmore": "false"}).json()
+               {"from": start_day.isoformat(), "to": end_day.isoformat(), "loadmore": "false"},
+               robots=True).json()
     return normalize_civicweb(src, rows, tz)
 
 
@@ -1564,7 +1568,7 @@ def main() -> int:
 
     def read(src):
         status = {"id": src["id"], "name": src["name"], "homepage": src.get("homepage", ""),
-                  "county": src.get("county", "Thurston"),
+                  "county": src.get("county", "Thurston"), "area": src.get("area", ""),
                   "checked": now.isoformat(timespec="seconds")}
         began = stopwatch.monotonic()
         try:
@@ -1582,6 +1586,13 @@ def main() -> int:
             status["last_listed"] = now.date().isoformat() if found else before.get("last_listed", "")
             if src.get("quiet_ok"):
                 status["quiet_ok"] = True
+        except RobotsBlocked as exc:
+            # The site asks automated readers to stay out. List none of its
+            # meetings (not even last night's) and let the pages link to its
+            # own agenda portal instead. Not an outage, so no alert.
+            found = []
+            status.update(ok=True, count=0, state="link", error=str(exc)[:300], failing_since="",
+                          last_success="", quiet_since="", last_listed="")
         except Exception as exc:  # one bad source must not sink the rest
             # Keep showing what we had, so a one-night outage doesn't blank a city.
             found = [e for e in old_events if e["source"] == src["id"]

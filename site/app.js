@@ -40,7 +40,11 @@
     'This week across Washington': 'Esta semana en todo Washington',
     'A few meetings worth knowing about across Washington this week. Pick your county above to see everything near you.':
       'Algunas reuniones que vale la pena conocer en Washington esta semana. Elija su condado arriba para ver todo lo que hay cerca de usted.',
-    'See every meeting across Washington': 'Ver todas las reuniones de Washington'
+    'See every meeting across Washington': 'Ver todas las reuniones de Washington',
+    'These post their meetings and agendas only on their own sites, which ask automated readers like ours not to copy them. Check there:':
+      'Estos publican sus reuniones y agendas solo en sus propios sitios, que piden a lectores automáticos como el nuestro que no las copien. Consulte ahí (en inglés):',
+    'This one posts its meetings and agendas only on its own site, which asks automated readers like ours not to copy them. Check there:':
+      'Este publica sus reuniones y agendas solo en su propio sitio, que pide a lectores automáticos como el nuestro que no las copien. Consulte ahí (en inglés):'
   };
   function T(s) { return LANG === 'es' && ES[s] ? ES[s] : s; }
   // Spanish pages link to the Spanish guides in es/guides/.
@@ -396,6 +400,9 @@
       list.appendChild(card(e));
     });
 
+    var links = state.county && !highlightsOnly ? portals() : [];
+    if (links.length) list.appendChild(portalsCard(links));
+
     structuredData((highlightsOnly ? visible() : rows).slice(0, 40));
 
     var lastKey = state.events.length ? state.events[state.events.length - 1].start.slice(0, 10) : from;
@@ -483,7 +490,7 @@
   // offer places that have meetings here.
   function fillCounties() {
     var counties = {};
-    state.sources.forEach(function (s) { if (s.county !== 'Statewide') counties[s.county || 'Thurston'] = true; });
+    state.sources.forEach(function (s) { if (s.county !== 'Statewide' && s.state !== 'link') counties[s.county || 'Thurston'] = true; });
     var all = Object.keys(state.local.counties || {});
     if (!all.length) all = Object.keys(counties);
     var sel = $('county');
@@ -516,6 +523,31 @@
     var cov = el('a', 'link', T('See what the calendar covers'));
     cov.href = (LANG === 'es' ? '' : BASE) + 'coverage.html';
     box.appendChild(cov);
+    return box;
+  }
+  // Places whose sites ask automated readers to stay out: their meetings
+  // aren't copied here, so point to their own agenda pages instead.
+  function portals() {
+    return state.sources.filter(function (s) {
+      return s.state === 'link' && s.homepage && s.county === state.county &&
+        (!state.city || !s.area || s.area.toLowerCase() === state.city.toLowerCase());
+    }).sort(function (a, b) { return a.name.localeCompare(b.name); });
+  }
+  function portalsCard(rows) {
+    var box = el('div', 'card notice-card portals');
+    var where = state.city || (LANG === 'es' ? 'el condado de ' + state.county : state.county + ' County');
+    box.appendChild(el('h3', null, (LANG === 'es' ? 'Más reuniones en ' : 'More meetings in ') + where));
+    box.appendChild(el('p', null, T(rows.length === 1
+      ? 'This one posts its meetings and agendas only on its own site, which asks automated readers like ours not to copy them. Check there:'
+      : 'These post their meetings and agendas only on their own sites, which ask automated readers like ours not to copy them. Check there:')));
+    var ul = el('ul', 'portal-links');
+    rows.forEach(function (s) {
+      var a = el('a', 'link', s.name);
+      a.href = s.homepage; a.rel = 'noopener';
+      if (LANG === 'es') a.hreflang = 'en';
+      var li = el('li'); li.appendChild(a); ul.appendChild(li);
+    });
+    box.appendChild(ul);
     return box;
   }
   function fillCities() {

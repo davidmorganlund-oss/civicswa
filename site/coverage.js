@@ -15,11 +15,14 @@
     fetch(BASE + 'data/status.json').then(function (r) { return r.json(); }),
     fetch(BASE + 'data/local.json').then(function (r) { return r.json(); }).catch(function () { return {}; })
   ]).then(function (res) {
-    var sources = res[0].sources || [], local = res[1] || {};
+    var all = res[0].sources || [], local = res[1] || {};
+    // Sources whose sites ask automated readers to stay out are listed as
+    // links to their own agenda pages, not counted as calendars we read.
+    var sources = all.filter(function (s) { return s.state !== 'link'; });
     var by = {};
-    sources.forEach(function (s) { (by[s.county || 'Statewide'] = by[s.county || 'Statewide'] || []).push(s); });
+    all.forEach(function (s) { (by[s.county || 'Statewide'] = by[s.county || 'Statewide'] || []).push(s); });
     var counties = Object.keys(local.counties || {}).sort();
-    var withData = counties.filter(function (c) { return by[c]; }).length;
+    var withData = counties.filter(function (c) { return (by[c] || []).some(function (s) { return s.state !== 'link'; }); }).length;
     $('cov-summary').textContent = ES
       ? sources.length + ' calendarios públicos leídos cada noche, que cubren ' + withData +
         ' de los 39 condados de Washington, además de la Legislatura estatal. Última lectura: ' + day(res[0].generated) + '.'
@@ -28,12 +31,15 @@
     var list = $('cov-list');
     ['Statewide'].concat(counties).forEach(function (c) {
       var rows = by[c] || [];
+      var read = rows.filter(function (s) { return s.state !== 'link'; }).length, linked = rows.length - read;
       var box = el('details', 'card cov');
       var sum = ES
         ? el('summary', null, (c === 'Statewide' ? 'Todo el estado' : 'Condado de ' + c) + ' · ' +
-          (rows.length ? rows.length + (rows.length === 1 ? ' calendario' : ' calendarios') : 'solo enlaces'))
+          (read ? read + (read === 1 ? ' calendario' : ' calendarios') : 'solo enlaces') +
+          (read && linked ? ', ' + linked + (linked === 1 ? ' enlace' : ' enlaces') : ''))
         : el('summary', null, (c === 'Statewide' ? 'Statewide' : c + ' County') + ' · ' +
-          (rows.length ? rows.length + (rows.length === 1 ? ' calendar' : ' calendars') : 'links only'));
+          (read ? read + (read === 1 ? ' calendar' : ' calendars') : 'links only') +
+          (read && linked ? ', ' + linked + (linked === 1 ? ' link' : ' links') : ''));
       box.appendChild(sum);
       if (!rows.length) {
         var info = (local.counties || {})[c] || {};
@@ -51,7 +57,15 @@
           var li = el('li');
           var name = el('a', null, s.name); name.href = s.homepage || '#'; name.rel = 'noopener';
           li.appendChild(name);
+          if (ES) name.hreflang = 'en';
           var ok = s.state === 'ok' || s.state === 'quiet';
+          if (s.state === 'link') {
+            li.appendChild(el('span', 'cov-state', ES
+              ? ' · su sitio pide a lectores automáticos que no copien sus reuniones, así que enlazamos a su propia página de agendas'
+              : ' · its site asks automated readers not to copy its meetings, so we link to its own agenda page'));
+            ul.appendChild(li);
+            return;
+          }
           li.appendChild(el('span', 'cov-state' + (ok ? '' : ' warn'),
             ES
               ? (ok ? ' · leído el ' + day(s.last_success || s.checked) + (s.state === 'quiet' ? ', sin reuniones en este momento' : '') : ' · sin respuesta desde el ' + day(s.failing_since || s.checked) + '; mostramos lo que tenía antes')

@@ -47,7 +47,10 @@ iCalendar feeds (Google Calendar, WordPress, Finalsite), BiblioCommons library e
 and published standing schedules (`type: schedule`).
 
 Rules we keep: respect sites that block automated readers or ask them to stay out
-(BoardDocs, robots.txt), and link to their pages instead.
+(BoardDocs, robots.txt), and link to their pages instead. CivicWeb and Diligent
+Community portals check robots.txt every night; as of November 2026 every one of
+them disallows us, so those sources show as links (state "link" in status.json):
+a "More meetings in …" box on the calendar and a line on the coverage page.
 Removed for that reason: Normandy Park (its events feed began refusing our reader in
 November 2026).
 
