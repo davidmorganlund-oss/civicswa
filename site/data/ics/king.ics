@@ -3,167 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsWA//Public meetings//EN
 X-WR-CALNAME:CivicsWA King County
 BEGIN:VEVENT
-UID:f7d4bdd5435e@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART;VALUE=DATE:20261202
-SUMMARY:Central Puget Sound Economic Development District Board (Puget Sound Regional Council)
-LOCATION:
-URL:https://psrc2.granicus.com/AgendaViewer.php?view_id=1&event_id=856
-END:VEVENT
-BEGIN:VEVENT
-UID:763fad0e2033@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261202T173000Z
-DTEND:20261202T183000Z
-SUMMARY:CANCELLED: Land Use and Sustainability Committee (City of Seattle)
-LOCATION:Council Chamber\, City Hall 600 4th Avenue Seattle\, WA 98104
-URL:https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6940&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C
-END:VEVENT
-BEGIN:VEVENT
-UID:e9c5b94f2e1b@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261202T173000Z
-DTEND:20261202T183000Z
-SUMMARY:CANCELLED: Law and Justice Committee (King County)
-LOCATION:
-URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12839&GID=111&G=D64F10C7-C196-4013-ABF6-0DA49839DE59
-END:VEVENT
-BEGIN:VEVENT
-UID:0d4d7cdb3c05@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261202T173000Z
-DTEND:20261202T183000Z
-SUMMARY:Metropolitan King County Council (King County)
-LOCATION:
-URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12865&GID=111&G=D64F10C7-C196-4013-ABF6-0DA49839DE59
-END:VEVENT
-BEGIN:VEVENT
-UID:a9d601b7cf0e@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261202T213000Z
-DTEND:20261202T223000Z
-SUMMARY:CANCELLED: King County Flood Control District Executive Committee (King County)
-LOCATION:Hybrid Meeting
-URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12851&GID=111&G=D64F10C7-C196-4013-ABF6-0DA49839DE59
-END:VEVENT
-BEGIN:VEVENT
-UID:909793c5d598@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261202T220000Z
-DTEND:20261202T230000Z
-SUMMARY:CANCELLED: Parks and City Light Committee (City of Seattle)
-LOCATION:Council Chamber\, City Hall 600 4th Avenue Seattle\, WA 98104
-URL:https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6935&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C
-END:VEVENT
-BEGIN:VEVENT
-UID:85a72bb2b452@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261202T230000Z
-DTEND:20261203T000000Z
-SUMMARY:Regional Water Quality Committee (King County)
-LOCATION:Hybrid Meeting
-URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12858&GID=111&G=D64F10C7-C196-4013-ABF6-0DA49839DE59
-END:VEVENT
-BEGIN:VEVENT
-UID:e53f1db931cd@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261203T000000Z
-DTEND:20261203T010000Z
-SUMMARY:Arts Commission Meeting (City of Enumclaw)
-LOCATION:City Hall > City Hall - Council Chambers - 1339 Griffin Avenue Enumclaw WA 98022
-URL:https://cityofenumclaw.net/Calendar.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:5e6abda1dc0b@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261203T003000Z
-DTEND:20261203T013000Z
-SUMMARY:Arts Commission (City of Bellevue)
-LOCATION:1E-113
-URL:https://bellevue.legistar.com/MeetingDetail.aspx?LEGID=3056&GID=437&G=AFBA31DB-76DD-4BCE-BED0-FAC159781D66
-END:VEVENT
-BEGIN:VEVENT
-UID:4719443059e0@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261203T010000Z
-DTEND:20261203T020000Z
-SUMMARY:Civil Service Commission Meeting (City of Snoqualmie)
-LOCATION:38624 SE River St.\, Snoqualmie
-URL:https://snoqualmiewa.portal.civicclerk.com/event/1015/overview
-END:VEVENT
-BEGIN:VEVENT
-UID:66d0aca97ad5@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261203T020000Z
-DTEND:20261203T050000Z
-SUMMARY:CANCELLED: Hybrid Planning Commission Meeting (City of Bothell)
-LOCATION:City Hall > Council Chambers - 18415 101st Avenue NE Bothell WA 98011
-URL:https://www.bothellwa.gov/Calendar.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:c60d4119119f@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261203T020000Z
-DTEND:20261203T033000Z
-SUMMARY:Library Board Meeting (City of Duvall)
-LOCATION:Duvall Visitor Center and Rose Room Rentals- Contact bookings@duvallwa.gov for add'l info. - 15619 Main St. NE Duvall WA 98019
-URL:https://duvallwa.gov/Calendar.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:ca77dc58799f@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261203T020000Z
-DTEND:20261203T030000Z
-SUMMARY:BESS Subcommittee (City of Enumclaw)
-LOCATION:Stevenson-Yerxa - 1309 Myrtle Avenue Enumclaw WA 98022
-URL:https://cityofenumclaw.net/Calendar.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:f7a253af4d3a@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261203T020000Z
-DTEND:20261203T030000Z
-SUMMARY:Library Advisory Board Meeting (City of Enumclaw)
-LOCATION:KCLS Enumclaw Library - Enumclaw WA 98022
-URL:https://cityofenumclaw.net/Calendar.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:8d9ca342f0bf@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261203T023000Z
-DTEND:20261203T033000Z
-SUMMARY:Planning Commission Meeting (City of North Bend)
-LOCATION:Mt. Si Adjournment Room @ City Hall\, 920 SE Cedar Falls Way\, North Bend
-URL:https://northbendwa.portal.civicclerk.com/event/171/overview
-END:VEVENT
-BEGIN:VEVENT
-UID:a34e8bfc1134@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART:20261203T030000Z
-DTEND:20261203T050000Z
-SUMMARY:Tree Board Meeting (hybrid meeting) (City of Lake Forest Park)
-LOCATION:City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155
-URL:https://www.cityoflfp.gov/Calendar.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:e9a4f931ecae@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART;VALUE=DATE:20261203
-SUMMARY:Executive Board (Puget Sound Regional Council)
-LOCATION:
-URL:https://psrc2.granicus.com/AgendaViewer.php?view_id=1&event_id=792
-END:VEVENT
-BEGIN:VEVENT
-UID:5b18c7c4848d@civicswa
-DTSTAMP:20261202T131733Z
-DTSTART;VALUE=DATE:20261203
-SUMMARY:Operations Committee (Puget Sound Regional Council)
-LOCATION:
-URL:https://psrc2.granicus.com/AgendaViewer.php?view_id=1&event_id=731
-END:VEVENT
-BEGIN:VEVENT
 UID:f2604fbc9150@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261203T173000Z
 DTEND:20261203T183000Z
 SUMMARY:Transportation\, Waterfront\, and Seattle Center Committee (City of Seattle)
@@ -171,8 +12,17 @@ LOCATION:Council Chamber\, City Hall 600 4th Avenue Seattle\, WA 98104
 URL:https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6933&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C
 END:VEVENT
 BEGIN:VEVENT
+UID:694d6098a5d1@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261203T173000Z
+DTEND:20261203T183000Z
+SUMMARY:Operations Committee (Puget Sound Regional Council)
+LOCATION:
+URL:https://psrc2.granicus.com/AgendaViewer.php?view_id=1&clip_id=1165
+END:VEVENT
+BEGIN:VEVENT
 UID:f081508f5659@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261203T180000Z
 DTEND:20261203T190000Z
 SUMMARY:Hearing Examiner (City of Kirkland)
@@ -180,17 +30,26 @@ LOCATION:
 URL:https://kirklandwa.primegov.com/public/portal
 END:VEVENT
 BEGIN:VEVENT
+UID:0c5917daeac8@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261203T180000Z
+DTEND:20261203T190000Z
+SUMMARY:Executive Board (Puget Sound Regional Council)
+LOCATION:
+URL:https://psrc2.granicus.com/AgendaViewer.php?view_id=1&clip_id=1171
+END:VEVENT
+BEGIN:VEVENT
 UID:ad4f3e4c4bd0@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261203T190000Z
 DTEND:20261204T075900Z
-SUMMARY:Civil Service Commission Meeting (City of Black Diamond)
+SUMMARY:CANCELLED: Civil Service Commission Meeting (City of Black Diamond)
 LOCATION:Black Diamond WA 98010
 URL:https://www.blackdiamondwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:e1faff12231c@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261203T200000Z
 DTEND:20261203T210000Z
 SUMMARY:Economic Development Commission Meeting (City of North Bend)
@@ -199,7 +58,7 @@ URL:https://northbendwa.portal.civicclerk.com/event/183/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:4677329c210f@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261203T220000Z
 DTEND:20261203T230000Z
 SUMMARY:Housing\, Arts\, and Civil Rights Committee (City of Seattle)
@@ -207,8 +66,17 @@ LOCATION:Council Chamber\, City Hall 600 4th Avenue Seattle\, WA 98104
 URL:https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6945&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C
 END:VEVENT
 BEGIN:VEVENT
+UID:c537721ec033@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261203T233000Z
+DTEND:20261204T000000Z
+SUMMARY:Special Board Meeting - Executive Session (Issaquah School District)
+LOCATION:Hybrid - ISD Administration Center and Zoom
+URL:https://www.isd411.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:8c9a45d703d2@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261204T010000Z
 DTEND:20261204T020000Z
 SUMMARY:City Council Committee of the Whole and Study Session (City of Des Moines)
@@ -217,7 +85,7 @@ URL:https://desmoineswa.portal.civicclerk.com/event/1015/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:f7cc28313896@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261204T010000Z
 DTEND:20261204T020000Z
 SUMMARY:CANCELLED: Parks & Recreation Commission Regular Hybrid Meeting (City of Mercer Island)
@@ -226,7 +94,7 @@ URL:https://mercerislandwa.portal.civicclerk.com/event/1515/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6fa157e62ded@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261204T013000Z
 DTEND:20261204T033000Z
 SUMMARY:Equity and Social Justice Commission - Rescheduled to the Following Week (City of Tukwila)
@@ -235,7 +103,7 @@ URL:https://www.tukwilawa.gov/event/equity-social-justice-commission-rescheduled
 END:VEVENT
 BEGIN:VEVENT
 UID:387368c1fbdc@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261204T023000Z
 DTEND:20261204T033000Z
 SUMMARY:Environmental Services Commission (City of Bellevue)
@@ -244,7 +112,7 @@ URL:https://bellevue.legistar.com/MeetingDetail.aspx?LEGID=3043&GID=437&G=AFBA31
 END:VEVENT
 BEGIN:VEVENT
 UID:6066618c5e18@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261204T023000Z
 DTEND:20261204T033000Z
 SUMMARY:City Council Special and Regular Meeting (City of Snoqualmie)
@@ -252,8 +120,17 @@ LOCATION:38624 SE River St.\, Snoqualmie
 URL:https://snoqualmiewa.portal.civicclerk.com/event/1029/overview
 END:VEVENT
 BEGIN:VEVENT
+UID:6db0d8d95735@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261204T173000Z
+DTEND:20261204T183000Z
+SUMMARY:Human Services\, Labor\, and Economic Development Committee (City of Seattle)
+LOCATION:Council Chamber\, City Hall 600 4th Avenue Seattle\, WA 98104
+URL:https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6942&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C
+END:VEVENT
+BEGIN:VEVENT
 UID:06d9f0539c12@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261204T180000Z
 DTEND:20261204T191500Z
 SUMMARY:Kent Senior Poetry Club (City of Kent)
@@ -262,7 +139,7 @@ URL:https://www.kentwa.gov/Home/Components/Calendar/Event/7575/
 END:VEVENT
 BEGIN:VEVENT
 UID:86d3af529f99@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261205T003000Z
 DTEND:20261205T013000Z
 SUMMARY:Council-Administration Interaction Committee (City of Snoqualmie)
@@ -270,8 +147,26 @@ LOCATION:38624 SE River St\, Snoqualmie
 URL:https://snoqualmiewa.portal.civicclerk.com/event/956/overview
 END:VEVENT
 BEGIN:VEVENT
+UID:44db8b611412@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261205T030000Z
+DTEND:20261205T050000Z
+SUMMARY:Wonder Dance Concert (City of Kent)
+LOCATION:
+URL:https://www.kentwa.gov/Home/Components/Calendar/Event/7698/
+END:VEVENT
+BEGIN:VEVENT
+UID:a9d1106ba453@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261205T153000Z
+DTEND:20261205T163000Z
+SUMMARY:ShimmyFit™ – Bollywood & Bellydance Fitness (City of Kent)
+LOCATION:
+URL:https://www.kentwa.gov/Home/Components/Calendar/Event/7678/
+END:VEVENT
+BEGIN:VEVENT
 UID:0a794362493d@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261205T220000Z
 DTEND:20261206T030000Z
 SUMMARY:Winterfest Tree Lighting Festival (City of Kent)
@@ -280,7 +175,7 @@ URL:https://www.kentwa.gov/Home/Components/Calendar/Event/7619/
 END:VEVENT
 BEGIN:VEVENT
 UID:6ad67651d53c@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261206T230000Z
 DTEND:20261207T010000Z
 SUMMARY:Spotlight Series - Magical Strings 40th Annual Celtic Yuletide Concert (City of Kent)
@@ -288,8 +183,35 @@ LOCATION:
 URL:https://www.kentwa.gov/Home/Components/Calendar/Event/7607/
 END:VEVENT
 BEGIN:VEVENT
+UID:ea5beb31f506@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261207T220000Z
+DTEND:20261207T230000Z
+SUMMARY:Council Briefing (City of Seattle)
+LOCATION:Council Chamber\, City Hall 600 4th Avenue Seattle\, WA 98104
+URL:https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6948&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C
+END:VEVENT
+BEGIN:VEVENT
+UID:aa9d0bc9fb86@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261207T230000Z
+DTEND:20261208T000000Z
+SUMMARY:Utilities Committee (City of Renton)
+LOCATION:
+URL:https://renton.primegov.com/public/portal
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb3227745fc@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261207T234500Z
+DTEND:20261208T004500Z
+SUMMARY:Public Safety Committee (City of Renton)
+LOCATION:
+URL:https://renton.primegov.com/public/portal
+END:VEVENT
+BEGIN:VEVENT
 UID:c7eca7ad3140@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261208T003000Z
 DTEND:20261208T013000Z
 SUMMARY:Community and Economic Development Committee Meeting* (City of Enumclaw)
@@ -297,8 +219,17 @@ LOCATION:Stevenson-Yerxa - 1309 Myrtle Avenue Enumclaw WA 98022
 URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
+UID:a75b1e08605d@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261208T004500Z
+DTEND:20261208T014500Z
+SUMMARY:Transportation Committee (City of Renton)
+LOCATION:
+URL:https://renton.primegov.com/public/portal
+END:VEVENT
+BEGIN:VEVENT
 UID:d1120307bb1d@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261208T010000Z
 DTEND:20261208T020000Z
 SUMMARY:Land Use and Transportation Committee (City of Federal Way)
@@ -307,7 +238,7 @@ URL:https://www.federalwaywa.gov/page/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:1accb398369b@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261208T010000Z
 DTEND:20261208T020000Z
 SUMMARY:Parks & Rec Commission\, Open Space Conservancy Trust and Arts Council Special Joint Hybrid Meeting (City of Mercer Island)
@@ -316,7 +247,7 @@ URL:https://mercerislandwa.portal.civicclerk.com/event/1516/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:60291a2a68ca@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261208T010000Z
 DTEND:20261208T020000Z
 SUMMARY:Public Safety Commitee Meeting (City of Snoqualmie)
@@ -324,8 +255,26 @@ LOCATION:38624 SE River St.\, 38624 SE River St.\, Snoqualmie
 URL:https://snoqualmiewa.portal.civicclerk.com/event/1012/overview
 END:VEVENT
 BEGIN:VEVENT
+UID:67a37d248b58@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261208T014500Z
+DTEND:20261208T024500Z
+SUMMARY:Special Committee of the Whole (City of Renton)
+LOCATION:
+URL:https://renton.primegov.com/public/portal
+END:VEVENT
+BEGIN:VEVENT
+UID:7e28a7d36bf4@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261208T020000Z
+DTEND:20261208T030000Z
+SUMMARY:Human Services Commission (City of Bellevue)
+LOCATION:Room 1E-113 & via Zoom
+URL:https://bellevue.legistar.com/MeetingDetail.aspx?LEGID=3018&GID=437&G=AFBA31DB-76DD-4BCE-BED0-FAC159781D66
+END:VEVENT
+BEGIN:VEVENT
 UID:470c250c59d8@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261208T020000Z
 DTEND:20261208T033000Z
 SUMMARY:Parks Advisory Commission Meeting (City of Duvall)
@@ -334,7 +283,7 @@ URL:https://duvallwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:e1437872de90@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261208T020000Z
 DTEND:20261208T030000Z
 SUMMARY:Community Development Committee Meeting (City of Snoqualmie)
@@ -342,8 +291,26 @@ LOCATION:38624 SE River St.\, Snoqualmie
 URL:https://snoqualmiewa.portal.civicclerk.com/event/1009/overview
 END:VEVENT
 BEGIN:VEVENT
+UID:04b6baf93ee8@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261208T030000Z
+DTEND:20261208T040000Z
+SUMMARY:12-07-2026 City Council Meeting (City of Auburn)
+LOCATION:City Hall Council Chambers\, 25 West Main Street\, Auburn
+URL:https://auburnwa.portal.civicclerk.com/event/2399/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:6ccd738a82cf@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261208T030000Z
+DTEND:20261208T040000Z
+SUMMARY:Regular City Council Meeting (City of Renton)
+LOCATION:
+URL:https://renton.primegov.com/public/portal
+END:VEVENT
+BEGIN:VEVENT
 UID:541b9dc8e05a@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261208T030000Z
 DTEND:20261208T040000Z
 SUMMARY:City Council Regular Meeting (City of Shoreline)
@@ -352,7 +319,7 @@ URL:https://www.shorelinewa.gov/government/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:66821a285c3c@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261208T030000Z
 DTEND:20261208T040000Z
 SUMMARY:Planning Commission Meeting (City of Snoqualmie)
@@ -361,7 +328,7 @@ URL:https://snoqualmiewa.portal.civicclerk.com/event/994/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a5ec65d89982@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261208T030000Z
 DTEND:20261208T060000Z
 SUMMARY:City Council Regular Meeting (City of Tukwila)
@@ -369,8 +336,26 @@ LOCATION:Tukwila City Hall – Council Chambers\, 6200 Southcenter Blvd. \, Tukw
 URL:https://www.tukwilawa.gov/event/city-council-regular-meeting-22/2026-12-07/
 END:VEVENT
 BEGIN:VEVENT
+UID:cde856237b03@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261208T173000Z
+DTEND:20261208T183000Z
+SUMMARY:Public Safety Committee (City of Seattle)
+LOCATION:Council Chamber\, City Hall 600 4th Avenue Seattle\, WA 98104
+URL:https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6950&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C
+END:VEVENT
+BEGIN:VEVENT
+UID:2250de05762e@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261208T173000Z
+DTEND:20261208T183000Z
+SUMMARY:Government Accountability and Oversight Committee (King County)
+LOCATION:Hybrid Meeting
+URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12866&GID=111&G=D64F10C7-C196-4013-ABF6-0DA49839DE59
+END:VEVENT
+BEGIN:VEVENT
 UID:dc2113f0e2ac@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261208T213000Z
 DTEND:20261208T223000Z
 SUMMARY:CANCELLED: King County Flood Control District (King County)
@@ -379,7 +364,7 @@ URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12852&GID=111&G=D64
 END:VEVENT
 BEGIN:VEVENT
 UID:cc5e51f812f1@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T000000Z
 DTEND:20261209T011500Z
 SUMMARY:Committee of the Whole (City of Kent)
@@ -388,7 +373,7 @@ URL:https://www.kentwa.gov/Home/Components/Calendar/Event/7385/
 END:VEVENT
 BEGIN:VEVENT
 UID:f2bfad244801@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T000000Z
 DTEND:20261209T010000Z
 SUMMARY:City Council Study Session (City of SeaTac)
@@ -397,7 +382,7 @@ URL:https://www.seatacwa.gov/Council-and-departments/City-Council/Upcoming-Counc
 END:VEVENT
 BEGIN:VEVENT
 UID:4a23ec695123@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T003000Z
 DTEND:20261209T013000Z
 SUMMARY:CANCELLED: Committee of the Whole - Finance\, Administration\, and Communications (City of Redmond)
@@ -405,8 +390,17 @@ LOCATION:City Hall: 15670 NE 85th St\; Remote: Comcast Ch. 21/321\, Ziply Ch. 34
 URL:https://redmond.legistar.com/MeetingDetail.aspx?LEGID=3290&GID=652&G=4D25B8F6-2EB3-4784-A3AB-F30F60990FBD
 END:VEVENT
 BEGIN:VEVENT
+UID:22fdefda14d2@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261209T003000Z
+DTEND:20261209T013000Z
+SUMMARY:Parks Commission Meeting (City of Renton)
+LOCATION:
+URL:https://renton.primegov.com/public/portal
+END:VEVENT
+BEGIN:VEVENT
 UID:bac303f703b0@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T010000Z
 DTEND:20261209T020000Z
 SUMMARY:Parks\, Recreation\, Human Services and Public Safety Committee (City of Federal Way)
@@ -415,7 +409,7 @@ URL:https://www.federalwaywa.gov/page/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:f7a02d42f6c6@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T010000Z
 DTEND:20261209T020000Z
 SUMMARY:Parks and Public Works Committee Meeting (City of Snoqualmie)
@@ -424,7 +418,7 @@ URL:https://snoqualmiewa.portal.civicclerk.com/event/1010/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:1124e60dcacd@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T010000Z
 DTEND:20261209T020000Z
 SUMMARY:School Board Work/Study Session (Federal Way Public Schools)
@@ -433,7 +427,7 @@ URL:https://www.fwps.org/about-us/school-board/board-meeting-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:fedac1c02b1f@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T011500Z
 DTEND:20261209T030000Z
 SUMMARY:City Council Workshop (City of Kent)
@@ -441,8 +435,17 @@ LOCATION:
 URL:https://www.kentwa.gov/Home/Components/Calendar/Event/7387/
 END:VEVENT
 BEGIN:VEVENT
+UID:b4f0cfca2d38@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261209T020000Z
+DTEND:20261209T030000Z
+SUMMARY:City Council Regular Meeting (City of Bellevue)
+LOCATION:Council Chambers (1E-126)
+URL:https://bellevue.legistar.com/MeetingDetail.aspx?LEGID=2910&GID=437&G=AFBA31DB-76DD-4BCE-BED0-FAC159781D66
+END:VEVENT
+BEGIN:VEVENT
 UID:09915ddf5569@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T020000Z
 DTEND:20261209T075900Z
 SUMMARY:Council Work Session (City of Black Diamond)
@@ -451,16 +454,16 @@ URL:https://www.blackdiamondwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:6e5d9fcf35ff@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T020000Z
 DTEND:20261209T075900Z
 SUMMARY:City Council Regular Meeting (City of Bothell)
-LOCATION:City Hall > Council Chambers - 18415 101st Avenue NE Bothell WA 98011
+LOCATION:Council Chambers - 18415 101st Avenue NE Bothell WA 98011
 URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:b31449c1cfc9@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T020000Z
 DTEND:20261209T030000Z
 SUMMARY:CANCELLED: Utility Board Regular Hybrid Meeting (City of Mercer Island)
@@ -469,7 +472,7 @@ URL:https://mercerislandwa.portal.civicclerk.com/event/1517/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:1dea6b16643c@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T020000Z
 DTEND:20261209T030000Z
 SUMMARY:City Council Regular Meeting (City of SeaTac)
@@ -478,7 +481,7 @@ URL:https://www.seatacwa.gov/Council-and-departments/City-Council/Upcoming-Counc
 END:VEVENT
 BEGIN:VEVENT
 UID:e802ed53e097@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T020000Z
 DTEND:20261209T030000Z
 SUMMARY:Finance and Administration Committee Meeting (City of Snoqualmie)
@@ -487,7 +490,7 @@ URL:https://snoqualmiewa.portal.civicclerk.com/event/1013/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:827d3d49be53@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T020000Z
 DTEND:20261209T040000Z
 SUMMARY:School Board Regular Meeting (Shoreline School District)
@@ -496,7 +499,7 @@ URL:https://www.ssd412.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:281d1c5de542@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T020000Z
 DTEND:20261209T040000Z
 SUMMARY:Board Meeting (Tukwila School District)
@@ -505,7 +508,7 @@ URL:https://www.tukwilaschools.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:03958f752631@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T023000Z
 DTEND:20261209T033000Z
 SUMMARY:School Board Regular Meeting (Tahoma School District)
@@ -514,7 +517,7 @@ URL:https://www.tahomasd.us/about/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:5297831133a1@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T030000Z
 DTEND:20261209T040000Z
 SUMMARY:12/08/26 Planning Commission Meeting (City of Auburn)
@@ -522,8 +525,17 @@ LOCATION:City Hall Council Chambers\, 25 West Main Street\, Auburn
 URL:https://auburnwa.portal.civicclerk.com/event/2358/overview
 END:VEVENT
 BEGIN:VEVENT
+UID:8429e2902044@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261209T030000Z
+DTEND:20261209T040000Z
+SUMMARY:Regular Meeting (City of Covington)
+LOCATION:
+URL:https://covingtonwa.primegov.com/public/portal
+END:VEVENT
+BEGIN:VEVENT
 UID:90c269400711@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T030000Z
 DTEND:20261209T050000Z
 SUMMARY:City Council Meeting (City of Kent)
@@ -532,7 +544,7 @@ URL:https://www.kentwa.gov/Home/Components/Calendar/Event/7389/
 END:VEVENT
 BEGIN:VEVENT
 UID:31a3e322a496@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T030000Z
 DTEND:20261209T050000Z
 SUMMARY:Planning Commission Meeting (hybrid meeting) (City of Lake Forest Park)
@@ -541,7 +553,7 @@ URL:https://www.cityoflfp.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:08a77eca1d71@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T030000Z
 DTEND:20261209T040000Z
 SUMMARY:CANCELLED: City Council (City of Redmond)
@@ -550,7 +562,7 @@ URL:https://redmond.legistar.com/MeetingDetail.aspx?LEGID=3289&GID=652&G=4D25B8F
 END:VEVENT
 BEGIN:VEVENT
 UID:23f168ffbf9b@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T143000Z
 DTEND:20261210T043000Z
 SUMMARY:KSD Board Meeting (Kent School District)
@@ -559,7 +571,7 @@ URL:http://www.kent.k12.wa.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:3005fb17e6ea@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T160000Z
 DTEND:20261210T010000Z
 SUMMARY:CANCELLED: Park Commission (City of Tukwila)
@@ -568,7 +580,7 @@ URL:https://www.tukwilawa.gov/event/park-commission-cancelled/2026-12-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:8b60c0736798@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T173000Z
 DTEND:20261209T183000Z
 SUMMARY:Budget and Fiscal Management Committee (King County)
@@ -576,17 +588,17 @@ LOCATION:
 URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12869&GID=111&G=D64F10C7-C196-4013-ABF6-0DA49839DE59
 END:VEVENT
 BEGIN:VEVENT
-UID:d25f0180812e@civicswa
-DTSTAMP:20261202T131733Z
+UID:76aeb36b2c57@civicswa
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T220000Z
 DTEND:20261209T230000Z
 SUMMARY:CANCELLED: Housing\, Arts\, and Civil Rights Committee (City of Seattle)
 LOCATION:Council Chamber\, City Hall 600 4th Avenue Seattle\, WA 98104
-URL:https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6946&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C
+URL:https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6947&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C
 END:VEVENT
 BEGIN:VEVENT
 UID:96d217437e84@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T223000Z
 DTEND:20261210T000000Z
 SUMMARY:Notice of Assembly - School Board Listening Session with Staff (Issaquah School District)
@@ -595,7 +607,7 @@ URL:https://www.isd411.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:0c726b8783fb@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261209T230000Z
 DTEND:20261210T000000Z
 SUMMARY:Regional Policy Committee (King County)
@@ -604,7 +616,7 @@ URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12867&GID=111&G=D64
 END:VEVENT
 BEGIN:VEVENT
 UID:69ee37449641@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261210T000000Z
 DTEND:20261210T075900Z
 SUMMARY:LEOFF 1 Disability Board Meeting (City of Bothell)
@@ -613,7 +625,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:56d15219ea52@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261210T003000Z
 DTEND:20261210T075900Z
 SUMMARY:Special Civil Service Commission Meeting (City of Bothell)
@@ -622,7 +634,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:6170f3e9beaf@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261210T013000Z
 DTEND:20261210T023000Z
 SUMMARY:Park Board Meeting (City of Enumclaw)
@@ -630,8 +642,17 @@ LOCATION:City Hall > City Hall - Council Chambers - 1339 Griffin Avenue Enumclaw
 URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
+UID:a4096778461e@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261210T013000Z
+DTEND:20261210T030100Z
+SUMMARY:Arts Commission (City of Kent)
+LOCATION:
+URL:https://www.kentwa.gov/Home/Components/Calendar/Event/7155/
+END:VEVENT
+BEGIN:VEVENT
 UID:2c869b53e8b3@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261210T020000Z
 DTEND:20261210T050000Z
 SUMMARY:CANCELLED: Hybrid Landmark Preservation Board Meeting (City of Bothell)
@@ -640,7 +661,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:65a79b61dcf5@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261210T020000Z
 DTEND:20261210T030000Z
 SUMMARY:Citizens Advisory Board Meeting (City of Des Moines)
@@ -649,16 +670,16 @@ URL:https://desmoineswa.portal.civicclerk.com/event/5305/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:fbfe12592d6b@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261210T020000Z
 DTEND:20261210T040000Z
 SUMMARY:Planning Commission Meeting (City of Duvall)
-LOCATION:Regularly scheduled meetings of the Planning Commission are held on the second and fourth Wednesdays of the month. Meetings begin at 6:00 P.M. and are held at the Duvall Visitor Center\, 15619 Main St NE\, Duvall\, WA 98019. Refer to the City&apos\;s Agenda Center for meeting agendas. A Zoom link for virtual attendance is provided in the meeting agenda. Recordings of the meeting are available the day after the meeting. You can watch this and previous meetings on our YouTube channel . For more information about meetings\, please visit our website . - 15619 Main Street\, NE Duvall WA 98019
+LOCATION:PLEASE NOTE:&nbsp\; The December 9 Planning Commission meeting will take place at the Riverview School District Boardroom\, located on the second floor of 15510 1st Avenue NE\, Duvall\, WA 98019.&nbsp\; Regularly scheduled meetings of the Planning Commission are held on the second and fourth Wednesdays of the month. Meetings begin at 6:00 P.M. and are held at the Duvall Visitor Center\, 15619 Main St NE\, Duvall\, WA 98019. Refer to the City&apos\;s Agenda Center for meeting agendas. A Zoom link for virtual attendance is provided in the meeting agenda. Recordings of the meeting are available the day after the meeting. You can watch this and previous meetings on our YouTube channel . For more information about meetings\, please visit our website . - Riverview School District - Boardroom 15510 1st Avenue\, NE Duvall WA 98019
 URL:https://duvallwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:e9f18367e0f0@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261210T020000Z
 DTEND:20261210T040000Z
 SUMMARY:Community Activities Commission Meeting (City of Newcastle)
@@ -667,7 +688,7 @@ URL:https://newcastlewa.gov/event/community-activities-commission-meeting-2/2026
 END:VEVENT
 BEGIN:VEVENT
 UID:5c1d94752272@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261210T020000Z
 DTEND:20261210T040000Z
 SUMMARY:Regular School Board Meeting (Highline Public Schools)
@@ -675,8 +696,17 @@ LOCATION:Central Office Boardroom
 URL:https://www.highlineschools.org/about/school-board
 END:VEVENT
 BEGIN:VEVENT
+UID:05174bb1a61e@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261210T023000Z
+DTEND:20261210T033000Z
+SUMMARY:Planning Commission (City of Bellevue)
+LOCATION:Room 1E-113
+URL:https://bellevue.legistar.com/MeetingDetail.aspx?LEGID=3057&GID=437&G=AFBA31DB-76DD-4BCE-BED0-FAC159781D66
+END:VEVENT
+BEGIN:VEVENT
 UID:18359b41ffb9@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261210T023000Z
 DTEND:20261210T033000Z
 SUMMARY:School Board Meeting (Skykomish School District)
@@ -685,7 +715,7 @@ URL:https://www.skykomish.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:46917c9058d7@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261210T030000Z
 DTEND:20261210T040000Z
 SUMMARY:School Board Meeting (Renton School District)
@@ -693,8 +723,16 @@ LOCATION:Administration building\, 300 SW 7th St.\, Renton
 URL:https://www.rentonschools.us/
 END:VEVENT
 BEGIN:VEVENT
+UID:bb620efd7337@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:Transportation Policy Board (Puget Sound Regional Council)
+LOCATION:
+URL:https://psrc2.granicus.com/AgendaViewer.php?view_id=1&event_id=776
+END:VEVENT
+BEGIN:VEVENT
 UID:ca83031c02b3@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261210T173000Z
 DTEND:20261210T183000Z
 SUMMARY:CANCELLED: Governance and Utilities Committee (City of Seattle)
@@ -702,8 +740,17 @@ LOCATION:Council Chamber\, City Hall 600 4th Avenue Seattle\, WA 98104
 URL:https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6938&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C
 END:VEVENT
 BEGIN:VEVENT
+UID:1a48db60f797@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261210T180000Z
+DTEND:20261210T200000Z
+SUMMARY:Free Intro to Birding Workshop (City of Tukwila)
+LOCATION:Tukwila Community Center\, 12424 42nd Avenue South \, Tukwila\, WA\, 98168\, United States
+URL:https://www.tukwilawa.gov/event/free-intro-to-birding-workshop/
+END:VEVENT
+BEGIN:VEVENT
 UID:9ec8aa8ccedf@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261210T190000Z
 DTEND:20261210T200000Z
 SUMMARY:Library Board of Trustees (The Seattle Public Library)
@@ -712,7 +759,7 @@ URL:https://www.spl.org/about-us/the-organization/leadership/library-board-meeti
 END:VEVENT
 BEGIN:VEVENT
 UID:1a49357ac306@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261210T220000Z
 DTEND:20261210T230000Z
 SUMMARY:CANCELLED: Select Committee on Federal Administration and Policy Changes (City of Seattle)
@@ -721,7 +768,7 @@ URL:https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6941&GID=393&G=FFE3B67
 END:VEVENT
 BEGIN:VEVENT
 UID:4b9d2571d15e@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261211T000000Z
 DTEND:20261211T010000Z
 SUMMARY:Finance Committee Meeting (City of Newcastle)
@@ -730,7 +777,7 @@ URL:https://newcastlewa.gov/event/finance-committee-meeting-2/2026-12-10/
 END:VEVENT
 BEGIN:VEVENT
 UID:740066b3fd5a@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261211T010000Z
 DTEND:20261211T040000Z
 SUMMARY:MISD Regular School Board Meeting (Mercer Island School District)
@@ -739,7 +786,7 @@ URL:https://www.mercerislandschools.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:4e5a2934a8f4@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261211T010000Z
 DTEND:20261211T020000Z
 SUMMARY:School Board Meeting (Snoqualmie Valley School District)
@@ -748,7 +795,7 @@ URL:https://www.svsd410.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:6958abf19c25@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261211T013000Z
 DTEND:20261211T030000Z
 SUMMARY:Community Oriented Policing Citizens Advisory Board (City of Tukwila)
@@ -757,7 +804,7 @@ URL:https://www.tukwilawa.gov/event/community-oriented-policing-citizens-advisor
 END:VEVENT
 BEGIN:VEVENT
 UID:1dcae29a3607@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261211T013000Z
 DTEND:20261211T030000Z
 SUMMARY:Special Equity and Social Justice Commission (City of Tukwila)
@@ -766,7 +813,7 @@ URL:https://www.tukwilawa.gov/event/special-equity-social-justice-commission/202
 END:VEVENT
 BEGIN:VEVENT
 UID:cdf7b03d683a@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261211T020000Z
 DTEND:20261211T075900Z
 SUMMARY:Parks & Recreation Board Meeting (City of Bothell)
@@ -775,7 +822,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:edcbe5906350@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261211T020000Z
 DTEND:20261211T030000Z
 SUMMARY:City Council Regular Meeting (City of Des Moines)
@@ -783,8 +830,17 @@ LOCATION:Des Moines City Hall\, 21630 11th Avenue S\, Suite C\, Des Moines
 URL:https://desmoineswa.portal.civicclerk.com/event/1030/overview
 END:VEVENT
 BEGIN:VEVENT
+UID:3f661b233705@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261211T020000Z
+DTEND:20261211T030000Z
+SUMMARY:Planning Commission (City of Kirkland)
+LOCATION:
+URL:https://kirklandwa.primegov.com/public/portal
+END:VEVENT
+BEGIN:VEVENT
 UID:1e2970ba85ba@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261211T020000Z
 DTEND:20261211T030000Z
 SUMMARY:City Council Work Session (hybrid meeting) (City of Lake Forest Park)
@@ -793,7 +849,7 @@ URL:https://www.cityoflfp.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:73d20caa6a56@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261211T020000Z
 DTEND:20261211T053000Z
 SUMMARY:School Board Meeting (Issaquah School District)
@@ -802,7 +858,7 @@ URL:https://www.isd411.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:c7f6b11b67d0@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261211T020000Z
 DTEND:20261211T030000Z
 SUMMARY:School Board Meeting (Vashon Island School District)
@@ -810,17 +866,26 @@ LOCATION:Room 302\, Chautauqua Elementary\, Vashon
 URL:https://www.vashonsd.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:d0672a8c50f4@civicswa
-DTSTAMP:20261202T131733Z
+UID:17a71536cfff@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261211T023000Z
+DTEND:20261211T033000Z
+SUMMARY:Transportation Commission (City of Bellevue)
+LOCATION:Room 1E-113
+URL:https://bellevue.legistar.com/MeetingDetail.aspx?LEGID=2969&GID=437&G=AFBA31DB-76DD-4BCE-BED0-FAC159781D66
+END:VEVENT
+BEGIN:VEVENT
+UID:5fc3bb1a826f@civicswa
+DTSTAMP:20261204T071934Z
 DTSTART:20261211T023000Z
 DTEND:20261211T053000Z
-SUMMARY:Planning Commission (City of Tukwila)
+SUMMARY:CANCELLED: Planning Commission (City of Tukwila)
 LOCATION:Tukwila City Hall – Council Chambers\, 6200 Southcenter Blvd. \, Tukwila\, 98188\, United States
-URL:https://www.tukwilawa.gov/event/planning-commission-18-2/2026-12-10/
+URL:https://www.tukwilawa.gov/event/planning-commission-cancelled-5/2026-12-10/
 END:VEVENT
 BEGIN:VEVENT
 UID:7b8078757b9f@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261211T030000Z
 DTEND:20261211T050000Z
 SUMMARY:City Council Regular Meeting (hybrid meeting) (City of Lake Forest Park)
@@ -829,7 +894,7 @@ URL:https://www.cityoflfp.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:dd98e787e3ce@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261212T003000Z
 DTEND:20261212T013000Z
 SUMMARY:Council-Administration Interaction Committee (City of Snoqualmie)
@@ -838,7 +903,7 @@ URL:https://snoqualmiewa.portal.civicclerk.com/event/957/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:c24fb72e5f13@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261214T220000Z
 DTEND:20261214T230000Z
 SUMMARY:CANCELLED: Council Briefing (City of Seattle)
@@ -847,7 +912,7 @@ URL:https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6939&GID=393&G=FFE3B67
 END:VEVENT
 BEGIN:VEVENT
 UID:a550a9118a11@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T000000Z
 DTEND:20261215T010000Z
 SUMMARY:Airport Advisory Committee Meeting (City of Des Moines)
@@ -856,7 +921,7 @@ URL:https://desmoineswa.portal.civicclerk.com/event/2058/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a3db59c323f0@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T003000Z
 DTEND:20261215T010000Z
 SUMMARY:CANCELLED: Community and Economic Development Committee Meeting *CANCELLED* (City of Enumclaw)
@@ -865,7 +930,7 @@ URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:8521fd084df3@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T003000Z
 DTEND:20261215T013000Z
 SUMMARY:School Board Meeting (Northshore School District)
@@ -874,7 +939,7 @@ URL:https://www.nsd.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:130e32a18d81@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T010000Z
 DTEND:20261215T020000Z
 SUMMARY:City Council Roundtable & Regular Meeting (City of Snoqualmie)
@@ -883,16 +948,16 @@ URL:https://snoqualmiewa.portal.civicclerk.com/event/1016/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:74071402a510@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T013000Z
 DTEND:20261215T030000Z
-SUMMARY:Duvall Cultural Commission Meeting (City of Duvall)
+SUMMARY:CANCELLED: Duvall Cultural Commission Meeting (City of Duvall)
 LOCATION:Duvall Visitor Center and Rose Room Rentals- Contact bookings@duvallwa.gov for add'l info. - 15619 Main St. NE Duvall WA 98019
 URL:https://duvallwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:b9f5e745f5cd@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T013000Z
 DTEND:20261215T020000Z
 SUMMARY:Public Works Committee Meeting (City of Enumclaw)
@@ -901,7 +966,7 @@ URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:8892631f53b8@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T020000Z
 DTEND:20261215T075900Z
 SUMMARY:Planning Commission Meeting (City of Black Diamond)
@@ -910,7 +975,7 @@ URL:https://www.blackdiamondwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:35fcde94f5f2@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T023000Z
 DTEND:20261215T030000Z
 SUMMARY:Finance Committee Meeting (City of Enumclaw)
@@ -919,7 +984,7 @@ URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:805d00d346c0@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T023000Z
 DTEND:20261215T050000Z
 SUMMARY:City Council Regular Meeting (City of Maple Valley)
@@ -928,7 +993,7 @@ URL:https://www.maplevalleywa.gov/government/city_council_meetings_agendas_and_m
 END:VEVENT
 BEGIN:VEVENT
 UID:c8ad5ef8e67a@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T023000Z
 DTEND:20261215T040000Z
 SUMMARY:Board Meeting (Enumclaw School District)
@@ -937,7 +1002,7 @@ URL:http://www.enumclaw.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:6d4b1ab4a3b8@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T030000Z
 DTEND:20261215T050000Z
 SUMMARY:School Board Meeting (Auburn School District)
@@ -946,7 +1011,7 @@ URL:https://www.auburn.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:af35f43df5fd@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T030000Z
 DTEND:20261215T050000Z
 SUMMARY:CANCELLED: City Council Meeting (City of Enumclaw)
@@ -955,7 +1020,7 @@ URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:fd5092f8b03d@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T030000Z
 DTEND:20261215T040000Z
 SUMMARY:CANCELLED: City Council Regular Meeting (City of Kenmore)
@@ -964,7 +1029,7 @@ URL:https://kenmorewa.portal.civicclerk.com/event/1752/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:8e12cedd49c7@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T030000Z
 DTEND:20261215T040000Z
 SUMMARY:City Council Regular Meeting (City of Shoreline)
@@ -973,7 +1038,7 @@ URL:https://www.shorelinewa.gov/government/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:1a6effe06e3c@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T173000Z
 DTEND:20261215T183000Z
 SUMMARY:Transportation\, Economy\, and Environment Committee (King County)
@@ -982,7 +1047,7 @@ URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12848&GID=111&G=D64
 END:VEVENT
 BEGIN:VEVENT
 UID:074e3b6847b1@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261215T230000Z
 DTEND:20261216T000000Z
 SUMMARY:Transportation and Public Works Committee Meeting (City of North Bend)
@@ -990,17 +1055,35 @@ LOCATION:Mt. Si Adjournment Room @ City Hall\, 920 SE Cedar Falls Way\, North Be
 URL:https://northbendwa.portal.civicclerk.com/event/82/overview
 END:VEVENT
 BEGIN:VEVENT
+UID:73b55a24e568@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261215T230000Z
+DTEND:20261216T000000Z
+SUMMARY:CANCELLED: Human Services Advisory Committee (City of Renton)
+LOCATION:
+URL:https://renton.primegov.com/public/portal
+END:VEVENT
+BEGIN:VEVENT
 UID:1ee55ef62842@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T000000Z
 DTEND:20261216T010000Z
-SUMMARY:Community & Economic Development Committee Meeting (City of North Bend)
+SUMMARY:CANCELLED: Community & Economic Development Committee Meeting (City of North Bend)
 LOCATION:Mt. Si Adjournment Room @ City Hall\, 920 SE Cedar Falls Way\, North Bend
 URL:https://northbendwa.portal.civicclerk.com/event/145/overview
 END:VEVENT
 BEGIN:VEVENT
+UID:3b39cf00d2eb@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261216T001500Z
+DTEND:20261216T011500Z
+SUMMARY:Special Civil Service Commission Meeting (City of Renton)
+LOCATION:
+URL:https://renton.primegov.com/public/portal
+END:VEVENT
+BEGIN:VEVENT
 UID:f30b8262dc60@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T003000Z
 DTEND:20261216T013000Z
 SUMMARY:CANCELLED: Committee of the Whole - Public Safety and Human Services (City of Redmond)
@@ -1009,7 +1092,7 @@ URL:https://redmond.legistar.com/MeetingDetail.aspx?LEGID=3298&GID=652&G=4D25B8F
 END:VEVENT
 BEGIN:VEVENT
 UID:51451e42ead8@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T010000Z
 DTEND:20261216T020000Z
 SUMMARY:City Council Regular Hybrid Meeting (City of Mercer Island)
@@ -1018,16 +1101,16 @@ URL:https://mercerislandwa.portal.civicclerk.com/event/1273/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:e6aa63784b8a@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T013000Z
 DTEND:20261216T030000Z
 SUMMARY:Committee of the Whole Workshop (City of Duvall)
-LOCATION:Please visit the agenda center to view the meeting agenda. The agenda for all our meetings is available HERE .&nbsp\; You may also attend the meeting virtually. The agenda for this meeting has the login information on the last page. Meetings are also live-streamed via Zoom . Meeting recordings are available the day after the meeting. You can watch this and previous meetings on our YouTube&nbsp\; channel. For more information about the meetings\, please visit our website . - Riverview School District Administrative Building 15510 1st Avenue NE Duvall WA 98019
+LOCATION:NOTICE: &nbsp\;The December 15 Committee of the Whole Workshop has been canceled. Council will meet at its regularly scheduled time for the Regular Council meeting at 7.00 pm at the Boardroom of the Riverview School District Administrative Building. Please visit the agenda center to view the meeting agenda. The agenda for all our meetings is available HERE .&nbsp\; You may also attend the meeting virtually. The agenda for this meeting has the login information on the last page. Meetings are also live-streamed via Zoom . Meeting recordings are available the day after the meeting. You can watch this and previous meetings on our YouTube&nbsp\; channel. For more information about the meetings\, please visit our website . - Riverview School District Administrative Building 15510 1st Avenue NE Duvall WA 98019
 URL:https://duvallwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:f793cfcb1a61@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T013000Z
 DTEND:20261216T023000Z
 SUMMARY:School Board Work Study Session (Tahoma School District)
@@ -1036,7 +1119,7 @@ URL:https://www.tahomasd.us/about/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:2b0d98742158@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T020000Z
 DTEND:20261216T075900Z
 SUMMARY:City Council Regular Meeting (City of Bothell)
@@ -1045,7 +1128,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:cfc206cc08e6@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T020000Z
 DTEND:20261216T030000Z
 SUMMARY:School Board Meeting (Federal Way Public Schools)
@@ -1054,7 +1137,7 @@ URL:https://www.fwps.org/about-us/school-board/board-meeting-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:ef3c4871d048@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T020000Z
 DTEND:20261216T033000Z
 SUMMARY:School Board Study Session (Shoreline School District)
@@ -1063,7 +1146,7 @@ URL:https://www.ssd412.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ffe50cdb975e@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T023000Z
 DTEND:20261216T033000Z
 SUMMARY:City Council Regular Meeting (City of Federal Way)
@@ -1072,7 +1155,7 @@ URL:https://www.federalwaywa.gov/page/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:49ddc822d00c@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T030000Z
 DTEND:20261216T075900Z
 SUMMARY:City Council Meeting (City of Black Diamond)
@@ -1081,7 +1164,7 @@ URL:https://www.blackdiamondwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:43f9abf798f1@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T030000Z
 DTEND:20261216T053000Z
 SUMMARY:Duvall City Council Meeting (City of Duvall)
@@ -1090,7 +1173,7 @@ URL:https://duvallwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:084ed1577d5f@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T030000Z
 DTEND:20261216T040000Z
 SUMMARY:CANCELLED: Planning Commission Meeting (City of Kenmore)
@@ -1099,7 +1182,7 @@ URL:https://kenmorewa.portal.civicclerk.com/event/1818/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:72e4931ebbb2@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T030000Z
 DTEND:20261216T060000Z
 SUMMARY:City Council Meeting (City of Newcastle)
@@ -1108,7 +1191,7 @@ URL:https://newcastlewa.gov/event/city-council-meeting-5/2026-12-15/
 END:VEVENT
 BEGIN:VEVENT
 UID:3532bf2bbe7c@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T030000Z
 DTEND:20261216T040000Z
 SUMMARY:City Council Meeting (City of North Bend)
@@ -1117,7 +1200,7 @@ URL:https://northbendwa.portal.civicclerk.com/event/158/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:b4656ea981ab@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T030000Z
 DTEND:20261216T040000Z
 SUMMARY:CANCELLED: City Council (City of Redmond)
@@ -1126,7 +1209,7 @@ URL:https://redmond.legistar.com/MeetingDetail.aspx?LEGID=3297&GID=652&G=4D25B8F
 END:VEVENT
 BEGIN:VEVENT
 UID:31e1c4b9a00c@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T031000Z
 DTEND:20261216T041000Z
 SUMMARY:School Board Special Meeting (Tahoma School District)
@@ -1135,7 +1218,7 @@ URL:https://www.tahomasd.us/about/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:06bd797a64ba@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T160000Z
 DTEND:20261216T170000Z
 SUMMARY:Economic Development Commission (City of Snoqualmie)
@@ -1144,7 +1227,7 @@ URL:https://snoqualmiewa.portal.civicclerk.com/event/982/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ed085b78d658@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T170000Z
 DTEND:20261216T180000Z
 SUMMARY:Civil Service Commission Meeting (City of Enumclaw)
@@ -1153,7 +1236,7 @@ URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:3e0df2998521@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T173000Z
 DTEND:20261216T183000Z
 SUMMARY:Local Services and Land Use Committee (King County)
@@ -1161,8 +1244,17 @@ LOCATION:
 URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12849&GID=111&G=D64F10C7-C196-4013-ABF6-0DA49839DE59
 END:VEVENT
 BEGIN:VEVENT
+UID:bf3f6b580866@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261216T220000Z
+DTEND:20261216T230000Z
+SUMMARY:CANCELLED: Parks and City Light Committee (City of Seattle)
+LOCATION:Council Chamber\, City Hall 600 4th Avenue Seattle\, WA 98104
+URL:https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6949&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C
+END:VEVENT
+BEGIN:VEVENT
 UID:b37eb5379b64@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261216T230000Z
 DTEND:20261217T000000Z
 SUMMARY:Regional Transit Committee (King County)
@@ -1171,7 +1263,7 @@ URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12855&GID=111&G=D64
 END:VEVENT
 BEGIN:VEVENT
 UID:9ae97844607f@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261217T003000Z
 DTEND:20261217T075900Z
 SUMMARY:Civil Service Commission Meeting (City of Bothell)
@@ -1180,7 +1272,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:e4d327cca416@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261217T010000Z
 DTEND:20261217T023000Z
 SUMMARY:KCLS Board of Trustees Meeting (King County Library System)
@@ -1189,7 +1281,7 @@ URL:https://kcls.bibliocommons.com/events/696fb60f491b809c6f13eb58
 END:VEVENT
 BEGIN:VEVENT
 UID:0ade54edb4df@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261217T020000Z
 DTEND:20261217T050000Z
 SUMMARY:Hybrid Planning Commission Meeting (City of Bothell)
@@ -1198,7 +1290,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:1c1e1c7507d8@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261217T020000Z
 DTEND:20261217T030000Z
 SUMMARY:BESS Subcommittee (City of Enumclaw)
@@ -1206,8 +1298,17 @@ LOCATION:Stevenson-Yerxa - 1309 Myrtle Avenue Enumclaw WA 98022
 URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
+UID:337913083974@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20261217T020000Z
+DTEND:20261217T030000Z
+SUMMARY:CANCELLED: Renton Planning Commission (City of Renton)
+LOCATION:
+URL:https://renton.primegov.com/public/portal
+END:VEVENT
+BEGIN:VEVENT
 UID:c220dacdca73@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261217T210000Z
 DTEND:20261217T220000Z
 SUMMARY:CANCELLED: Board of Health (King County)
@@ -1216,7 +1317,7 @@ URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12857&GID=111&G=D64
 END:VEVENT
 BEGIN:VEVENT
 UID:a252fe164a7a@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261218T020000Z
 DTEND:20261218T033000Z
 SUMMARY:City Council Budget & Finance Committee Meeting (hybrid meeting) (City of Lake Forest Park)
@@ -1225,7 +1326,7 @@ URL:https://www.cityoflfp.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:7a03a971523b@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261218T030000Z
 DTEND:20261218T040000Z
 SUMMARY:Planning Commission Meeting (City of Enumclaw)
@@ -1234,7 +1335,7 @@ URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:09bda33ddd20@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261219T003000Z
 DTEND:20261219T013000Z
 SUMMARY:Council-Administration Interaction Committee (City of Snoqualmie)
@@ -1243,7 +1344,7 @@ URL:https://snoqualmiewa.portal.civicclerk.com/event/958/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:559d558bb4b7@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261222T010000Z
 DTEND:20261222T075900Z
 SUMMARY:Community Services Committee Meeting (City of Enumclaw)
@@ -1252,7 +1353,7 @@ URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:eacf720a251c@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261222T010000Z
 DTEND:20261222T020000Z
 SUMMARY:Arts Commission Meeting (City of Snoqualmie)
@@ -1261,7 +1362,7 @@ URL:https://snoqualmiewa.portal.civicclerk.com/event/962/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:34e575bada32@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261222T020000Z
 DTEND:20261222T023000Z
 SUMMARY:Public Safety Committee Meeting (City of Enumclaw)
@@ -1270,7 +1371,7 @@ URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:17da82806b1e@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261222T023000Z
 DTEND:20261222T050000Z
 SUMMARY:City Council Study Session (City of Maple Valley)
@@ -1279,7 +1380,7 @@ URL:https://www.maplevalleywa.gov/government/city_council_meetings_agendas_and_m
 END:VEVENT
 BEGIN:VEVENT
 UID:7b5ba720c53d@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261222T030000Z
 DTEND:20261222T040000Z
 SUMMARY:CANCELLED: City Council Regular Meeting (City of Kenmore)
@@ -1288,7 +1389,7 @@ URL:https://kenmorewa.portal.civicclerk.com/event/1765/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:070c77c1469e@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261222T030000Z
 DTEND:20261222T040000Z
 SUMMARY:City Council Regular Meeting (City of Shoreline)
@@ -1297,7 +1398,7 @@ URL:https://www.shorelinewa.gov/government/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:43d94c359305@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261222T173000Z
 DTEND:20261222T183000Z
 SUMMARY:Committee of the Whole (King County)
@@ -1306,7 +1407,7 @@ URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12850&GID=111&G=D64
 END:VEVENT
 BEGIN:VEVENT
 UID:cffffe1fb610@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261222T233000Z
 DTEND:20261223T003000Z
 SUMMARY:Civil Service Commission Meeting (City of Des Moines)
@@ -1315,7 +1416,7 @@ URL:https://desmoineswa.portal.civicclerk.com/event/2136/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:c2e739d810eb@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261223T003000Z
 DTEND:20261223T013000Z
 SUMMARY:CANCELLED: Committee of the Whole - Parks and Environmental Sustainability (City of Redmond)
@@ -1324,7 +1425,7 @@ URL:https://redmond.legistar.com/MeetingDetail.aspx?LEGID=3299&GID=652&G=4D25B8F
 END:VEVENT
 BEGIN:VEVENT
 UID:65fdf4f0f34b@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261223T010000Z
 DTEND:20261223T020000Z
 SUMMARY:Finance\, Economic Development and Regional Affairs Committee (City of Federal Way)
@@ -1333,7 +1434,7 @@ URL:https://www.federalwaywa.gov/page/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:f34beacaf3c7@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261223T020000Z
 DTEND:20261223T030000Z
 SUMMARY:City Council Regular Meeting (City of SeaTac)
@@ -1342,7 +1443,7 @@ URL:https://www.seatacwa.gov/Council-and-departments/City-Council/Upcoming-Counc
 END:VEVENT
 BEGIN:VEVENT
 UID:4858a75b0297@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261223T030000Z
 DTEND:20261223T040000Z
 SUMMARY:City Council Workstudy (City of North Bend)
@@ -1351,7 +1452,7 @@ URL:https://northbendwa.portal.civicclerk.com/event/95/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:19394d5e68e4@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261223T030000Z
 DTEND:20261223T040000Z
 SUMMARY:CANCELLED: City Council (City of Redmond)
@@ -1360,7 +1461,7 @@ URL:https://redmond.legistar.com/MeetingDetail.aspx?LEGID=3300&GID=652&G=4D25B8F
 END:VEVENT
 BEGIN:VEVENT
 UID:b6ea0e6632ed@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261223T173000Z
 DTEND:20261223T183000Z
 SUMMARY:Budget and Fiscal Management Committee (King County)
@@ -1369,7 +1470,7 @@ URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12870&GID=111&G=D64
 END:VEVENT
 BEGIN:VEVENT
 UID:ff6216a7983d@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261223T213000Z
 DTEND:20261223T223000Z
 SUMMARY:Employment and Administration Committee (King County)
@@ -1378,7 +1479,7 @@ URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12862&GID=111&G=D64
 END:VEVENT
 BEGIN:VEVENT
 UID:1ca6a75d9971@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261224T020000Z
 DTEND:20261224T040000Z
 SUMMARY:Planning Commission Meeting (City of Duvall)
@@ -1387,7 +1488,7 @@ URL:https://duvallwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:57fccaacd462@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261224T020000Z
 DTEND:20261224T030000Z
 SUMMARY:CANCELLED: Planning Commission Regular Hybrid Meeting (City of Mercer Island)
@@ -1396,7 +1497,7 @@ URL:https://mercerislandwa.portal.civicclerk.com/event/1518/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:71d3c6442e91@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261224T020000Z
 DTEND:20261224T040000Z
 SUMMARY:CANCELLED: Planning Commission Meeting (City of Newcastle)
@@ -1405,7 +1506,7 @@ URL:https://newcastlewa.gov/event/planning-commission-meeting-5/
 END:VEVENT
 BEGIN:VEVENT
 UID:7a157256e227@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261224T030000Z
 DTEND:20261224T040000Z
 SUMMARY:School Board Meeting (Renton School District)
@@ -1414,7 +1515,7 @@ URL:https://www.rentonschools.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:e28f5660ae06@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261225T010000Z
 DTEND:20261225T020000Z
 SUMMARY:School Board Meeting (Snoqualmie Valley School District)
@@ -1423,7 +1524,7 @@ URL:https://www.svsd410.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:2afd6876eee3@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261225T020000Z
 DTEND:20261225T030000Z
 SUMMARY:School Board Meeting (Vashon Island School District)
@@ -1432,7 +1533,7 @@ URL:https://www.vashonsd.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:04ff2e1e0fbb@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261229T003000Z
 DTEND:20261229T010000Z
 SUMMARY:CANCELLED: Community and Economic Development Committee Meeting *CANCELLED* (City of Enumclaw)
@@ -1441,7 +1542,7 @@ URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:695bc0c30c35@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261229T013000Z
 DTEND:20261229T020000Z
 SUMMARY:Public Works Committee Meeting (City of Enumclaw)
@@ -1450,7 +1551,7 @@ URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:a7d7b4a0c4bf@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261229T023000Z
 DTEND:20261229T030000Z
 SUMMARY:Finance Committee Meeting (City of Enumclaw)
@@ -1459,7 +1560,7 @@ URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:e96226a5c325@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261229T030000Z
 DTEND:20261229T050000Z
 SUMMARY:CANCELLED: City Council Meeting (City of Enumclaw)
@@ -1468,7 +1569,7 @@ URL:https://cityofenumclaw.net/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:7c356d84015d@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261229T030000Z
 DTEND:20261229T040000Z
 SUMMARY:CANCELLED: City Council Regular Meeting (City of Kenmore)
@@ -1477,7 +1578,7 @@ URL:https://kenmorewa.portal.civicclerk.com/event/1778/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:e962f1b026d7@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261229T030000Z
 DTEND:20261229T040000Z
 SUMMARY:City Council Regular Meeting (City of Shoreline)
@@ -1486,7 +1587,7 @@ URL:https://www.shorelinewa.gov/government/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:98db1b57413a@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261229T030000Z
 DTEND:20261229T040000Z
 SUMMARY:School Board Meeting (Northshore School District)
@@ -1495,7 +1596,7 @@ URL:https://www.nsd.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:e4626d538ed7@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261230T010000Z
 DTEND:20261230T020000Z
 SUMMARY:Board of Fire Commissioners Meeting - December 2026 (South King Fire)
@@ -1504,7 +1605,7 @@ URL:https://www.southkingfire.org/event/board-of-fire-commissioners-meeting-dece
 END:VEVENT
 BEGIN:VEVENT
 UID:b4d4ca32930a@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20261231T023000Z
 DTEND:20261231T033000Z
 SUMMARY:School Board Meeting (Skykomish School District)
@@ -1513,7 +1614,7 @@ URL:https://www.skykomish.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:41e611d8fd1d@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270105T010000Z
 DTEND:20270105T020000Z
 SUMMARY:Land Use and Transportation Committee (City of Federal Way)
@@ -1521,8 +1622,17 @@ LOCATION:Federal Way City Hall\, 33325 8th Ave. S.
 URL:https://www.federalwaywa.gov/page/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
+UID:6dba2caa20e2@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20270105T010000Z
+DTEND:20270105T020000Z
+SUMMARY:Public Safety Committee Meeting (City of Snoqualmie)
+LOCATION:38624 SE River St.\, Snoqualmie
+URL:https://snoqualmiewa.portal.civicclerk.com/event/1030/overview
+END:VEVENT
+BEGIN:VEVENT
 UID:0a1b062ba1e5@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270105T020000Z
 DTEND:20270105T033000Z
 SUMMARY:Parks Advisory Commission Meeting (City of Duvall)
@@ -1531,7 +1641,7 @@ URL:https://duvallwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:c9298a5abd18@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270105T030000Z
 DTEND:20270105T040000Z
 SUMMARY:City Council Regular Meeting (City of Shoreline)
@@ -1540,7 +1650,7 @@ URL:https://www.shorelinewa.gov/government/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:66974113db42@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270105T030000Z
 DTEND:20270105T040000Z
 SUMMARY:Planning Commission Meeting (City of Snoqualmie)
@@ -1548,8 +1658,17 @@ LOCATION:38624 Southeast River Street\, Snoqualmie
 URL:https://snoqualmiewa.portal.civicclerk.com/event/995/overview
 END:VEVENT
 BEGIN:VEVENT
+UID:5455af4b4902@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20270105T173000Z
+DTEND:20270105T183000Z
+SUMMARY:CANCELLED: Health\, Housing\, and Human Services Committee (King County)
+LOCATION:Hybrid Meeting
+URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12868&GID=111&G=D64F10C7-C196-4013-ABF6-0DA49839DE59
+END:VEVENT
+BEGIN:VEVENT
 UID:2ec0c08ba29c@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270105T220000Z
 DTEND:20270105T230000Z
 SUMMARY:CANCELLED: City Council (City of Seattle)
@@ -1558,7 +1677,7 @@ URL:https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6921&GID=393&G=FFE3B67
 END:VEVENT
 BEGIN:VEVENT
 UID:ed2734328947@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270106T010000Z
 DTEND:20270106T020000Z
 SUMMARY:City Council Regular Hybrid Meeting (City of Mercer Island)
@@ -1567,7 +1686,7 @@ URL:https://mercerislandwa.portal.civicclerk.com/event/1251/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:fd373f429525@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270106T013000Z
 DTEND:20270106T030000Z
 SUMMARY:Committee of the Whole Workshop (City of Duvall)
@@ -1576,7 +1695,7 @@ URL:https://duvallwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:866b93781a4b@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270106T020000Z
 DTEND:20270106T075900Z
 SUMMARY:City Council Regular Meeting (City of Bothell)
@@ -1585,7 +1704,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:9b7584591b25@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270106T023000Z
 DTEND:20270106T033000Z
 SUMMARY:City Council Regular Meeting (City of Federal Way)
@@ -1594,7 +1713,7 @@ URL:https://www.federalwaywa.gov/page/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:965fe418cdf2@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270106T030000Z
 DTEND:20270106T075900Z
 SUMMARY:City Council Meeting (City of Black Diamond)
@@ -1603,7 +1722,7 @@ URL:https://www.blackdiamondwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:587ddce06836@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270106T030000Z
 DTEND:20270106T053000Z
 SUMMARY:Duvall City Council Meeting (City of Duvall)
@@ -1612,7 +1731,7 @@ URL:https://duvallwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:1207f9ae0ab0@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270106T030000Z
 DTEND:20270106T060000Z
 SUMMARY:City Council Meeting (City of Newcastle)
@@ -1620,8 +1739,17 @@ LOCATION:Newcastle City Hall\, 12835 Newcastle Way\, Newcastle\, WA\, 98056\, Un
 URL:https://newcastlewa.gov/event/city-council-meeting-4/2027-01-05/
 END:VEVENT
 BEGIN:VEVENT
+UID:c6a46ccc44d0@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20270106T230000Z
+DTEND:20270107T000000Z
+SUMMARY:CANCELLED: Regional Water Quality Committee (King County)
+LOCATION:Hybrid Meeting
+URL:https://kingcounty.legistar.com/MeetingDetail.aspx?LEGID=12872&GID=111&G=D64F10C7-C196-4013-ABF6-0DA49839DE59
+END:VEVENT
+BEGIN:VEVENT
 UID:3e75b1de9862@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270107T020000Z
 DTEND:20270107T050000Z
 SUMMARY:Hybrid Planning Commission Meeting (City of Bothell)
@@ -1629,8 +1757,17 @@ LOCATION:City Hall > Council Chambers - 18415 101st Avenue NE Bothell WA 98011
 URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
+UID:25d7cd077ba7@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20270107T020000Z
+DTEND:20270107T030000Z
+SUMMARY:CANCELLED: Renton Planning Commission (City of Renton)
+LOCATION:
+URL:https://renton.primegov.com/public/portal
+END:VEVENT
+BEGIN:VEVENT
 UID:90f136ab3b6f@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270107T190000Z
 DTEND:20270108T075900Z
 SUMMARY:Civil Service Commission Meeting (City of Black Diamond)
@@ -1639,7 +1776,7 @@ URL:https://www.blackdiamondwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:3903fb6c21ce@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270108T010000Z
 DTEND:20270108T020000Z
 SUMMARY:City Council Committee of the Whole and Study Session (City of Des Moines)
@@ -1648,7 +1785,7 @@ URL:https://desmoineswa.portal.civicclerk.com/event/5265/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:53d46bc1b0e5@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270108T010000Z
 DTEND:20270108T020000Z
 SUMMARY:Parks & Recreation Commission Regular Hybrid Meeting (City of Mercer Island)
@@ -1657,7 +1794,7 @@ URL:https://mercerislandwa.portal.civicclerk.com/event/410/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:49dbf3e101cc@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270112T000000Z
 DTEND:20270112T010000Z
 SUMMARY:Airport Advisory Committee Meeting (City of Des Moines)
@@ -1666,7 +1803,7 @@ URL:https://desmoineswa.portal.civicclerk.com/event/5319/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:f4d936b22598@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270112T003000Z
 DTEND:20270112T013000Z
 SUMMARY:School Board Meeting (Northshore School District)
@@ -1675,7 +1812,7 @@ URL:https://www.nsd.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:14cf6cb58768@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270112T010000Z
 DTEND:20270112T020000Z
 SUMMARY:City Council Roundtable & Regular Meeting (City of Snoqualmie)
@@ -1684,7 +1821,7 @@ URL:https://snoqualmiewa.portal.civicclerk.com/event/1017/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:632215ff0284@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270112T020000Z
 DTEND:20270112T075900Z
 SUMMARY:Planning Commission Meeting (City of Black Diamond)
@@ -1693,7 +1830,7 @@ URL:https://www.blackdiamondwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:0a88448bb255@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270112T023000Z
 DTEND:20270112T050000Z
 SUMMARY:City Council Regular Meeting (City of Maple Valley)
@@ -1702,7 +1839,7 @@ URL:https://www.maplevalleywa.gov/government/city_council_meetings_agendas_and_m
 END:VEVENT
 BEGIN:VEVENT
 UID:277b90b4cd67@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270112T030000Z
 DTEND:20270112T050000Z
 SUMMARY:School Board Meeting (Auburn School District)
@@ -1711,7 +1848,7 @@ URL:https://www.auburn.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:b7bdc4165ace@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270112T030000Z
 DTEND:20270112T040000Z
 SUMMARY:City Council Regular Meeting (City of Shoreline)
@@ -1720,7 +1857,7 @@ URL:https://www.shorelinewa.gov/government/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:a2a21674edd2@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270113T000000Z
 DTEND:20270113T010000Z
 SUMMARY:City Council Study Session (City of SeaTac)
@@ -1729,7 +1866,7 @@ URL:https://www.seatacwa.gov/Council-and-departments/City-Council/Upcoming-Counc
 END:VEVENT
 BEGIN:VEVENT
 UID:304464adc1f0@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270113T003000Z
 DTEND:20270113T033000Z
 SUMMARY:Board Work Session (Tukwila School District)
@@ -1738,7 +1875,7 @@ URL:https://www.tukwilaschools.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:68169a0c8f70@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270113T010000Z
 DTEND:20270113T020000Z
 SUMMARY:Parks\, Recreation\, Human Services and Public Safety Committee (City of Federal Way)
@@ -1747,7 +1884,7 @@ URL:https://www.federalwaywa.gov/page/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:f6dd756d23bf@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270113T010000Z
 DTEND:20270113T020000Z
 SUMMARY:Utility Board Regular Hybrid Meeting (City of Mercer Island)
@@ -1756,7 +1893,7 @@ URL:https://mercerislandwa.portal.civicclerk.com/event/423/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:90a3dddd0b94@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270113T010000Z
 DTEND:20270113T020000Z
 SUMMARY:Parks and Events Commission Meeting (City of Snoqualmie)
@@ -1765,7 +1902,7 @@ URL:https://snoqualmiewa.portal.civicclerk.com/event/975/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:5cb4efc00dee@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270113T013000Z
 DTEND:20270113T023000Z
 SUMMARY:School Board Work Study Session (Tahoma School District)
@@ -1774,7 +1911,7 @@ URL:https://www.tahomasd.us/about/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:78bc59a5e6af@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270113T020000Z
 DTEND:20270113T075900Z
 SUMMARY:Council Work Session (City of Black Diamond)
@@ -1783,7 +1920,7 @@ URL:https://www.blackdiamondwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:4a242e9819e0@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270113T020000Z
 DTEND:20270113T075900Z
 SUMMARY:City Council Regular Meeting (City of Bothell)
@@ -1792,7 +1929,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:a58f0166783f@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:City Council Regular Meeting (City of SeaTac)
@@ -1801,7 +1938,7 @@ URL:https://www.seatacwa.gov/Council-and-departments/City-Council/Upcoming-Counc
 END:VEVENT
 BEGIN:VEVENT
 UID:14e4f583afa5@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:School Board Meeting (Federal Way Public Schools)
@@ -1810,7 +1947,7 @@ URL:https://www.fwps.org/about-us/school-board/board-meeting-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:4620c048bce5@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270113T020000Z
 DTEND:20270113T040000Z
 SUMMARY:School Board Regular Meeting (Shoreline School District)
@@ -1819,7 +1956,7 @@ URL:https://www.ssd412.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:f98ad465448c@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270113T023000Z
 DTEND:20270113T033000Z
 SUMMARY:School Board Regular Meeting (Tahoma School District)
@@ -1828,7 +1965,7 @@ URL:https://www.tahomasd.us/about/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:daec38d3f17d@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270114T000000Z
 DTEND:20270114T075900Z
 SUMMARY:LEOFF 1 Disability Board Meeting (City of Bothell)
@@ -1837,7 +1974,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:3f187f8d4484@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270114T000000Z
 DTEND:20270114T020000Z
 SUMMARY:Board Study Session (Enumclaw School District)
@@ -1846,7 +1983,7 @@ URL:http://www.enumclaw.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:b5dcd71dc156@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270114T004500Z
 DTEND:20270114T014500Z
 SUMMARY:School Board Special Meeting: Executive Session in accordance with the provisions of RCW 42.30.110 (Highline Public Schools)
@@ -1855,7 +1992,7 @@ URL:https://www.highlineschools.org/about/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:04f7fee8a796@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270114T020000Z
 DTEND:20270114T050000Z
 SUMMARY:Hybrid Landmark Preservation Board Meeting (City of Bothell)
@@ -1864,7 +2001,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:118cfe011fec@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270114T020000Z
 DTEND:20270114T040000Z
 SUMMARY:Planning Commission Meeting (City of Duvall)
@@ -1873,7 +2010,7 @@ URL:https://duvallwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:354447b5b49b@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270114T020000Z
 DTEND:20270114T040000Z
 SUMMARY:Community Activities Commission Meeting (City of Newcastle)
@@ -1882,7 +2019,7 @@ URL:https://newcastlewa.gov/event/community-activities-commission-meeting-2/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:cce2eecafde5@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270114T020000Z
 DTEND:20270114T040000Z
 SUMMARY:Regular School Board Meeting (Highline Public Schools)
@@ -1891,7 +2028,7 @@ URL:https://www.highlineschools.org/about/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:f8819e824fd6@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270114T020000Z
 DTEND:20270114T053000Z
 SUMMARY:School Board Meeting (Issaquah School District)
@@ -1900,7 +2037,7 @@ URL:https://www.isd411.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:e1a7f5d190d8@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270114T023000Z
 DTEND:20270114T033000Z
 SUMMARY:School Board Meeting (Skykomish School District)
@@ -1909,7 +2046,7 @@ URL:https://www.skykomish.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:cd25922891ef@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270114T030000Z
 DTEND:20270114T040000Z
 SUMMARY:School Board Meeting (Renton School District)
@@ -1918,7 +2055,7 @@ URL:https://www.rentonschools.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:47793ffe4edc@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270115T010000Z
 DTEND:20270115T040000Z
 SUMMARY:MISD Regular School Board Meeting (Mercer Island School District)
@@ -1927,7 +2064,7 @@ URL:https://www.mercerislandschools.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:bd29422dbd6d@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270115T010000Z
 DTEND:20270115T020000Z
 SUMMARY:School Board Meeting (Snoqualmie Valley School District)
@@ -1936,7 +2073,7 @@ URL:https://www.svsd410.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:9b877d0daf22@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270115T020000Z
 DTEND:20270115T075900Z
 SUMMARY:Parks & Recreation Board Meeting (City of Bothell)
@@ -1945,7 +2082,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:481590e17b85@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:City Council Regular Meeting (City of Des Moines)
@@ -1954,7 +2091,7 @@ URL:https://desmoineswa.portal.civicclerk.com/event/5278/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ce3db2f86f99@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:School Board Meeting (Vashon Island School District)
@@ -1963,7 +2100,7 @@ URL:https://www.vashonsd.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:2281fd7f30b2@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270119T010000Z
 DTEND:20270119T020000Z
 SUMMARY:Arts Commission Meeting (City of Snoqualmie)
@@ -1972,7 +2109,7 @@ URL:https://snoqualmiewa.portal.civicclerk.com/event/963/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:331a63b2be52@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270119T180000Z
 DTEND:20270120T075900Z
 SUMMARY:Lodging Tax Advisory Board Meeting (City of Bothell)
@@ -1981,7 +2118,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:32df61c7b7a2@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270120T010000Z
 DTEND:20270120T020000Z
 SUMMARY:City Council Regular Hybrid Meeting (City of Mercer Island)
@@ -1990,7 +2127,7 @@ URL:https://mercerislandwa.portal.civicclerk.com/event/1274/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:4f9e31f10f39@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270120T010000Z
 DTEND:20270120T020000Z
 SUMMARY:School Board Work/Study Session (Federal Way Public Schools)
@@ -1999,7 +2136,7 @@ URL:https://www.fwps.org/about-us/school-board/board-meeting-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:34c4564bbd2d@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270120T013000Z
 DTEND:20270120T030000Z
 SUMMARY:Committee of the Whole Workshop (City of Duvall)
@@ -2008,7 +2145,7 @@ URL:https://duvallwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:fa68f179247e@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council Regular Meeting (City of Bellevue)
@@ -2017,7 +2154,7 @@ URL:https://bellevue.legistar.com/MeetingDetail.aspx?LEGID=3022&GID=437&G=AFBA31
 END:VEVENT
 BEGIN:VEVENT
 UID:0bbd3230e368@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270120T020000Z
 DTEND:20270120T075900Z
 SUMMARY:City Council Regular Meeting (City of Bothell)
@@ -2026,7 +2163,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2adbd2241b8a@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270120T023000Z
 DTEND:20270120T033000Z
 SUMMARY:City Council Regular Meeting (City of Federal Way)
@@ -2035,7 +2172,7 @@ URL:https://www.federalwaywa.gov/page/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:8f2fbc4b32b5@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270120T023000Z
 DTEND:20270120T050000Z
 SUMMARY:City Council Study Session (City of Maple Valley)
@@ -2044,7 +2181,7 @@ URL:https://www.maplevalleywa.gov/government/city_council_meetings_agendas_and_m
 END:VEVENT
 BEGIN:VEVENT
 UID:8bbcde194b58@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270120T023000Z
 DTEND:20270120T040000Z
 SUMMARY:Board Meeting (Enumclaw School District)
@@ -2053,7 +2190,7 @@ URL:http://www.enumclaw.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:7e7f5b7c854b@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270120T030000Z
 DTEND:20270120T075900Z
 SUMMARY:City Council Meeting (City of Black Diamond)
@@ -2062,7 +2199,7 @@ URL:https://www.blackdiamondwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:b42646bc4d83@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270120T030000Z
 DTEND:20270120T053000Z
 SUMMARY:Duvall City Council Meeting (City of Duvall)
@@ -2071,7 +2208,7 @@ URL:https://duvallwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:debd4fb38275@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270120T030000Z
 DTEND:20270120T060000Z
 SUMMARY:City Council Meeting (City of Newcastle)
@@ -2080,7 +2217,7 @@ URL:https://newcastlewa.gov/event/city-council-meeting-5/2027-01-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:7fe060e14092@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270120T160000Z
 DTEND:20270120T170000Z
 SUMMARY:Economic Development Commission (City of Snoqualmie)
@@ -2089,7 +2226,7 @@ URL:https://snoqualmiewa.portal.civicclerk.com/event/983/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:f8ab6019c1e0@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270121T003000Z
 DTEND:20270121T075900Z
 SUMMARY:Civil Service Commission Meeting (City of Bothell)
@@ -2098,7 +2235,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:38826f98cc3d@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270121T013000Z
 DTEND:20270121T023000Z
 SUMMARY:Arts Council Regular Hybrid Meeting (City of Mercer Island)
@@ -2107,7 +2244,7 @@ URL:https://mercerislandwa.portal.civicclerk.com/event/449/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:59080b0fe60e@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270121T020000Z
 DTEND:20270121T050000Z
 SUMMARY:Hybrid Planning Commission Meeting (City of Bothell)
@@ -2116,7 +2253,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:64c038ac06c8@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270121T170000Z
 DTEND:20270121T220000Z
 SUMMARY:MISD Special School Board Meeting - Bi-Annual Study Session (Mercer Island School District)
@@ -2125,7 +2262,7 @@ URL:https://www.mercerislandschools.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:c73d724ce498@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270122T010000Z
 DTEND:20270122T020000Z
 SUMMARY:Open Space Conservancy Trust Regular Hybrid Meeting (City of Mercer Island)
@@ -2134,7 +2271,7 @@ URL:https://mercerislandwa.portal.civicclerk.com/event/454/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:0e0996f70db9@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270122T020000Z
 DTEND:20270122T040000Z
 SUMMARY:Arts Commission Meeting (City of Bothell)
@@ -2143,7 +2280,7 @@ URL:https://www.bothellwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:e76e94f83247@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270126T023000Z
 DTEND:20270126T050000Z
 SUMMARY:City Council Regular Meeting (City of Maple Valley)
@@ -2152,7 +2289,7 @@ URL:https://www.maplevalleywa.gov/government/city_council_meetings_agendas_and_m
 END:VEVENT
 BEGIN:VEVENT
 UID:481f998a7e80@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270126T030000Z
 DTEND:20270126T050000Z
 SUMMARY:School Board Meeting (Auburn School District)
@@ -2161,7 +2298,7 @@ URL:https://www.auburn.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:98eb65a38eb6@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270126T030000Z
 DTEND:20270126T040000Z
 SUMMARY:City Council Regular Meeting (City of Shoreline)
@@ -2170,7 +2307,7 @@ URL:https://www.shorelinewa.gov/government/council-meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:2e79780f4640@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270126T030000Z
 DTEND:20270126T040000Z
 SUMMARY:School Board Meeting (Northshore School District)
@@ -2179,7 +2316,7 @@ URL:https://www.nsd.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ebe60c0a616a@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270127T010000Z
 DTEND:20270127T020000Z
 SUMMARY:Finance\, Economic Development and Regional Affairs Committee (City of Federal Way)
@@ -2188,7 +2325,7 @@ URL:https://www.federalwaywa.gov/page/meetings-and-agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:1d849622663f@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270127T013000Z
 DTEND:20270127T023000Z
 SUMMARY:School Board Work Study Session (Tahoma School District)
@@ -2197,7 +2334,7 @@ URL:https://www.tahomasd.us/about/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:9dd3d30bb95f@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270127T020000Z
 DTEND:20270127T030000Z
 SUMMARY:City Council Regular Meeting (City of SeaTac)
@@ -2206,7 +2343,7 @@ URL:https://www.seatacwa.gov/Council-and-departments/City-Council/Upcoming-Counc
 END:VEVENT
 BEGIN:VEVENT
 UID:2f51e90c5b1d@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270127T020000Z
 DTEND:20270127T030000Z
 SUMMARY:School Board Meeting (Federal Way Public Schools)
@@ -2215,7 +2352,7 @@ URL:https://www.fwps.org/about-us/school-board/board-meeting-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:501081e9bb00@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270127T020000Z
 DTEND:20270127T040000Z
 SUMMARY:School Board Regular Meeting (Shoreline School District)
@@ -2224,7 +2361,7 @@ URL:https://www.ssd412.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:878d271f9188@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270127T020000Z
 DTEND:20270127T040000Z
 SUMMARY:Board of Directors Regular Board Meeting (Tukwila School District)
@@ -2233,7 +2370,7 @@ URL:https://www.tukwilaschools.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:c6aee10c9de7@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270127T023000Z
 DTEND:20270127T033000Z
 SUMMARY:School Board Regular Meeting (Tahoma School District)
@@ -2242,7 +2379,7 @@ URL:https://www.tahomasd.us/about/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:0f6a4b4369a4@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270128T020000Z
 DTEND:20270128T030000Z
 SUMMARY:Citizens Advisory Board Meeting (City of Des Moines)
@@ -2251,7 +2388,7 @@ URL:https://desmoineswa.portal.civicclerk.com/event/5306/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:2b69f727f30f@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270128T020000Z
 DTEND:20270128T040000Z
 SUMMARY:Planning Commission Meeting (City of Duvall)
@@ -2260,7 +2397,7 @@ URL:https://duvallwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:ddbc01bba103@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270128T020000Z
 DTEND:20270128T030000Z
 SUMMARY:Planning Commission Regular Hybrid Meeting (City of Mercer Island)
@@ -2269,7 +2406,7 @@ URL:https://mercerislandwa.portal.civicclerk.com/event/436/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:b3b739fd6a58@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270128T020000Z
 DTEND:20270128T040000Z
 SUMMARY:Planning Commission Meeting (City of Newcastle)
@@ -2278,7 +2415,7 @@ URL:https://newcastlewa.gov/event/planning-commission-meeting-2/2027-01-27/
 END:VEVENT
 BEGIN:VEVENT
 UID:1ca9e4f42d05@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270128T023000Z
 DTEND:20270128T033000Z
 SUMMARY:School Board Meeting (Skykomish School District)
@@ -2287,7 +2424,7 @@ URL:https://www.skykomish.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:ccc826f713d7@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270128T030000Z
 DTEND:20270128T040000Z
 SUMMARY:School Board Meeting (Renton School District)
@@ -2296,7 +2433,7 @@ URL:https://www.rentonschools.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:547ade14b608@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270128T190000Z
 DTEND:20270128T200000Z
 SUMMARY:Library Board of Trustees (The Seattle Public Library)
@@ -2305,7 +2442,7 @@ URL:https://www.spl.org/about-us/the-organization/leadership/library-board-meeti
 END:VEVENT
 BEGIN:VEVENT
 UID:c67e66522231@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270129T000000Z
 DTEND:20270129T010000Z
 SUMMARY:Finance Committee Meeting (City of Newcastle)
@@ -2314,7 +2451,7 @@ URL:https://newcastlewa.gov/event/finance-committee-meeting-2/2027-01-28/
 END:VEVENT
 BEGIN:VEVENT
 UID:8ce088db0faa@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270129T010000Z
 DTEND:20270129T040000Z
 SUMMARY:MISD Regular School Board Meeting (Mercer Island School District)
@@ -2323,7 +2460,7 @@ URL:https://www.mercerislandschools.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:35d38e81bf26@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270129T010000Z
 DTEND:20270129T020000Z
 SUMMARY:School Board Meeting (Snoqualmie Valley School District)
@@ -2332,7 +2469,7 @@ URL:https://www.svsd410.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:143107b8003d@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270129T020000Z
 DTEND:20270129T030000Z
 SUMMARY:City Council Regular Meeting (City of Des Moines)
@@ -2341,7 +2478,7 @@ URL:https://desmoineswa.portal.civicclerk.com/event/5291/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:79837f4205ea@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270129T020000Z
 DTEND:20270129T053000Z
 SUMMARY:School Board Meeting (Issaquah School District)
@@ -2350,11 +2487,56 @@ URL:https://www.isd411.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:c0838d3c3268@civicswa
-DTSTAMP:20261202T131733Z
+DTSTAMP:20261204T071934Z
 DTSTART:20270129T020000Z
 DTEND:20270129T030000Z
 SUMMARY:School Board Meeting (Vashon Island School District)
 LOCATION:Room 302\, Chautauqua Elementary\, Vashon
 URL:https://www.vashonsd.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:e104aab47ed5@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20270202T010000Z
+DTEND:20270202T020000Z
+SUMMARY:Land Use and Transportation Committee (City of Federal Way)
+LOCATION:Federal Way City Hall\, 33325 8th Ave. S.
+URL:https://www.federalwaywa.gov/page/meetings-and-agendas
+END:VEVENT
+BEGIN:VEVENT
+UID:9f32e9ddbd90@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20270202T020000Z
+DTEND:20270202T033000Z
+SUMMARY:Parks Advisory Commission Meeting (City of Duvall)
+LOCATION:Meetings are held on the first Monday of the month at the Duvall Visitor Center\, 15619 Main Street NE\, Duvall\, WA 98019\, starting at 6:00 pm. Remote attendance option is also available by reviewing the agenda for that day's meeting.&nbsp\; - 15619 Main Street\, NE Duvall WA 98019
+URL:https://duvallwa.gov/Calendar.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:e2cb8f28088a@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20270202T023000Z
+DTEND:20270202T040000Z
+SUMMARY:Board Study Session (Enumclaw School District)
+LOCATION:899 244th Ave SE\, Enumclaw\, WA 98022\, USA
+URL:http://www.enumclaw.wednet.edu/
+END:VEVENT
+BEGIN:VEVENT
+UID:3f4a6bc43875@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20270202T030000Z
+DTEND:20270202T040000Z
+SUMMARY:City Council Regular Meeting (City of Shoreline)
+LOCATION:Council Chamber\, Shoreline City Hall\, 17500 Midvale Ave. N.
+URL:https://www.shorelinewa.gov/government/council-meetings
+END:VEVENT
+BEGIN:VEVENT
+UID:feba08cc7953@civicswa
+DTSTAMP:20261204T071934Z
+DTSTART:20270202T030000Z
+DTEND:20270202T040000Z
+SUMMARY:Planning Commission Meeting (City of Snoqualmie)
+LOCATION:38624 Southeast River Street\, Snoqualmie
+URL:https://snoqualmiewa.portal.civicclerk.com/event/996/overview
 END:VEVENT
 END:VCALENDAR
