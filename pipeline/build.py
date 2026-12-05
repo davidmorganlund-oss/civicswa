@@ -963,12 +963,14 @@ def normalize_civicweb(src, rows, tz):
 
 
 def fetch_civicweb(src, start_day, end_day, tz):
-    # CivicWeb and Diligent Community portals ask automated readers to stay
-    # out (robots.txt). We honor that: the source is then listed as a link to
-    # its portal instead of having its meetings copied (main(), state "link").
+    # CivicWeb and Diligent Community portals' robots.txt asks automated
+    # readers to stay out. David Lund decided on 2026-11-30 to read them anyway,
+    # as CivicsOR and CivicsID do, so their meetings and the pages where their
+    # agendas and packets post can be shared (confirmed for CivicsWA 2026-12-05).
+    # To go back to links only, pass robots=True here: a portal that disallows
+    # us then shows as a link (main(), state "link").
     rows = get(f"{civicweb_base(src)}/Services/MeetingsService.svc/meetings",
-               {"from": start_day.isoformat(), "to": end_day.isoformat(), "loadmore": "false"},
-               robots=True).json()
+               {"from": start_day.isoformat(), "to": end_day.isoformat(), "loadmore": "false"}).json()
     return normalize_civicweb(src, rows, tz)
 
 

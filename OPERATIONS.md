@@ -47,10 +47,14 @@ iCalendar feeds (Google Calendar, WordPress, Finalsite), BiblioCommons library e
 and published standing schedules (`type: schedule`).
 
 Rules we keep: respect sites that block automated readers or ask them to stay out
-(BoardDocs, robots.txt), and link to their pages instead. CivicWeb and Diligent
-Community portals check robots.txt every night; as of November 2026 every one of
-them disallows us, so those sources show as links (state "link" in status.json):
-a "More meetings in …" box on the calendar and a line on the coverage page.
+(BoardDocs, robots.txt), and link to their pages instead. Exception: CivicWeb and
+Diligent Community portals are read even though their robots.txt disallows
+automated readers (David decided this November 30, 2026, matching CivicsOR and
+CivicsID; it reached CivicsWA December 5). Each meeting links to its page on the
+portal, where the agenda and packet are posted. To go back to links only, pass
+`robots=True` in `fetch_civicweb`: a blocked portal then shows as a link (state
+"link" in status.json), a "More meetings in …" box on the calendar and a line on
+the coverage page.
 Removed for that reason: Normandy Park (its events feed began refusing our reader in
 November 2026).
 
