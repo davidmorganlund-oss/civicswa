@@ -229,7 +229,7 @@
     },
     "Clallam": {
       "site": "https://clallamcountywa.gov/",
-      "boards": "https://clallamcountywa.gov/DocumentCenter/View/8333/Boards-Committees-and-Commissions-Vacancy-List",
+      "boards": "https://www.clallamcountywa.gov/636/Boards-Committees-and-Commissions",
       "districts": [
         {
           "name": "Olympic ESD 114",
@@ -1067,7 +1067,7 @@
         "office": "Kitsap County Department of Emergency Management (KCDEM)",
         "url": "https://www.kitsapdem.com",
         "alerts": "KitsapALERT",
-        "alerts_url": "https://kcowa.us/alert"
+        "alerts_url": "https://www.kitsapdem.com/programs/kitsapalert/"
       }
     },
     "Kittitas": {
@@ -1929,7 +1929,7 @@
         {
           "name": "Verdant Health Commission (Snohomish County Public Hospital District No. 2)",
           "kind": "hospital",
-          "site": "https://www.verdanthealth.org/"
+          "site": "https://verdanthealth.org/"
         },
         {
           "name": "Darrington Rural Partial County Library District (Sno-Isle Libraries, Darrington)",
@@ -2012,7 +2012,7 @@
     },
     "Stevens": {
       "site": "https://www.stevenscountywa.gov/",
-      "boards": "https://www.stevenscountywa.gov/21087/Board-of-Commissioners",
+      "boards": "https://www.stevenscountywa.gov/20842/commissioners",
       "appoints": true,
       "meetings": "https://www.stevenscountywa.gov/20842/commissioners",
       "schools": [
@@ -2808,10 +2808,6 @@
       "county": "Island",
       "site": "https://www.langleywa.gov/"
     },
-    "Latah": {
-      "county": "Spokane",
-      "site": "https://www.latahwa.com"
-    },
     "Leavenworth": {
       "county": "Chelan",
       "site": "https://cityofleavenworth.com/"
@@ -3175,7 +3171,7 @@
     "Shoreline": {
       "county": "King",
       "site": "https://www.shorelinewa.gov/",
-      "boards": "https://www.shorelinewa.gov/government/boards-and-commissions"
+      "boards": "https://www.shorelinewa.gov/government/elected-and-appointed-officials/boards-commissions"
     },
     "Skykomish": {
       "county": "King",
@@ -3237,7 +3233,7 @@
     },
     "Steilacoom": {
       "county": "Pierce",
-      "site": "http://www.townofsteilacoom.com/"
+      "site": "https://townofsteilacoom.org/"
     },
     "Stevenson": {
       "county": "Skamania",
@@ -3282,7 +3278,7 @@
     },
     "Tonasket": {
       "county": "Okanogan",
-      "site": "https://www.tonasketcity.org/"
+      "site": "https://www.tonasketwa.gov/"
     },
     "Toppenish": {
       "county": "Yakima",
