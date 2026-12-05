@@ -145,7 +145,7 @@
   function noBillsYet() {
     var p = el('p', 'empty', T('No committee agenda lists bills right now. Bill hearings show up here once the Legislature schedules them, mostly during the session that starts each January.') + ' ');
     var a = el('a', null, T('Look up any bill on the Legislature’s site'));
-    a.href = 'https://app.leg.wa.gov/billinfo/'; a.rel = 'noopener';
+    a.href = 'https://leg.wa.gov/bills-meetings-and-session/bills'; a.rel = 'noopener';
     p.appendChild(a);
     p.appendChild(document.createTextNode('.'));
     return p;
