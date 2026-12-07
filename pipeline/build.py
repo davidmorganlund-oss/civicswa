@@ -1077,7 +1077,9 @@ def schedule_events(src, start_day, end_day, tz):
             eh, em = (int(x) for x in mtg["end"].split(":"))
         if mtg.get("dates"):
             # An adopted list of meeting dates, for bodies whose schedule
-            # doesn't follow one rule.
+            # doesn't follow one rule. Also used for one-off events we add by
+            # hand (source "community-events"), which set their own
+            # schedule_note so they don't read as a regular meeting pattern.
             days = [d if isinstance(d, date) else date.fromisoformat(str(d)) for d in mtg["dates"]]
             days = [d for d in days if start_day <= d <= end_day]
         else:
@@ -1103,7 +1105,7 @@ def schedule_events(src, start_day, end_day, tz):
             events.append(make_event(
                 src, title=mtg["title"], start=start, end=end,
                 location=mtg.get("location", ""), url=mtg.get("url", ""),
-                note=SCHEDULE_NOTE + (" " + HOLIDAY_NOTE if moved else "") + (" " + mtg["note"] if mtg.get("note") else ""),
+                note=src.get("schedule_note", SCHEDULE_NOTE) + (" " + HOLIDAY_NOTE if moved else "") + (" " + mtg["note"] if mtg.get("note") else ""),
                 uid=f"{mtg['title']}|{day.isoformat()}", category=mtg.get("category", ""),
             ))
     return events

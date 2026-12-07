@@ -3976,6 +3976,26 @@ sources:
         location: "District Office, 4640 Wishkah Rd., Aberdeen"
         url: https://go.boarddocs.com/wa/wishkah/Board.nsf/Public
 
+  # Community events: one-off civic events from other organizations that we
+  # pass along, added by hand. Each entry lists its date under `dates`; once
+  # the date passes it drops off on its own. Remove old entries now and then.
+  - id: community-events
+    name: Community events
+    type: schedule
+    county: Pierce
+    area: countywide
+    quiet_ok: true   # empty between events, and that's expected
+    schedule_note: "A community event we're passing along; CivicsWA doesn't run it. Check the host's page before you go."
+    homepage: https://www.washingtonhistory.org/
+    meetings:
+      - title: Billy Frank Jr. Statue Unveiling Celebration
+        dates: [2026-12-15]
+        time: "11:00"
+        end: "13:00"
+        location: "Washington State History Museum, 1911 Pacific Ave., Tacoma"
+        url: https://www.washingtonhistory.org/event/billy-frank-jr/
+        note: "Free with registration. Watch the livestream of the statue's unveiling in National Statuary Hall at the U.S. Capitol and celebrate the Nisqually leader's work for treaty rights, Tribal sovereignty and the environment."
+
 # Not connected yet:
 #   Feeds that refuse GitHub's servers (checked November 2026). Everett,
 #   Shoreline and Camas are covered from their published schedules instead;
