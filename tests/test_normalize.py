@@ -753,3 +753,15 @@ def test_slim_events_round_trip():
         return e
     for before, after in zip(full, map(unpack, slim)):
         assert after == {k: v for k, v in before.items() if k != "source"}
+
+
+def test_schedule_one_off_event_uses_its_own_note():
+    src = {"id": "community-events", "name": "Community events", "area": "countywide",
+           "schedule_note": "A community event we're passing along.",
+           "meetings": [{"title": "Statue Unveiling", "dates": ["2026-12-15"], "time": "11:00", "end": "13:00",
+                         "note": "Free with registration."}]}
+    (e,) = build.fetch_schedule(src, date(2026, 12, 7), date(2027, 1, 31), TZ)
+    assert e["start"].startswith("2026-12-15T11:00") and e["end"].startswith("2026-12-15T13:00")
+    assert e["note"] == "A community event we're passing along. Free with registration."
+    assert not e["note"].startswith(build.SCHEDULE_NOTE[:20])
+    assert build.fetch_schedule(src, date(2026, 12, 16), date(2027, 1, 31), TZ) == []
