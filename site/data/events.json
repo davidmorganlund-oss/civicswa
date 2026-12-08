@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:14:40-08:00",
+ "generated": "2026-12-07T16:30:17-08:00",
  "events": [
   {
    "id": "c2ce24c87e57",
@@ -14,23 +14,6 @@
    "all_day": true,
    "location": "",
    "url": "https://lynnwoodwa.granicus.com/AgendaViewer.php?view_id=1&event_id=2453",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "b223302bd930",
-   "title": "Record of the Proceedings - Tuesday Session",
-   "host": "Skagit County",
-   "source": "skagit-county",
-   "area": "countywide",
-   "county": "Skagit",
-   "category": "other",
-   "start": "2026-12-07T00:00:00-08:00",
-   "end": null,
-   "all_day": true,
-   "location": "",
-   "url": "https://skagit.granicus.com/AgendaViewer.php?view_id=2&event_id=1079",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -70,23 +53,6 @@
    "cancelled": false
   },
   {
-   "id": "0375ab7fc636",
-   "title": "Board of Lincoln County Commissioners Meeting",
-   "host": "Lincoln County",
-   "source": "lincoln-county",
-   "area": "countywide",
-   "county": "Lincoln",
-   "category": "council",
-   "start": "2026-12-07T08:00:00-08:00",
-   "end": "2026-12-07T12:00:00-08:00",
-   "all_day": false,
-   "location": "450 Logan Street Lower Level, County Courthouse Davenport WA 99122",
-   "url": "https://www.lincolncountywa.com/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "6017a5b01be7",
    "title": "Board of County Commissioners",
    "host": "Stevens County",
@@ -101,23 +67,6 @@
    "url": "https://www.stevenscountywa.gov/21148/commissioners-documents",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
-   "cancelled": false
-  },
-  {
-   "id": "48a9a42962d6",
-   "title": "County Commissioner Meeting",
-   "host": "Asotin County",
-   "source": "asotin-county",
-   "area": "countywide",
-   "county": "Asotin",
-   "category": "council",
-   "start": "2026-12-07T09:00:00-08:00",
-   "end": "2026-12-07T10:30:00-08:00",
-   "all_day": false,
-   "location": "Asotin County Annex Chambers - 95 2nd Street Asotin WA 99402",
-   "url": "https://www.asotincountywa.gov/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
    "cancelled": false
   },
   {
@@ -460,23 +409,6 @@
    "cancelled": false
   },
   {
-   "id": "c3b06d0f7286",
-   "title": "2027 Special Session Budget Public Hearing",
-   "host": "Island County",
-   "source": "island-county",
-   "area": "countywide",
-   "county": "Island",
-   "category": "hearing",
-   "start": "2026-12-07T10:00:00-08:00",
-   "end": "2026-12-07T12:00:00-08:00",
-   "all_day": false,
-   "location": "1 NE 6th St. #B012 (Basement) Coupeville WA 98239",
-   "url": "https://www.islandcountywa.gov/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "2f883a6dc5f7",
    "title": "Regular Commission Meeting",
    "host": "Port of Friday Harbor",
@@ -592,18 +524,18 @@
    ]
   },
   {
-   "id": "126466c72929",
-   "title": "Parks Commission Regular Meeting",
-   "host": "City of Ephrata",
-   "source": "ephrata",
-   "area": "Ephrata",
-   "county": "Grant",
-   "category": "council",
-   "start": "2026-12-07T12:00:00-08:00",
-   "end": "2026-12-07T13:00:00-08:00",
+   "id": "437a49572e0b",
+   "title": "Record of the Proceedings - Tuesday Session",
+   "host": "Skagit County",
+   "source": "skagit-county",
+   "area": "countywide",
+   "county": "Skagit",
+   "category": "other",
+   "start": "2026-12-07T11:00:00-08:00",
+   "end": null,
    "all_day": false,
-   "location": "Ephrata Recreation Center (ERC) - 112 Basin St SW Ephrata WA 98823",
-   "url": "https://www.ephrata.org/Calendar.aspx",
+   "location": "",
+   "url": "https://skagit.granicus.com/AgendaViewer.php?view_id=2&clip_id=5191",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -726,12 +658,7 @@
    "url": "https://bainbridgeislandwa.portal.civicclerk.com/event/1146/overview",
    "agenda_url": "https://bainbridgeislandwa.portal.civicclerk.com/event/1146/files/agenda/11769",
    "note": "",
-   "cancelled": false,
-   "highlights": [
-    "Approve Meeting Minutes",
-    "Annual Report & Work Plan (2025-2027)"
-   ],
-   "highlights_more": 0
+   "cancelled": true
   },
   {
    "id": "ea5beb31f506",
@@ -804,7 +731,7 @@
    "all_day": false,
    "location": "201 S 1st Street, Roslyn",
    "url": "https://cleelumwa.portal.civicclerk.com/event/1046/overview",
-   "agenda_url": "https://cleelumwa.portal.civicclerk.com/event/1046/files/agenda/3983",
+   "agenda_url": "https://cleelumwa.portal.civicclerk.com/event/1046/files/agenda/3992",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -1223,12 +1150,11 @@
    "all_day": false,
    "location": "City Council Chambers",
    "url": "https://washougalwa.portal.civicclerk.com/event/503/overview",
-   "agenda_url": "https://washougalwa.portal.civicclerk.com/event/503/files/agenda/1299",
+   "agenda_url": "https://washougalwa.portal.civicclerk.com/event/503/files/agenda/1306",
    "note": "",
    "cancelled": false,
    "highlights": [
     "Finance: 2026 Supplemental Budget #3 Update",
-    "Finance: Quarter 3 2026 Update",
     "City Manager: Camas-Washougal Fire Authority (RFA) Interlocal Agreement"
    ],
    "highlights_more": 0
@@ -1816,12 +1742,12 @@
    "note": "",
    "cancelled": false,
    "highlights": [
-    "Financial Literacy Week Mayor Backus to proclaim December 7, 2026, through December 11, 2026, as \"Financial Literacy Week\" in the City of\u2026",
+    "Financial Literacy Week",
     "Arts Commission",
     "Lodging Tax Advisory Committee City Council to approve the reappointments of Andy Cho and Susan Roberts to the Lodging Tax Advisory\u2026"
    ],
    "highlights_more": 23,
-   "agenda_text": "Financial Literacy Week Mayor Backus to proclaim December 7, 2026, through December 11, 2026, as \"Financial Literacy Week\" in the City of\u2026 \u00b7 Arts Commission \u00b7 Lodging Tax Advisory Committee City Council to approve the reappointments of Andy Cho and Susan Roberts to the Lodging Tax Advisory\u2026 \u00b7 Parks & Recreation Board City Council to approve the reappointment of Cary Davidson to the Parks & Recreation Board for a three-year term\u2026 \u00b7 Planning Commission \u00b7 Tourism Board City Council to approve the reappointment of Rachael McAlister to the Auburn Tourism Board for a three-year term to expire\u2026 \u00b7 Urban Tree Board City Council to approve the appointment of Andrew Brenlan and the reappointments of Linda Bielejec and Bryce Landrud to\u2026 \u00b7 Public Hearing for Ordinance No. 7028 (Krum) \u00b7 Public Hearing for Resolution No. 5937 (Gaub) \u00b7 Public Hearing for Resolution No. 5941 (Gaub) \u00b7 Ordinance No. 7028 (Krum) \u00b7 Ordinance No. 7032 (Thomas) \u00b7 Ordinance No. 7037 (Krum) \u00b7 Ordinance No. 7038 (Krum) \u00b7 Ordina"
+   "agenda_text": "Financial Literacy Week \u00b7 Arts Commission \u00b7 Lodging Tax Advisory Committee City Council to approve the reappointments of Andy Cho and Susan Roberts to the Lodging Tax Advisory\u2026 \u00b7 Parks & Recreation Board City Council to approve the reappointment of Cary Davidson to the Parks & Recreation Board for a three-year term\u2026 \u00b7 Planning Commission \u00b7 Tourism Board City Council to approve the reappointment of Rachael McAlister to the Auburn Tourism Board for a three-year term to expire\u2026 \u00b7 Urban Tree Board City Council to approve the appointment of Andrew Brenlan and the reappointments of Linda Bielejec and Bryce Landrud to\u2026 \u00b7 Public Hearing for Ordinance No. 7028 (Krum) \u00b7 Public Hearing for Resolution No. 5937 (Gaub) \u00b7 Public Hearing for Resolution No. 5941 (Gaub) \u00b7 Ordinance No. 7028 (Krum) \u00b7 Ordinance No. 7032 (Thomas) \u00b7 Ordinance No. 7037 (Krum) \u00b7 Ordinance No. 7038 (Krum) \u00b7 Ordinance No. 7040 (Gaub) \u00b7 Ordinance No. 7041 (Gaub) \u00b7 Ordinance No. 7043 (Thomas) \u00b7 Resolution No. 5933 (Gaub) \u00b7 Resolu"
   },
   {
    "id": "b951fb94e05c",
@@ -2117,16 +2043,16 @@
    "all_day": false,
    "location": "City Council Chambers",
    "url": "https://washougalwa.portal.civicclerk.com/event/504/overview",
-   "agenda_url": "https://washougalwa.portal.civicclerk.com/event/504/files/agenda/1304",
+   "agenda_url": "https://washougalwa.portal.civicclerk.com/event/504/files/agenda/1307",
    "note": "",
    "cancelled": false,
    "highlights": [
     "Police Life Saving Medal and Commendations",
-    "Agenda Bill #73-2026",
-    "Agenda Bill #54-2026"
+    "Washougal Rising Star",
+    "Agenda Bill #73-2026"
    ],
-   "highlights_more": 8,
-   "agenda_text": "Police Life Saving Medal and Commendations \u00b7 Agenda Bill #73-2026 \u00b7 Agenda Bill #54-2026 \u00b7 Agenda Bill #59-2026 \u00b7 Agenda Bill #63-2026 \u00b7 Agenda Bill #64-2026 \u00b7 Agenda Bill #65-2026 \u00b7 Agenda Bill #74-2026 \u00b7 Agenda Bill #75-2026 \u00b7 Agenda Bill #76-2026 \u00b7 Agenda Bill #77-2026"
+   "highlights_more": 10,
+   "agenda_text": "Police Life Saving Medal and Commendations \u00b7 Washougal Rising Star \u00b7 Agenda Bill #73-2026 \u00b7 Agenda Bill #54-2026 \u00b7 Agenda Bill #59-2026 \u00b7 Agenda Bill #63-2026 \u00b7 Agenda Bill #64-2026 \u00b7 Agenda Bill #65-2026 \u00b7 Agenda Bill #74-2026 \u00b7 Agenda Bill #75-2026 \u00b7 Agenda Bill #76-2026 \u00b7 Agenda Bill #72-2026 \u00b7 Agenda Bill #79-2026"
   },
   {
    "id": "bc4890a3770a",
@@ -2175,6 +2101,23 @@
    "all_day": true,
    "location": "",
    "url": "https://kirkland.granicus.com/AgendaViewer.php?view_id=3&event_id=3584",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "270067578a71",
+   "title": "City Council Special Meeting",
+   "host": "City of Kirkland City Council",
+   "source": "kirkland-council",
+   "area": "Kirkland",
+   "county": "King",
+   "category": "council",
+   "start": "2026-12-08T00:00:00-08:00",
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "url": "https://kirkland.granicus.com/AgendaViewer.php?view_id=3&event_id=4657",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -2229,23 +2172,6 @@
    "agenda_url": "",
    "note": "",
    "cancelled": true
-  },
-  {
-   "id": "13be1ebba52b",
-   "title": "Special Meeting - School Board Visit to Jing Mei Elementary",
-   "host": "Bellevue School District",
-   "source": "bellevue-schools",
-   "area": "Bellevue",
-   "county": "King",
-   "category": "school",
-   "start": "2026-12-08T07:15:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Bellevue WA 98007",
-   "url": "https://bsd405.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=693",
-   "agenda_url": "https://bsd405.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=693",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "8ff773144f30",
@@ -2329,6 +2255,23 @@
    "location": "1705 Trigg Rd., Ferndale, WA 98248",
    "url": "https://www.pudwhatcom.org/",
    "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "c67bac52136d",
+   "title": "Special Meeting - School Board Visit to Jing Mei Elementary",
+   "host": "Bellevue School District",
+   "source": "bellevue-schools",
+   "area": "Bellevue",
+   "county": "King",
+   "category": "school",
+   "start": "2026-12-08T08:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Bellevue WA 98007",
+   "url": "https://bsd405.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=693",
+   "agenda_url": "https://bsd405.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=693",
    "note": "",
    "cancelled": false
   },
@@ -2477,7 +2420,7 @@
    "all_day": false,
    "location": "55 Second Street, Legislative Hearing Room, Friday Harbor",
    "url": "https://sanjuancowa.portal.civicclerk.com/event/3917/overview",
-   "agenda_url": "https://sanjuancowa.portal.civicclerk.com/event/3917/files/agenda/6447",
+   "agenda_url": "https://sanjuancowa.portal.civicclerk.com/event/3917/files/agenda/6451",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -3300,9 +3243,16 @@
    "all_day": false,
    "location": "501 N Anderson Street, Council Chambers , Ellensburg",
    "url": "https://ellensburgwa.portal.civicclerk.com/event/1721/overview",
-   "agenda_url": "",
+   "agenda_url": "https://ellensburgwa.portal.civicclerk.com/event/1721/files/agenda/5146",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Phil Backlund, Nancy Goodloe, Kathryn Martell, Lorena Medina-Dirksen, Cody Natland, Rich Elliott",
+    "Draft - Annual Report",
+    "Draft - 1st Quarter 2027 Proclamations"
+   ],
+   "highlights_more": 3,
+   "agenda_text": "Phil Backlund, Nancy Goodloe, Kathryn Martell, Lorena Medina-Dirksen, Cody Natland, Rich Elliott \u00b7 Draft - Annual Report \u00b7 Draft - 1st Quarter 2027 Proclamations \u00b7 Ellensburg Academy \u00b7 Commission Membership & Recruitment \u00b7 Commission Retreat Update"
   },
   {
    "id": "c0f202d5d103",
@@ -3377,9 +3327,18 @@
    "all_day": false,
    "location": "1010 Guard Street, Friday Harbor",
    "url": "https://sanjuancowa.portal.civicclerk.com/event/4464/overview",
-   "agenda_url": "",
+   "agenda_url": "https://sanjuancowa.portal.civicclerk.com/event/4464/files/agenda/6449",
    "note": "NOTICE OF MEETINGThe regular monthly meeting of the San Juan Island Library Board of Trustees will be held in person in the Library meeting room and via Zoom.Please visit our website www.sjlib.orgfor meeting access information.The public is invited to attend.",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Approve 2027 Officers (John)",
+    "Draft Press Release (Anthony)",
+    "Project Naming Opportunities (Laurie)"
+   ],
+   "highlights_more": 9,
+   "agenda_text": "Approve 2027 Officers (John) \u00b7 Draft Press Release (Anthony) \u00b7 Project Naming Opportunities (Laurie) \u00b7 Leasing Question (Laurie) \u00b7 Board Financial and Legal Obligations (Laurie) \u00b7 Draft Trustee Responsibilities and Ethics Policy (Laurie) \u00b7 Staff Survey Results (John) \u00b7 Review Road Map for New Library (All) \u00b7 Steering Committee (John, Boyd, Anthony) \u00b7 Visitors \u00b7 Public Access \u00b7 Adoption/Amendments to Agenda",
+   "agenda_read": 1,
+   "agenda_src": "https://sanjuancowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6449,plainText=false)"
   },
   {
    "id": "00f422096944",
@@ -3975,7 +3934,7 @@
    "all_day": false,
    "location": "Chelan City Hall, 135 E Johnson Ave, Chelan",
    "url": "https://chelanwa.portal.civicclerk.com/event/3242/overview",
-   "agenda_url": "https://chelanwa.portal.civicclerk.com/event/3242/files/agenda/4590",
+   "agenda_url": "https://chelanwa.portal.civicclerk.com/event/3242/files/agenda/4592",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -4058,6 +4017,23 @@
    "location": "Council Chambers, 190 SE Crestview Street",
    "url": "https://pullman-wa.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=2075",
    "agenda_url": "https://pullman-wa.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=2075",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "c30c02dab774",
+   "title": "Equity Commission",
+   "host": "City of Renton",
+   "source": "renton",
+   "area": "Renton",
+   "county": "King",
+   "category": "council",
+   "start": "2026-12-08T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://renton.primegov.com/public/portal",
+   "agenda_url": "https://renton.primegov.com/Portal/Meeting?meetingTemplateId=2415",
    "note": "",
    "cancelled": false
   },
@@ -4427,7 +4403,7 @@
    "all_day": false,
    "location": "119 West First Street , City Council Chambers, Cle Elum",
    "url": "https://cleelumwa.portal.civicclerk.com/event/883/overview",
-   "agenda_url": "https://cleelumwa.portal.civicclerk.com/event/883/files/agenda/3987",
+   "agenda_url": "https://cleelumwa.portal.civicclerk.com/event/883/files/agenda/3995",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -4435,8 +4411,8 @@
     "Cle Elum-Roslyn High School Cross Country Team's Waylon Stoneburg-Schafer State Champion Proclamation",
     "2026 Pangrazi Memorial Service Award \u2014 Marc Kirkpatrick"
    ],
-   "highlights_more": 9,
-   "agenda_text": "Cle Elum-Roslyn High School Girls Soccer Team State Champions Proclamation \u00b7 Cle Elum-Roslyn High School Cross Country Team's Waylon Stoneburg-Schafer State Champion Proclamation \u00b7 2026 Pangrazi Memorial Service Award \u2014 Marc Kirkpatrick \u00b7 Wildfire Risk, Insurance, and Insurance Institute for Business & Home Safety (IBHS) \u2014 David Forte, Office of the Insurance Commissioner \u00b7 Comprehensive Plan Periodic Update \u2014 Joseph Calhoun \u2014 HLA \u00b7 Ordinance 1742 \u2014 \u200bComprehensive Plan Periodic Update \u2014 Joseph Calhoun \u200b\u2014 HLA \u00b7 Resolution 2026-036 \u2014 Comprehensive Plan Periodic Update \u2014 Joseph Calhoun \u2014 HLA \u00b7 Ordinance 1741 \u2014 Schedule of Equivalent Residential Units (ERUs) \u2014 Mathew Bailey \u2014 Public Works Director \u00b7 Interlocal Agreements for Prosecuting Attorney Services (Roslyn and South Cle Elum) \u2014 Rob Omans \u2014 City Administrator \u00b7 Timesaver PC Payables \u00b7 2027 Legislative Priorities Discussion \u00b7 City Council Priorities"
+   "highlights_more": 11,
+   "agenda_text": "Cle Elum-Roslyn High School Girls Soccer Team State Champions Proclamation \u00b7 Cle Elum-Roslyn High School Cross Country Team's Waylon Stoneburg-Schafer State Champion Proclamation \u00b7 2026 Pangrazi Memorial Service Award \u2014 Marc Kirkpatrick \u00b7 Wildfire Risk, Insurance, and Insurance Institute for Business & Home Safety (IBHS) \u2014 David Forte, Office of the Insurance Commissioner \u00b7 Comprehensive Plan Periodic Update \u2014 Colleda Monick \u2014 HLA \u00b7 Ordinance 1742 \u2014 Comprehensive Plan Periodic Update \u2014 Colleda Monick \u2014 HLA \u00b7 Resolution 2026-036 \u2014 Comprehensive Plan Periodic Update \u2014 Colleda Monick \u2014 HLA \u00b7 Ordinance 1741 \u2014 Schedule of Equivalent Residential Units (ERUs) \u2014 Mathew Bailey \u2014 Public Works Director \u00b7 Interlocal Agreements for Prosecuting Attorney Services (Roslyn and South Cle Elum) \u2014 Rob Omans \u2014 City Administrator \u00b7 Waste Management Collection Agreement Amendment \u2014 Rob Omans \u2014 City Administrator \u00b7 Ordinance 1743 \u2014 Amending Cle Elum Municipal Code 8.08.200 \u2014 Rob Omans \u2014 City Administrator \u00b7 T"
   },
   {
    "id": "4bc798256887",
@@ -4580,7 +4556,7 @@
   },
   {
    "id": "05569ce9f9a4",
-   "title": "City Council -Special Meeting",
+   "title": "City Council - Special Meeting",
    "host": "City of Liberty Lake",
    "source": "liberty-lake",
    "area": "Liberty Lake",
@@ -5402,6 +5378,23 @@
    "cancelled": true
   },
   {
+   "id": "e1437bbb258f",
+   "title": "City Council Special Meeting Continuation",
+   "host": "City of Snoqualmie",
+   "source": "snoqualmie",
+   "area": "Snoqualmie",
+   "county": "King",
+   "category": "council",
+   "start": "2026-12-08T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "38624 SE River St., Snoqualmie",
+   "url": "https://snoqualmiewa.portal.civicclerk.com/event/1032/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "304a170f9818",
    "title": "Planning Commission",
    "host": "City of Tumwater",
@@ -5586,7 +5579,7 @@
    "all_day": false,
    "location": "Adams County Courthouse, 210 W. Broadway, Room 202, Ritzville",
    "url": "https://adamscowa.portal.civicclerk.com/event/868/overview",
-   "agenda_url": "https://adamscowa.portal.civicclerk.com/event/868/files/agenda/477",
+   "agenda_url": "https://adamscowa.portal.civicclerk.com/event/868/files/agenda/481",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -5608,9 +5601,13 @@
    "all_day": false,
    "location": "Small Legislative Conference Room, 55 Second Street, Friday Harbor",
    "url": "https://sanjuancowa.portal.civicclerk.com/event/4177/overview",
-   "agenda_url": "",
+   "agenda_url": "https://sanjuancowa.portal.civicclerk.com/event/4177/files/agenda/6452",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Island Updates and Issues"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "72d05099e13d",
@@ -5654,12 +5651,13 @@
    "cancelled": false,
    "highlights": [
     "Overview of veterans\u2019 suicide mortality review process by U.S. Department of Veterans Affairs Puget Sound",
-    "Update from U.S. Department of Veterans Affairs Puget Sound",
-    "Update from U.S. Department of War"
+    "Update from U.S. Department of War",
+    "Update on State Veterans' Cemetery and Military Transition and Readiness Council by Washington State Department of Veterans Affairs"
    ],
-   "highlights_more": 6,
-   "agenda_text": "Overview of veterans\u2019 suicide mortality review process by U.S. Department of Veterans Affairs Puget Sound \u00b7 Update from U.S. Department of Veterans Affairs Puget Sound \u00b7 Update from U.S. Department of War \u00b7 Update on State Veterans' Cemetery and Military Transition and Readiness Council by Washington State Department of Veterans Affairs \u00b7 Update on implementation of military spouse assistance efforts from Department of Licensing, Department of Health, and Professional\u2026 \u00b7 Presentation on Service Dogs for Veterans Program \u00b7 Presentation on veterans affordable housing projects by Department of Commerce \u00b7 Update on Defense Community Compatibility Account projects by Department of Commerce \u00b7 Roundtable on proposed veterans' legislation",
+   "highlights_more": 5,
+   "agenda_text": "Overview of veterans\u2019 suicide mortality review process by U.S. Department of Veterans Affairs Puget Sound \u00b7 Update from U.S. Department of War \u00b7 Update on State Veterans' Cemetery and Military Transition and Readiness Council by Washington State Department of Veterans Affairs \u00b7 Update on implementation of military spouse assistance efforts from Department of Licensing, Department of Health, and Professional\u2026 \u00b7 Presentation on Service Dogs for Veterans Program \u00b7 Presentation on veterans affordable housing projects by Department of Commerce \u00b7 Update on Defense Community Compatibility Account projects by Department of Commerce \u00b7 Roundtable on proposed veterans' legislation",
    "topics": [
+    "transportation",
     "families"
    ]
   },
@@ -5907,7 +5905,7 @@
    "all_day": false,
    "location": "Board Conference Room, John Stanford Center",
    "url": "https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=74",
-   "agenda_url": "",
+   "agenda_url": "https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=74",
    "note": "",
    "cancelled": false
   },
@@ -6365,9 +6363,16 @@
    "all_day": false,
    "location": "119 West First Street, Cle Elum",
    "url": "https://cleelumwa.portal.civicclerk.com/event/1226/overview",
-   "agenda_url": "",
+   "agenda_url": "https://cleelumwa.portal.civicclerk.com/event/1226/files/agenda/3997",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "City Council Direction and Committee Scope \u2014 Chair \u200bSteven Harper",
+    "Draft Work Plan \u2022 Review of revisions identified during the previous meeting",
+    "Community Survey Development"
+   ],
+   "highlights_more": 2,
+   "agenda_text": "City Council Direction and Committee Scope \u2014 Chair \u200bSteven Harper \u00b7 Draft Work Plan \u2022 Review of revisions identified during the previous meeting \u00b7 Community Survey Development \u00b7 Additional committee discussion and recommendations \u00b7 Identify assignments and research priorities before the next meeting"
   },
   {
    "id": "99e1269b8e61",
@@ -6450,9 +6455,16 @@
    "all_day": false,
    "location": "",
    "url": "https://sumnerwa.portal.civicclerk.com/event/2088/overview",
-   "agenda_url": "",
+   "agenda_url": "https://sumnerwa.portal.civicclerk.com/event/2088/files/agenda/5251",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Resolution No. 1762: Grant Acceptance - TIB Complete Streets",
+    "Resolution 1764: Assets for Increased Event Safety - Pierce County LTAC Grant Acceptance",
+    "Systemic Horizontal Curve Improvements \u2014 Construction Management Services Contract Award"
+   ],
+   "highlights_more": 1,
+   "agenda_text": "Resolution No. 1762: Grant Acceptance - TIB Complete Streets \u00b7 Resolution 1764: Assets for Increased Event Safety - Pierce County LTAC Grant Acceptance \u00b7 Systemic Horizontal Curve Improvements \u2014 Construction Management Services Contract Award \u00b7 Municipal Code Amendments - Department Restructuring"
   },
   {
    "id": "4fc0b291ee03",
@@ -6518,7 +6530,7 @@
    "all_day": false,
    "location": "Zoom and City Hall, 3rd Floor, 400 SW 152nd St, Burien, WA",
    "url": "https://burienwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=4594",
-   "agenda_url": "",
+   "agenda_url": "https://burienwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=4594",
    "note": "",
    "cancelled": false
   },
@@ -6959,7 +6971,7 @@
   },
   {
    "id": "796e037974fe",
-   "title": "Arts Commission Meeting",
+   "title": "Arts Commission Meeting Canceled",
    "host": "City of Kennewick",
    "source": "kennewick",
    "area": "Kennewick",
@@ -6968,11 +6980,11 @@
    "start": "2026-12-09T18:00:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "City Hall Council Chambers - 210 W 6th Avenue, Kennewick",
+   "location": "",
    "url": "https://kennewickwa.portal.civicclerk.com/event/2198/overview",
    "agenda_url": "",
-   "note": "",
-   "cancelled": false
+   "note": "Canceled due to lack of agenda topics.",
+   "cancelled": true
   },
   {
    "id": "c6ae528115ba",
@@ -7105,7 +7117,7 @@
    "all_day": false,
    "location": "Sedro-Woolley Municipal Building Council Chambers 325 Metcalf Street, Sedro-Woolley",
    "url": "https://sedrowoolleywa.portal.civicclerk.com/event/646/overview",
-   "agenda_url": "https://sedrowoolleywa.portal.civicclerk.com/event/646/files/agenda/1288",
+   "agenda_url": "https://sedrowoolleywa.portal.civicclerk.com/event/646/files/agenda/1297",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -7929,6 +7941,23 @@
    "cancelled": false
   },
   {
+   "id": "412232821f9e",
+   "title": "Civil Service Commission Meeting",
+   "host": "City of Sedro-Woolley",
+   "source": "sedro-woolley",
+   "area": "Sedro-Woolley",
+   "county": "Skagit",
+   "category": "council",
+   "start": "2026-12-10T10:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "325 Metcalf Street, Sedro-Woolley",
+   "url": "https://sedrowoolleywa.portal.civicclerk.com/event/746/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "1a48db60f797",
    "title": "Free Intro to Birding Workshop",
    "host": "City of Tukwila",
@@ -7941,6 +7970,23 @@
    "all_day": false,
    "location": "Tukwila Community Center, 12424 42nd Avenue South , Tukwila, WA, 98168, United States",
    "url": "https://www.tukwilawa.gov/event/free-intro-to-birding-workshop/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "6002a0398a09",
+   "title": "Independent Salary Commission Special Meeting 12-10-26",
+   "host": "City of Auburn",
+   "source": "auburn",
+   "area": "Auburn",
+   "county": "King",
+   "category": "council",
+   "start": "2026-12-10T10:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "25 W Main St, Auburn",
+   "url": "https://auburnwa.portal.civicclerk.com/event/2414/overview",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -8511,6 +8557,23 @@
    "cancelled": false
   },
   {
+   "id": "351821fbd9b7",
+   "title": "Wenatchee City Council Executive Session",
+   "host": "City of Wenatchee",
+   "source": "wenatchee",
+   "area": "Wenatchee",
+   "county": "Chelan",
+   "category": "council",
+   "start": "2026-12-10T16:40:00-08:00",
+   "end": "2026-12-10T17:15:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://www.wenatcheewa.gov/Home/Components/Calendar/Event/13743/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "6e02d5c5ada1",
    "title": "Regular Board Meeting",
    "host": "Bremerton School District",
@@ -8728,7 +8791,7 @@
    "agenda_src": "https://clallamcowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7695,plainText=false)"
   },
   {
-   "id": "4ca839f8376e",
+   "id": "3e8e2732f7af",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -8739,7 +8802,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10132",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10131",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -8957,7 +9020,7 @@
    "url": "https://www.cityoflfp.gov/Calendar.aspx",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "27509dd5fcad",
@@ -9071,9 +9134,16 @@
    "all_day": false,
    "location": "Richland City Hall ~ Council Chambers, 625 Swift Boulevard",
    "url": "https://richlandwa.portal.civicclerk.com/event/5941/overview",
-   "agenda_url": "",
+   "agenda_url": "https://richlandwa.portal.civicclerk.com/event/5941/files/agenda/14116",
    "note": "2nd Thursday of the Month",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Yakama Nation & Mid Columbia Fisheries Kiosk Presentation",
+    "2027 Park Partnership Applicant Presentations",
+    "Selection of Chair for 2027"
+   ],
+   "highlights_more": 1,
+   "agenda_text": "Yakama Nation & Mid Columbia Fisheries Kiosk Presentation \u00b7 2027 Park Partnership Applicant Presentations \u00b7 Selection of Chair for 2027 \u00b7 Selection of Vice-Chair for 2027"
   },
   {
    "id": "0693dcbd227b",
@@ -9111,7 +9181,7 @@
   },
   {
    "id": "80bc09d50d81",
-   "title": "Public Safety Committee",
+   "title": "Public Safety Committee Meeting *CANCELLED*",
    "host": "City of Stanwood",
    "source": "stanwood",
    "area": "Stanwood",
@@ -9124,7 +9194,7 @@
    "url": "https://stanwoodwa.portal.civicclerk.com/event/1111/overview",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "ce405701c250",
@@ -9681,7 +9751,7 @@
    "note": "To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website: https://app.leg.wa.gov/committeeschedules",
    "cancelled": false,
    "highlights": [
-    "Status Report on Implementation of Indigent Defense Standards",
+    "Status report on implementation of indigent defense standards",
     "Report of the committee on state and local government liability"
    ],
    "highlights_more": 0,
@@ -12493,7 +12563,7 @@
    "cancelled": false
   },
   {
-   "id": "f3b1ffd9a735",
+   "id": "c56610fc6dda",
    "title": "JTA Board Meeting",
    "host": "Jefferson Transit",
    "source": "jefferson-transit",
@@ -13357,7 +13427,7 @@
    "url": "https://bonneylakewa.portal.civicclerk.com/event/1283/overview",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "2b0d98742158",
@@ -13931,7 +14001,7 @@
    "start": "2026-12-15T18:30:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "801 228th Ave SE, Sammamish WA",
+   "location": "801 228th Ave SE",
    "url": "https://sammamishwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=4965",
    "agenda_url": "",
    "note": "",
@@ -14339,7 +14409,7 @@
    "start": "2026-12-16T09:00:00-08:00",
    "end": "2026-12-16T10:00:00-08:00",
    "all_day": false,
-   "location": "City Hall > City Hall - Council Chambers - 1339 Griffin Avenue Enumclaw WA 98022",
+   "location": "City Hall - Council Chambers - 1339 Griffin Avenue Enumclaw WA 98022",
    "url": "https://cityofenumclaw.net/Calendar.aspx",
    "agenda_url": "",
    "note": "",
@@ -14535,6 +14605,23 @@
    "all_day": false,
    "location": "",
    "url": "https://clallamcowa.portal.civicclerk.com/event/5308/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "5ec1a786f38b",
+   "title": "Special Meeting - Veterans Advisory Board",
+   "host": "Jefferson County",
+   "source": "jefferson-county",
+   "area": "countywide",
+   "county": "Jefferson",
+   "category": "council",
+   "start": "2026-12-16T13:00:00-08:00",
+   "end": "2026-12-16T14:30:00-08:00",
+   "all_day": false,
+   "location": "Jefferson County Courthouse BOCC Chambers, 1820 Jefferson Street, Port Townsend, WA 98368. - Jefferson County Courthouse 1820 Jefferson Street Port Townsend WA 98368",
+   "url": "https://www.co.jefferson.wa.us/Calendar.aspx",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -15382,23 +15469,6 @@
    "all_day": false,
    "location": "City Hall - 130 N Second Street Toledo WA 98591",
    "url": "https://www.toledowa.us/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "3a929e630ffb",
-   "title": "Arts Commission",
-   "host": "City of Tukwila",
-   "source": "tukwila",
-   "area": "Tukwila",
-   "county": "King",
-   "category": "council",
-   "start": "2026-12-16T18:00:00-08:00",
-   "end": "2026-12-16T19:30:00-08:00",
-   "all_day": false,
-   "location": "Tukwila Community Center, 12424 42nd Avenue South , Tukwila, WA, 98168, United States",
-   "url": "https://www.tukwilawa.gov/event/arts-commission-19/2026-12-16/",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -16464,6 +16534,23 @@
    "all_day": false,
    "location": "",
    "url": "https://www.mylongview.com/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "fa2f6dd7bdf7",
+   "title": "Planning Commission",
+   "host": "City of Mill Creek",
+   "source": "mill-creek",
+   "area": "Mill Creek",
+   "county": "Snohomish",
+   "category": "council",
+   "start": "2026-12-17T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "in-Person or Virtual Meeting",
+   "url": "https://millcreek.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=12930",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -20547,7 +20634,7 @@
    "url": "https://www.puyallupwa.gov/Calendar.aspx",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "786b72b808ab",
@@ -21553,6 +21640,23 @@
    "cancelled": false
   },
   {
+   "id": "8564dbae2fc8",
+   "title": "Special City Council Meeting",
+   "host": "City of Ocean Shores",
+   "source": "ocean-shores",
+   "area": "Ocean Shores",
+   "county": "Grays Harbor",
+   "category": "council",
+   "start": "2026-12-29T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Convention Center",
+   "url": "https://oceanshores.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=12752",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "734f54b2f42e",
    "title": "City Council Meeting",
    "host": "City of Spokane Valley",
@@ -21842,6 +21946,23 @@
    "cancelled": false
   },
   {
+   "id": "64aef5d6e936",
+   "title": "City Council Regular Meeting",
+   "host": "City of Sammamish",
+   "source": "sammamish",
+   "area": "Sammamish",
+   "county": "King",
+   "category": "council",
+   "start": "2027-01-01T18:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "801 228th Ave SE",
+   "url": "https://sammamishwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=4998",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "578234a8ecf4",
    "title": "School Board Work Session",
    "host": "Cashmere School District",
@@ -22060,23 +22181,6 @@
    "url": "https://www.wwcowa.gov/government/commissioners/index.php",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
-   "cancelled": false
-  },
-  {
-   "id": "e3e62d34cd24",
-   "title": "Parks Commission Regular Meeting",
-   "host": "City of Ephrata",
-   "source": "ephrata",
-   "area": "Ephrata",
-   "county": "Grant",
-   "category": "council",
-   "start": "2027-01-04T12:00:00-08:00",
-   "end": "2027-01-04T14:00:00-08:00",
-   "all_day": false,
-   "location": "Ephrata Recreation Center (ERC) - 112 Basin St SW Ephrata WA 98823",
-   "url": "https://www.ephrata.org/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
    "cancelled": false
   },
   {
@@ -22517,6 +22621,23 @@
    "all_day": false,
    "location": "501 N Anderson Street, Council Chambers , Ellensburg",
    "url": "https://ellensburgwa.portal.civicclerk.com/event/1570/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "c469de473e51",
+   "title": "Ephrata Community Trails Committee Regular Meeting",
+   "host": "City of Ephrata",
+   "source": "ephrata",
+   "area": "Ephrata",
+   "county": "Grant",
+   "category": "council",
+   "start": "2027-01-04T19:00:00-08:00",
+   "end": "2027-01-04T20:00:00-08:00",
+   "all_day": false,
+   "location": "Ephrata Recreation Center (ERC) - 112 Basin St SW Ephrata WA 98823",
+   "url": "https://www.ephrata.org/Calendar.aspx",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -23369,7 +23490,7 @@
    "url": "https://bonneylakewa.portal.civicclerk.com/event/1306/overview",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "866b93781a4b",
@@ -24421,6 +24542,23 @@
    "all_day": false,
    "location": "",
    "url": "https://cityoflakewood.us/city-council/city-council-agendas/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "21f93a8c4138",
+   "title": "Marine Advisory Committees Meeting - MRC/CAG/LIO",
+   "host": "San Juan County",
+   "source": "san-juan-county",
+   "area": "countywide",
+   "county": "San Juan",
+   "category": "council",
+   "start": "2027-01-07T09:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://sanjuancowa.portal.civicclerk.com/event/4478/overview",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -26279,7 +26417,7 @@
    "cancelled": false
   },
   {
-   "id": "b7ce496f4edb",
+   "id": "e6aa0095a5cf",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -26290,7 +26428,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10133",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10147",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -27379,6 +27517,23 @@
    "all_day": false,
    "location": "407 Birch Ave SW Napavine WA 98565",
    "url": "https://www.cityofnapavine.com/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "30d944879455",
+   "title": "Regular City Council Meeting",
+   "host": "City of Ocean Shores",
+   "source": "ocean-shores",
+   "area": "Ocean Shores",
+   "county": "Grays Harbor",
+   "category": "council",
+   "start": "2027-01-12T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Convention Center",
+   "url": "https://oceanshores.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=12753",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -33385,7 +33540,7 @@
    "cancelled": false
   },
   {
-   "id": "4cc02d5889ce",
+   "id": "530c1f05d9e7",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -33396,7 +33551,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10142",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10148",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -34728,7 +34883,7 @@
    "cancelled": false
   },
   {
-   "id": "660f665363f2",
+   "id": "3015a88c1525",
    "title": "School Board Meeting - Business Meeting",
    "host": "Sultan School District",
    "source": "sultan-schools",
@@ -35624,6 +35779,23 @@
    "all_day": false,
    "location": "",
    "url": "https://www.wishramschool.org/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "2bc930b8bdec",
+   "title": "Beezley Hill Committee Regular Meeting",
+   "host": "City of Ephrata",
+   "source": "ephrata",
+   "area": "Ephrata",
+   "county": "Grant",
+   "category": "council",
+   "start": "2027-01-26T17:30:00-08:00",
+   "end": "2027-01-26T18:30:00-08:00",
+   "all_day": false,
+   "location": "Ephrata Recreation Center (ERC) - 112 Basin St SW Ephrata WA 98823",
+   "url": "https://www.ephrata.org/Calendar.aspx",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -38859,23 +39031,6 @@
    "cancelled": false
   },
   {
-   "id": "5ac7505859b6",
-   "title": "Coal Mines Trail Commission Special Meeting (Roslyn City Hall)",
-   "host": "City of Cle Elum",
-   "source": "cle-elum",
-   "area": "Cle Elum",
-   "county": "Kittitas",
-   "category": "council",
-   "start": "2027-02-01T16:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "201 S 1st Street, Roslyn",
-   "url": "https://cleelumwa.portal.civicclerk.com/event/1171/overview",
-   "agenda_url": "",
-   "note": "Coal Mines Trail Commission Meeting (Roslyn City Hall)",
-   "cancelled": false
-  },
-  {
    "id": "4e9aa9f5366b",
    "title": "School Board Meeting",
    "host": "Yakima School District",
@@ -39216,6 +39371,23 @@
    "cancelled": false
   },
   {
+   "id": "8a91f2c6d791",
+   "title": "Ephrata Community Trails Committee Regular Meeting",
+   "host": "City of Ephrata",
+   "source": "ephrata",
+   "area": "Ephrata",
+   "county": "Grant",
+   "category": "council",
+   "start": "2027-02-01T19:00:00-08:00",
+   "end": "2027-02-01T20:00:00-08:00",
+   "all_day": false,
+   "location": "Ephrata Recreation Center (ERC) - 112 Basin St SW Ephrata WA 98823",
+   "url": "https://www.ephrata.org/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "283c35167cd7",
    "title": "Planning Commission",
    "host": "City of Fife",
@@ -39386,7 +39558,7 @@
    "cancelled": false
   },
   {
-   "id": "7970f7cc5249",
+   "id": "9628a9d94d5e",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -39397,7 +39569,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10131",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10140",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -40996,6 +41168,23 @@
    "all_day": false,
    "location": "",
    "url": "https://cityoflakewood.us/city-council/city-council-agendas/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "0f188defe8ec",
+   "title": "Marine Advisory Committees Meeting - MRC/CAG/LIO",
+   "host": "San Juan County",
+   "source": "san-juan-county",
+   "area": "countywide",
+   "county": "San Juan",
+   "category": "council",
+   "start": "2027-02-04T09:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://sanjuancowa.portal.civicclerk.com/event/4479/overview",
    "agenda_url": "",
    "note": "",
    "cancelled": false
