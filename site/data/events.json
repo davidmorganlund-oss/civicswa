@@ -1,23 +1,6 @@
 {
- "generated": "2026-12-07T16:30:17-08:00",
+ "generated": "2026-12-07T20:45:35-08:00",
  "events": [
-  {
-   "id": "c2ce24c87e57",
-   "title": "City Council",
-   "host": "City of Lynnwood",
-   "source": "lynnwood",
-   "area": "Lynnwood",
-   "county": "Snohomish",
-   "category": "council",
-   "start": "2026-12-07T00:00:00-08:00",
-   "end": null,
-   "all_day": true,
-   "location": "",
-   "url": "https://lynnwoodwa.granicus.com/AgendaViewer.php?view_id=1&event_id=2453",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
   {
    "id": "63bedd41bfd9",
    "title": "School Board Work Session",
@@ -33,23 +16,6 @@
    "url": "https://www.cashmere.wednet.edu/",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
-   "cancelled": false
-  },
-  {
-   "id": "120c6bb0a456",
-   "title": "Board of County Commissioners' Weekly Meetings",
-   "host": "Grant County",
-   "source": "grant-county",
-   "area": "countywide",
-   "county": "Grant",
-   "category": "council",
-   "start": "2026-12-07T08:00:00-08:00",
-   "end": "2026-12-07T17:00:00-08:00",
-   "all_day": false,
-   "location": "Courthouse Complex - 35 C ST NW Ephrata WA 98823",
-   "url": "https://www.grantcountywa.gov/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
    "cancelled": false
   },
   {
@@ -217,23 +183,6 @@
    "url": "https://www.garfieldcountywa.gov/bocc",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
-   "cancelled": false
-  },
-  {
-   "id": "7b874d0050e9",
-   "title": "Jefferson County Board of County Commissioners Meeting",
-   "host": "Jefferson County",
-   "source": "jefferson-county",
-   "area": "countywide",
-   "county": "Jefferson",
-   "category": "council",
-   "start": "2026-12-07T09:00:00-08:00",
-   "end": "2026-12-07T16:30:00-08:00",
-   "all_day": false,
-   "location": "HYBRID 1820 Jefferson St, BoCC Port Townsend WA 98368",
-   "url": "https://www.co.jefferson.wa.us/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
    "cancelled": false
   },
   {
@@ -743,23 +692,6 @@
    "agenda_text": "Budget report from the City of Cle Elum \u00b7 Erosion control on the Cle Elum side of the coal mines trail \u00b7 #9 Spur Rd. connection to the coal mines trail \u00b7 Status of the interlocal agreement \u00b7 Adding stop signs along the trail, 2 at alliance rd., 2 in Roslyn and 2 at SR-903 before Ronald \u00b7 DNR to Firewise the CMT this spring for free \u00b7 Brown and Jackson Portable Toilet Rental, Invoice #I106600 for $115.00"
   },
   {
-   "id": "cfd3d14332cc",
-   "title": "Salary Commission Meeting",
-   "host": "City of Fife",
-   "source": "fife",
-   "area": "Fife",
-   "county": "Pierce",
-   "category": "council",
-   "start": "2026-12-07T16:00:00-08:00",
-   "end": "2026-12-07T17:30:00-08:00",
-   "all_day": false,
-   "location": "Fife City Hall - Fife WA 98424",
-   "url": "https://www.fifewa.gov/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "cceda4e71e15",
    "title": "Civil Service Commission Meeting",
    "host": "City of Fircrest",
@@ -775,23 +707,6 @@
    "agenda_url": "",
    "note": "",
    "cancelled": true
-  },
-  {
-   "id": "a59fcd3526a9",
-   "title": "Parks and Arts Commission meeting",
-   "host": "City of Liberty Lake",
-   "source": "liberty-lake",
-   "area": "Liberty Lake",
-   "county": "Spokane",
-   "category": "council",
-   "start": "2026-12-07T16:00:00-08:00",
-   "end": "2026-12-07T18:00:00-08:00",
-   "all_day": false,
-   "location": "At City Hall, with remote viewing option. &nbsp;(See Zoom link information on meeting agenda.) - Liberty Lake WA 99019",
-   "url": "https://www.libertylakewa.gov/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "20427ea31856",
@@ -944,23 +859,6 @@
    "cancelled": false
   },
   {
-   "id": "c7eca7ad3140",
-   "title": "Community and Economic Development Committee Meeting*",
-   "host": "City of Enumclaw",
-   "source": "enumclaw",
-   "area": "Enumclaw",
-   "county": "King",
-   "category": "council",
-   "start": "2026-12-07T16:30:00-08:00",
-   "end": "2026-12-07T17:30:00-08:00",
-   "all_day": false,
-   "location": "Stevenson-Yerxa - 1309 Myrtle Avenue Enumclaw WA 98022",
-   "url": "https://cityofenumclaw.net/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "20164f039624",
    "title": "Heritage Advisory Board Meeting",
    "host": "Clallam County",
@@ -1034,23 +932,6 @@
    "url": "https://www.federalwaywa.gov/page/meetings-and-agendas",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
-   "cancelled": false
-  },
-  {
-   "id": "5de688ddc66c",
-   "title": "City Council Meeting",
-   "host": "City of Ferndale",
-   "source": "ferndale",
-   "area": "Ferndale",
-   "county": "Whatcom",
-   "category": "council",
-   "start": "2026-12-07T17:00:00-08:00",
-   "end": "2026-12-07T20:00:00-08:00",
-   "all_day": false,
-   "location": "City Hall Annex and Council Chambers - 5694 Second Avenue Ferndale WA 98248",
-   "url": "https://www.cityofferndale.org/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
    "cancelled": false
   },
   {
@@ -1173,23 +1054,6 @@
    "location": "L. E. Scarr Resource Center; Hughes Room",
    "url": "https://lwsd.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=1005",
    "agenda_url": "https://lwsd.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&Id=1005",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "73fb0c6f77ff",
-   "title": "Commission on Refugee and Immigrant Affairs Meeting",
-   "host": "Pierce County",
-   "source": "pierce-county",
-   "area": "countywide",
-   "county": "Pierce",
-   "category": "council",
-   "start": "2026-12-07T17:00:00-08:00",
-   "end": "2026-12-07T18:30:00-08:00",
-   "all_day": false,
-   "location": "This is a hybrid meeting, held both via Zoom, and in person at Pierce County Human Services, 3602 Pacific Ave, Suite 200, Tacoma, WA 98418, in the Muckleshoot Conference Room, on the first Monday of each month, from 5:00 to 6:30 p.m. Join from PC, Mac, iPad, or Android: https://piercecountywa.zoom.us/j/94037973382",
-   "url": "https://www.piercecountywa.gov/Calendar.aspx",
-   "agenda_url": "",
    "note": "",
    "cancelled": false
   },
@@ -1394,23 +1258,6 @@
    "all_day": false,
    "location": "DuPont Council Chambers&nbsp; - 1700 Civic Dr. DuPont WA 98327",
    "url": "https://www.dupontwa.gov/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "470c250c59d8",
-   "title": "Parks Advisory Commission Meeting",
-   "host": "City of Duvall",
-   "source": "duvall",
-   "area": "Duvall",
-   "county": "King",
-   "category": "council",
-   "start": "2026-12-07T18:00:00-08:00",
-   "end": "2026-12-07T19:30:00-08:00",
-   "all_day": false,
-   "location": "Meetings are held on the first Monday of the month at the Duvall Visitor Center, 15619 Main Street NE, Duvall, WA 98019, starting at 6:00 pm. Remote attendance option is also available by reviewing the agenda for that day's meeting.&nbsp; - 15619 Main Street, NE Duvall WA 98019",
-   "url": "https://duvallwa.gov/Calendar.aspx",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -1917,23 +1764,6 @@
    "all_day": false,
    "location": "City Hall-Council Chambers - 1000 Laurel Street Building E Milton WA 98354",
    "url": "https://www.miltonwa.gov/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "02cbf9e33719",
-   "title": "City Council Meeting-Public Hearing",
-   "host": "City of Omak",
-   "source": "omak",
-   "area": "Omak",
-   "county": "Okanogan",
-   "category": "hearing",
-   "start": "2026-12-07T19:00:00-08:00",
-   "end": "2026-12-07T20:00:00-08:00",
-   "all_day": false,
-   "location": "2 N Ash Street Omak, WA 98841 Omak WA 98841",
-   "url": "https://www.omakcity.com/Calendar.aspx",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -5379,7 +5209,7 @@
   },
   {
    "id": "e1437bbb258f",
-   "title": "City Council Special Meeting Continuation",
+   "title": "City Council Special Meeting",
    "host": "City of Snoqualmie",
    "source": "snoqualmie",
    "area": "Snoqualmie",
@@ -5390,9 +5220,13 @@
    "all_day": false,
    "location": "38624 SE River St., Snoqualmie",
    "url": "https://snoqualmiewa.portal.civicclerk.com/event/1032/overview",
-   "agenda_url": "",
+   "agenda_url": "https://snoqualmiewa.portal.civicclerk.com/event/1032/files/agenda/2273",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "AB26-077: Ordinance 1339: 2027-2028 Biennial Budget & Ordinance"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "304a170f9818",
@@ -8791,7 +8625,7 @@
    "agenda_src": "https://clallamcowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7695,plainText=false)"
   },
   {
-   "id": "3e8e2732f7af",
+   "id": "0e0f1e01f665",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -8802,7 +8636,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10131",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10130",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -9537,14 +9371,9 @@
    "location": "House Hearing Rm B and Virtual, John L. O'Brien Building, Olympia",
    "url": "https://app.leg.wa.gov/committeeschedules/Home/Agenda/34302",
    "agenda_url": "",
-   "note": "To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website: https://app.leg.wa.gov/committeeschedules",
-   "cancelled": false,
-   "highlights": [
-    "Impacts of Wildfire Losses on Property and Casualty Insurance"
-   ],
-   "highlights_more": 0,
+   "note": "",
+   "cancelled": true,
    "topics": [
-    "environment",
     "business"
    ]
   },
@@ -11382,6 +11211,23 @@
    "cancelled": false
   },
   {
+   "id": "b5780d761fcf",
+   "title": "Equity Commission",
+   "host": "City of Tumwater",
+   "source": "tumwater",
+   "area": "Tumwater",
+   "county": "Thurston",
+   "category": "council",
+   "start": "2026-12-14T18:00:00-08:00",
+   "end": "2026-12-14T20:00:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://www.ci.tumwater.wa.us/Home/Components/Calendar/Event/10398/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "f847691280b1",
    "title": "City Council Meeting",
    "host": "City of Winlock",
@@ -11638,7 +11484,7 @@
   },
   {
    "id": "4a5bc62bb5ca",
-   "title": "City Council Special Meeting",
+   "title": "City Council Special Meeting - Social Gathering",
    "host": "City of Issaquah",
    "source": "issaquah",
    "area": "Issaquah",
@@ -11647,7 +11493,7 @@
    "start": "2026-12-14T18:30:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "",
+   "location": "Agave Cocina at Issaquah Highlands, 1048 NE Park Dr., Issaquah",
    "url": "https://issaquah.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=21685",
    "agenda_url": "",
    "note": "",
@@ -12045,7 +11891,7 @@
    "cancelled": false
   },
   {
-   "id": "f3347445886c",
+   "id": "22b9a8dcae8d",
    "title": "School Connections - Vinland Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -12056,7 +11902,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10130",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10146",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -25261,6 +25107,26 @@
    "cancelled": false
   },
   {
+   "id": "76432e413e64",
+   "title": "Joint Committee on Employment Relations",
+   "host": "Washington State Legislature",
+   "source": "legislature",
+   "area": "statewide",
+   "county": "Statewide",
+   "category": "legislature",
+   "start": "2027-01-11T09:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "House Hearing Rm E and Virtual, John L. O'Brien Building, Olympia",
+   "url": "https://app.leg.wa.gov/committeeschedules/Home/Agenda/34348",
+   "agenda_url": "",
+   "note": "Meeting is scheduled to end at 11:00 am. To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website: https://app.leg.wa.gov/committeeschedules See https://app.leg.wa.gov/CSI/Joint for how to register for remote public testimony.",
+   "cancelled": false,
+   "topics": [
+    "labor"
+   ]
+  },
+  {
    "id": "fcedc23fe5e2",
    "title": "Economic Development/Tourism Committee Meeting",
    "host": "City of Port Orchard",
@@ -26417,7 +26283,7 @@
    "cancelled": false
   },
   {
-   "id": "e6aa0095a5cf",
+   "id": "b356cc349e1b",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -26428,7 +26294,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10147",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10138",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -33540,7 +33406,7 @@
    "cancelled": false
   },
   {
-   "id": "530c1f05d9e7",
+   "id": "6d955ef05460",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -33551,7 +33417,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10148",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10145",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -39558,7 +39424,7 @@
    "cancelled": false
   },
   {
-   "id": "9628a9d94d5e",
+   "id": "7970f7cc5249",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -39569,7 +39435,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10140",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10131",
    "agenda_url": "",
    "note": "",
    "cancelled": false
