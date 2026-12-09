@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T09:59:31-08:00",
+ "generated": "2026-12-09T10:17:43-08:00",
  "events": [
   {
    "id": "f74ca37adbde",
@@ -1669,8 +1669,8 @@
     "Executive Director of Skagit Council on Aging (Nutrition and Senior Support Services) Carmen Amos",
     "Recognition for Councilmember Kevin Loy for 30+ Years of Public Service"
    ],
-   "highlights_more": 6,
-   "agenda_text": "Center Director at Cascades Job Corps Kendra Watson \u00b7 Executive Director of Skagit Council on Aging (Nutrition and Senior Support Services) Carmen Amos \u00b7 Recognition for Councilmember Kevin Loy for 30+ Years of Public Service \u00b7 Housing-Related Services Funding Request for Proposals \u00b7 Contract Supplement No. 7: R&E Engineering: Township Street (SR 9) and John-Liner Rd/McGarigle Rd Intersection \u00b7 Ordinance 2132-26 - Amendments to Titles 15 & 17 SWMC and the Design Standards and Guidelines Manual to Update Aesthetics Regulations - 1st\u2026 \u00b7 Ordinance 2133-26 - Amendments to Titles 2, 13, 15, 16, 17 & 18 SWMC to Repeal and Replace Chapter 2.90 SWMC Consolidated Planning\u2026 \u00b7 Procedures - Filling Vacant Ward 1 Position \u00b7 Discussion on Property Acquisition (RCW 42.30.110(1)(b))"
+   "highlights_more": 7,
+   "agenda_text": "Center Director at Cascades Job Corps Kendra Watson \u00b7 Executive Director of Skagit Council on Aging (Nutrition and Senior Support Services) Carmen Amos \u00b7 Recognition for Councilmember Kevin Loy for 30+ Years of Public Service \u00b7 Housing-Related Services Funding Request for Proposals \u00b7 Direction Requested Regarding Skagit Transit Route 300 \u00b7 Contract Supplement No. 7: R&E Engineering: Township Street (SR 9) and John-Liner Rd/McGarigle Rd Intersection \u00b7 Ordinance 2132-26 - Amendments to Titles 15 & 17 SWMC and the Design Standards and Guidelines Manual to Update Aesthetics Regulations - 1st\u2026 \u00b7 Ordinance 2133-26 - Amendments to Titles 2, 13, 15, 16, 17 & 18 SWMC to Repeal and Replace Chapter 2.90 SWMC Consolidated Planning\u2026 \u00b7 Procedures - Filling Vacant Ward 1 Position \u00b7 Discussion on Property Acquisition (RCW 42.30.110(1)(b))"
   },
   {
    "id": "5996e49b1c55",
@@ -3493,7 +3493,7 @@
    "agenda_src": "https://clallamcowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7695,plainText=false)"
   },
   {
-   "id": "4ca839f8376e",
+   "id": "0e0f1e01f665",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -3504,7 +3504,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10132",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10130",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -6302,6 +6302,23 @@
    "cancelled": false
   },
   {
+   "id": "9a0066f238e2",
+   "title": "Community Resource Event for Spokane Complex Fire Survivors",
+   "host": "Community events",
+   "source": "community-events-spokane",
+   "area": "Spokane",
+   "county": "Spokane",
+   "category": "other",
+   "start": "2026-12-14T18:00:00-08:00",
+   "end": "2026-12-14T19:00:00-08:00",
+   "all_day": false,
+   "location": "Flett Middle School, 5020 W. Wellesley Ave., Spokane",
+   "url": "https://my.spokanecity.org/news/releases/2026/12/07/city-to-hold-community-resource-event-for-wildfire-survivors/",
+   "agenda_url": "",
+   "note": "A community event we're passing along; CivicsWA doesn't run it. Check the host's page before you go. Hosted by the City of Spokane. Connects residents and households affected by the fires with services, information and recovery resources.",
+   "cancelled": false
+  },
+  {
    "id": "889705c5ee99",
    "title": "Board of Directors Meeting",
    "host": "Dixie School District",
@@ -6993,7 +7010,7 @@
    "cancelled": false
   },
   {
-   "id": "f3347445886c",
+   "id": "8bb60fe757be",
    "title": "School Connections - Vinland Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -7004,7 +7021,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10130",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10141",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -14453,6 +14470,23 @@
    "cancelled": false
   },
   {
+   "id": "5ec8912ba982",
+   "title": "Supporting Neighbors After the Fires: Community Training",
+   "host": "Community events",
+   "source": "community-events-spokane",
+   "area": "Spokane",
+   "county": "Spokane",
+   "category": "other",
+   "start": "2026-12-22T18:00:00-08:00",
+   "end": "2026-12-22T19:00:00-08:00",
+   "all_day": false,
+   "location": "NAMI Spokane, 152 S. Jefferson St., Spokane",
+   "url": "https://namispokane.org/get-involved/event-calendar/",
+   "agenda_url": "",
+   "note": "A community event we're passing along; CivicsWA doesn't run it. Check the host's page before you go. Hosted by NAMI Spokane. Learn to notice post-fire stress in a neighbor, have a caring conversation and point them to help; you don't need to be a counselor. Registration required.",
+   "cancelled": false
+  },
+  {
    "id": "6710c29869d4",
    "title": "School Board Work Session",
    "host": "Concrete School District",
@@ -14518,6 +14552,23 @@
    "url": "https://www.sheltonschools.org/cms/One.aspx",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
+   "id": "843602986ef0",
+   "title": "December 2026 Public Workshop",
+   "host": "Town of Metaline Falls",
+   "source": "metaline-falls",
+   "area": "Metaline Falls",
+   "county": "Pend Oreille",
+   "category": "council",
+   "start": "2026-12-22T18:00:00-08:00",
+   "end": "2026-12-22T19:00:00-08:00",
+   "all_day": false,
+   "location": "Metaline Falls Town Hall, 205 E 5th Ave, Metaine Falls, 99153, United States",
+   "url": "https://metalinefalls.gov/event/december-2026-public-workshop/",
+   "agenda_url": "",
+   "note": "",
    "cancelled": false
   },
   {
@@ -16675,7 +16726,7 @@
    "cancelled": false
   },
   {
-   "id": "128864a248dd",
+   "id": "df7f65991cd2",
    "title": "Board Regular Session Meeting",
    "host": "Naches Valley School District",
    "source": "naches-valley-schools",
@@ -21999,7 +22050,7 @@
    "cancelled": false
   },
   {
-   "id": "dcdea9ceff2e",
+   "id": "284ecef6e0f3",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -22010,7 +22061,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10131",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10148",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -23509,6 +23560,23 @@
    "url": "https://www.tahomasd.us/about/school-board",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
+   "id": "3a047f580211",
+   "title": "January 2026 Council Meeting",
+   "host": "Town of Metaline Falls",
+   "source": "metaline-falls",
+   "area": "Metaline Falls",
+   "county": "Pend Oreille",
+   "category": "council",
+   "start": "2027-01-12T18:30:00-08:00",
+   "end": "2027-01-12T19:30:00-08:00",
+   "all_day": false,
+   "location": "Metaline Falls Town Hall, 205 E 5th Ave, Metaine Falls, 99153, United States",
+   "url": "https://metalinefalls.gov/event/january-2026-council-meeting/",
+   "agenda_url": "",
+   "note": "",
    "cancelled": false
   },
   {
@@ -30992,7 +31060,7 @@
    "cancelled": false
   },
   {
-   "id": "992800225e0c",
+   "id": "a8359abb5465",
    "title": "Board Regular Session Meeting",
    "host": "Naches Valley School District",
    "source": "naches-valley-schools",
@@ -32228,6 +32296,23 @@
    "all_day": false,
    "location": "",
    "url": "https://www.toutlesd.org/apps/events/13580263/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "289859db69e6",
+   "title": "January 2026 Public Workshop",
+   "host": "Town of Metaline Falls",
+   "source": "metaline-falls",
+   "area": "Metaline Falls",
+   "county": "Pend Oreille",
+   "category": "council",
+   "start": "2027-01-26T18:00:00-08:00",
+   "end": "2027-01-26T19:00:00-08:00",
+   "all_day": false,
+   "location": "Metaline Falls Town Hall, 205 E 5th Ave, Metaine Falls, 99153, United States",
+   "url": "https://metalinefalls.gov/event/january-2026-public-workshop/",
    "agenda_url": "",
    "note": "",
    "cancelled": false

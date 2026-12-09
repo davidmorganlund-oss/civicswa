@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CivicsWA//Disaster aid deadlines//EN
+X-WR-CALNAME:CivicsWA disaster aid deadlines
+BEGIN:VEVENT
+UID:fema-4962-ia@civicswa
+DTSTAMP:20261209T182057Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Last day to apply for FEMA help: Wildfires (Colville Indian Reservation)
+DESCRIPTION:DR-4962-WA. For Colville Indian Reservation. Apply at https://www.disasterassistance.gov or call 800-621-3362.
+URL:https://www.disasterassistance.gov/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fema-4961-ia@civicswa
+DTSTAMP:20261209T182057Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Last day to apply for FEMA help: Wildfires (Yakama Reservation)
+DESCRIPTION:DR-4961-WA. For Yakama Reservation. Apply at https://www.disasterassistance.gov or call 800-621-3362.
+URL:https://www.disasterassistance.gov/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fema-4959-ia@civicswa
+DTSTAMP:20261209T182057Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Last day to apply for FEMA help: Eastern Washington wildfires\, including the Spokane Complex fires
+DESCRIPTION:DR-4959-WA. For Okanogan County\, Spokane County\, Stevens County. Apply at https://www.disasterassistance.gov or call 800-621-3362.
+URL:https://www.disasterassistance.gov/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
