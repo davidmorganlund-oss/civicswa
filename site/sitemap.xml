@@ -434,4 +434,18 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/reps.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/reps.html"/>
   </url>
+  <url>
+    <loc>https://civicswa.org/disaster.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/disaster.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/disaster.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/disaster.html"/>
+  </url>
+  <url>
+    <loc>https://civicswa.org/es/disaster.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/disaster.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/disaster.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/disaster.html"/>
+  </url>
 </urlset>
