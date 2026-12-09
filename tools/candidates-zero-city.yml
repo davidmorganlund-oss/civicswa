@@ -1,4 +1,61 @@
 sources:
+  - id: clarkston
+    name: City of Clarkston
+    type: ics
+    url: https://clarkston-wa.com/events/?ical=1
+    county: Asotin
+    area: Clarkston
+    homepage: https://clarkston-wa.com/
+  - id: clarkston-list
+    name: City of Clarkston
+    type: ics
+    url: https://clarkston-wa.com/?post_type=tribe_events&ical=1&eventDisplay=list
+    county: Asotin
+    area: Clarkston
+    homepage: https://clarkston-wa.com/
+  - id: asotin-city
+    name: City of Asotin
+    type: ics
+    url: https://cityofasotin.org/?post_type=tribe_events&ical=1&eventDisplay=list
+    county: Asotin
+    area: Asotin
+    homepage: https://cityofasotin.org/
+  - id: dayton
+    name: City of Dayton
+    type: civicplus
+    site: https://www.daytonwa.com
+    categories: [14]
+    county: Columbia
+    area: Dayton
+    homepage: https://www.daytonwa.com/Calendar.aspx
+  - id: metaline-falls
+    name: Town of Metaline Falls
+    type: ics
+    url: https://metalinefalls.gov/events/?ical=1
+    county: Pend Oreille
+    area: Metaline Falls
+    homepage: https://metalinefalls.gov/events/
+  - id: metaline-falls-list
+    name: Town of Metaline Falls
+    type: ics
+    url: https://metalinefalls.gov/?post_type=tribe_events&ical=1&eventDisplay=list
+    county: Pend Oreille
+    area: Metaline Falls
+    homepage: https://metalinefalls.gov/events/
+  - id: newport
+    name: City of Newport
+    type: ics
+    url: https://newport-wa.org/events/?ical=1
+    county: Pend Oreille
+    area: Newport
+    homepage: https://newport-wa.org/
+  - id: newport-list
+    name: City of Newport
+    type: ics
+    url: https://newport-wa.org/?post_type=tribe_events&ical=1&eventDisplay=list
+    county: Pend Oreille
+    area: Newport
+    homepage: https://newport-wa.org/
   - id: cathlamet
     name: Town of Cathlamet
     type: ics

@@ -765,3 +765,12 @@ def test_schedule_one_off_event_uses_its_own_note():
     assert e["note"] == "A community event we're passing along. Free with registration."
     assert not e["note"].startswith(build.SCHEDULE_NOTE[:20])
     assert build.fetch_schedule(src, date(2026, 12, 16), date(2027, 1, 31), TZ) == []
+
+
+def test_schedule_from_day_counts_from_that_day():
+    # Pomeroy: "the first Tuesday following the 3rd day of each month".
+    # The city's 2026 list has Feb 10 (Feb 3 is too early) and Apr 7.
+    days = list(build.schedule_dates("1st Tuesday", date(2026, 1, 1), date(2026, 12, 31), from_day=4))
+    assert [str(d) for d in days] == ["2026-01-06", "2026-02-10", "2026-03-10", "2026-04-07", "2026-05-05",
+                                      "2026-06-09", "2026-07-07", "2026-08-04", "2026-09-08", "2026-10-06",
+                                      "2026-11-10", "2026-12-08"]
