@@ -21,6 +21,14 @@ server, database or paid service.
   The page lists and links only; it takes no position. The Senate doesn't publish its
   schedule as data, so the page links senate.gov instead. If a source fails, the last
   good list is kept, minus anything already past.
+- **Disaster help page** (`pipeline/disasters.py`, step "Build the disaster help list")
+  runs in the same nightly job. It reads Washington's FEMA declarations from OpenFEMA
+  (DisasterDeclarationsSummaries, no key) and lists those with Individual Assistance still
+  taking applications (until FEMA's `lastIAFilingDate`), plus the last year's other
+  declarations. FEMA's data has no recovery centers or local help: add those by hand in
+  `pipeline/disaster_help.yml`, keyed by disaster number, from official announcements only.
+  Give each center an `until` date when FEMA announces its closing. The homepage banner for
+  a big declaration is hand-written (`.spotlight` with `data-until`, EN and es/).
 - **Alerts** (`pipeline/alerts.py`): when a calendar has failed three nights in a row,
   the run opens or updates the GitHub issue "Calendar sources need attention", and
   closes it when everything reads again. Watch the repository to get those emails.

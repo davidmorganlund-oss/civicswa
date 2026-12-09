@@ -55,6 +55,15 @@ def day(value) -> str:
     return (value or "")[:10]
 
 
+SMALL_WORDS = {"and", "or", "of", "the", "in", "on", "for", "to", "a", "an"}
+
+
+def title_case(raw: str) -> str:
+    """FEMA writes titles in capitals: 'SEVERE STORMS, FLOODING, AND LANDSLIDES'."""
+    words = " ".join(raw.split()).title().split(" ")
+    return " ".join(w.lower() if i and w.lower() in SMALL_WORDS else w for i, w in enumerate(words))
+
+
 def area_name(raw: str) -> str:
     """OpenFEMA writes 'Spokane (County)'; the page says 'Spokane County'.
     Tribal areas ('Spokane Indian Reservation') stay as written."""
@@ -75,7 +84,7 @@ def group(rows: list[dict], today: date) -> list[dict]:
             "number": num,
             "id": r.get("femaDeclarationString") or f"{kind}-{num}-{STATE}",
             "kind": kind,
-            "title": " ".join((r.get("declarationTitle") or "").split()).title(),
+            "title": title_case(r.get("declarationTitle") or ""),
             "incident_type": r.get("incidentType", ""),
             "declared": day(r.get("declarationDate")),
             "incident_begin": day(r.get("incidentBeginDate")),
@@ -160,7 +169,7 @@ def write_ics(decls: list[dict], path: Path, stamp: datetime):
         if not (d["ia_open"] and d["ia_deadline"]):
             continue
         last = date.fromisoformat(d["ia_deadline"])
-        name = d.get("name") or d["title"]
+        name = d.get("name") or f"{d['title']} ({', '.join(d['ia_areas'])})"
         lines += ["BEGIN:VEVENT", f"UID:fema-{d['number']}-ia@civicswa",
                   f"DTSTAMP:{stamp.astimezone(utc).strftime('%Y%m%dT%H%M%SZ')}",
                   f"DTSTART;VALUE=DATE:{last.strftime('%Y%m%d')}",

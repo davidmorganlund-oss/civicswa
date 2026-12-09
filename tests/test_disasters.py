@@ -58,3 +58,7 @@ def test_help_attached_and_closed_centers_dropped():
 def test_help_file_loads():
     helpers = disasters.load_help()
     assert 4959 in helpers and helpers[4959]["centers"]
+
+
+def test_title_case():
+    assert disasters.title_case("SEVERE STORMS, FLOODING, LANDSLIDES, AND MUDSLIDES") == "Severe Storms, Flooding, Landslides, and Mudslides"

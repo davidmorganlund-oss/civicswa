@@ -67,7 +67,13 @@
     if (year) opts.year = 'numeric';
     return new Date(key + 'T12:00:00').toLocaleDateString(LOCALE, opts);
   }
-  function name(d) { return (ES && d.name_es) || d.name || d.title; }
+  // FEMA titles most declarations just "Wildfires"; without a hand-kept name,
+  // add the one place it covers so two cards don't read the same.
+  function name(d) {
+    if (d.name) return (ES && d.name_es) || d.name;
+    var areas = d.ia_areas.length ? d.ia_areas : d.pa_areas;
+    return d.title + (areas.length === 1 ? ': ' + areas[0] : '');
+  }
   function isOpen(d) { return d.ia_open && (!d.ia_deadline || d.ia_deadline >= todayKey()); }
 
   function icsLink(d) {
@@ -77,7 +83,7 @@
     var esc = function (s) { return String(s || '').replace(/([\\;,])/g, '\\$1').replace(/\n/g, '\\n'); };
     var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//CivicsWA//EN', 'BEGIN:VEVENT', 'UID:fema-' + d.number + '-ia@civicswa',
       'DTSTART;VALUE=DATE:' + day, 'DTEND;VALUE=DATE:' + next.toISOString().slice(0, 10).replace(/-/g, ''),
-      'SUMMARY:' + esc('Last day to apply for FEMA help: ' + (d.name || d.title)),
+      'SUMMARY:' + esc('Last day to apply for FEMA help: ' + (d.name || d.title + ' (' + d.ia_areas.join(', ') + ')')),
       'URL:https://www.disasterassistance.gov/', 'END:VEVENT', 'END:VCALENDAR'];
     return 'data:text/calendar;charset=utf-8,' + encodeURIComponent(lines.join('\r\n'));
   }
@@ -96,7 +102,7 @@
     tags.appendChild(el('span', 'tag topic', (d.kind === 'EM' ? S.emergency : S.major) + ' · ' + d.id));
     what.appendChild(tags);
     var h = el('h3', null, name(d));
-    if (ES && !d.name_es) h.lang = 'en';
+    if (ES && !(d.name && d.name_es)) h.lang = 'en';
     what.appendChild(h);
     what.appendChild(el('p', 'meta', (d.ia_deadline ? S.applyBy + longDate(d.ia_deadline, true) : S.noDeadline) +
       ' · ' + S.declared + longDate(d.declared, true)));
