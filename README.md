@@ -13,6 +13,9 @@ Washington Secretary of State or any government agency.
   (plus a trimmed copy, `calendar.json`, that the calendar pages load),
   `site/data/status.json` and `site/data/thurston.ics`.
 - `.github/workflows/refresh.yml` runs that every night and saves the result.
+- `pipeline/federal.py` writes `site/data/federal.json` and
+  `site/data/ics/federal-comments.ics` for the Congress page (`site/federal.html`):
+  the U.S. House floor schedule and federal rules open for public comment.
 - `site/` is a plain static site that reads those files. No accounts, no tracking.
 
 ## Sources

@@ -266,6 +266,7 @@
     if (p.phone) contact.appendChild(link('tel:' + p.phone.replace(/[^\d+]/g, ''), p.phone));
     if (p.email) contact.appendChild(link('mailto:' + p.email, p.email));
     if (safeUrl(p.url)) contact.appendChild(outLink(p.url, L('Website', 'Sitio web')));
+    if (safeUrl(p.contact_form)) contact.appendChild(outLink(p.contact_form, L('Write to them', 'Escribirle')));
     if (contact.children.length) li.appendChild(contact);
     return li;
   }
@@ -401,6 +402,9 @@
     people(fed, congress.senators, L('No senators listed.', 'No aparece ningún senador.'));
     fed.appendChild(el('p', 'muted', newTermNote('congress') || L('Newly elected members of Congress take office on January 3 after the election. This list updates after they are sworn in.',
       'Los miembros del Congreso recién elegidos asumen el cargo el 3 de enero después de la elección. Esta lista se actualiza después de que juren su cargo.')));
+    var next = el('p', 'muted');
+    next.appendChild(link('federal.html', L('See what Congress is voting on and which federal rules are open for comment', 'Vea qué vota el Congreso y qué reglas federales aceptan comentarios')));
+    fed.appendChild(next);
     out.appendChild(fed);
   }
 

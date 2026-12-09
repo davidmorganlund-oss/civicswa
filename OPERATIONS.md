@@ -11,6 +11,16 @@ server, database or paid service.
   It runs the tests, reads every calendar in `pipeline/sources.yml`
   (`pipeline/build.py`), updates representatives (`pipeline/officials.py`),
   commits the data in `site/data/`, and deploys `site/` to GitHub Pages.
+- **Congress page** (`pipeline/federal.py`, step "Build the federal list") runs in the same
+  nightly job. It reads the House's "Bills This Week" XML (docs.house.gov, this week and
+  next) and proposed rules still open for comment from the Federal Register API, for the
+  agencies listed in `AGENCIES` at the top of the script. Neither needs an API key.
+  Rules about one other state or region (an EPA approval of Texas's air plan, a Fish and
+  Wildlife listing from another region's office) are left out. To follow another agency,
+  add its slug from https://www.federalregister.gov/api/v1/agencies to `AGENCIES`.
+  The page lists and links only; it takes no position. The Senate doesn't publish its
+  schedule as data, so the page links senate.gov instead. If a source fails, the last
+  good list is kept, minus anything already past.
 - **Alerts** (`pipeline/alerts.py`): when a calendar has failed three nights in a row,
   the run opens or updates the GitHub issue "Calendar sources need attention", and
   closes it when everything reads again. Watch the repository to get those emails.

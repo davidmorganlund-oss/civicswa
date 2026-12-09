@@ -111,6 +111,7 @@ def parse_congress(rows: list, state: str = "WA") -> dict:
             "party": term.get("party", ""),
             "phone": term.get("phone", ""),
             "url": term.get("url", ""),
+            "contact_form": term.get("contact_form", ""),
         }
         if term["type"] == "sen":
             out["senators"].append(entry)
