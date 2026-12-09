@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T14:24:12-08:00",
+ "generated": "2026-12-09T09:46:58-08:00",
  "biennium": "2025-26",
  "legislators": {
   "20": {
@@ -1185,13 +1185,15 @@
     "name": "Maria Cantwell",
     "party": "Democrat",
     "phone": "202-224-3441",
-    "url": "https://www.cantwell.senate.gov"
+    "url": "https://www.cantwell.senate.gov",
+    "contact_form": "https://www.cantwell.senate.gov/public/index.cfm/email-maria"
    },
    {
     "name": "Patty Murray",
     "party": "Democrat",
     "phone": "202-224-2621",
-    "url": "https://www.murray.senate.gov"
+    "url": "https://www.murray.senate.gov",
+    "contact_form": "https://www.murray.senate.gov/write-to-patty/"
    }
   ],
   "house": {
@@ -1199,61 +1201,71 @@
     "name": "Rick Larsen",
     "party": "Democrat",
     "phone": "202-225-2605",
-    "url": "https://larsen.house.gov"
+    "url": "https://larsen.house.gov",
+    "contact_form": ""
    },
    "9": {
     "name": "Adam Smith",
     "party": "Democrat",
     "phone": "202-225-8901",
-    "url": "https://adamsmith.house.gov"
+    "url": "https://adamsmith.house.gov",
+    "contact_form": ""
    },
    "1": {
     "name": "Suzan K. DelBene",
     "party": "Democrat",
     "phone": "202-225-6311",
-    "url": "https://delbene.house.gov"
+    "url": "https://delbene.house.gov",
+    "contact_form": ""
    },
    "4": {
     "name": "Dan Newhouse",
     "party": "Republican",
     "phone": "202-225-5816",
-    "url": "https://newhouse.house.gov"
+    "url": "https://newhouse.house.gov",
+    "contact_form": ""
    },
    "7": {
     "name": "Pramila Jayapal",
     "party": "Democrat",
     "phone": "202-225-3106",
-    "url": "https://jayapal.house.gov"
+    "url": "https://jayapal.house.gov",
+    "contact_form": ""
    },
    "8": {
     "name": "Kim Schrier",
     "party": "Democrat",
     "phone": "202-225-7761",
-    "url": "https://schrier.house.gov"
+    "url": "https://schrier.house.gov",
+    "contact_form": ""
    },
    "10": {
     "name": "Marilyn Strickland",
     "party": "Democrat",
     "phone": "202-225-9740",
-    "url": "https://strickland.house.gov"
+    "url": "https://strickland.house.gov",
+    "contact_form": ""
    },
    "3": {
     "name": "Marie Gluesenkamp Perez",
     "party": "Democrat",
     "phone": "202-225-3536",
-    "url": "https://gluesenkampperez.house.gov"
+    "url": "https://gluesenkampperez.house.gov",
+    "contact_form": ""
    },
    "5": {
     "name": "Michael Baumgartner",
     "party": "Republican",
     "phone": "202-225-2006",
-    "url": "https://baumgartner.house.gov"
+    "url": "https://baumgartner.house.gov",
+    "contact_form": ""
    },
    "6": {
     "name": "Emily Randall",
     "party": "Democrat",
     "phone": "202-225-5916",
-    "url": "https://randall.house.gov"
+    "url": "https://randall.house.gov",
+    "contact_form": ""
    }
   }
  }

@@ -1,0 +1,1386 @@
+{
+ "generated": "2026-12-09T09:46:59-08:00",
+ "house": [
+  {
+   "week": "2026-12-07",
+   "congress": "119",
+   "updated": "2026-12-09T11:51:21",
+   "items": [
+    {
+     "bill": "S. 2682",
+     "title": "Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2682",
+     "text_url": "https://www.congress.gov/119/bills/s2682/BILLS-119s2682cps.pdf"
+    },
+    {
+     "bill": "H.R. 1964",
+     "title": "Las Cruces Bataan Memorial Clinic Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/1964",
+     "text_url": "https://www.congress.gov/119/bills/hr1964/BILLS-119hr1964ih.pdf"
+    },
+    {
+     "bill": "H.R. 8597",
+     "title": "Air Traffic Situational Awareness Enhancement Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8597",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/h8597_rh_xml.pdf"
+    },
+    {
+     "bill": "S. 3257",
+     "title": "John A. Hauser Mental Health in Aviation Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3257",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/S 3257.pdf"
+    },
+    {
+     "bill": "S. 3258",
+     "title": "Aviation Medication Transparency Act of 2026",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3258",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/S 3258.pdf"
+    },
+    {
+     "bill": "H.R. 5645",
+     "title": "Pray Safe Act of 2025, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/5645",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/H5645_SUS_xml[1].pdf"
+    },
+    {
+     "bill": "H.R. 8225",
+     "title": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8225",
+     "text_url": "https://www.congress.gov/119/bills/hr8225/BILLS-119hr8225ih.pdf"
+    },
+    {
+     "bill": "H.R. 6099",
+     "title": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/6099",
+     "text_url": "https://www.congress.gov/119/bills/hr6099/BILLS-119hr6099ih.pdf"
+    },
+    {
+     "bill": "H.R. 2488",
+     "title": "To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/2488",
+     "text_url": "https://www.congress.gov/119/bills/hr2488/BILLS-119hr2488ih.pdf"
+    },
+    {
+     "bill": "H.R. 9026",
+     "title": "To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/9026",
+     "text_url": "https://www.congress.gov/119/bills/hr9026/BILLS-119hr9026ih.pdf"
+    },
+    {
+     "bill": "H.R. 8359",
+     "title": "To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8359",
+     "text_url": "https://www.congress.gov/119/bills/hr8359/BILLS-119hr8359ih.pdf"
+    },
+    {
+     "bill": "H.R. 8945",
+     "title": "To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8945",
+     "text_url": "https://www.congress.gov/119/bills/hr8945/BILLS-119hr8945ih.pdf"
+    },
+    {
+     "bill": "H.R. 4283",
+     "title": "To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/4283",
+     "text_url": "https://www.congress.gov/119/bills/hr4283/BILLS-119hr4283ih.pdf"
+    },
+    {
+     "bill": "H.R. 8419",
+     "title": "To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8419",
+     "text_url": "https://www.congress.gov/119/bills/hr8419/BILLS-119hr8419ih.pdf"
+    },
+    {
+     "bill": "H.R. 8326",
+     "title": "To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8326",
+     "text_url": "https://www.congress.gov/119/bills/hr8326/BILLS-119hr8326ih.pdf"
+    },
+    {
+     "bill": "H.R. 8999",
+     "title": "To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8999",
+     "text_url": "https://www.congress.gov/119/bills/hr8999/BILLS-119hr8999ih.pdf"
+    },
+    {
+     "bill": "S. 675",
+     "title": "Theodore Roosevelt Presidential Library Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/675",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119s675es.pdf"
+    },
+    {
+     "bill": "S. 257",
+     "title": "Promoting Resilient Supply Chains Act of 2025",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/257",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119s257es.pdf"
+    },
+    {
+     "bill": "S. 289",
+     "title": "Youth Poisoning Protection Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/289",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119s289es.pdf"
+    },
+    {
+     "bill": "S. 2563",
+     "title": "Global Investment in American Jobs Act of 2025",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2563",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119s2563es.pdf"
+    },
+    {
+     "bill": "H.R. 8730",
+     "title": "Connected Vehicle Security Act of 2026, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/H8730_SUS_01_xml.pdf"
+    },
+    {
+     "bill": "S. 4460",
+     "title": "Rural Community Hospital Demonstration Program Reauthorization",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4460",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119s4460es.pdf"
+    },
+    {
+     "bill": "H.R. 8409",
+     "title": "Post-Disaster Protection Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8409",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/H8409_RH_xml.pdf"
+    },
+    {
+     "bill": "H.R. 10443",
+     "title": "American Procurement Improvement Act of 2026",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/10443",
+     "text_url": "https://www.congress.gov/119/bills/hr10443/BILLS-119hr10443ih.pdf"
+    },
+    {
+     "bill": "S. 861",
+     "title": "Disaster Assistance Simplification Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/861",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119s861es.pdf"
+    },
+    {
+     "bill": "H.R. 3286",
+     "title": "Mammoth Cave National Park Boundary Adjustment Act of 2025, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/3286",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/h3286_rh_xml.pdf"
+    },
+    {
+     "bill": "S. 432",
+     "title": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/432",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/S432_SUS_xml.pdf"
+    },
+    {
+     "bill": "S. 2887",
+     "title": "Route 66 National Historic Trail Designation Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2887",
+     "text_url": "https://www.congress.gov/119/bills/s2887/BILLS-119s2887es.pdf"
+    },
+    {
+     "bill": "H.R. 8674",
+     "title": "Geese House Site Conveyance Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8674",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/h8674_rh_xml.pdf"
+    },
+    {
+     "bill": "H.R. 7031",
+     "title": "Making National Parks Safer Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/7031",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/h7031_rh_xml.pdf"
+    },
+    {
+     "bill": "H.R. 9416",
+     "title": "Ocmulgee Mounds National Park Redesignation Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/9416",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/h9416_rh_xml.pdf"
+    },
+    {
+     "bill": "H.R. 7882",
+     "title": "To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/7882",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/H7882_SUS_xml.pdf"
+    },
+    {
+     "bill": "S. 1112",
+     "title": "Big Bend National Park Boundary Adjustment Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1112",
+     "text_url": "https://www.congress.gov/119/bills/s1112/BILLS-119s1112es.pdf"
+    },
+    {
+     "bill": "S. 2754",
+     "title": "Crystal Reservoir Conveyance Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2754",
+     "text_url": "https://www.congress.gov/119/bills/s2754/BILLS-119s2754es.pdf"
+    },
+    {
+     "bill": "H.R. 8546",
+     "title": "Pechanga Band of Indians Water Rights Settlement Technical Amendments Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8546",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/h8546_rh_xml.pdf"
+    },
+    {
+     "bill": "S. 1377",
+     "title": "Theodore Roosevelt National Park Wild Horses Protection Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1377",
+     "text_url": "https://www.congress.gov/119/bills/s1377/BILLS-119s1377rfh.pdf"
+    },
+    {
+     "bill": "S. 1051",
+     "title": "Historic Greenwood District\u2014Black Wall Street National Monument Establishment Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1051",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/S1051_RH_xml.pdf"
+    },
+    {
+     "bill": "H.R. 9148",
+     "title": "Scipio Jones House Assessment Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/9148",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/h9148_rh_xml.pdf"
+    },
+    {
+     "bill": "H.R. 7495",
+     "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/7495",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/h7495_rh_xml.pdf"
+    },
+    {
+     "bill": "H.R. 8276",
+     "title": "Quindaro Townsite National Historic Landmark Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8276",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/h8276_rh_xml.pdf"
+    },
+    {
+     "bill": "H.R. 8735",
+     "title": "American Sovereignty and Monterey Historic Military Site Study Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8735",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/h8735_rh_xml.pdf"
+    },
+    {
+     "bill": "H.R. 2785",
+     "title": "New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/2785",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/h2785_rh_xml.pdf"
+    },
+    {
+     "bill": "H.R. 6869",
+     "title": "To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/6869",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/H6869_RH_xml.pdf"
+    },
+    {
+     "bill": "S. 546",
+     "title": "Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/546",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/S546_SUS_xml (1).pdf"
+    },
+    {
+     "bill": "H.R. 7254",
+     "title": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes., as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/7254",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/h7254_rh_xml.pdf"
+    },
+    {
+     "bill": "S. 2245",
+     "title": "A bill to amend the Digital Coast Act to improve the acquisition, integration, and accessibility of data of the Digital Coast program and to extend the program.",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2245",
+     "text_url": "https://www.congress.gov/119/bills/s2245/BILLS-119s2245es.pdf"
+    },
+    {
+     "bill": "H.R. 6685",
+     "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment., as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/6685",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/H6685_SUS_xml (1).pdf"
+    },
+    {
+     "bill": "H.R. 9489",
+     "title": "GRACE for Military Survivors Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/9489",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/H9489_SUS_xml.pdf"
+    },
+    {
+     "bill": "Senate Amendment to H.R. 1493",
+     "title": "To reauthorize and make improvements to Federal programs relating to the prevention, detection, and treatment of traumatic brain injuries, and for other purposes.",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119hr1493eas.pdf"
+    },
+    {
+     "bill": "Senate Amendment to H.R. 2001",
+     "title": "Action for Dental Health Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119hr2001eas.pdf"
+    },
+    {
+     "bill": "S. 2339",
+     "title": "EARLY Act Reauthorization of 2025",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2339",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119s2339es.pdf"
+    },
+    {
+     "bill": "S. 4395",
+     "title": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4395",
+     "text_url": "https://www.congress.gov/119/bills/s4395/BILLS-119s4395es.pdf"
+    },
+    {
+     "bill": "S. 388",
+     "title": "Promoting Resilient Buildings Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/388",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119s388es.pdf"
+    },
+    {
+     "bill": "S. 2934",
+     "title": "Protecting Americans from Russian Litigation Act of 2025",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2934",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119s2934es.pdf"
+    },
+    {
+     "bill": "Senate Amendment to H.R. 8463",
+     "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "",
+     "text_url": "https://www.congress.gov/119/bills/hr8463/BILLS-119hr8463eas.pdf"
+    },
+    {
+     "bill": "H.R. 11236",
+     "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11236",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/STOCKSBAN_xml.pdf"
+    },
+    {
+     "bill": "S. 3897",
+     "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3897",
+     "text_url": "https://www.congress.gov/119/bills/s3897/BILLS-119s3897es.pdf"
+    },
+    {
+     "bill": "S. 5848",
+     "title": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5848",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/KAT26886 (1).pdf"
+    },
+    {
+     "bill": "H. Res. ___",
+     "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/Resolution_xml.pdf"
+    },
+    {
+     "bill": "H.R. 11235",
+     "title": "Stop Insider Trading Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11235",
+     "text_url": "https://www.congress.gov/119/bills/hr11235/BILLS-119hr11235ih.pdf"
+    },
+    {
+     "bill": "S. 4668",
+     "title": "Protect College Sports Act of 2026",
+     "category": "Items that may be considered pursuant to a rule",
+     "kind": "rule",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
+     "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668es/pdf/BILLS-119s4668es.pdf"
+    },
+    {
+     "bill": "H.R. 11244",
+     "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+     "category": "Items that may be considered pursuant to a rule",
+     "kind": "rule",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11244",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf"
+    },
+    {
+     "bill": "H.R. 11245",
+     "title": "Foreign Intelligence Accountability Act",
+     "category": "Items that may be considered pursuant to a rule",
+     "kind": "rule",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11245",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/PIH-FIAA-4_xml - 702.pdf"
+    },
+    {
+     "bill": "H.Res. 1684",
+     "title": "Impeaching President Donald J. Trump for high crimes and misdemeanors.",
+     "category": "Items that may be considered",
+     "kind": "other",
+     "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1684",
+     "text_url": "https://www.congress.gov/119/bills/hres1684/BILLS-119hres1684ih.pdf"
+    }
+   ],
+   "page": "https://docs.house.gov/floor/Default.aspx?date=20261207"
+  },
+  {
+   "week": "2026-12-14",
+   "congress": "119",
+   "updated": "2026-12-08T16:50:22",
+   "items": [
+    {
+     "bill": "S. 4009",
+     "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4009",
+     "text_url": "https://www.congress.gov/119/bills/s4009/BILLS-119s4009es.pdf"
+    },
+    {
+     "bill": "H.R. 3307",
+     "title": "Eastern Mediterranean Gateway Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/3307",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119hr3307ih.pdf"
+    },
+    {
+     "bill": "S. 1744",
+     "title": "PORCUPINE Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1744",
+     "text_url": "https://www.congress.gov/119/bills/s1744/BILLS-119s1744es.pdf"
+    },
+    {
+     "bill": "H.R. 1144",
+     "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/1144",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/August 30, 2025 HR 1144.Submit for July 2026 Floor (2).pdf"
+    },
+    {
+     "bill": "H.R. 11158",
+     "title": "Unaccompanied Children Protection and Accountability Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11158",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119hr11158ih.pdf"
+    },
+    {
+     "bill": "H.R. 255",
+     "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\".",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/255",
+     "text_url": "https://www.congress.gov/119/bills/hr255/BILLS-119hr255ih.pdf"
+    }
+   ],
+   "page": "https://docs.house.gov/floor/Default.aspx?date=20261214"
+  }
+ ],
+ "comments": [
+  {
+   "id": "2026-16296",
+   "title": "Substances Generally Recognized as Safe",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "abstract": "The Food and Drug Administration (FDA or we) is proposing to require the submission of generally recognized as safe (GRAS) notices for the use of a human or animal food substance purported to be GRAS under the conditions of its intended use under the Federal Food, Drug, and Cosmetic Act (FD&C Act).",
+   "closes": "2026-12-09",
+   "published": "2026-08-11",
+   "comment_url": "http://www.regulations.gov/commenton/FDA-2025-N-3262-0001",
+   "url": "https://www.federalregister.gov/documents/2026/08/11/2026-16296/substances-generally-recognized-as-safe",
+   "significant": true,
+   "docket": "FDA-2025-N-3262"
+  },
+  {
+   "id": "2026-22944",
+   "title": "Modification to Work Requirements for Able-Bodied Adults",
+   "topic": "food",
+   "agencies": [
+    "Agriculture Department",
+    "Food and Nutrition Administration"
+   ],
+   "abstract": "The proposed rule would codify USDA's regulatory implementation of provisions of the One Big Beautiful Bill Act of 2025 (OBBB) changing the three-month time limit for certain participants subject to work requirements in the Supplemental Nutrition Assistance Program (SNAP). These changes include modifying the list of exceptions from the time limit for certain populations; updating requirements for areas to qualify for waivers of the time limit; and adding the temporary good faith exemptions in Alaska and Hawaii. Additionally, this rule proposes to strengthen requirements for requesting waivers ",
+   "closes": "2026-12-10",
+   "published": "2026-11-10",
+   "comment_url": "http://www.regulations.gov/commenton/FNA-2026-0628-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22944/modification-to-work-requirements-for-able-bodied-adults",
+   "significant": false,
+   "docket": "FNA-2025-0368"
+  },
+  {
+   "id": "2026-22936",
+   "title": "Supplemental Nutrition Assistance Program: Reforming Categorical Eligibility",
+   "topic": "food",
+   "agencies": [
+    "Agriculture Department",
+    "Food and Nutrition Administration"
+   ],
+   "abstract": "Under section 5(a) of the Food and Nutrition Act of 2008, households in which each member receives benefits under a State program funded by Temporary Assistance for Needy Families (TANF) are categorically eligible for the Supplemental Nutrition Assistance Program (SNAP). Current SNAP regulations consider TANF benefits to include both cash assistance and non-cash or in-kind benefits or services from TANF-funded programs. This proposal would limit categorical eligibility to only households that receive TANF assistance, as defined at 45 CFR 260.31. These revisions would ensure that SNAP benefits ",
+   "closes": "2026-12-10",
+   "published": "2026-11-10",
+   "comment_url": "http://www.regulations.gov/commenton/FNA-2026-0661-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22936/supplemental-nutrition-assistance-program-reforming-categorical-eligibility",
+   "significant": true,
+   "docket": "FNA-2026-0661"
+  },
+  {
+   "id": "2026-24143",
+   "title": "Agricultural Foreign Investment Disclosure Act of 1978",
+   "topic": "farms",
+   "agencies": [
+    "Agriculture Department"
+   ],
+   "abstract": "On June 25, 2026, the United States Department of Agriculture (the Agency) published a proposed rule to update its regulations regarding the Agricultural Foreign Investment Disclosure Act of 1978 (AFIDA) (91 FR 38315) and requested public comment by August 10, 2026. The Agency is reopening the comment period in response to a request from stakeholders to extend the comment period to allow additional time for interested parties to review the proposed revisions and submit comments.",
+   "closes": "2026-12-11",
+   "published": "2026-11-27",
+   "comment_url": "http://www.regulations.gov/commenton/USDA-2026-0001-0068",
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24143/agricultural-foreign-investment-disclosure-act-of-1978",
+   "significant": false,
+   "docket": "USDA-2026-0001"
+  },
+  {
+   "id": "2026-24129",
+   "title": "Locatable Minerals",
+   "topic": "lands",
+   "agencies": [
+    "Agriculture Department",
+    "Forest Service"
+   ],
+   "abstract": "The U.S. Department of Agriculture, Forest Service (Agency) is reopening the comment period for the proposed rule, \"Locatable Minerals,\" which published in the Federal Register on February 20, 2026 (91 FR 8316). The proposed rule would revise regulations governing occupancy and use of National Forest System lands in connection with prospecting, exploration, development, mining, processing, and reclamation conducted under the mining laws. The Agency is reopening the comment period to allow the public additional time to review the proposed revisions and submit comments. The proposed regulatory t",
+   "closes": "2026-12-11",
+   "published": "2026-11-27",
+   "comment_url": "http://www.regulations.gov/commenton/FS-2018-0052-0651",
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24129/locatable-minerals",
+   "significant": true,
+   "docket": ""
+  },
+  {
+   "id": "2026-23124",
+   "title": "Air Plan Approval; Oregon Department of Environmental Quality; Emission Standards and Controls for Sources Emitting Gasoline Vapors",
+   "topic": "environment",
+   "agencies": [
+    "Environmental Protection Agency"
+   ],
+   "abstract": "The Environmental Protection Agency (EPA) proposes to approve a revision to the Oregon State Implementation Plan (SIP) submitted by the Oregon Department of Environmental Quality (ODEQ) on December 17, 2025, for the Portland and Salem/Keizer, Oregon 1979 1-hour ozone maintenance areas. The proposed revision updates ODEQ's requirements in the SIP for Stages I and II vapor recovery systems at gasoline dispensing facilities including: decommissioning existing Stage II systems incompatible with onboard refueling vapor recovery systems; allowing removal from service of Stage II vapor recovery equip",
+   "closes": "2026-12-14",
+   "published": "2026-11-13",
+   "comment_url": "http://www.regulations.gov/commenton/EPA-R10-OAR-2026-2972-0014",
+   "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23124/air-plan-approval-oregon-department-of-environmental-quality-emission-standards-and-controls-for",
+   "significant": false,
+   "docket": "EPA-R10-OAR-2026-2972"
+  },
+  {
+   "id": "2026-23086",
+   "title": "Horse Protection",
+   "topic": "farms",
+   "agencies": [
+    "Agriculture Department",
+    "Animal and Plant Health Inspection Service"
+   ],
+   "abstract": "On May 8, 2024, the Animal and Plant Health Inspection Service (APHIS) of the United States Department of Agriculture published in the Federal Register a final rule that amended the regulations promulgated under the Horse Protection Act (the May 2024 Horse Protection final rule). APHIS is proposing to remove the provisions of the May 2024 Horse Protection final rule that have been vacated by court order and proposing to withdraw the remaining non-vacated provisions of the May 2024 Horse Protection final rule to ensure that the regulations afford due process and better align with the Act. APHIS",
+   "closes": "2026-12-14",
+   "published": "2026-11-13",
+   "comment_url": "http://www.regulations.gov/commenton/APHIS-2026-0067-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/13/2026-23086/horse-protection",
+   "significant": false,
+   "docket": "APHIS-2026-0067"
+  },
+  {
+   "id": "2026-23033",
+   "title": "Rangeland Management",
+   "topic": "lands",
+   "agencies": [
+    "Agriculture Department",
+    "Forest Service"
+   ],
+   "abstract": "The U.S. Department of Agriculture (USDA or Department) proposes to amend the regulations governing grazing and livestock use on the National Forest System to modernize grazing administration, improve clarity, codify existing policy, and expand opportunities for stewardship and access. The proposed amendments would update permit issuance, eligibility, and qualification provisions; establish a framework for adaptive response to drought, wildfire, and similar disturbance events; and expand authorities for stewardship-oriented livestock use, including adding the ability to implement stewardship p",
+   "closes": "2026-12-14",
+   "published": "2026-11-12",
+   "comment_url": "http://www.regulations.gov/commenton/FS-2026-0199-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23033/rangeland-management",
+   "significant": false,
+   "docket": ""
+  },
+  {
+   "id": "2026-21420",
+   "title": "Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Centers for Medicare & Medicaid Services"
+   ],
+   "abstract": "This proposed rule would implement section 6219 (Adjustments to Medicare Part D Cost-Sharing Reductions for Low-Income Individuals), section 6220 (Requiring Enhanced and Accurate Lists of (REAL) Health Providers Act), and section 6224 (Modernizing and Ensuring Pharmacy Benefit Manager Accountability) of the Consolidated Appropriations Act, 2026.",
+   "closes": "2026-12-15",
+   "published": "2026-10-20",
+   "comment_url": "http://www.regulations.gov/commenton/CMS-2026-3533-0002",
+   "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21420/medicare-program-implementation-of-sections-6219-6220-and-6224-of-the-consolidated-appropriations",
+   "significant": false,
+   "docket": "CMS-4214-P"
+  },
+  {
+   "id": "2026-22082",
+   "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review",
+   "topic": "environment",
+   "agencies": [
+    "Environmental Protection Agency"
+   ],
+   "abstract": "The U.S. Environmental Protection Agency (EPA) is proposing amendments to the New Source Performance Standards and Emission Guidelines for the Crude Oil and Natural Gas Source Category to address additional concerns raised with prior regulatory amendments finalized in March 2024. Specifically, the EPA is proposing changes in response to certain petitions for reconsideration of the March 2024 amendments, changes based on policy decisions and supporting legal interpretations, and changes that correct and clarify the regulatory text of the new source performance standards and emission guidelines.",
+   "closes": "2026-12-16",
+   "published": "2026-10-29",
+   "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OAR-2025-0163-0001",
+   "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22082/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and",
+   "significant": true,
+   "docket": "EPA-HQ-OAR-2025-0163"
+  },
+  {
+   "id": "2026-23228",
+   "title": "Castle Mountains National Monument and Craters of the Moon National Monument; Hunting",
+   "topic": "lands",
+   "agencies": [
+    "Interior Department",
+    "National Park Service"
+   ],
+   "abstract": "The National Park Service (NPS) proposes to promulgate special regulations to allow hunting in Castle Mountains National Monument and Craters of the Moon National Monument. The regulations would recognize the authority of the States to manage wildlife while also allowing for appropriate management of hunting by the NPS to protect public health and safety, objects of historic and scientific interest that the Monuments were established to protect, and endangered or threatened species. Allowing hunting in these National Monuments is directed by Executive Order 14429, \"Reinvigorating America's Hun",
+   "closes": "2026-12-16",
+   "published": "2026-11-16",
+   "comment_url": "http://www.regulations.gov/commenton/NPS-2026-0265-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23228/castle-mountains-national-monument-and-craters-of-the-moon-national-monument-hunting",
+   "significant": false,
+   "docket": "NPS-CAMO-CRMO-NPS0043954"
+  },
+  {
+   "id": "2026-23220",
+   "title": "Dole State and Tribal Outreach Grant Program",
+   "topic": "veterans",
+   "agencies": [
+    "Veterans Affairs Department"
+   ],
+   "abstract": "The Department of Veterans Affairs (VA) is proposing regulations to implement the Dole State and Tribal Outreach Grant Program (DSTOGP), as authorized under the Senator Elizabeth Dole 21st Century Veterans Healthcare and Benefits Improvement Act. This program aids veterans and their families by awarding funding to eligible organizations to carry out programs to improve covered outreach and assistance to ensure that veterans and their families are fully informed about, and assisted in applying for, any veterans and veterans-related benefits and programs (including veterans programs of a State o",
+   "closes": "2026-12-16",
+   "published": "2026-11-16",
+   "comment_url": "http://www.regulations.gov/commenton/VA-2026-VBA-0397-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23220/dole-state-and-tribal-outreach-grant-program",
+   "significant": false,
+   "docket": "VA-2026-VBA-0397"
+  },
+  {
+   "id": "2026-23364",
+   "title": "Discontinuing Premium Collection From Policyholders on Certain National Service Life Insurance Policies",
+   "topic": "veterans",
+   "agencies": [
+    "Veterans Affairs Department"
+   ],
+   "abstract": "The Department of Veterans Affairs (VA) is proposing to amend its National Service Life Insurance (NSLI) regulations to cease collecting premiums from veterans with NSLI policies identified by the prefixes \"V,\" \"J,\" and \"JR.\" VA has determined there are sufficient financial resources to cover the remaining active policies, enabling veterans to benefit from continued coverage without having to pay future premiums. These programs cover predominantly World War II- era veterans.",
+   "closes": "2026-12-17",
+   "published": "2026-11-17",
+   "comment_url": "http://www.regulations.gov/commenton/VA-2026-VBA-0430-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23364/discontinuing-premium-collection-from-policyholders-on-certain-national-service-life-insurance",
+   "significant": false,
+   "docket": "VA-2026-VBA-0430"
+  },
+  {
+   "id": "2026-24778",
+   "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period",
+   "topic": "environment",
+   "agencies": [
+    "Environmental Protection Agency"
+   ],
+   "abstract": "On October 29, 2026, the U.S. Environmental Protection Agency (EPA) proposed a rule titled \"Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review.\" The EPA announced a public hearing for November 16, 2026, and set December 16, 2026, as the deadline for submitting public comments. Due to significant public interest in the proposed rule, the EPA offered an additional day of public hearing on November 17, 2026. Accordingly, to provide interested parties with 30 days ",
+   "closes": "2026-12-18",
+   "published": "2026-12-07",
+   "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OAR-2025-0163-0274",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24778/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and",
+   "significant": true,
+   "docket": "EPA-HQ-OAR-2025-0163"
+  },
+  {
+   "id": "2026-23450",
+   "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Military Readiness Activities in the Mariana Islands Training and Testing Study Area",
+   "topic": "environment",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "abstract": "NMFS has received a request from the U.S. Department of the Navy (including the U.S. Navy and the U.S. Marine Corps; Navy) and on behalf of the U.S. Coast Guard (Coast Guard), U.S. Army (Army), and U.S. Air Force (Air Force) (hereafter, Navy, Coast Guard, Army, and Air Force are collectively referred to as the Action Proponents) for Incidental Take Regulations (ITR) and an associated Letter of Authorization (LOA) pursuant to the Marine Mammal Protection Act (MMPA). The requested regulations would govern the authorization of take of marine mammals incidental to training and testing activities a",
+   "closes": "2026-12-18",
+   "published": "2026-11-18",
+   "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2014-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23450/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to",
+   "significant": false,
+   "docket": "261113-0006"
+  },
+  {
+   "id": "2026-21443",
+   "title": "Authorizations for Certain Activities at Liquefied Natural Gas Plants",
+   "topic": "energy",
+   "agencies": [
+    "Energy Department",
+    "Federal Energy Regulatory Commission"
+   ],
+   "abstract": "The Federal Energy Regulatory Commission proposes to revise its regulations to establish procedures for authorizing activities at liquefied natural gas plants without case-specific authorization orders under sections 3 or 7 of the Natural Gas Act.",
+   "closes": "2026-12-21",
+   "published": "2026-10-20",
+   "comment_url": "https://www.federalregister.gov/documents/2026/10/20/2026-21443/authorizations-for-certain-activities-at-liquefied-natural-gas-plants",
+   "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21443/authorizations-for-certain-activities-at-liquefied-natural-gas-plants",
+   "significant": false,
+   "docket": "RM26-2-001"
+  },
+  {
+   "id": "2026-21433",
+   "title": "Minimum Maturation Temperature for Beef and Ovine Meat From Regions Affected With Foot-and-Mouth Disease",
+   "topic": "farms",
+   "agencies": [
+    "Agriculture Department",
+    "Animal and Plant Health Inspection Service"
+   ],
+   "abstract": "We are proposing to amend the regulations regarding the minimum maturation temperature for fresh (chilled or frozen) boneless beef and ovine meat from certain listed regions or countries affected with foot-and-mouth disease (FMD) from 4 [deg]C to 2 [deg]C. All other existing mitigations for the importation of beef from regions or countries affected with FMD would remain unchanged. This action is needed to align the regulations with the World Organization for Animal Health's standards for FMD minimum maturation temperatures, while continuing to protect the United States against the introduction",
+   "closes": "2026-12-21",
+   "published": "2026-10-20",
+   "comment_url": "http://www.regulations.gov/commenton/APHIS-2023-0016-0001",
+   "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21433/minimum-maturation-temperature-for-beef-and-ovine-meat-from-regions-affected-with-foot-and-mouth",
+   "significant": false,
+   "docket": "APHIS-2023-0016"
+  },
+  {
+   "id": "2026-21670",
+   "title": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Availability",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "abstract": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a draft guidance for industry entitled \"Action Levels for Cadmium in Processed Food Intended for Babies and Young Children.\" The draft guidance, when finalized, will establish action levels for cadmium in certain processed foods intended for babies and young children less than 2 years old. The draft guidance is intended to set achievable action levels that will help further reduce cadmium in the food supply.",
+   "closes": "2026-12-22",
+   "published": "2026-10-23",
+   "comment_url": "http://www.regulations.gov/commenton/FDA-2025-D-4023-0001",
+   "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21670/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance",
+   "significant": false,
+   "docket": "FDA-2025-D-4023"
+  },
+  {
+   "id": "2026-21658",
+   "title": "Supplemental Nutrition Assistance Program: Electronic Benefits Transfer Card Security Measures",
+   "topic": "food",
+   "agencies": [
+    "Agriculture Department",
+    "Food and Nutrition Administration"
+   ],
+   "abstract": "The Food and Nutrition Administration (FNA or the Agency), an agency of the U.S. Department of Agriculture (USDA or the Department), is issuing a rule proposing changes to Supplemental Nutrition Assistance Program (SNAP, the Program) regulations to modernize Electronic Benefit Transfer (EBT) technology and align EBT with consumer payment processing industry standards, improving both Program integrity and convenience for SNAP clients. These proposed changes will protect SNAP benefits from thieves and ensure benefits are accessible by approved households.",
+   "closes": "2026-12-22",
+   "published": "2026-10-23",
+   "comment_url": "http://www.regulations.gov/commenton/FNA-2026-0496-0001",
+   "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21658/supplemental-nutrition-assistance-program-electronic-benefits-transfer-card-security-measures",
+   "significant": true,
+   "docket": "FNS-2025-0137"
+  },
+  {
+   "id": "2026-23859",
+   "title": "Oil and Gas and Sulfur Operations in the Outer Continental Shelf-Documents Incorporated by Reference",
+   "topic": "lands",
+   "agencies": [
+    "Interior Department",
+    "Safety and Environmental Enforcement Bureau"
+   ],
+   "abstract": "The Department of the Interior (DOI or Department), through Marine Minerals Administration (MMA), is incorporating by reference a collection of production measurement industry standards and safety industry standards into its regulations governing oil, gas, and sulfur operations on the Outer Continental Shelf (OCS). Incorporation of these documents by reference will provide industry with up-to-date, minimum requirements for measuring oil and gas production volumes and enhancing safety. Compliance with these standards will reduce uncertainty in the measurement of oil and gas production and updat",
+   "closes": "2026-12-24",
+   "published": "2026-11-24",
+   "comment_url": "http://www.regulations.gov/commenton/MMA-2026-0166-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23859/oil-and-gas-and-sulfur-operations-in-the-outer-continental-shelf-documents-incorporated-by-reference",
+   "significant": true,
+   "docket": "MMA-2026-0166"
+  },
+  {
+   "id": "2026-22121",
+   "title": "Mandatory Guidelines for Federal Workplace Drug Testing Programs Using Oral Fluid (OFMG)",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department"
+   ],
+   "abstract": "The Department of Health and Human Services (\"HHS\" or \"Department\") is proposing to revise the Mandatory Guidelines for Federal Workplace Drug Testing Programs using Oral Fluid (OFMG) published on October 12, 2023.",
+   "closes": "2026-12-28",
+   "published": "2026-10-29",
+   "comment_url": "http://www.regulations.gov/commenton/SAMHSA-2026-0001-0001",
+   "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22121/mandatory-guidelines-for-federal-workplace-drug-testing-programs-using-oral-fluid-ofmg",
+   "significant": false,
+   "docket": ""
+  },
+  {
+   "id": "2026-22122",
+   "title": "Mandatory Guidelines for Federal Workplace Drug Testing Programs Using Urine (UrMG)",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department"
+   ],
+   "abstract": "The Department of Health and Human Services (\"HHS\" or \"Department\") is proposing to revise the Mandatory Guidelines for Federal Workplace Drug Testing Programs using Urine (UrMG), published in the Federal Register on October 12, 2023).",
+   "closes": "2026-12-28",
+   "published": "2026-10-29",
+   "comment_url": "http://www.regulations.gov/commenton/SAMHSA-2026-0002-0001",
+   "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22122/mandatory-guidelines-for-federal-workplace-drug-testing-programs-using-urine-urmg",
+   "significant": false,
+   "docket": ""
+  },
+  {
+   "id": "2026-24082",
+   "title": "Significant New Use Rule on a Chemical Substance (P-24-195)",
+   "topic": "environment",
+   "agencies": [
+    "Environmental Protection Agency"
+   ],
+   "abstract": "EPA is proposing a significant new use rule (SNUR) under the Toxic Substances Control Act (TSCA) for a chemical substance that was the subject of a premanufacture notice (PMN) and is also subject to an Order issued by EPA pursuant to TSCA. The SNUR requires persons to notify EPA at least 90 days before commencing the manufacture (defined by statute to include import) or processing of this chemical substance for an activity that is designated as a significant new use in the SNUR. The required notification initiates EPA's evaluation of the conditions of that use for that chemical substance. In a",
+   "closes": "2026-12-28",
+   "published": "2026-11-27",
+   "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OPPT-2026-9934-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24082/significant-new-use-rule-on-a-chemical-substance-p-24-195",
+   "significant": false,
+   "docket": "EPA-HQ-OPPT-2026-9934"
+  },
+  {
+   "id": "2026-24084",
+   "title": "Technical Updates to the RCRA Hazardous Waste Permitting Regulations-Permitting Technical Updates Rule",
+   "topic": "environment",
+   "agencies": [
+    "Environmental Protection Agency"
+   ],
+   "abstract": "The Environmental Protection Agency (EPA) is proposing technical updates to the regulations implementing the Resource Conservation and Recovery Act (RCRA) governing hazardous waste treatment, storage, and disposal facilities (TSDFs), as well as associated permitting requirements. The proposal also includes a few conforming technical updates to the generator and transporter regulations. The RCRA hazardous waste TSDF permitting regulations have remained largely unchanged for over three decades, despite evolving standards and practices. Collectively, these revisions are intended to address inadve",
+   "closes": "2026-12-28",
+   "published": "2026-11-27",
+   "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OLEM-2024-0124-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24084/technical-updates-to-the-rcra-hazardous-waste-permitting-regulations-permitting-technical-updates",
+   "significant": false,
+   "docket": "EPA-HQ-OLEM-2024-0124"
+  },
+  {
+   "id": "2026-24009",
+   "title": "VIAVI Solutions; Filing of Color Additive Petition",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "abstract": "The Food and Drug Administration (FDA or we) is announcing that we have filed a color additive petition, submitted by VIAVI Solutions, proposing that the color additive regulations be amended to provide for the safe use of magnesium fluoride-aluminum flake for use in nail polish at a maximum level of 16 percent of the final product.",
+   "closes": "2026-12-28",
+   "published": "2026-11-25",
+   "comment_url": "http://www.regulations.gov/commenton/FDA-2026-C-13763-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/25/2026-24009/viavi-solutions-filing-of-color-additive-petition",
+   "significant": false,
+   "docket": "FDA-2026-C-13763"
+  },
+  {
+   "id": "2026-24239",
+   "title": "Further Reducing Bureaucracy and Burden in Part 1370",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Children and Families Administration"
+   ],
+   "abstract": "The Department of Health and Human Services, Administration for Children and Families proposes to further remove and replace the Family Violence Prevention and Services Program regulations to streamline, reduce duplication with statutory language, and establish a regulatory process for de-designating organizations that no longer carry out the functions required of a State Domestic Violence Coalition.",
+   "closes": "2026-12-30",
+   "published": "2026-11-30",
+   "comment_url": "http://www.regulations.gov/commenton/ACF-2026-0793-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24239/further-reducing-bureaucracy-and-burden-in-part-1370",
+   "significant": false,
+   "docket": ""
+  },
+  {
+   "id": "2026-24348",
+   "title": "Coastal Zone Management Act Regulations Governing the Review of State Coastal Zone Management Programs and National Estuarine Research Reserves and Governing the Federal Consistency Requirement",
+   "topic": "environment",
+   "agencies": [
+    "Commerce Department",
+    "National Oceanic and Atmospheric Administration"
+   ],
+   "abstract": "NOAA proposes to amend its regulations governing its review of state coastal zone management programs and National Estuarine Research Reserves and its regulations governing the Federal consistency requirement of the Coastal Zone Management Act. Regarding review, the proposed amendments would remove certain regulatory language to streamline the procedural requirements imposed by regulation and replace certain inaccurate and outdated references. Regarding Federal consistency, the proposed amendments would reflect and restore a proper understanding of the statutory language of \"consistent to the ",
+   "closes": "2026-12-31",
+   "published": "2026-12-01",
+   "comment_url": "http://www.regulations.gov/commenton/NOAA-NOS-2026-1718-0001",
+   "url": "https://www.federalregister.gov/documents/2026/12/01/2026-24348/coastal-zone-management-act-regulations-governing-the-review-of-state-coastal-zone-management",
+   "significant": false,
+   "docket": "261125-0045"
+  },
+  {
+   "id": "2026-24771",
+   "title": "Horse Protection",
+   "topic": "farms",
+   "agencies": [
+    "Agriculture Department",
+    "Animal and Plant Health Inspection Service"
+   ],
+   "abstract": "We are extending the comment period for a proposed rule to revise the regulations promulgated under the Horse Protection Act (the November 2026 proposed rule). On May 8, 2024, the Animal and Plant Health Inspection Service (APHIS) of the United States Department of Agriculture published in the Federal Register a final rule that amended the Horse Protection Act regulations (the May 2024 Horse Protection final rule). The November 2026 proposed rule proposed to remove the provisions of the May 2024 Horse Protection final rule that have been vacated by court order and proposed to withdraw the rema",
+   "closes": "2026-12-31",
+   "published": "2026-12-07",
+   "comment_url": "http://www.regulations.gov/commenton/APHIS-2026-0067-0182",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24771/horse-protection",
+   "significant": false,
+   "docket": "APHIS-2026-0067"
+  },
+  {
+   "id": "2026-24493",
+   "title": "Increasing the Limit for Nonrecurring Adoption Expenses",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department"
+   ],
+   "abstract": "ACF proposes to increase the limit for nonrecurring adoption expenses that can be reimbursed under title IV-E of the Social Security Act.",
+   "closes": "2027-01-04",
+   "published": "2026-12-03",
+   "comment_url": "http://www.regulations.gov/commenton/ACF-2026-1057-0001",
+   "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24493/increasing-the-limit-for-nonrecurring-adoption-expenses",
+   "significant": false,
+   "docket": ""
+  },
+  {
+   "id": "2026-24643",
+   "title": "Proposed Rule: Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+   "topic": "food",
+   "agencies": [
+    "Agriculture Department",
+    "Food and Nutrition Administration"
+   ],
+   "abstract": "This rulemaking proposes changes to align Child Nutrition Program requirements with the goals of the Dietary Guidelines for Americans, 2025-2030. Several provisions emphasize providing more whole foods, promoting protein foods, limiting highly processed foods, and simplifying Program requirements in the National School Lunch Program and School Breakfast Program. Some proposals update requirements in the Child and Adult Care Food Program and Summer Food Service Program. The U.S. Department of Agriculture expects to issue a final rule in time for State and local Program operators to plan for imp",
+   "closes": "2027-01-04",
+   "published": "2026-12-04",
+   "comment_url": "http://www.regulations.gov/commenton/FNA-2026-0859-0001",
+   "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24643/proposed-rule-child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary",
+   "significant": true,
+   "docket": "FNA-2026-0859"
+  },
+  {
+   "id": "2026-24726",
+   "title": "Certain Existing Chemicals; Request To Submit Unpublished Health and Safety Data Under the Toxic Substances Control ACT (TSCA); Revision to Regulation",
+   "topic": "environment",
+   "agencies": [
+    "Environmental Protection Agency"
+   ],
+   "abstract": "The U.S. Environmental Protection Agency (EPA or Agency) is proposing amendments to the Toxic Substances Control Act (TSCA) Health and Safety Data Reporting rule. This rule requires manufacturers (including importers) of 16 specified chemical substances to submit lists and copies of certain unpublished health and safety studies to EPA. The proposed amendments would incorporate exemptions and other modifications to the scope of the reporting regulation while ensuring that EPA receives the information most useful to activities such as conducting prioritization, risk evaluation, and risk manageme",
+   "closes": "2027-01-06",
+   "published": "2026-12-07",
+   "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OPPT-2023-0360-0088",
+   "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24726/certain-existing-chemicals-request-to-submit-unpublished-health-and-safety-data-under-the-toxic",
+   "significant": false,
+   "docket": "EPA-HQ-OPPT-2023-0360"
+  },
+  {
+   "id": "2026-24946",
+   "title": "Process for Establishing Commodity Inspection Service Rates (Other Than Rice and Grain) and Removal of Specific Fee References",
+   "topic": "farms",
+   "agencies": [
+    "Agriculture Department",
+    "Agricultural Marketing Service"
+   ],
+   "abstract": "The Agricultural Marketing Service (AMS), Federal Grain Inspection Service (FGIS or Service) invites comments on a proposal to amend its pulse and other commodity inspection user fee regulations to adopt standardized AMS user-fee calculations beginning in FY 2028. This proposed rulemaking would also make specified conforming changes and a technical change to the regulations. Currently, AMS publishes regulatory text in the Code of Federal Regulations (CFR) for each of the service fees it collects. The methodology used to calculate and implement the fees charged by AMS user-funded programs would",
+   "closes": "2027-01-08",
+   "published": "2026-12-09",
+   "comment_url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2786",
+   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24946/process-for-establishing-commodity-inspection-service-rates-other-than-rice-and-grain-and-removal-of",
+   "significant": false,
+   "docket": "AMS-FGIS-26-0265"
+  },
+  {
+   "id": "2026-23005",
+   "title": "Hematology and Pathology Devices; Reclassification of Immunohistochemistry Test Systems for Use With a Corresponding Approved Oncology Therapeutic Product",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "abstract": "The Food and Drug Administration (FDA) is proposing to reclassify immunohistochemistry (IHC) test systems indicated for use with a corresponding approved oncology therapeutic product (product codes MVC, NKF, QQT, NQF, PLS, PKW, QUL, QNH, QZJ, SBL, SER, and SHF), which are postamendments class III devices, from class III (premarket approval) into class II (special controls), subject to premarket notification. FDA is proposing minor revisions to an existing classification regulation and also proposing a new device classification regulation, along with the special controls that FDA believes are n",
+   "closes": "2027-01-11",
+   "published": "2026-11-12",
+   "comment_url": "http://www.regulations.gov/commenton/FDA-2026-N-12508-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23005/hematology-and-pathology-devices-reclassification-of-immunohistochemistry-test-systems-for-use-with",
+   "significant": false,
+   "docket": "FDA-2026-N-12508"
+  },
+  {
+   "id": "2026-22812",
+   "title": "Medicare and Medicaid Programs; Cutting Administrative Requirements for Excellence in Patient Care",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Centers for Medicare & Medicaid Services"
+   ],
+   "abstract": "This proposed rule would reform Medicare and Medicaid regulations deemed obsolete or excessively burdensome on healthcare providers and suppliers, with the objective of reducing costs, enhancing flexibility in delivering innovative care, and streamlining existing regulations. This reform seeks to enable healthcare professionals to devote more resources to improving patient care by eliminating or minimizing requirements that impede quality patient care or that divert resources away from furnishing high quality patient care.",
+   "closes": "2027-01-11",
+   "published": "2026-11-10",
+   "comment_url": "http://www.regulations.gov/commenton/CMS-2026-3631-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22812/medicare-and-medicaid-programs-cutting-administrative-requirements-for-excellence-in-patient-care",
+   "significant": false,
+   "docket": "CMS-3484-P"
+  },
+  {
+   "id": "2026-23048",
+   "title": "Respirable Crystalline Silica and Respiratory Protection",
+   "topic": "work",
+   "agencies": [
+    "Labor Department",
+    "Mine Safety and Health Administration"
+   ],
+   "abstract": "This proposed rule clarifies and modifies provisions of the respirable crystalline silica and respiratory protection standards that were established in MSHA's 2024 final rule titled \"Lowering Miners' Exposure to Respirable Crystalline Silica and Improving Respiratory Protection.\" The changes provide clarity and make improvements to the requirements for methods of compliance, exposure monitoring, respiratory protection, medical surveillance, and recordkeeping while maintaining strong protection of miners. The proposal also includes related conforming amendments.",
+   "closes": "2027-01-11",
+   "published": "2026-11-12",
+   "comment_url": "http://www.regulations.gov/commenton/MSHA-2026-0200-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/12/2026-23048/respirable-crystalline-silica-and-respiratory-protection",
+   "significant": false,
+   "docket": "MSHA-2026-0200"
+  },
+  {
+   "id": "2026-22860",
+   "title": "Revision of Regulations for Planning, Programming, Budgeting",
+   "topic": "lands",
+   "agencies": [
+    "Interior Department",
+    "Land Management Bureau"
+   ],
+   "abstract": "The BLM proposes to amend existing regulations that establish the procedures to prepare, revise, or amend land use plans pursuant to the Federal Land Policy and Management Act, as amended (FLPMA). We solicit comment on all aspects of this proposed rule.",
+   "closes": "2027-01-11",
+   "published": "2026-11-10",
+   "comment_url": "http://www.regulations.gov/commenton/BLM-2026-0298-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22860/revision-of-regulations-for-planning-programming-budgeting",
+   "significant": false,
+   "docket": "A2407-014-004-065516"
+  },
+  {
+   "id": "2026-22903",
+   "title": "Unemployment Insurance Program National Minimum Weekly Work Search Requirements",
+   "topic": "work",
+   "agencies": [
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "abstract": "The U.S. Department of Labor (Department), through the Employment and Training Administration (ETA), is proposing to amend 20 CFR part 604 both to reflect a 2012 update in Federal law in which Congress, by amending section 303(a) of the Social Security Act (SSA), established a Federal work search requirement; and to establish a national minimum weekly work search requirement standard for the Federal-State unemployment compensation (UC) program. This proposed rule would mandate, among other things, that States require individuals claiming UC to complete at least five qualifying work search acti",
+   "closes": "2027-01-11",
+   "published": "2026-11-10",
+   "comment_url": "http://www.regulations.gov/commenton/ETA-2026-0100-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/10/2026-22903/unemployment-insurance-program-national-minimum-weekly-work-search-requirements",
+   "significant": false,
+   "docket": "ETA-2026-0100"
+  },
+  {
+   "id": "2026-23960",
+   "title": "Medicare Program; Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Programs of All-Inclusive Care for the Elderly",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Centers for Medicare & Medicaid Services"
+   ],
+   "abstract": "This proposed rule would revise the Medicare Advantage (Part C), Medicare Prescription Drug Benefit (Part D), and Programs of All- Inclusive Care for the Elderly regulations to implement changes related to marketing and communications, drug coverage, enrollment processes, special needs plans, and other programmatic areas. Additionally, it would establish and implement a mandatory Medicare Advantage (MA) CMS Innovation Center model.",
+   "closes": "2027-01-19",
+   "published": "2026-11-25",
+   "comment_url": "http://www.regulations.gov/commenton/CMS-2026-3533-0005",
+   "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23960/medicare-program-contract-year-2028-policy-and-technical-changes-to-the-medicare-advantage-program",
+   "significant": false,
+   "docket": "CMS-4214-P2"
+  },
+  {
+   "id": "2026-23461",
+   "title": "Medicare, Medicaid, and Marketplace Programs; Comprehensive Regulations To Uncover Suspicious Healthcare (CRUSH)",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Centers for Medicare & Medicaid Services",
+    "Office of the Secretary"
+   ],
+   "abstract": "This proposed rule would revise provisions regarding provider enrollment, medical review, investigations, and other program integrity oversight provisions to greatly strengthen our ability to crush fraud, enhance program integrity efforts across Medicare, Medicaid, Children's Health Insurance Program, and the Marketplace and maximize regulatory authorities to address inappropriate payments.",
+   "closes": "2027-01-19",
+   "published": "2026-11-19",
+   "comment_url": "http://www.regulations.gov/commenton/CMS-2026-0826-0562",
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23461/medicare-medicaid-and-marketplace-programs-comprehensive-regulations-to-uncover-suspicious",
+   "significant": false,
+   "docket": "CMS-6098-P"
+  },
+  {
+   "id": "2026-23370",
+   "title": "Modernizing the Labor Market Test and Improving Protections for U.S. Workers in the PERM Immigrant Visa Program",
+   "topic": "work",
+   "agencies": [
+    "Labor Department",
+    "Employment and Training Administration"
+   ],
+   "abstract": "The Department of Labor (Department or DOL) proposes to amend its regulations regarding the certification of job opportunities offered by employers seeking to employ aliens on a permanent basis in the United States. This Notice of Proposed Rulemaking (NPRM or proposed rule) strengthens the standards by which the Department receives and reviews employers' applications for permanent labor certification and improves the integrity of the overall employment-based immigrant visa program to more effectively protect the wages and job opportunities of U.S. workers similarly employed in the United State",
+   "closes": "2027-01-19",
+   "published": "2026-11-17",
+   "comment_url": "http://www.regulations.gov/commenton/ETA-2026-0133-0002",
+   "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant",
+   "significant": false,
+   "docket": "ETA-2026-0133"
+  },
+  {
+   "id": "2026-23465",
+   "title": "Proposed QPAM Re-Eligibility Options After Disqualification (QROAD) Class Prohibited Transaction Exemption",
+   "topic": "work",
+   "agencies": [
+    "Labor Department",
+    "Employee Benefits Security Administration"
+   ],
+   "abstract": "This document gives notice of a proposed class prohibited transaction exemption (PTE). This proposed QROAD class PTE (Proposed QROAD Class Exemption) would allow certain qualified professional asset managers (QPAMs) to continue relying on PTE 84-14, known as the QPAM Class Exemption, even after an event that would otherwise make them ineligible under Section I(g) of that exemption. To use this alternative path, the QPAM must comply with the protective conditions in this Proposed QROAD Class Exemption, if granted. This proposal does not change any fiduciary duties under ERISA section 404 or exp",
+   "closes": "2027-01-19",
+   "published": "2026-11-18",
+   "comment_url": "http://www.regulations.gov/commenton/EBSA-2026-0397-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23465/proposed-qpam-re-eligibility-options-after-disqualification-qroad-class-prohibited-transaction",
+   "significant": false,
+   "docket": "Application No. D-12126"
+  },
+  {
+   "id": "2026-23351",
+   "title": "Rulemaking To Provide That N-acetyl-L-cysteine Is Not Excluded From the Dietary Supplement Definition",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "abstract": "The Food and Drug Administration (FDA or we) is proposing to issue a regulation finding that N-acetyl-L-cysteine (NAC) is not excluded from the dietary supplement definition in the Federal Food, Drug, and Cosmetic Act (FD&C Act). This action, if finalized, would allow products containing NAC to be lawfully marketed as dietary supplements, provided that such products are not otherwise in violation of the FD&C Act. We also propose to provide that the addition of NAC to a dietary supplement is not a prohibited act under section 301(ll) of the FD&C Act.",
+   "closes": "2027-01-19",
+   "published": "2026-11-17",
+   "comment_url": "http://www.regulations.gov/commenton/FDA-2025-N-2699-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23351/rulemaking-to-provide-that-n-acetyl-l-cysteine-is-not-excluded-from-the-dietary-supplement",
+   "significant": true,
+   "docket": "FDA-2025-N-2699"
+  },
+  {
+   "id": "2026-23571",
+   "title": "Veteran Readiness and Employment Program: Update to Reduced Work Tolerance and Basic Eligibility Period",
+   "topic": "veterans",
+   "agencies": [
+    "Veterans Affairs Department"
+   ],
+   "abstract": "The Department of Veterans Affairs (VA) proposes to amend the Veteran Readiness and Employment (VR&E) regulations to align with current practice and statute. The rule would expand the list of approved providers for reduced work tolerance (RWT) documentation, allowing for more accurate and timely processing by a Vocational Rehabilitation Counselor (VRC). VA also proposes to clarify that a veteran who is subject to a basic period of eligibility would receive a new 12-year period of eligibility if such veteran obtains a compensable service-connected disability rating based on a subsequent period ",
+   "closes": "2027-01-19",
+   "published": "2026-11-19",
+   "comment_url": "http://www.regulations.gov/commenton/VA-2026-VBA-0463-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23571/veteran-readiness-and-employment-program-update-to-reduced-work-tolerance-and-basic-eligibility",
+   "significant": false,
+   "docket": "VA-2026-VBA-0463"
+  },
+  {
+   "id": "2026-21669",
+   "title": "Hazard Analysis and Risk-Based Preventive Controls for Human Food; Draft Guidance for Industry; Availability",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "abstract": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of one additional draft chapter of a multichapter draft guidance for industry titled \"Hazard Analysis and Risk-Based Preventive Controls for Human Food.\" This multichapter draft guidance, when finalized, will explain FDA's current thinking on how to comply with the requirements for hazard analysis and risk-based preventive controls under FDA's regulation titled \"Current Good Manufacturing Practice, Hazard Analysis, and Risk-Based Preventive Controls for Human Food.\" The newly available draft chapter is tit",
+   "closes": "2027-01-21",
+   "published": "2026-10-23",
+   "comment_url": "http://www.regulations.gov/commenton/FDA-2016-D-2343-3655",
+   "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21669/hazard-analysis-and-risk-based-preventive-controls-for-human-food-draft-guidance-for-industry",
+   "significant": false,
+   "docket": "FDA-2016-D-2343"
+  },
+  {
+   "id": "2026-23936",
+   "title": "Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising Shareholder Rights",
+   "topic": "work",
+   "agencies": [
+    "Labor Department",
+    "Employee Benefits Security Administration"
+   ],
+   "abstract": "In this proposed rule, the Department of Labor (Department) clarifies the fiduciary duty of loyalty under the Employee Retirement Income Security Act of 1974 (ERISA). The proposed rule affirms that ERISA's duty of loyalty requires fiduciaries to act with the exclusive purpose of ensuring retirement security and providing promised benefits to plan participants and their beneficiaries. The amendments clarify the neutral application of ERISA's fiduciary duties of prudence and loyalty to selecting investments and investment courses of action, and to exercising shareholder rights, including proxy v",
+   "closes": "2027-01-25",
+   "published": "2026-11-24",
+   "comment_url": "http://www.regulations.gov/commenton/EBSA-2026-0463-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23936/loyalty-and-the-exclusive-purpose-rule-in-selecting-plan-investments-and-exercising-shareholder",
+   "significant": true,
+   "docket": ""
+  },
+  {
+   "id": "2026-23886",
+   "title": "Streamlining the Application Process for Grants for Adaptive Sports Programs for Disabled Veterans and Disabled Members of the Armed Forces",
+   "topic": "veterans",
+   "agencies": [
+    "Veterans Affairs Department"
+   ],
+   "abstract": "This proposed rule would amend the Department of Veterans Affairs (VA) regulations that govern grants for adaptive sports programs for disabled veterans and disabled members of the armed forces to allow for a more efficient review and selection of applicants for the grant. This rule would ensure that the grant aligns with the Uniform Administrative Requirements, Cost Principles, and Audit Requirements for Federal Awards by requiring applicants to submit an application within the VA established deadline for submission; requiring that all adaptive sports grants be openly competed; and adding a n",
+   "closes": "2027-01-25",
+   "published": "2026-11-24",
+   "comment_url": "http://www.regulations.gov/commenton/VA-2026-VHA-0496-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/24/2026-23886/streamlining-the-application-process-for-grants-for-adaptive-sports-programs-for-disabled-veterans",
+   "significant": false,
+   "docket": "VA-2026-VHA-0496"
+  },
+  {
+   "id": "2026-24080",
+   "title": "Reducing Complexity in Management of Leather Waste",
+   "topic": "environment",
+   "agencies": [
+    "Environmental Protection Agency"
+   ],
+   "abstract": "EPA is proposing to revise the regulations defining solid wastes that are not hazardous wastes by adding a new exclusion. The proposed revision specifies that leather articles used as personal protective equipment are not hazardous wastes when discarded, if they meet the same standards applicable to the currently excluded waste scrap leather from various leather product manufacturing industries.",
+   "closes": "2027-01-26",
+   "published": "2026-11-27",
+   "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OLEM-2026-2773-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24080/reducing-complexity-in-management-of-leather-waste",
+   "significant": false,
+   "docket": "EPA-HQ-OLEM-2026-2773"
+  },
+  {
+   "id": "2026-24220",
+   "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for the Cascade and Columbia Torrent Salamanders",
+   "topic": "environment",
+   "agencies": [
+    "Interior Department",
+    "Fish and Wildlife Service"
+   ],
+   "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the Cascade torrent salamander (Rhyacotriton cascadae), a species endemic to the western slope of the Cascade Range in Washington and Oregon, and the Columbia torrent salamander (Rhyacotriton kezeri), a species endemic to the Coast Range in Washington and Oregon, as threatened species under the Endangered Species Act of 1973, as amended (Act). This determination also serves as our 12-month finding on a petition to list the Cascade torrent salamander and the Columbia torrent salamander. After a review of the best scientific and c",
+   "closes": "2027-01-29",
+   "published": "2026-11-30",
+   "comment_url": "http://www.regulations.gov/commenton/FWS-R1-ES-2024-0121-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24220/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-the",
+   "significant": false,
+   "docket": "FWS-R1-ES-2024-0121"
+  },
+  {
+   "id": "2026-24304",
+   "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status for Streaked Horned Lark With a Section 4(d) Rule",
+   "topic": "environment",
+   "agencies": [
+    "Interior Department",
+    "Fish and Wildlife Service"
+   ],
+   "abstract": "We, the U.S. Fish and Wildlife Service (Service), propose to list the streaked horned lark (Eremophila alpestris strigata), a subspecies of grassland songbird from Oregon and Washington, as a threatened species with protective regulations under section 4(d) of the Endangered Species Act of 1973, as amended (Act). After a review of the best scientific and commercial data available, we find that listing the species is warranted. If we finalize this rule as proposed, it would maintain the species as a threatened species on the List of Endangered and Threatened Wildlife and continue to extend the ",
+   "closes": "2027-01-29",
+   "published": "2026-11-30",
+   "comment_url": "http://www.regulations.gov/commenton/FWS-R1-ES-2026-3862-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24304/endangered-and-threatened-wildlife-and-plants-threatened-species-status-for-streaked-horned-lark",
+   "significant": false,
+   "docket": "FWS-R1-ES-2026-3862"
+  },
+  {
+   "id": "2026-24659",
+   "title": "Administrative Detention of Tobacco Products",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "abstract": "The Food and Drug Administration is proposing to establish requirements for the administrative detention of tobacco products believed to be adulterated or misbranded under the Federal Food, Drug, and Cosmetic Act. This action, if finalized, will allow FDA to detain such products if encountered during inspections of facilities or vehicles where tobacco products are manufactured, processed, packed, held, or transported for introduction into interstate commerce or after such introduction. FDA is taking this action to protect the public health by establishing procedures to prevent distribution or ",
+   "closes": "2027-02-02",
+   "published": "2026-12-04",
+   "comment_url": "http://www.regulations.gov/commenton/FDA-2026-N-3565-0001",
+   "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24659/administrative-detention-of-tobacco-products",
+   "significant": true,
+   "docket": "FDA-2026-N-3565"
+  },
+  {
+   "id": "2026-22273",
+   "title": "Infant Formula Nutrient Requirements",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "abstract": "The Food and Drug Administration (FDA or we) proposes to amend the regulations on nutrient specifications and labeling for infant formula as part of its phased, comprehensive review of infant formula nutrients. This action, if finalized, would amend the minimum and/or maximum levels of four required nutrients, change the unit of measure for certain nutrients, change the permitted source to meet one of the nutrient requirements, and amend the content of the required labeling. This action also includes a comprehensive assessment of four additional nutrients for which we conclude that the current",
+   "closes": "2027-03-02",
+   "published": "2026-11-02",
+   "comment_url": "http://www.regulations.gov/commenton/FDA-2026-N-10832-0001",
+   "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22273/infant-formula-nutrient-requirements",
+   "significant": false,
+   "docket": "FDA-2026-N-10832"
+  }
+ ],
+ "comments_partial": []
+}
