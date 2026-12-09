@@ -4192,6 +4192,33 @@ sources:
         url: https://www.washingtonhistory.org/event/billy-frank-jr/
         note: "Free with registration. Watch the livestream of the statue's unveiling in National Statuary Hall at the U.S. Capitol and celebrate the Nisqually leader's work for treaty rights, Tribal sovereignty and the environment."
 
+  # Same idea, for Spokane County: the county is set per source, so events in
+  # another county get their own entry. Wildfire recovery events from the City
+  # of Spokane's Dec. 8, 2026 community update (see also disaster.html).
+  - id: community-events-spokane
+    name: Community events
+    type: schedule
+    county: Spokane
+    area: Spokane
+    quiet_ok: true
+    schedule_note: "A community event we're passing along; CivicsWA doesn't run it. Check the host's page before you go."
+    homepage: https://my.spokanecity.org/wildfireinfo/
+    meetings:
+      - title: Community Resource Event for Spokane Complex Fire Survivors
+        dates: [2026-12-14]
+        time: "18:00"
+        end: "19:00"
+        location: "Flett Middle School, 5020 W. Wellesley Ave., Spokane"
+        url: https://my.spokanecity.org/news/releases/2026/12/07/city-to-hold-community-resource-event-for-wildfire-survivors/
+        note: "Hosted by the City of Spokane. Connects residents and households affected by the fires with services, information and recovery resources."
+      - title: "Supporting Neighbors After the Fires: Community Training"
+        dates: [2026-12-22]
+        time: "18:00"
+        end: "19:00"
+        location: "NAMI Spokane, 152 S. Jefferson St., Spokane"
+        url: https://namispokane.org/get-involved/event-calendar/
+        note: "Hosted by NAMI Spokane. Learn to notice post-fire stress in a neighbor, have a caring conversation and point them to help; you don't need to be a counselor. Registration required."
+
 # Not connected yet:
 #   Feeds that refuse GitHub's servers (checked November 2026). Everett,
 #   Shoreline and Camas are covered from their published schedules instead;

@@ -61,6 +61,11 @@ jobs:
         # A failure keeps the last good file.
         continue-on-error: true
         run: python pipeline/federal.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Build the disaster help list
+        # FEMA disaster declarations taking applications in Washington (site/disaster.html).
+        # A failure keeps the last good file.
+        continue-on-error: true
+        run: python pipeline/disasters.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Flag calendars that keep failing
         if: always()
         continue-on-error: true
