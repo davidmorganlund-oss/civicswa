@@ -1641,6 +1641,202 @@ sources:
 
   - {id: covington, name: City of Covington, county: King, area: Covington, type: primegov, tenant: covingtonwa, homepage: 'https://covingtonwa.primegov.com/public/portal'}
 
+  # ---------- Cities in counties that had none (December 2026) ----------
+  # Asotin, Columbia, Ferry, Garfield, Jefferson, Mason, Pend Oreille and
+  # Wahkiakum showed only the county and school districts. Probed with
+  # tools/zero-city.tsv and tried with tools/candidates-zero-city.yml:
+  # only Metaline Falls has a feed with meetings in it (Clarkston, Newport
+  # and Dayton's calendars are empty; Cathlamet's Tockify feed refuses
+  # GitHub). The rest are entered from the schedule each city publishes,
+  # checked December 9, 2026. Not added: Starbuck and Metaline (no town
+  # website or current published schedule).
+
+  - id: asotin
+    name: City of Asotin
+    type: schedule
+    county: Asotin
+    area: Asotin
+    default_category: council
+    homepage: https://cityofasotin.org/
+    meetings:
+      - title: City Council Meeting
+        when: 2nd, 4th Monday
+        time: "17:30"
+        location: "Asotin City Hall"
+        url: https://codepublishing.com/WA/Asotin/html/Asotin02/Asotin0204.html
+
+  - id: clarkston
+    name: City of Clarkston
+    type: schedule
+    county: Asotin
+    area: Clarkston
+    default_category: council
+    homepage: https://clarkston-wa.com/departments/city-clerk/
+    meetings:
+      - title: City Council Meeting
+        when: 2nd, 4th Monday
+        time: "19:00"
+        location: "Council Chambers, Clarkston City Hall"
+        url: https://clarkston-wa.com/departments/city-clerk/
+
+  # Dayton's code isn't online; recent notices put regular meetings on the
+  # 2nd Tuesday at 6 p.m. (Aug 12, Sep 9, Oct 14 2025; Aug 11 2026).
+  - id: dayton
+    name: City of Dayton
+    type: schedule
+    county: Columbia
+    area: Dayton
+    default_category: council
+    homepage: https://daytonwa.com/inside-city-hall/departments/city-clerk/public-notices
+    meetings:
+      - title: City Council Meeting
+        when: 2nd Tuesday
+        time: "18:00"
+        location: "Dayton City Hall, 111 S. 1st St., Dayton"
+        url: https://daytonwa.com/inside-city-hall/departments/city-clerk/public-notices
+
+  - id: republic
+    name: City of Republic
+    type: schedule
+    county: Ferry
+    area: Republic
+    default_category: council
+    homepage: https://www.cityofrepublic.org/meeting-minutes-agendas
+    meetings:
+      - title: City Council Meeting
+        when: 1st, 3rd Monday
+        time: "17:00"
+        location: "Republic City Hall, 987 S. Clark Ave., Republic"
+        url: https://www.cityofrepublic.org/meeting-minutes-agendas
+
+  # "The first Tuesday following the 3rd day of each month" (matches the
+  # city's 2026 list exactly).
+  - id: pomeroy
+    name: City of Pomeroy
+    type: schedule
+    county: Garfield
+    area: Pomeroy
+    default_category: council
+    homepage: https://www.cityofpomeroy1.com/city-council-minutes
+    meetings:
+      - title: City Council Meeting
+        when: 1st Tuesday
+        from_day: 4
+        time: "18:00"
+        location: "Council Chambers, Pomeroy City Hall, 80 N. 7th St., Pomeroy"
+        url: https://www.cityofpomeroy1.com/city-council-minutes
+
+  - id: port-townsend
+    name: City of Port Townsend
+    type: schedule
+    county: Jefferson
+    area: Port Townsend
+    default_category: council
+    homepage: https://cityofpt.us/citycouncil
+    meetings:
+      - title: City Council Business Meeting
+        when: 1st, 3rd Monday
+        time: "18:00"
+        location: "Council Chambers, Historic City Hall, 540 Water St., Port Townsend"
+        url: https://cityofpt.us/citycouncil
+      - title: City Council Workshop
+        when: 2nd Monday
+        time: "18:00"
+        location: "Council Chambers, Historic City Hall, 540 Water St., Port Townsend"
+        url: https://cityofpt.us/citycouncil
+
+  - id: shelton
+    name: City of Shelton
+    type: schedule
+    county: Mason
+    area: Shelton
+    default_category: council
+    homepage: https://sheltonwa.gov/government/city_council/joining_a_hybrid_meeting.php
+    meetings:
+      - title: City Council Business Meeting
+        when: 1st, 3rd Tuesday
+        time: "18:00"
+        location: "Shelton Civic Center, 525 W. Cota St., Shelton"
+        url: https://sheltonwa.gov/government/city_council/joining_a_hybrid_meeting.php
+      - title: City Council Study Session
+        when: 2nd, 4th Tuesday
+        time: "18:00"
+        location: "Shelton Civic Center, 525 W. Cota St., Shelton"
+        url: https://sheltonwa.gov/government/city_council/joining_a_hybrid_meeting.php
+
+  - id: newport
+    name: City of Newport
+    type: schedule
+    county: Pend Oreille
+    area: Newport
+    default_category: council
+    homepage: https://newport-wa.org/city-administration/
+    meetings:
+      - title: City Council Meeting
+        when: 1st, 3rd Monday
+        time: "18:00"
+        location: "Newport City Hall, 200 S. Washington Ave., Newport"
+        url: https://newport-wa.org/city-administration/
+
+  # Cusick's meetings page lists the 1st Tuesday each month, 6-8 p.m.
+  - id: cusick
+    name: Town of Cusick
+    type: schedule
+    county: Pend Oreille
+    area: Cusick
+    default_category: council
+    homepage: https://www.townofcusick.com/meetings/recent
+    meetings:
+      - title: Town Council Meeting
+        when: 1st Tuesday
+        time: "18:00"
+        end: "20:00"
+        location: "Cusick Town Hall and Community Center, 111 First Ave., Cusick"
+        url: https://www.townofcusick.com/meetings/recent
+
+  # Ione's website refused our checks; schedule as listed by Range Media's
+  # local government guide.
+  - id: ione
+    name: Town of Ione
+    type: schedule
+    county: Pend Oreille
+    area: Ione
+    default_category: council
+    homepage: https://www.ionewa.gov/
+    meetings:
+      - title: Town Council Meeting
+        when: 1st, 3rd Wednesday
+        time: "19:00"
+        location: "Council Chambers, 208 Blackwell St., Ione"
+        url: https://www.ionewa.gov/
+
+  # The town's own events calendar. It once carried a Town of Metaline
+  # meeting, which is a separate town, so that one is left out.
+  - id: metaline-falls
+    name: Town of Metaline Falls
+    type: ics
+    url: https://metalinefalls.gov/events/?ical=1
+    county: Pend Oreille
+    area: Metaline Falls
+    default_category: council
+    exclude: 'town of metaline(?! falls)'
+    homepage: https://metalinefalls.gov/events/
+
+  # The town's site says the 3rd Monday (its code still says 1st and 3rd).
+  - id: cathlamet
+    name: Town of Cathlamet
+    type: schedule
+    county: Wahkiakum
+    area: Cathlamet
+    default_category: council
+    homepage: https://www.townofcathlamet.com/agendas-minutes
+    meetings:
+      - title: Town Council Meeting
+        when: 3rd Monday
+        time: "18:00"
+        location: "Cathlamet Town Hall, 100 Main St., Cathlamet"
+        url: https://www.townofcathlamet.com/agendas-minutes
+
   # ---------- School boards ----------
   # Many Washington districts publish board meetings on Diligent Community
   # portals, which run the same software as CivicWeb, so they use that

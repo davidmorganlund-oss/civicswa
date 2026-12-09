@@ -1015,8 +1015,13 @@ SCHEDULE_NOTE = ("From the regular meeting schedule the host publishes. Meetings
                  "or moved, so check the host's page before you go.")
 
 
-def schedule_dates(rule: str, start_day: date, end_day: date):
-    """'2nd, 4th Wednesday' or 'last Monday' -> matching dates in the window."""
+def schedule_dates(rule: str, start_day: date, end_day: date, from_day: int = 1):
+    """'2nd, 4th Wednesday' or 'last Monday' -> matching dates in the window.
+
+    from_day counts weekdays from that day of the month instead of the 1st, for
+    rules like Pomeroy's "first Tuesday following the 3rd day of the month"
+    (when: 1st Tuesday, from_day: 4).
+    """
     m = re.match(r"\s*(?P<nths>[\w ,and]+?)\s+(?P<wd>monday|tuesday|wednesday|thursday|friday|saturday|sunday)\s*$",
                  rule, re.I)
     if not m:
@@ -1028,8 +1033,8 @@ def schedule_dates(rule: str, start_day: date, end_day: date):
                     "4th": 4, "fourth": 4, "5th": 5, "fifth": 5, "last": -1}[word])
     day = start_day
     while day <= end_day:
-        if day.weekday() == weekday:
-            nth = (day.day - 1) // 7 + 1
+        if day.weekday() == weekday and day.day >= from_day:
+            nth = (day.day - from_day) // 7 + 1
             last = (day + timedelta(days=7)).month != day.month
             if nth in wanted or (-1 in wanted and last):
                 yield day
@@ -1083,7 +1088,7 @@ def schedule_events(src, start_day, end_day, tz):
             days = [d if isinstance(d, date) else date.fromisoformat(str(d)) for d in mtg["dates"]]
             days = [d for d in days if start_day <= d <= end_day]
         else:
-            days = schedule_dates(mtg["when"], start_day, end_day)
+            days = schedule_dates(mtg["when"], start_day, end_day, int(mtg.get("from_day", 1)))
         for day in days:
             if mtg.get("shift_days"):
                 # e.g. a work session held the Monday of the week of a
