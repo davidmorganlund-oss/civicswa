@@ -4,7 +4,7 @@ PRODID:-//CivicsWA//Public meetings//EN
 X-WR-CALNAME:CivicsWA Wahkiakum County
 BEGIN:VEVENT
 UID:29075791a0e4@civicswa
-DTSTAMP:20261209T175105Z
+DTSTAMP:20261209T175931Z
 DTSTART:20261215T173000Z
 DTEND:20261215T183000Z
 SUMMARY:Board of County Commissioners (Wahkiakum County)
@@ -12,8 +12,17 @@ LOCATION:Commissioners Meeting Room\, 3rd floor\, County Courthouse\, 64 Main St
 URL:https://www.co.wahkiakum.wa.us/257/Board-of-County-Commissioners
 END:VEVENT
 BEGIN:VEVENT
+UID:eb8c43bd008f@civicswa
+DTSTAMP:20261209T175931Z
+DTSTART:20261222T020000Z
+DTEND:20261222T030000Z
+SUMMARY:Town Council Meeting (Town of Cathlamet)
+LOCATION:Cathlamet Town Hall\, 100 Main St.\, Cathlamet
+URL:https://www.townofcathlamet.com/agendas-minutes
+END:VEVENT
+BEGIN:VEVENT
 UID:3a01dc15da41@civicswa
-DTSTAMP:20261209T175105Z
+DTSTAMP:20261209T175931Z
 DTSTART:20261222T173000Z
 DTEND:20261222T183000Z
 SUMMARY:Board of County Commissioners (Wahkiakum County)
@@ -22,7 +31,7 @@ URL:https://www.co.wahkiakum.wa.us/257/Board-of-County-Commissioners
 END:VEVENT
 BEGIN:VEVENT
 UID:431e22904ff2@civicswa
-DTSTAMP:20261209T175105Z
+DTSTAMP:20261209T175931Z
 DTSTART:20270105T173000Z
 DTEND:20270105T183000Z
 SUMMARY:Board of County Commissioners (Wahkiakum County)
@@ -31,7 +40,7 @@ URL:https://www.co.wahkiakum.wa.us/257/Board-of-County-Commissioners
 END:VEVENT
 BEGIN:VEVENT
 UID:817ead2f16a4@civicswa
-DTSTAMP:20261209T175105Z
+DTSTAMP:20261209T175931Z
 DTSTART:20270112T173000Z
 DTEND:20270112T183000Z
 SUMMARY:Board of County Commissioners (Wahkiakum County)
@@ -40,7 +49,7 @@ URL:https://www.co.wahkiakum.wa.us/257/Board-of-County-Commissioners
 END:VEVENT
 BEGIN:VEVENT
 UID:d524499aa1c1@civicswa
-DTSTAMP:20261209T175105Z
+DTSTAMP:20261209T175931Z
 DTSTART:20270119T173000Z
 DTEND:20270119T183000Z
 SUMMARY:Board of County Commissioners (Wahkiakum County)
@@ -48,8 +57,17 @@ LOCATION:Commissioners Meeting Room\, 3rd floor\, County Courthouse\, 64 Main St
 URL:https://www.co.wahkiakum.wa.us/257/Board-of-County-Commissioners
 END:VEVENT
 BEGIN:VEVENT
+UID:d08a1243c508@civicswa
+DTSTAMP:20261209T175931Z
+DTSTART:20270120T020000Z
+DTEND:20270120T030000Z
+SUMMARY:Town Council Meeting (Town of Cathlamet)
+LOCATION:Cathlamet Town Hall\, 100 Main St.\, Cathlamet
+URL:https://www.townofcathlamet.com/agendas-minutes
+END:VEVENT
+BEGIN:VEVENT
 UID:eb5d86616bb5@civicswa
-DTSTAMP:20261209T175105Z
+DTSTAMP:20261209T175931Z
 DTSTART:20270126T173000Z
 DTEND:20270126T183000Z
 SUMMARY:Board of County Commissioners (Wahkiakum County)
@@ -58,7 +76,7 @@ URL:https://www.co.wahkiakum.wa.us/257/Board-of-County-Commissioners
 END:VEVENT
 BEGIN:VEVENT
 UID:63030e4cd837@civicswa
-DTSTAMP:20261209T175105Z
+DTSTAMP:20261209T175931Z
 DTSTART:20270202T173000Z
 DTEND:20270202T183000Z
 SUMMARY:Board of County Commissioners (Wahkiakum County)

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T09:51:05-08:00",
+ "generated": "2026-12-09T09:59:31-08:00",
  "events": [
   {
    "id": "f74ca37adbde",
@@ -3493,7 +3493,7 @@
    "agenda_src": "https://clallamcowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7695,plainText=false)"
   },
   {
-   "id": "d86d269efbb6",
+   "id": "4ca839f8376e",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -3504,7 +3504,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10147",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10132",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -5601,6 +5601,23 @@
    "cancelled": false
   },
   {
+   "id": "dc1c7ede7e34",
+   "title": "City Council Meeting",
+   "host": "City of Asotin",
+   "source": "asotin",
+   "area": "Asotin",
+   "county": "Asotin",
+   "category": "council",
+   "start": "2026-12-14T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Asotin City Hall",
+   "url": "https://codepublishing.com/WA/Asotin/html/Asotin02/Asotin0204.html",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "74071402a510",
    "title": "Duvall Cultural Commission Meeting",
    "host": "City of Duvall",
@@ -6098,6 +6115,23 @@
    "url": "https://othellowa.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=736",
    "agenda_url": "",
    "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "db7c1d5399b3",
+   "title": "City Council Workshop",
+   "host": "City of Port Townsend",
+   "source": "port-townsend",
+   "area": "Port Townsend",
+   "county": "Jefferson",
+   "category": "council",
+   "start": "2026-12-14T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, Historic City Hall, 540 Water St., Port Townsend",
+   "url": "https://cityofpt.us/citycouncil",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
   },
   {
@@ -6608,6 +6642,23 @@
    "cancelled": false
   },
   {
+   "id": "44e09d6dea08",
+   "title": "City Council Meeting",
+   "host": "City of Clarkston",
+   "source": "clarkston",
+   "area": "Clarkston",
+   "county": "Asotin",
+   "category": "council",
+   "start": "2026-12-14T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, Clarkston City Hall",
+   "url": "https://clarkston-wa.com/departments/city-clerk/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "af35f43df5fd",
    "title": "City Council Meeting",
    "host": "City of Enumclaw",
@@ -6942,7 +6993,7 @@
    "cancelled": false
   },
   {
-   "id": "49a8785638a0",
+   "id": "f3347445886c",
    "title": "School Connections - Vinland Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -6953,7 +7004,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10144",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10130",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -7127,6 +7178,23 @@
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
+  },
+  {
+   "id": "b65933d3977d",
+   "title": "Finance, Native Communities, and Tribal Governments Committee",
+   "host": "City of Seattle",
+   "source": "seattle",
+   "area": "Seattle",
+   "county": "King",
+   "category": "council",
+   "start": "2026-12-15T09:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104",
+   "url": "https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6954&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C",
+   "agenda_url": "",
+   "note": "Cancellation Notice",
+   "cancelled": true
   },
   {
    "id": "c14361b591cd",
@@ -8647,6 +8715,23 @@
    "url": "https://richlandwa.portal.civicclerk.com/event/6097/overview",
    "agenda_url": "",
    "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "0412b36c2f56",
+   "title": "City Council Business Meeting",
+   "host": "City of Shelton",
+   "source": "shelton",
+   "area": "Shelton",
+   "county": "Mason",
+   "category": "council",
+   "start": "2026-12-15T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Shelton Civic Center, 525 W. Cota St., Shelton",
+   "url": "https://sheltonwa.gov/government/city_council/joining_a_hybrid_meeting.php",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
   },
   {
@@ -11000,6 +11085,23 @@
    "cancelled": false
   },
   {
+   "id": "f4de07074c01",
+   "title": "Town Council Meeting",
+   "host": "Town of Ione",
+   "source": "ione",
+   "area": "Ione",
+   "county": "Pend Oreille",
+   "category": "council",
+   "start": "2026-12-16T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, 208 Blackwell St., Ione",
+   "url": "https://www.ionewa.gov/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "73a0b6337923",
    "title": "Board Meetings",
    "host": "Thurston County",
@@ -12629,6 +12731,23 @@
    "cancelled": false
   },
   {
+   "id": "3f2307b4df6d",
+   "title": "City Council Meeting",
+   "host": "City of Republic",
+   "source": "republic",
+   "area": "Republic",
+   "county": "Ferry",
+   "category": "council",
+   "start": "2026-12-21T17:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Republic City Hall, 987 S. Clark Ave., Republic",
+   "url": "https://www.cityofrepublic.org/meeting-minutes-agendas",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "eacf720a251c",
    "title": "Arts Commission Meeting",
    "host": "City of Snoqualmie",
@@ -12816,6 +12935,40 @@
    "cancelled": false
   },
   {
+   "id": "d676e99c97cc",
+   "title": "City Council Meeting",
+   "host": "City of Newport",
+   "source": "newport",
+   "area": "Newport",
+   "county": "Pend Oreille",
+   "category": "council",
+   "start": "2026-12-21T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Newport City Hall, 200 S. Washington Ave., Newport",
+   "url": "https://newport-wa.org/city-administration/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
+   "id": "e5f57d96fb9c",
+   "title": "City Council Business Meeting",
+   "host": "City of Port Townsend",
+   "source": "port-townsend",
+   "area": "Port Townsend",
+   "county": "Jefferson",
+   "category": "council",
+   "start": "2026-12-21T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, Historic City Hall, 540 Water St., Port Townsend",
+   "url": "https://cityofpt.us/citycouncil",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "27fef980d61a",
    "title": "City Council Meeting",
    "host": "City of Sumner",
@@ -12966,6 +13119,23 @@
    "url": "https://www.ridgefieldsd.org/",
    "agenda_url": "",
    "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "eb8c43bd008f",
+   "title": "Town Council Meeting",
+   "host": "Town of Cathlamet",
+   "source": "cathlamet",
+   "area": "Cathlamet",
+   "county": "Wahkiakum",
+   "category": "council",
+   "start": "2026-12-21T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Cathlamet Town Hall, 100 Main St., Cathlamet",
+   "url": "https://www.townofcathlamet.com/agendas-minutes",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
   },
   {
@@ -14227,6 +14397,23 @@
    "all_day": false,
    "location": "Council Chambers, SeaTac City Hall, 4800 S. 188th St.",
    "url": "https://www.seatacwa.gov/Council-and-departments/City-Council/Upcoming-Council-meetings",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
+   "id": "77e8e107504f",
+   "title": "City Council Study Session",
+   "host": "City of Shelton",
+   "source": "shelton",
+   "area": "Shelton",
+   "county": "Mason",
+   "category": "council",
+   "start": "2026-12-22T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Shelton Civic Center, 525 W. Cota St., Shelton",
+   "url": "https://sheltonwa.gov/government/city_council/joining_a_hybrid_meeting.php",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
@@ -15893,6 +16080,23 @@
    "cancelled": false
   },
   {
+   "id": "422b448e4186",
+   "title": "City Council Meeting",
+   "host": "City of Asotin",
+   "source": "asotin",
+   "area": "Asotin",
+   "county": "Asotin",
+   "category": "council",
+   "start": "2026-12-28T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Asotin City Hall",
+   "url": "https://codepublishing.com/WA/Asotin/html/Asotin02/Asotin0204.html",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "ef8787eb5ff9",
    "title": "Climate Change Advisory Committee Meeting",
    "host": "City of Bainbridge Island",
@@ -16335,6 +16539,23 @@
    "cancelled": false
   },
   {
+   "id": "de7c20cc93ce",
+   "title": "City Council Meeting",
+   "host": "City of Clarkston",
+   "source": "clarkston",
+   "area": "Clarkston",
+   "county": "Asotin",
+   "category": "council",
+   "start": "2026-12-28T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, Clarkston City Hall",
+   "url": "https://clarkston-wa.com/departments/city-clerk/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "e96226a5c325",
    "title": "City Council Meeting",
    "host": "City of Enumclaw",
@@ -16454,7 +16675,7 @@
    "cancelled": false
   },
   {
-   "id": "cac5cb08d6da",
+   "id": "128864a248dd",
    "title": "Board Regular Session Meeting",
    "host": "Naches Valley School District",
    "source": "naches-valley-schools",
@@ -17474,6 +17695,23 @@
    "cancelled": false
   },
   {
+   "id": "e98245faf9b1",
+   "title": "City Council Meeting",
+   "host": "City of Republic",
+   "source": "republic",
+   "area": "Republic",
+   "county": "Ferry",
+   "category": "council",
+   "start": "2027-01-04T17:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Republic City Hall, 987 S. Clark Ave., Republic",
+   "url": "https://www.cityofrepublic.org/meeting-minutes-agendas",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "6dba2caa20e2",
    "title": "Public Safety Committee Meeting",
    "host": "City of Snoqualmie",
@@ -17607,6 +17845,40 @@
    "url": "https://edgewoodwa.portal.civicclerk.com/event/1278/overview",
    "agenda_url": "",
    "note": "1st Monday of each month at 6:00pm",
+   "cancelled": false
+  },
+  {
+   "id": "18e8083ff222",
+   "title": "City Council Meeting",
+   "host": "City of Newport",
+   "source": "newport",
+   "area": "Newport",
+   "county": "Pend Oreille",
+   "category": "council",
+   "start": "2027-01-04T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Newport City Hall, 200 S. Washington Ave., Newport",
+   "url": "https://newport-wa.org/city-administration/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
+   "id": "3d5334af9c58",
+   "title": "City Council Business Meeting",
+   "host": "City of Port Townsend",
+   "source": "port-townsend",
+   "area": "Port Townsend",
+   "county": "Jefferson",
+   "category": "council",
+   "start": "2027-01-04T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, Historic City Hall, 540 Water St., Port Townsend",
+   "url": "https://cityofpt.us/citycouncil",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
   },
   {
@@ -18749,6 +19021,23 @@
    "cancelled": false
   },
   {
+   "id": "4f92442bbae8",
+   "title": "City Council Meeting",
+   "host": "City of Pomeroy",
+   "source": "pomeroy",
+   "area": "Pomeroy",
+   "county": "Garfield",
+   "category": "council",
+   "start": "2027-01-05T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, Pomeroy City Hall, 80 N. 7th St., Pomeroy",
+   "url": "https://www.cityofpomeroy1.com/city-council-minutes",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "0a5f38e58498",
    "title": "Planning Commission Meeting",
    "host": "City of Port Orchard",
@@ -18780,6 +19069,23 @@
    "url": "https://richlandwa.portal.civicclerk.com/event/6135/overview",
    "agenda_url": "",
    "note": "1st Tuesday of the Month",
+   "cancelled": false
+  },
+  {
+   "id": "3f52b4ba5c6f",
+   "title": "City Council Business Meeting",
+   "host": "City of Shelton",
+   "source": "shelton",
+   "area": "Shelton",
+   "county": "Mason",
+   "category": "council",
+   "start": "2027-01-05T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Shelton Civic Center, 525 W. Cota St., Shelton",
+   "url": "https://sheltonwa.gov/government/city_council/joining_a_hybrid_meeting.php",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
   },
   {
@@ -18831,6 +19137,23 @@
    "url": "https://www.bingenwashington.org/Calendar.aspx",
    "agenda_url": "",
    "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "424625a58fa3",
+   "title": "Town Council Meeting",
+   "host": "Town of Cusick",
+   "source": "cusick",
+   "area": "Cusick",
+   "county": "Pend Oreille",
+   "category": "council",
+   "start": "2027-01-05T18:00:00-08:00",
+   "end": "2027-01-05T20:00:00-08:00",
+   "all_day": false,
+   "location": "Cusick Town Hall and Community Center, 111 First Ave., Cusick",
+   "url": "https://www.townofcusick.com/meetings/recent",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
   },
   {
@@ -19681,6 +20004,23 @@
    "url": "https://granitefallswa.portal.civicclerk.com/event/2170/overview",
    "agenda_url": "",
    "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "7be20d4719c9",
+   "title": "Town Council Meeting",
+   "host": "Town of Ione",
+   "source": "ione",
+   "area": "Ione",
+   "county": "Pend Oreille",
+   "category": "council",
+   "start": "2027-01-06T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, 208 Blackwell St., Ione",
+   "url": "https://www.ionewa.gov/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
   },
   {
@@ -20826,6 +21166,23 @@
    "cancelled": false
   },
   {
+   "id": "aee22d355a8f",
+   "title": "City Council Meeting",
+   "host": "City of Asotin",
+   "source": "asotin",
+   "area": "Asotin",
+   "county": "Asotin",
+   "category": "council",
+   "start": "2027-01-11T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Asotin City Hall",
+   "url": "https://codepublishing.com/WA/Asotin/html/Asotin02/Asotin0204.html",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "6b8c58f96852",
    "title": "City Council Regular Meeting",
    "host": "City of Burien",
@@ -21078,6 +21435,23 @@
    "url": "https://othellowa.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=767",
    "agenda_url": "",
    "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "b73416920d0d",
+   "title": "City Council Workshop",
+   "host": "City of Port Townsend",
+   "source": "port-townsend",
+   "area": "Port Townsend",
+   "county": "Jefferson",
+   "category": "council",
+   "start": "2027-01-11T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, Historic City Hall, 540 Water St., Port Townsend",
+   "url": "https://cityofpt.us/citycouncil",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
   },
   {
@@ -21472,6 +21846,23 @@
    "cancelled": false
   },
   {
+   "id": "9a448787502b",
+   "title": "City Council Meeting",
+   "host": "City of Clarkston",
+   "source": "clarkston",
+   "area": "Clarkston",
+   "county": "Asotin",
+   "category": "council",
+   "start": "2027-01-11T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, Clarkston City Hall",
+   "url": "https://clarkston-wa.com/departments/city-clerk/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "3437a2a4e9e3",
    "title": "City Council Meeting (study session)",
    "host": "City of Lakewood",
@@ -21608,7 +21999,7 @@
    "cancelled": false
   },
   {
-   "id": "284ecef6e0f3",
+   "id": "dcdea9ceff2e",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -21619,7 +22010,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10148",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10131",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -22645,6 +23036,23 @@
    "cancelled": false
   },
   {
+   "id": "dbc92e81e6b5",
+   "title": "City Council Meeting",
+   "host": "City of Dayton",
+   "source": "dayton",
+   "area": "Dayton",
+   "county": "Columbia",
+   "category": "council",
+   "start": "2027-01-12T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Dayton City Hall, 111 S. 1st St., Dayton",
+   "url": "https://daytonwa.com/inside-city-hall/departments/city-clerk/public-notices",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "6c8a22b8c9d9",
    "title": "City Council Meeting",
    "host": "City of DuPont",
@@ -22742,6 +23150,23 @@
    "all_day": false,
    "location": "Council Chambers, SeaTac City Hall, 4800 S. 188th St.",
    "url": "https://www.seatacwa.gov/Council-and-departments/City-Council/Upcoming-Council-meetings",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
+   "id": "9e66affb5801",
+   "title": "City Council Study Session",
+   "host": "City of Shelton",
+   "source": "shelton",
+   "area": "Shelton",
+   "county": "Mason",
+   "category": "council",
+   "start": "2027-01-12T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Shelton Civic Center, 525 W. Cota St., Shelton",
+   "url": "https://sheltonwa.gov/government/city_council/joining_a_hybrid_meeting.php",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
@@ -26317,6 +26742,23 @@
    "cancelled": false
   },
   {
+   "id": "39fdae775546",
+   "title": "City Council Meeting",
+   "host": "City of Republic",
+   "source": "republic",
+   "area": "Republic",
+   "county": "Ferry",
+   "category": "council",
+   "start": "2027-01-19T17:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Republic City Hall, 987 S. Clark Ave., Republic",
+   "url": "https://www.cityofrepublic.org/meeting-minutes-agendas",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. The regular date falls on a holiday, so state law moves the meeting to the next business day. The host may set a different date.",
+   "cancelled": false
+  },
+  {
    "id": "4f9e31f10f39",
    "title": "School Board Work/Study Session",
    "host": "Federal Way Public Schools",
@@ -26691,6 +27133,40 @@
    "cancelled": false
   },
   {
+   "id": "690559eb8900",
+   "title": "City Council Meeting",
+   "host": "City of Newport",
+   "source": "newport",
+   "area": "Newport",
+   "county": "Pend Oreille",
+   "category": "council",
+   "start": "2027-01-19T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Newport City Hall, 200 S. Washington Ave., Newport",
+   "url": "https://newport-wa.org/city-administration/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. The regular date falls on a holiday, so state law moves the meeting to the next business day. The host may set a different date.",
+   "cancelled": false
+  },
+  {
+   "id": "4bf67fcaa275",
+   "title": "City Council Business Meeting",
+   "host": "City of Port Townsend",
+   "source": "port-townsend",
+   "area": "Port Townsend",
+   "county": "Jefferson",
+   "category": "council",
+   "start": "2027-01-19T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, Historic City Hall, 540 Water St., Port Townsend",
+   "url": "https://cityofpt.us/citycouncil",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. The regular date falls on a holiday, so state law moves the meeting to the next business day. The host may set a different date.",
+   "cancelled": false
+  },
+  {
    "id": "10a54a7327ff",
    "title": "City Council Regular Meeting",
    "host": "City of Richland",
@@ -26705,6 +27181,23 @@
    "url": "https://richlandwa.portal.civicclerk.com/event/6148/overview",
    "agenda_url": "",
    "note": "3rd Tuesday of the Month",
+   "cancelled": false
+  },
+  {
+   "id": "cf105e99449f",
+   "title": "City Council Business Meeting",
+   "host": "City of Shelton",
+   "source": "shelton",
+   "area": "Shelton",
+   "county": "Mason",
+   "category": "council",
+   "start": "2027-01-19T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Shelton Civic Center, 525 W. Cota St., Shelton",
+   "url": "https://sheltonwa.gov/government/city_council/joining_a_hybrid_meeting.php",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
   },
   {
@@ -26943,6 +27436,23 @@
    "url": "https://www.bingenwashington.org/Calendar.aspx",
    "agenda_url": "",
    "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "d08a1243c508",
+   "title": "Town Council Meeting",
+   "host": "Town of Cathlamet",
+   "source": "cathlamet",
+   "area": "Cathlamet",
+   "county": "Wahkiakum",
+   "category": "council",
+   "start": "2027-01-19T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Cathlamet Town Hall, 100 Main St., Cathlamet",
+   "url": "https://www.townofcathlamet.com/agendas-minutes",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. The regular date falls on a holiday, so state law moves the meeting to the next business day. The host may set a different date.",
    "cancelled": false
   },
   {
@@ -28391,6 +28901,23 @@
    "cancelled": false
   },
   {
+   "id": "b5a525f2077f",
+   "title": "Town Council Meeting",
+   "host": "Town of Ione",
+   "source": "ione",
+   "area": "Ione",
+   "county": "Pend Oreille",
+   "category": "council",
+   "start": "2027-01-20T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, 208 Blackwell St., Ione",
+   "url": "https://www.ionewa.gov/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "9c9fe836f67e",
    "title": "Lodging Tax & Events Committee",
    "host": "City of Cle Elum",
@@ -28782,7 +29309,7 @@
    "cancelled": false
   },
   {
-   "id": "2be6909de11d",
+   "id": "90e57fddb773",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28793,7 +29320,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10146",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10139",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -29493,6 +30020,23 @@
    "url": "https://www.benge.wednet.edu/",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. Meetings start at 5:15 p.m. in winter and 6 p.m. in spring and summer.",
+   "cancelled": false
+  },
+  {
+   "id": "09c301cbfa2e",
+   "title": "City Council Meeting",
+   "host": "City of Asotin",
+   "source": "asotin",
+   "area": "Asotin",
+   "county": "Asotin",
+   "category": "council",
+   "start": "2027-01-25T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Asotin City Hall",
+   "url": "https://codepublishing.com/WA/Asotin/html/Asotin02/Asotin0204.html",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
   },
   {
@@ -30329,6 +30873,23 @@
    "cancelled": false
   },
   {
+   "id": "862b87d58728",
+   "title": "City Council Meeting",
+   "host": "City of Clarkston",
+   "source": "clarkston",
+   "area": "Clarkston",
+   "county": "Asotin",
+   "category": "council",
+   "start": "2027-01-25T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, Clarkston City Hall",
+   "url": "https://clarkston-wa.com/departments/city-clerk/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "48c57d11e0a0",
    "title": "City Council Meeting",
    "host": "City of Marysville",
@@ -30431,7 +30992,7 @@
    "cancelled": false
   },
   {
-   "id": "435412af9da2",
+   "id": "992800225e0c",
    "title": "Board Regular Session Meeting",
    "host": "Naches Valley School District",
    "source": "naches-valley-schools",
@@ -31429,6 +31990,23 @@
    "all_day": false,
    "location": "Council Chambers, SeaTac City Hall, 4800 S. 188th St.",
    "url": "https://www.seatacwa.gov/Council-and-departments/City-Council/Upcoming-Council-meetings",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
+   "id": "68966803643f",
+   "title": "City Council Study Session",
+   "host": "City of Shelton",
+   "source": "shelton",
+   "area": "Shelton",
+   "county": "Mason",
+   "category": "council",
+   "start": "2027-01-26T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Shelton Civic Center, 525 W. Cota St., Shelton",
+   "url": "https://sheltonwa.gov/government/city_council/joining_a_hybrid_meeting.php",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
@@ -34409,6 +34987,23 @@
    "cancelled": false
   },
   {
+   "id": "4643dbf19b0e",
+   "title": "City Council Meeting",
+   "host": "City of Republic",
+   "source": "republic",
+   "area": "Republic",
+   "county": "Ferry",
+   "category": "council",
+   "start": "2027-02-01T17:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Republic City Hall, 987 S. Clark Ave., Republic",
+   "url": "https://www.cityofrepublic.org/meeting-minutes-agendas",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "f1deb2942d5d",
    "title": "Board Meeting",
    "host": "Sequim School District",
@@ -34525,6 +35120,40 @@
    "url": "https://edgewoodwa.portal.civicclerk.com/event/1279/overview",
    "agenda_url": "",
    "note": "1st Monday of each month at 6:00pm",
+   "cancelled": false
+  },
+  {
+   "id": "17b7bfbcdbea",
+   "title": "City Council Meeting",
+   "host": "City of Newport",
+   "source": "newport",
+   "area": "Newport",
+   "county": "Pend Oreille",
+   "category": "council",
+   "start": "2027-02-01T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Newport City Hall, 200 S. Washington Ave., Newport",
+   "url": "https://newport-wa.org/city-administration/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
+   "id": "5c3e019d17c8",
+   "title": "City Council Business Meeting",
+   "host": "City of Port Townsend",
+   "source": "port-townsend",
+   "area": "Port Townsend",
+   "county": "Jefferson",
+   "category": "council",
+   "start": "2027-02-01T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, Historic City Hall, 540 Water St., Port Townsend",
+   "url": "https://cityofpt.us/citycouncil",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
   },
   {
@@ -34817,7 +35446,7 @@
    "cancelled": false
   },
   {
-   "id": "a2864432ae2c",
+   "id": "9628a9d94d5e",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -34828,7 +35457,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10145",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10140",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -35531,6 +36160,23 @@
    "cancelled": false
   },
   {
+   "id": "6c6b9cb4980b",
+   "title": "City Council Business Meeting",
+   "host": "City of Shelton",
+   "source": "shelton",
+   "area": "Shelton",
+   "county": "Mason",
+   "category": "council",
+   "start": "2027-02-02T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Shelton Civic Center, 525 W. Cota St., Shelton",
+   "url": "https://sheltonwa.gov/government/city_council/joining_a_hybrid_meeting.php",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false
+  },
+  {
    "id": "ca52807f9bd7",
    "title": "Chase Youth Commission",
    "host": "City of Spokane boards and commissions",
@@ -35596,6 +36242,23 @@
    "url": "https://www.bingenwashington.org/Calendar.aspx",
    "agenda_url": "",
    "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "99ba4da38267",
+   "title": "Town Council Meeting",
+   "host": "Town of Cusick",
+   "source": "cusick",
+   "area": "Cusick",
+   "county": "Pend Oreille",
+   "category": "council",
+   "start": "2027-02-02T18:00:00-08:00",
+   "end": "2027-02-02T20:00:00-08:00",
+   "all_day": false,
+   "location": "Cusick Town Hall and Community Center, 111 First Ave., Cusick",
+   "url": "https://www.townofcusick.com/meetings/recent",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
   },
   {
@@ -36378,6 +37041,23 @@
    "url": "https://granitefallswa.portal.civicclerk.com/event/2171/overview",
    "agenda_url": "",
    "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "22d3e317caad",
+   "title": "Town Council Meeting",
+   "host": "Town of Ione",
+   "source": "ione",
+   "area": "Ione",
+   "county": "Pend Oreille",
+   "category": "council",
+   "start": "2027-02-03T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, 208 Blackwell St., Ione",
+   "url": "https://www.ionewa.gov/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false
   },
   {

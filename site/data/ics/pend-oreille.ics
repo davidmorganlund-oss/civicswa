@@ -4,7 +4,7 @@ PRODID:-//CivicsWA//Public meetings//EN
 X-WR-CALNAME:CivicsWA Pend Oreille County
 BEGIN:VEVENT
 UID:4221752e39ad@civicswa
-DTSTAMP:20261209T175105Z
+DTSTAMP:20261209T175931Z
 DTSTART:20261209T220000Z
 DTEND:20261210T000000Z
 SUMMARY:POC Noxious Weed Board Meeting (Pend Oreille County)
@@ -13,7 +13,7 @@ URL:https://www.pendoreille.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:3663987b2e1d@civicswa
-DTSTAMP:20261209T175105Z
+DTSTAMP:20261209T175931Z
 DTSTART:20261216T210000Z
 DTEND:20261216T220000Z
 SUMMARY:Board of County Commissioners Meeting* Postponed (Pend Oreille County)
@@ -22,7 +22,7 @@ URL:https://www.pendoreille.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:a0d6133ae7b8@civicswa
-DTSTAMP:20261209T175105Z
+DTSTAMP:20261209T175931Z
 DTSTART:20261216T210000Z
 DTEND:20261216T220000Z
 SUMMARY:Parks & Recreation Advisory Board Monthly Meeting *Postponed (Pend Oreille County)
@@ -30,8 +30,26 @@ LOCATION:
 URL:https://www.pendoreille.gov/
 END:VEVENT
 BEGIN:VEVENT
+UID:f4de07074c01@civicswa
+DTSTAMP:20261209T175931Z
+DTSTART:20261217T030000Z
+DTEND:20261217T040000Z
+SUMMARY:Town Council Meeting (Town of Ione)
+LOCATION:Council Chambers\, 208 Blackwell St.\, Ione
+URL:https://www.ionewa.gov/
+END:VEVENT
+BEGIN:VEVENT
+UID:d676e99c97cc@civicswa
+DTSTAMP:20261209T175931Z
+DTSTART:20261222T020000Z
+DTEND:20261222T030000Z
+SUMMARY:City Council Meeting (City of Newport)
+LOCATION:Newport City Hall\, 200 S. Washington Ave.\, Newport
+URL:https://newport-wa.org/city-administration/
+END:VEVENT
+BEGIN:VEVENT
 UID:c533a6ccca28@civicswa
-DTSTAMP:20261209T175105Z
+DTSTAMP:20261209T175931Z
 DTSTART:20261229T010000Z
 DTEND:20261229T030000Z
 SUMMARY:CANCELLED: December 2026 Board Meeting (Cusick School District)
@@ -39,12 +57,84 @@ LOCATION:
 URL:https://www.cusick.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
+UID:18e8083ff222@civicswa
+DTSTAMP:20261209T175931Z
+DTSTART:20270105T020000Z
+DTEND:20270105T030000Z
+SUMMARY:City Council Meeting (City of Newport)
+LOCATION:Newport City Hall\, 200 S. Washington Ave.\, Newport
+URL:https://newport-wa.org/city-administration/
+END:VEVENT
+BEGIN:VEVENT
+UID:424625a58fa3@civicswa
+DTSTAMP:20261209T175931Z
+DTSTART:20270106T020000Z
+DTEND:20270106T040000Z
+SUMMARY:Town Council Meeting (Town of Cusick)
+LOCATION:Cusick Town Hall and Community Center\, 111 First Ave.\, Cusick
+URL:https://www.townofcusick.com/meetings/recent
+END:VEVENT
+BEGIN:VEVENT
+UID:7be20d4719c9@civicswa
+DTSTAMP:20261209T175931Z
+DTSTART:20270107T030000Z
+DTEND:20270107T040000Z
+SUMMARY:Town Council Meeting (Town of Ione)
+LOCATION:Council Chambers\, 208 Blackwell St.\, Ione
+URL:https://www.ionewa.gov/
+END:VEVENT
+BEGIN:VEVENT
+UID:690559eb8900@civicswa
+DTSTAMP:20261209T175931Z
+DTSTART:20270120T020000Z
+DTEND:20270120T030000Z
+SUMMARY:City Council Meeting (City of Newport)
+LOCATION:Newport City Hall\, 200 S. Washington Ave.\, Newport
+URL:https://newport-wa.org/city-administration/
+END:VEVENT
+BEGIN:VEVENT
+UID:b5a525f2077f@civicswa
+DTSTAMP:20261209T175931Z
+DTSTART:20270121T030000Z
+DTEND:20270121T040000Z
+SUMMARY:Town Council Meeting (Town of Ione)
+LOCATION:Council Chambers\, 208 Blackwell St.\, Ione
+URL:https://www.ionewa.gov/
+END:VEVENT
+BEGIN:VEVENT
 UID:162266597d83@civicswa
-DTSTAMP:20261209T175105Z
+DTSTAMP:20261209T175931Z
 DTSTART:20270126T010000Z
 DTEND:20270126T030000Z
 SUMMARY:January 2027 Board Meeting (Cusick School District)
 LOCATION:
 URL:https://www.cusick.wednet.edu/
+END:VEVENT
+BEGIN:VEVENT
+UID:17b7bfbcdbea@civicswa
+DTSTAMP:20261209T175931Z
+DTSTART:20270202T020000Z
+DTEND:20270202T030000Z
+SUMMARY:City Council Meeting (City of Newport)
+LOCATION:Newport City Hall\, 200 S. Washington Ave.\, Newport
+URL:https://newport-wa.org/city-administration/
+END:VEVENT
+BEGIN:VEVENT
+UID:99ba4da38267@civicswa
+DTSTAMP:20261209T175931Z
+DTSTART:20270203T020000Z
+DTEND:20270203T040000Z
+SUMMARY:Town Council Meeting (Town of Cusick)
+LOCATION:Cusick Town Hall and Community Center\, 111 First Ave.\, Cusick
+URL:https://www.townofcusick.com/meetings/recent
+END:VEVENT
+BEGIN:VEVENT
+UID:22d3e317caad@civicswa
+DTSTAMP:20261209T175931Z
+DTSTART:20270204T030000Z
+DTEND:20270204T040000Z
+SUMMARY:Town Council Meeting (Town of Ione)
+LOCATION:Council Chambers\, 208 Blackwell St.\, Ione
+URL:https://www.ionewa.gov/
 END:VEVENT
 END:VCALENDAR
