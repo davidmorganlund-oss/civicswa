@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-09T10:20:55-08:00",
+ "generated": "2026-12-09T17:30:30-08:00",
  "house": [
   {
    "week": "2026-12-07",
    "congress": "119",
-   "updated": "2026-12-09T11:51:21",
+   "updated": "2026-12-09T19:24:57",
    "items": [
     {
      "bill": "S. 2682",
@@ -511,12 +511,52 @@
      "text_url": "https://docs.house.gov/billsthisweek/20261207/PIH-FIAA-4_xml - 702.pdf"
     },
     {
+     "bill": "H.R. 11270",
+     "title": "Farm, Food, and National Security Act of 2026",
+     "category": "Items that may be considered pursuant to a rule",
+     "kind": "rule",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/FFNSA26_01_xml.pdf"
+    },
+    {
      "bill": "H.Res. 1684",
      "title": "Impeaching President Donald J. Trump for high crimes and misdemeanors.",
      "category": "Items that may be considered",
      "kind": "other",
      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1684",
      "text_url": "https://www.congress.gov/119/bills/hres1684/BILLS-119hres1684ih.pdf"
+    },
+    {
+     "bill": "H. Res. 1691",
+     "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+     "category": "Items that may be considered",
+     "kind": "other",
+     "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1691",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119hres_HR11244HR11245_xml.pdf"
+    },
+    {
+     "bill": "H. Res. 1692",
+     "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+     "category": "Items that may be considered",
+     "kind": "other",
+     "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1692",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119hres_S4668_xml.pdf"
+    },
+    {
+     "bill": "H. Res. 1693",
+     "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+     "category": "Items that may be considered",
+     "kind": "other",
+     "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1693",
+     "text_url": "https://docs.house.gov/billsthisweek/20261207/BILLS-119hres_11270_xml.pdf"
+    },
+    {
+     "bill": "H. Con. Res. 126",
+     "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+     "category": "Items that may be considered",
+     "kind": "other",
+     "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126",
+     "text_url": "https://www.congress.gov/119/bills/hconres126/BILLS-119hconres126ih.pdf"
     }
    ],
    "page": "https://docs.house.gov/floor/Default.aspx?date=20261207"
@@ -524,7 +564,7 @@
   {
    "week": "2026-12-14",
    "congress": "119",
-   "updated": "2026-12-08T16:50:22",
+   "updated": "2026-12-09T18:51:57",
    "items": [
     {
      "bill": "S. 4009",
@@ -573,6 +613,86 @@
      "kind": "suspension",
      "url": "https://www.congress.gov/bill/119th-congress/house-bill/255",
      "text_url": "https://www.congress.gov/119/bills/hr255/BILLS-119hr255ih.pdf"
+    },
+    {
+     "bill": "H.J. Res. 152",
+     "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152",
+     "text_url": "https://www.congress.gov/119/bills/hjres152/BILLS-119hjres152ih.pdf"
+    },
+    {
+     "bill": "Senate Amendment to H.R. 4931",
+     "title": "National Park System Long-Term Lease Investment Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "",
+     "text_url": "https://www.congress.gov/119/bills/hr4931/BILLS-119hr4931eas.pdf"
+    },
+    {
+     "bill": "Senate Amendment to H.R. 2317",
+     "title": "Northern Nevada Economic Development and Conservation Act of 2026",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "",
+     "text_url": "https://www.congress.gov/119/bills/hr2317/BILLS-119hr2317eas.pdf"
+    },
+    {
+     "bill": "S. 3219",
+     "title": "Albuquerque Indian School Act of 2026",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3219",
+     "text_url": "https://www.congress.gov/119/bills/s3219/BILLS-119s3219es.pdf"
+    },
+    {
+     "bill": "S. 2273",
+     "title": "Wyoming Education Trust Modernization Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2273",
+     "text_url": "https://www.congress.gov/119/bills/s2273/BILLS-119s2273es.pdf"
+    },
+    {
+     "bill": "H.R. 2805",
+     "title": "PLAN for Broadband Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/2805",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/h2805_rh_xml.pdf"
+    },
+    {
+     "bill": "S. 2666",
+     "title": "Foreign Robocall Elimination Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2666",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119s2666es.pdf"
+    },
+    {
+     "bill": "S. 1092",
+     "title": "WIPPES Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1092",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119s1092es.pdf"
+    },
+    {
+     "bill": "H.R. 6207",
+     "title": "Chip EQUIP Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/6207",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/H.R. 6207, Chip EQUIP Act.pdf"
+    },
+    {
+     "bill": "H.R. 5584",
+     "title": "LIFT AI Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/H5584_RH_xml.pdf"
     }
    ],
    "page": "https://docs.house.gov/floor/Default.aspx?date=20261214"
@@ -1078,6 +1198,22 @@
    "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24946/process-for-establishing-commodity-inspection-service-rates-other-than-rice-and-grain-and-removal-of",
    "significant": false,
    "docket": "AMS-FGIS-26-0265"
+  },
+  {
+   "id": "2026-24900",
+   "title": "Substances Generally Recognized as Safe; Extension of Comment Period",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "abstract": "The Food and Drug Administration (FDA or we) is extending the comment period for the proposed rule titled \"Substances Generally Recognized as Safe\" that appeared in the Federal Register of August 11, 2026. We are taking this action after considering requests for an extension to allow interested parties additional time to submit comments.",
+   "closes": "2027-01-08",
+   "published": "2026-12-09",
+   "comment_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24900/substances-generally-recognized-as-safe-extension-of-comment-period",
+   "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24900/substances-generally-recognized-as-safe-extension-of-comment-period",
+   "significant": true,
+   "docket": "FDA-2025-N-3262"
   },
   {
    "id": "2026-23005",
