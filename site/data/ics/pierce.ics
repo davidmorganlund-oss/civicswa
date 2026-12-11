@@ -3,170 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsWA//Public meetings//EN
 X-WR-CALNAME:CivicsWA Pierce County
 BEGIN:VEVENT
-UID:ee814db4abd8@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261209T233000Z
-DTEND:20261210T003000Z
-SUMMARY:Finance & Personnel Committee (City of Sumner)
-LOCATION:
-URL:https://sumnerwa.portal.civicclerk.com/event/2135/overview
-END:VEVENT
-BEGIN:VEVENT
-UID:9b86fa6e3234@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261209T233000Z
-DTEND:20261210T003000Z
-SUMMARY:Board of Trustees Meeting (Pierce County Library System)
-LOCATION:Location rotates among branches\; see the library's board page
-URL:https://mypcls.org/about-us/board-of-trustees/
-END:VEVENT
-BEGIN:VEVENT
-UID:2699ce7685a1@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T000000Z
-DTEND:20261210T010000Z
-SUMMARY:Community Development Committee (City of Sumner)
-LOCATION:
-URL:https://sumnerwa.portal.civicclerk.com/event/2088/overview
-END:VEVENT
-BEGIN:VEVENT
-UID:c56e6ab4b07d@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T003000Z
-DTEND:20261210T013000Z
-SUMMARY:Infrastructure\, Planning\, and Sustainability Committee (City of Tacoma)
-LOCATION:Webinar Link: www.zoom.us/j/87829056704 Passcode: 614650
-URL:https://cityoftacoma.legistar.com/MeetingDetail.aspx?LEGID=10816&GID=343&G=13864D1C-3F21-43C1-8E51-A93D1669D0F4
-END:VEVENT
-BEGIN:VEVENT
-UID:f01f5d716ed2@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T003000Z
-DTEND:20261210T013000Z
-SUMMARY:Pierce County Ethics Commission Meeting (Pierce County)
-LOCATION:Zoom or Main Branch of the Tacoma Public Library Room - Study Room 102.
-URL:https://www.piercecountywa.gov/Calendar.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:61c9bd75f842@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T010000Z
-DTEND:20261210T030000Z
-SUMMARY:CANCELLED: Personnel Board Meeting - Canceled due to no new business (Pierce County)
-LOCATION:
-URL:https://www.piercecountywa.gov/Calendar.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:b929c97527e7@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T013000Z
-DTEND:20261210T040000Z
-SUMMARY:Library Board of Trustees Meeting (Tacoma Public Library)
-LOCATION:Main Branch\, 1102 Tacoma Avenue South\, Tacoma
-URL:https://tacoma.bibliocommons.com/events/6917b6ab0562322f00304279
-END:VEVENT
-BEGIN:VEVENT
-UID:c7e6fedf0d38@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T020000Z
-DTEND:20261210T030000Z
-SUMMARY:CANCELLED: CANCELED_Parks and Recreation Advisory Board Meeting (City of Edgewood)
-LOCATION:10440 Dom Calata Way E\, Edgewood
-URL:https://edgewoodwa.portal.civicclerk.com/event/1200/overview
-END:VEVENT
-BEGIN:VEVENT
-UID:fa0a5cab5e84@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T020000Z
-DTEND:20261210T030000Z
-SUMMARY:Downtown Neighborhood Association Meeting (City of Lakewood)
-LOCATION:Redeem Church\, 9315 Gravelly Lake Dr SW\, Lakewood\, WA 98499\, USA
-URL:https://cityoflakewood.us/city-council/city-council-agendas/
-END:VEVENT
-BEGIN:VEVENT
-UID:09608f61b362@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T020000Z
-DTEND:20261210T075900Z
-SUMMARY:Planning Commission Meeting (City of Milton)
-LOCATION:1000 Laurel Street Milton WA 98354
-URL:https://www.miltonwa.gov/Calendar.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:ea0ebaddb0ea@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T020000Z
-DTEND:20261210T030000Z
-SUMMARY:Design Commission (City of Sumner)
-LOCATION:
-URL:https://sumnerwa.portal.civicclerk.com/event/2050/overview
-END:VEVENT
-BEGIN:VEVENT
-UID:a40c8117beb2@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T020000Z
-DTEND:20261210T030000Z
-SUMMARY:School Board Study Session (Sumner-Bonney Lake School District)
-LOCATION:District Board Room (and online)
-URL:https://www.sumnersd.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:004af2bc10b5@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T023000Z
-DTEND:20261210T033000Z
-SUMMARY:Planning Commission Meeting (City of Puyallup)
-LOCATION:333 S Meridian Council Chambers\, 5th Floor Puyallup WA 98371
-URL:https://www.puyallupwa.gov/Calendar.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:3bdda1eea72d@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T023000Z
-DTEND:20261210T033000Z
-SUMMARY:School Board Meeting (University Place School District)
-LOCATION:See the district's board page
-URL:https://upsd83.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:61c743f2df3f@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T030000Z
-DTEND:20261210T040000Z
-SUMMARY:School Board Meeting (Eatonville School District)
-LOCATION:Eatonville High School Library\, 302 Mashell Ave. N.\, Eatonville
-URL:https://www.eatonville.wednet.edu/
-END:VEVENT
-BEGIN:VEVENT
-UID:81fb1c2dde4f@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T173000Z
-DTEND:20261210T213000Z
-SUMMARY:Board of Equalization Hearings (Pierce County)
-LOCATION:Board of Equalization Board Room (Annex) - 2401 South 35th Street Rm 176 Tacoma WA 98409
-URL:https://www.piercecountywa.gov/Calendar.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:34ae85aad51e@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261210T210000Z
-DTEND:20261210T230000Z
-SUMMARY:Examiner's Hearing: OSI Investment Group LLC Administrative Appeal\, App. 1076949 (Pierce County)
-LOCATION:Tacoma WA 98405
-URL:https://www.piercecountywa.gov/Calendar.aspx
-END:VEVENT
-BEGIN:VEVENT
-UID:7956478b6102@civicswa
-DTSTAMP:20261210T012927Z
-DTSTART:20261211T000000Z
-DTEND:20261211T020000Z
-SUMMARY:Design Review & Historic Preservation Board Meeting (City of Puyallup)
-LOCATION:333 S Meridian Council Chambers\, 5th Floor Puyallup WA 98371
-URL:https://www.puyallupwa.gov/Calendar.aspx
-END:VEVENT
-BEGIN:VEVENT
 UID:9b9b8eb568b9@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261211T003000Z
 DTEND:20261211T013000Z
 SUMMARY:Forestry\, Arts and Parks Commission (City of Sumner)
@@ -175,7 +13,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/2070/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:c387f0db6325@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261211T003000Z
 DTEND:20261211T013000Z
 SUMMARY:Community Vitality and Safety Committee (City of Tacoma)
@@ -184,7 +22,7 @@ URL:https://cityoftacoma.legistar.com/MeetingDetail.aspx?LEGID=10790&GID=343&G=1
 END:VEVENT
 BEGIN:VEVENT
 UID:e4facaedb3be@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261211T013000Z
 DTEND:20261211T023000Z
 SUMMARY:Design Review Board (City of Gig Harbor)
@@ -193,7 +31,7 @@ URL:https://gigharborwa.portal.civicclerk.com/event/894/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:837ec82cb410@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261211T183000Z
 DTEND:20261211T193000Z
 SUMMARY:Operational Strategy and Administrative Committee (City of Tacoma)
@@ -202,7 +40,7 @@ URL:https://cityoftacoma.legistar.com/MeetingDetail.aspx?LEGID=10967&GID=343&G=1
 END:VEVENT
 BEGIN:VEVENT
 UID:ce19bd14c0fb@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261214T180000Z
 DTEND:20261214T190000Z
 SUMMARY:Board of Commissioners Meeting (Central Pierce Fire & Rescue)
@@ -211,7 +49,7 @@ URL:https://www.centralpiercefire.org/event/board-of-commissioners-meeting-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:4850bc3bea8e@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261214T210000Z
 DTEND:20261214T220000Z
 SUMMARY:Civil Service Commission (City of Ruston)
@@ -220,7 +58,7 @@ URL:https://www.rustonwa.org/event/civil-service-commission-2026-12-14/
 END:VEVENT
 BEGIN:VEVENT
 UID:14f0fcd30e16@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261214T230000Z
 DTEND:20261215T000000Z
 SUMMARY:CANCELLED: Senior Advisory Board (City of Puyallup)
@@ -229,7 +67,7 @@ URL:https://www.puyallupwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:03f3b994f98d@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261214T233000Z
 DTEND:20261215T003000Z
 SUMMARY:Civil Service Commission Meeting (City of Bonney Lake)
@@ -238,7 +76,7 @@ URL:https://bonneylakewa.portal.civicclerk.com/event/1265/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:794ea42a80ab@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261215T000000Z
 DTEND:20261215T010000Z
 SUMMARY:CANCELLED: Admin/Finance/Public Safety Committee (City Hall) (City of Buckley)
@@ -247,7 +85,7 @@ URL:https://www.cityofbuckley.com/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:fbbaf9213479@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261215T000000Z
 DTEND:20261215T000000Z
 SUMMARY:Board of Commissioners Meeting (Pierce Transit)
@@ -256,7 +94,7 @@ URL:https://piercetransit.org/event/board-of-commissioners-meeting-121426/
 END:VEVENT
 BEGIN:VEVENT
 UID:81da3a70ea4c@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261215T010000Z
 DTEND:20261215T075900Z
 SUMMARY:CANCELLED: Tree Advisory Commission Meeting CANCELED (City of DuPont)
@@ -265,7 +103,7 @@ URL:https://www.dupontwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:b8d287b168ea@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261215T013000Z
 DTEND:20261215T023000Z
 SUMMARY:City Council Meeting (City of Gig Harbor)
@@ -274,7 +112,7 @@ URL:https://gigharborwa.portal.civicclerk.com/event/881/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:c8cbb5074ca8@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261215T020000Z
 DTEND:20261215T030000Z
 SUMMARY:Planning Commission Meeting (City of Edgewood)
@@ -283,7 +121,7 @@ URL:https://edgewoodwa.portal.civicclerk.com/event/1188/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:cc5136fd6c99@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261215T020000Z
 DTEND:20261215T075900Z
 SUMMARY:City Council Study Session (City of Milton)
@@ -292,7 +130,7 @@ URL:https://www.miltonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:d88f7e33f06a@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261215T020000Z
 DTEND:20261215T030000Z
 SUMMARY:City Council Study Session (City of Sumner)
@@ -301,7 +139,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/1998/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:18a403a11a2e@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261215T020000Z
 DTEND:20261215T030000Z
 SUMMARY:School Board Regular Meeting (Clover Park School District)
@@ -310,7 +148,7 @@ URL:https://www.cloverpark.k12.wa.us/152970_3
 END:VEVENT
 BEGIN:VEVENT
 UID:b1e423fab9ef@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261215T023000Z
 DTEND:20261215T075900Z
 SUMMARY:Planning Commission Meeting (City of DuPont)
@@ -319,7 +157,7 @@ URL:https://www.dupontwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:1c132884726b@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261215T030000Z
 DTEND:20261215T060000Z
 SUMMARY:City Council Meeting (study session) (City of Lakewood)
@@ -328,7 +166,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:f4b8a229effe@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261215T170000Z
 DTEND:20261215T180000Z
 SUMMARY:Notice of Public Hearing (City of Fircrest)
@@ -337,7 +175,7 @@ URL:https://www.cityoffircrest.net/event/notice-of-public-hearing-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:948b6876e8e3@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
 SUMMARY:Billy Frank Jr. Statue Unveiling Celebration (Community events)
@@ -346,7 +184,7 @@ URL:https://www.washingtonhistory.org/event/billy-frank-jr/
 END:VEVENT
 BEGIN:VEVENT
 UID:9f46ab029d94@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261216T000000Z
 DTEND:20261216T010000Z
 SUMMARY:Public Works Committee (City of Sumner)
@@ -355,7 +193,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/1967/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6f0be3f6977e@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261216T020000Z
 DTEND:20261216T030000Z
 SUMMARY:CANCELLED: City Council Meeting (City of Bonney Lake)
@@ -364,7 +202,7 @@ URL:https://bonneylakewa.portal.civicclerk.com/event/1283/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ff347b94d57d@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261216T020000Z
 DTEND:20261216T040000Z
 SUMMARY:Special City Council Study Session (City of Buckley)
@@ -373,7 +211,7 @@ URL:https://www.cityofbuckley.com/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:a73bfa676de0@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261216T020000Z
 DTEND:20261216T050000Z
 SUMMARY:CANCELLED: City Council Study Session (City of Fife)
@@ -382,7 +220,7 @@ URL:https://www.fifewa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:f6cd40fddfde@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261216T020000Z
 DTEND:20261216T050000Z
 SUMMARY:Town Council (Town of Steilacoom)
@@ -391,7 +229,7 @@ URL:https://townofsteilacoom.org/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:8e20ab8c9f68@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261216T030000Z
 DTEND:20261216T040000Z
 SUMMARY:Regular Meeting of the Bethel School District Board of Directors (Bethel School District)
@@ -400,7 +238,7 @@ URL:https://bethelsd.community.diligentoneplatform.com/Portal/MeetingInformation
 END:VEVENT
 BEGIN:VEVENT
 UID:f82a32681d99@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261216T030000Z
 DTEND:20261216T040000Z
 SUMMARY:Council Study Session (City of Edgewood)
@@ -409,7 +247,7 @@ URL:https://edgewoodwa.portal.civicclerk.com/event/1148/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:5034de37f572@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261216T030000Z
 DTEND:20261216T043000Z
 SUMMARY:Regular City Council Meeting (City of Ruston)
@@ -418,7 +256,7 @@ URL:https://www.rustonwa.org/event/regular-city-council-meeting-2026-12-15/
 END:VEVENT
 BEGIN:VEVENT
 UID:93f56dad02a0@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:Examiner's Hearing: Coastal Creditor Services CUP\, App. 1071913 (Pierce County)
@@ -427,7 +265,7 @@ URL:https://www.piercecountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:0d5f6a91d7bc@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261216T190000Z
 DTEND:20261216T200000Z
 SUMMARY:Public Safety Committee (City of Sumner)
@@ -436,7 +274,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/2119/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:8f9127f609bd@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261217T003000Z
 DTEND:20261217T020000Z
 SUMMARY:Pierce County Developmental Disabilities Advisory Board Meeting (Pierce County)
@@ -445,7 +283,7 @@ URL:https://www.piercecountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:0a7a398fb6bd@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261217T020000Z
 DTEND:20261217T075900Z
 SUMMARY:CANCELLED: Park Board Meeting Canceled (City of Milton)
@@ -454,7 +292,7 @@ URL:https://www.miltonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:9b6c3f6c86e7@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261217T020000Z
 DTEND:20261217T030000Z
 SUMMARY:STEILACOOM HISTORICAL SCHOOL DISTRICT REGULAR BOARD MEETING (Steilacoom Hist. School District)
@@ -463,7 +301,7 @@ URL:https://steilacoom.community.diligentoneplatform.com/Portal/MeetingInformati
 END:VEVENT
 BEGIN:VEVENT
 UID:d26a16d1d12c@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261217T020000Z
 DTEND:20261217T030000Z
 SUMMARY:School Board Meeting (Sumner-Bonney Lake School District)
@@ -472,7 +310,7 @@ URL:https://www.sumnersd.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:d391dfa96394@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261217T210000Z
 DTEND:20261217T230000Z
 SUMMARY:Examiner's Hearing: My Haunted Forest Oral Argument\, App. 1076925 (Pierce County)
@@ -481,7 +319,7 @@ URL:https://www.piercecountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:1409cc935ee6@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261217T230000Z
 DTEND:20261218T000000Z
 SUMMARY:City Council Study Session (City of Gig Harbor)
@@ -490,7 +328,7 @@ URL:https://gigharborwa.portal.civicclerk.com/event/908/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a761ba556264@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261217T230000Z
 DTEND:20261218T010000Z
 SUMMARY:Examiner's Hearing: Crucerescu Administrative Appeal\, App. 1074825 (Continuance) (Pierce County)
@@ -499,7 +337,7 @@ URL:https://www.piercecountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:1a88d782501f@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261218T013000Z
 DTEND:20261218T023000Z
 SUMMARY:Planning Commission (City of Gig Harbor)
@@ -508,7 +346,7 @@ URL:https://gigharborwa.portal.civicclerk.com/event/895/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a8cd67833529@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261218T013000Z
 DTEND:20261218T030000Z
 SUMMARY:Community Transportation Advisory Group Meeting (Pierce Transit)
@@ -517,7 +355,7 @@ URL:https://piercetransit.org/event/community-transportation-advisory-group-meet
 END:VEVENT
 BEGIN:VEVENT
 UID:63319d63f697@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261218T020000Z
 DTEND:20261218T030000Z
 SUMMARY:Regular Board Meeting (Orting School District)
@@ -526,7 +364,7 @@ URL:https://ortingschools.community.diligentoneplatform.com/Portal/MeetingInform
 END:VEVENT
 BEGIN:VEVENT
 UID:b966d7b58cda@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261221T170000Z
 DTEND:20261222T060000Z
 SUMMARY:Civil Service Commission - CANCLLED (City of Puyallup)
@@ -535,7 +373,7 @@ URL:https://www.puyallupwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2dc53d35a365@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261221T230000Z
 DTEND:20261222T003000Z
 SUMMARY:Behavioral Health Advisory Board (Pierce County)
@@ -544,7 +382,7 @@ URL:https://www.piercecountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:1b79e0062ee2@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261222T020000Z
 DTEND:20261222T030000Z
 SUMMARY:CANCELLED: Study Session Meeting (City of Fircrest)
@@ -553,7 +391,7 @@ URL:https://www.cityoffircrest.net/event/canceled-study-session-meeting-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:27fef980d61a@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261222T020000Z
 DTEND:20261222T030000Z
 SUMMARY:City Council Meeting (City of Sumner)
@@ -562,7 +400,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/2011/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:4ed688016d7f@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261222T023000Z
 DTEND:20261222T033000Z
 SUMMARY:School Board Meeting (Carbonado Historical School District)
@@ -571,7 +409,7 @@ URL:https://www.carbonado.k12.wa.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:c80cf57ba0c0@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261222T023000Z
 DTEND:20261222T050000Z
 SUMMARY:City Council Regular Meeting (City of University Place)
@@ -580,7 +418,7 @@ URL:https://www.cityofup.com/AgendaCenter
 END:VEVENT
 BEGIN:VEVENT
 UID:28c1e6ba9dff@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261222T030000Z
 DTEND:20261222T050000Z
 SUMMARY:Planning Commission Meeting (City of Buckley)
@@ -589,7 +427,7 @@ URL:https://www.cityofbuckley.com/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:ef489ff79fb5@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261222T030000Z
 DTEND:20261222T075900Z
 SUMMARY:Regular City Council Meeting (City of Milton)
@@ -598,7 +436,7 @@ URL:https://www.miltonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:48ba4d1bd470@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261222T200000Z
 DTEND:20261222T210000Z
 SUMMARY:City Council Study Session (City of Tacoma)
@@ -607,7 +445,7 @@ URL:https://cityoftacoma.legistar.com/MeetingDetail.aspx?LEGID=10941&GID=343&G=1
 END:VEVENT
 BEGIN:VEVENT
 UID:f87580de57b3@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261223T000000Z
 DTEND:20261223T010000Z
 SUMMARY:Special City Council Meeting (City of Fircrest)
@@ -616,7 +454,7 @@ URL:https://www.cityoffircrest.net/event/special-city-council-meeting/
 END:VEVENT
 BEGIN:VEVENT
 UID:02cf6549fbb2@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261223T010000Z
 DTEND:20261223T020000Z
 SUMMARY:City Council (City of Tacoma)
@@ -625,7 +463,7 @@ URL:https://cityoftacoma.legistar.com/MeetingDetail.aspx?LEGID=10889&GID=343&G=1
 END:VEVENT
 BEGIN:VEVENT
 UID:09af5f43f758@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261223T020000Z
 DTEND:20261223T040000Z
 SUMMARY:City Council Meeting (City of Buckley)
@@ -634,7 +472,7 @@ URL:https://www.cityofbuckley.com/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:04cfd3c08796@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261223T020000Z
 DTEND:20261223T075900Z
 SUMMARY:CANCELLED: City Council Meeting (City of DuPont)
@@ -643,7 +481,7 @@ URL:https://www.dupontwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:24452cca9002@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261223T020000Z
 DTEND:20261223T050000Z
 SUMMARY:CANCELLED: City Council Meeting (City of Fife)
@@ -652,7 +490,7 @@ URL:https://www.fifewa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:044a394a1bbb@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261223T030000Z
 DTEND:20261223T040000Z
 SUMMARY:2nd - Regular Council Meeting (City of Edgewood)
@@ -661,7 +499,7 @@ URL:https://edgewoodwa.portal.civicclerk.com/event/1160/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ee1a7c1d9cc9@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261224T030000Z
 DTEND:20261224T040000Z
 SUMMARY:School Board Meeting (Eatonville School District)
@@ -670,7 +508,7 @@ URL:https://www.eatonville.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:8229eae69a59@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261228T180000Z
 DTEND:20261228T190000Z
 SUMMARY:Board of Commissioners Meeting (Central Pierce Fire & Rescue)
@@ -679,7 +517,7 @@ URL:https://www.centralpiercefire.org/event/board-of-commissioners-meeting-17/
 END:VEVENT
 BEGIN:VEVENT
 UID:d61a7c86bb11@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261229T000000Z
 DTEND:20261229T010000Z
 SUMMARY:CANCELLED: Arts and Culture Commission (City of Puyallup)
@@ -688,7 +526,7 @@ URL:https://www.puyallupwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:a814d95bded6@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261229T020000Z
 DTEND:20261229T030000Z
 SUMMARY:City Council Study Session (City of Sumner)
@@ -697,7 +535,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/2134/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:9fc0ae6d5984@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261229T020000Z
 DTEND:20261229T030000Z
 SUMMARY:School Board Meeting (Dieringer School District)
@@ -706,7 +544,7 @@ URL:https://www.dieringer.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:27f672caab34@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261229T200000Z
 DTEND:20261229T210000Z
 SUMMARY:City Council Study Session (City of Tacoma)
@@ -715,7 +553,7 @@ URL:https://cityoftacoma.legistar.com/MeetingDetail.aspx?LEGID=10942&GID=343&G=1
 END:VEVENT
 BEGIN:VEVENT
 UID:f8d8fde0d25e@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261230T010000Z
 DTEND:20261230T020000Z
 SUMMARY:City Council (City of Tacoma)
@@ -724,7 +562,7 @@ URL:https://cityoftacoma.legistar.com/MeetingDetail.aspx?LEGID=10890&GID=343&G=1
 END:VEVENT
 BEGIN:VEVENT
 UID:a75eb66b1b89@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20261230T030000Z
 DTEND:20261230T040000Z
 SUMMARY:CANCELLED: Council Study Session (City of Edgewood)
@@ -733,7 +571,7 @@ URL:https://edgewoodwa.portal.civicclerk.com/event/1164/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:181ab2253af8@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270105T004500Z
 DTEND:20270105T024500Z
 SUMMARY:Youth Council (City of Lakewood)
@@ -742,7 +580,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:d16c384909b1@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270105T011500Z
 DTEND:20270105T075900Z
 SUMMARY:Civil Service Commission Meeting (City of Milton)
@@ -751,7 +589,7 @@ URL:https://www.miltonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:3f6d5235f5e1@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270105T020000Z
 DTEND:20270105T030000Z
 SUMMARY:Economic Development Advisory Board Meeting (City of Edgewood)
@@ -760,7 +598,7 @@ URL:https://edgewoodwa.portal.civicclerk.com/event/1278/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:219448cb1f85@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270105T020000Z
 DTEND:20270105T030000Z
 SUMMARY:City Council Meeting (City of Sumner)
@@ -769,7 +607,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/1986/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:1e7c4873269c@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270105T020000Z
 DTEND:20270105T030000Z
 SUMMARY:School Board Regular Meeting (Puyallup School District)
@@ -778,7 +616,7 @@ URL:https://www.puyallupsd.org/about-us/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:f4c3047b21b2@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270105T023000Z
 DTEND:20270105T050000Z
 SUMMARY:City Council Regular Meeting (City of University Place)
@@ -787,7 +625,7 @@ URL:https://www.cityofup.com/AgendaCenter
 END:VEVENT
 BEGIN:VEVENT
 UID:2e65f23cd60a@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270105T030000Z
 DTEND:20270105T050000Z
 SUMMARY:Planning Commission (City of Fife)
@@ -796,7 +634,7 @@ URL:https://www.fifewa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:7f13da7b897c@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270105T030000Z
 DTEND:20270105T060000Z
 SUMMARY:City Council Meeting (regular meeting) (City of Lakewood)
@@ -805,7 +643,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:34423c350ab0@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270105T030000Z
 DTEND:20270105T075900Z
 SUMMARY:Regular City Council Meeting (City of Milton)
@@ -814,7 +652,7 @@ URL:https://www.miltonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:629a47c7d0ff@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270106T003000Z
 DTEND:20270106T013000Z
 SUMMARY:Community Development Committee Meeting (City of Bonney Lake)
@@ -823,7 +661,7 @@ URL:https://bonneylakewa.portal.civicclerk.com/event/1302/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:f974a20bb15a@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:CANCELLED: City Council Meeting (City of Bonney Lake)
@@ -832,7 +670,7 @@ URL:https://bonneylakewa.portal.civicclerk.com/event/1306/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:b8437665fbd3@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270106T020000Z
 DTEND:20270106T040000Z
 SUMMARY:City Council Study Session (City of Buckley)
@@ -841,7 +679,7 @@ URL:https://www.cityofbuckley.com/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2ae244c1c84d@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270106T020000Z
 DTEND:20270106T050000Z
 SUMMARY:Town Council (Town of Steilacoom)
@@ -850,7 +688,7 @@ URL:https://townofsteilacoom.org/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:66fd6290a9af@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270106T030000Z
 DTEND:20270106T040000Z
 SUMMARY:Council Study Session (City of Edgewood)
@@ -859,7 +697,7 @@ URL:https://edgewoodwa.portal.civicclerk.com/event/1218/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ea72c6962a9d@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270106T230000Z
 DTEND:20270107T010000Z
 SUMMARY:Board of Health Study Session (Tacoma-Pierce County Health Department)
@@ -868,7 +706,7 @@ URL:https://tpchd.org/event/board-of-health-regular-meeting-48-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:119ab3ea2674@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270107T011500Z
 DTEND:20270107T021500Z
 SUMMARY:Public Safety Advisory Committee meeting (City of Lakewood)
@@ -877,7 +715,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:61bef8192998@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270107T020000Z
 DTEND:20270107T030000Z
 SUMMARY:Planning Commission Meeting (City of Bonney Lake)
@@ -886,7 +724,7 @@ URL:https://bonneylakewa.portal.civicclerk.com/event/1212/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:f04450868483@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270107T023000Z
 DTEND:20270107T043000Z
 SUMMARY:Parks Advisory Board (City of Fife)
@@ -895,7 +733,7 @@ URL:https://www.fifewa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:02d80c271d89@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270107T023000Z
 DTEND:20270107T033000Z
 SUMMARY:Planning Commission meeting (City of Lakewood)
@@ -904,7 +742,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:fe89e1c0e77f@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270107T153000Z
 DTEND:20270107T163000Z
 SUMMARY:Lakewood's Promise Advisory Board (City of Lakewood)
@@ -913,7 +751,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:ce1f4994208a@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270107T173000Z
 DTEND:20270107T183000Z
 SUMMARY:Civil Service Commission meeting (City of Lakewood)
@@ -922,7 +760,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:3a8854bcb9ce@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270108T000000Z
 DTEND:20270108T020000Z
 SUMMARY:American Lake - Lake Management District Advisory Meeting (City of Lakewood)
@@ -931,7 +769,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:91749a18c11b@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270108T013000Z
 DTEND:20270108T023000Z
 SUMMARY:Planning Commission (City of Gig Harbor)
@@ -940,7 +778,7 @@ URL:https://gigharborwa.portal.civicclerk.com/event/909/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:5a985d90d3bd@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270108T020000Z
 DTEND:20270108T030000Z
 SUMMARY:Planning Commission (City of Sumner)
@@ -949,7 +787,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/2107/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:cb27f7ca9d4c@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270108T183000Z
 DTEND:20270108T200000Z
 SUMMARY:Accessible Communities Advisory Committee (Pierce County)
@@ -958,7 +796,7 @@ URL:https://www.piercecountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:3136c2b8d9c4@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270111T210000Z
 DTEND:20270111T220000Z
 SUMMARY:Civil Service Commission (City of Ruston)
@@ -967,7 +805,7 @@ URL:https://www.rustonwa.org/event/civil-service-commission-2027-01-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:37b170e54f85@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270111T233000Z
 DTEND:20270112T003000Z
 SUMMARY:Civil Service Commission Meeting (City of Bonney Lake)
@@ -976,7 +814,7 @@ URL:https://bonneylakewa.portal.civicclerk.com/event/1266/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:1d6910c5f668@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:Board of Commissioners Meeting (Central Pierce Fire & Rescue)
@@ -985,7 +823,7 @@ URL:https://www.centralpiercefire.org/event/board-of-commissioners-meeting-18/20
 END:VEVENT
 BEGIN:VEVENT
 UID:0e806919c4b6@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:Planning Commission Meeting (City of Edgewood)
@@ -994,7 +832,7 @@ URL:https://edgewoodwa.portal.civicclerk.com/event/1266/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:fb1877dd8c87@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270112T020000Z
 DTEND:20270112T075900Z
 SUMMARY:City Council Study Session (City of Milton)
@@ -1003,7 +841,7 @@ URL:https://www.miltonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:ed3b4f28e2f3@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:City Council Study Session (City of Sumner)
@@ -1012,7 +850,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/1999/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:bb6663d71ca9@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:School Board Regular Meeting (Clover Park School District)
@@ -1021,7 +859,7 @@ URL:https://www.cloverpark.k12.wa.us/152970_3
 END:VEVENT
 BEGIN:VEVENT
 UID:371fc800f7b3@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270112T023000Z
 DTEND:20270112T075900Z
 SUMMARY:Planning Commission Meeting (City of DuPont)
@@ -1030,7 +868,7 @@ URL:https://www.dupontwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:3437a2a4e9e3@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270112T030000Z
 DTEND:20270112T060000Z
 SUMMARY:City Council Meeting (study session) (City of Lakewood)
@@ -1039,7 +877,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:1941c82a4882@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270112T190000Z
 DTEND:20270113T075900Z
 SUMMARY:Civil Service Commission Meeting (City of DuPont)
@@ -1048,7 +886,7 @@ URL:https://www.dupontwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:56212b658f85@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270112T234500Z
 DTEND:20270113T004500Z
 SUMMARY:Public Safety Committee Meeting (City of Bonney Lake)
@@ -1056,8 +894,17 @@ LOCATION:9002 Main St E\, Bonney Lake
 URL:https://bonneylakewa.portal.civicclerk.com/event/1313/overview
 END:VEVENT
 BEGIN:VEVENT
+UID:f13fbf2d9e96@civicswa
+DTSTAMP:20261211T042323Z
+DTSTART:20270113T000000Z
+DTEND:20270113T010000Z
+SUMMARY:Peninsula School District Board of Directors Study Session (Peninsula School District)
+LOCATION:Location: Peninsula High School\, 14105 Purdy Dr NW\, Gig Harbor\, WA 98332 - Auditorium
+URL:https://psd401.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=101
+END:VEVENT
+BEGIN:VEVENT
 UID:0d6c0534a7d1@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270113T010000Z
 DTEND:20270113T020000Z
 SUMMARY:Finance Committee Meeting (City of Bonney Lake)
@@ -1066,7 +913,7 @@ URL:https://bonneylakewa.portal.civicclerk.com/event/1309/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:fd7b77a3cc38@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270113T010000Z
 DTEND:20270113T020000Z
 SUMMARY:Civil Service Commission Regular Meeting (Pierce County)
@@ -1075,7 +922,7 @@ URL:https://www.piercecountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:2599bb06615e@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:City Council Meeting (City of Bonney Lake)
@@ -1084,7 +931,7 @@ URL:https://bonneylakewa.portal.civicclerk.com/event/1307/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:9c18c8301b7d@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270113T020000Z
 DTEND:20270113T040000Z
 SUMMARY:City Council Meeting (City of Buckley)
@@ -1093,7 +940,7 @@ URL:https://www.cityofbuckley.com/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:6c8a22b8c9d9@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270113T020000Z
 DTEND:20270113T075900Z
 SUMMARY:City Council Meeting (City of DuPont)
@@ -1102,7 +949,7 @@ URL:https://www.dupontwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:c2eb978ceed6@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270113T020000Z
 DTEND:20270113T050000Z
 SUMMARY:City Council Meeting (City of Fife)
@@ -1111,7 +958,7 @@ URL:https://www.fifewa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:fee36c40f4f5@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:Work Session (Franklin Pierce School District)
@@ -1120,7 +967,7 @@ URL:https://fpschools.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&
 END:VEVENT
 BEGIN:VEVENT
 UID:5bbf12d8172c@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270113T023000Z
 DTEND:20270113T033000Z
 SUMMARY:Tillicum/Woodbrook Neighborhood Association (City of Lakewood)
@@ -1129,7 +976,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:def3e2be08cd@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270113T030000Z
 DTEND:20270113T040000Z
 SUMMARY:Regular Meeting of the Bethel School District Board of Directors (Bethel School District)
@@ -1138,7 +985,7 @@ URL:https://bethelsd.community.diligentoneplatform.com/Portal/MeetingInformation
 END:VEVENT
 BEGIN:VEVENT
 UID:6e1d90577dfe@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270113T030000Z
 DTEND:20270113T040000Z
 SUMMARY:1st - Regular Council Meeting (City of Edgewood)
@@ -1147,7 +994,7 @@ URL:https://edgewoodwa.portal.civicclerk.com/event/1230/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:b04e74ea1607@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270113T233000Z
 DTEND:20270114T003000Z
 SUMMARY:Finance & Personnel Committee (City of Sumner)
@@ -1156,7 +1003,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/1958/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:46e02c0226c1@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270113T233000Z
 DTEND:20270114T003000Z
 SUMMARY:Board of Trustees Meeting (Pierce County Library System)
@@ -1165,7 +1012,7 @@ URL:https://mypcls.org/about-us/board-of-trustees/
 END:VEVENT
 BEGIN:VEVENT
 UID:fd2b4fddb524@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270114T010000Z
 DTEND:20270114T030000Z
 SUMMARY:Personnel Board Meeting (Pierce County)
@@ -1174,7 +1021,7 @@ URL:https://www.piercecountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:180b719ba732@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:Parks and Recreation Advisory Board Meeting (City of Edgewood)
@@ -1183,7 +1030,7 @@ URL:https://edgewoodwa.portal.civicclerk.com/event/1290/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:4819219e2053@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270114T020000Z
 DTEND:20270114T075900Z
 SUMMARY:Planning Commission Meeting (City of Milton)
@@ -1192,7 +1039,7 @@ URL:https://www.miltonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:03f4a3df99a8@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:Design Commission (City of Sumner)
@@ -1201,7 +1048,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/2051/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:e3e34232f86f@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:School Board Study Session (Sumner-Bonney Lake School District)
@@ -1210,7 +1057,7 @@ URL:https://www.sumnersd.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:49880d89f883@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270114T023000Z
 DTEND:20270114T033000Z
 SUMMARY:School Board Meeting (University Place School District)
@@ -1219,7 +1066,7 @@ URL:https://upsd83.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:a422ad5495c1@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270114T030000Z
 DTEND:20270114T040000Z
 SUMMARY:School Board Meeting (Eatonville School District)
@@ -1228,7 +1075,7 @@ URL:https://www.eatonville.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:c78c8f0411de@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270115T003000Z
 DTEND:20270115T013000Z
 SUMMARY:Forestry\, Arts and Parks Commission (City of Sumner)
@@ -1237,7 +1084,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/2071/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:0c53f3659186@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:Board of Directors' Special Meeting (Orting School District)
@@ -1246,7 +1093,7 @@ URL:https://ortingschools.community.diligentoneplatform.com/Portal/MeetingInform
 END:VEVENT
 BEGIN:VEVENT
 UID:022da5a677e8@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:School Board Meeting (Tacoma Public Schools)
@@ -1255,7 +1102,7 @@ URL:https://www.tacomaschools.org/about/school-board/attend
 END:VEVENT
 BEGIN:VEVENT
 UID:15ac0783fed1@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270115T030000Z
 DTEND:20270115T040000Z
 SUMMARY:Lake City Neighborhood Association meeting (City of Lakewood)
@@ -1264,7 +1111,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:f823bb7b58d3@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270119T030000Z
 DTEND:20270119T075900Z
 SUMMARY:Regular City Council Meeting (City of Milton)
@@ -1273,7 +1120,7 @@ URL:https://www.miltonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:3751cc71715d@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T000000Z
 DTEND:20270120T010000Z
 SUMMARY:Public Works Committee (City of Sumner)
@@ -1282,7 +1129,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/1968/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:93fffd496c9b@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council Meeting (City of Bonney Lake)
@@ -1291,7 +1138,7 @@ URL:https://bonneylakewa.portal.civicclerk.com/event/1308/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6bb3d650eab3@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T020000Z
 DTEND:20270120T050000Z
 SUMMARY:City Council Study Session (City of Fife)
@@ -1300,7 +1147,7 @@ URL:https://www.fifewa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:a45c3667bb69@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T020000Z
 DTEND:20270120T050000Z
 SUMMARY:City Council Meeting (regular meeting followed by study session) (City of Lakewood)
@@ -1309,7 +1156,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:2ecf9bc25020@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council Meeting (City of Sumner)
@@ -1318,7 +1165,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/2012/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:9814dff7e2f0@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:Peninsula School District Board of Directors Meeting (Peninsula School District)
@@ -1327,7 +1174,7 @@ URL:https://psd401.community.diligentoneplatform.com/Portal/MeetingInformation.a
 END:VEVENT
 BEGIN:VEVENT
 UID:683f9c6a5178@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:School Board Regular Meeting (Puyallup School District)
@@ -1336,7 +1183,7 @@ URL:https://www.puyallupsd.org/about-us/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:63c0f21c418b@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T020000Z
 DTEND:20270120T050000Z
 SUMMARY:Town Council (Town of Steilacoom)
@@ -1345,7 +1192,7 @@ URL:https://townofsteilacoom.org/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:268170958e57@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T023000Z
 DTEND:20270120T033000Z
 SUMMARY:School Board Meeting (Carbonado Historical School District)
@@ -1354,7 +1201,7 @@ URL:https://www.carbonado.k12.wa.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:0188660aee99@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T023000Z
 DTEND:20270120T033000Z
 SUMMARY:Fort Steilacoom Neighborhood Association meeting (City of Lakewood)
@@ -1363,7 +1210,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:0db3ddb66658@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T023000Z
 DTEND:20270120T050000Z
 SUMMARY:City Council Regular Meeting (City of University Place)
@@ -1372,7 +1219,7 @@ URL:https://www.cityofup.com/AgendaCenter
 END:VEVENT
 BEGIN:VEVENT
 UID:ef3695da962a@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T023000Z
 DTEND:20270120T043000Z
 SUMMARY:Pierce County Airport-Thun Field Advisory Commission Meeting (Pierce County)
@@ -1381,7 +1228,7 @@ URL:https://www.piercecountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:4030d2daf50b@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T030000Z
 DTEND:20270120T040000Z
 SUMMARY:Council Study Session (City of Edgewood)
@@ -1390,7 +1237,7 @@ URL:https://edgewoodwa.portal.civicclerk.com/event/1242/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:9ad5f7cf0468@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T030000Z
 DTEND:20270120T040000Z
 SUMMARY:Meeting with Public Comment (Franklin Pierce School District)
@@ -1399,7 +1246,7 @@ URL:https://fpschools.diligent.community/Portal/MeetingInformation.aspx?Org=Cal&
 END:VEVENT
 BEGIN:VEVENT
 UID:fa3664a14f22@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T190000Z
 DTEND:20270120T200000Z
 SUMMARY:Public Safety Committee (City of Sumner)
@@ -1408,7 +1255,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/2120/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6e2a9db2ecd9@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270120T230000Z
 DTEND:20270121T010000Z
 SUMMARY:Board of Health Regular Meeting (Tacoma-Pierce County Health Department)
@@ -1417,7 +1264,7 @@ URL:https://tpchd.org/event/board-of-health-study-session-33-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:8a83fd443664@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270121T013000Z
 DTEND:20270121T040000Z
 SUMMARY:Library Board of Trustees Meeting (Tacoma Public Library)
@@ -1426,7 +1273,7 @@ URL:https://tacoma.bibliocommons.com/events/6b19afb7157b76306d3fa375
 END:VEVENT
 BEGIN:VEVENT
 UID:8cfaeb4f61f3@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270121T020000Z
 DTEND:20270121T075900Z
 SUMMARY:Park Board Meeting (City of Milton)
@@ -1435,7 +1282,7 @@ URL:https://www.miltonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:9c34bd0774d4@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270121T020000Z
 DTEND:20270121T030000Z
 SUMMARY:STEILACOOM HISTORICAL SCHOOL DISTRICT REGULAR BOARD MEETING (Steilacoom Hist. School District)
@@ -1444,7 +1291,7 @@ URL:https://steilacoom.community.diligentoneplatform.com/Portal/MeetingInformati
 END:VEVENT
 BEGIN:VEVENT
 UID:b5245124c741@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270121T020000Z
 DTEND:20270121T030000Z
 SUMMARY:School Board Meeting (Sumner-Bonney Lake School District)
@@ -1453,7 +1300,7 @@ URL:https://www.sumnersd.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:a945f17f5bcf@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270121T023000Z
 DTEND:20270121T033000Z
 SUMMARY:Planning Commission meeting (City of Lakewood)
@@ -1462,7 +1309,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:61e862c5a3d0@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270122T003000Z
 DTEND:20270122T013000Z
 SUMMARY:Springbrook Connections (City of Lakewood)
@@ -1471,7 +1318,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:b93ffc1bfdee@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270122T013000Z
 DTEND:20270122T023000Z
 SUMMARY:Community Services Advisory Board (City of Lakewood)
@@ -1480,7 +1327,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:b764f1d91253@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270122T020000Z
 DTEND:20270122T030000Z
 SUMMARY:Regular Board Meeting (Orting School District)
@@ -1489,7 +1336,7 @@ URL:https://ortingschools.community.diligentoneplatform.com/Portal/MeetingInform
 END:VEVENT
 BEGIN:VEVENT
 UID:a9079e509e37@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270126T013000Z
 DTEND:20270126T023000Z
 SUMMARY:School Board Planning Meeting (Clover Park School District)
@@ -1498,7 +1345,7 @@ URL:https://www.cloverpark.k12.wa.us/152970_3
 END:VEVENT
 BEGIN:VEVENT
 UID:8720c1e7fe73@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270126T020000Z
 DTEND:20270126T030000Z
 SUMMARY:Board of Commissioners Meeting (Central Pierce Fire & Rescue)
@@ -1507,7 +1354,7 @@ URL:https://www.centralpiercefire.org/event/board-of-commissioners-meeting-19/20
 END:VEVENT
 BEGIN:VEVENT
 UID:654b08e9b896@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270126T020000Z
 DTEND:20270126T030000Z
 SUMMARY:School Board Meeting (Dieringer School District)
@@ -1516,7 +1363,7 @@ URL:https://www.dieringer.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:7c5c9dc305e4@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270127T013000Z
 DTEND:20270127T023000Z
 SUMMARY:Parks & Recreation Advisory Board meeting (City of Lakewood)
@@ -1525,7 +1372,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:0cc17f7107cd@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270127T013000Z
 DTEND:20270127T023000Z
 SUMMARY:School Board Planning Meeting (Clover Park School District)
@@ -1534,7 +1381,7 @@ URL:https://www.cloverpark.k12.wa.us/152970_3
 END:VEVENT
 BEGIN:VEVENT
 UID:57aead549d7c@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270127T020000Z
 DTEND:20270127T040000Z
 SUMMARY:City Council Meeting (City of Buckley)
@@ -1543,7 +1390,7 @@ URL:https://www.cityofbuckley.com/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:c58c22bcbf7d@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270127T020000Z
 DTEND:20270127T075900Z
 SUMMARY:City Council Meeting (City of DuPont)
@@ -1552,7 +1399,7 @@ URL:https://www.dupontwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:12c4b2ef2ace@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270127T020000Z
 DTEND:20270127T050000Z
 SUMMARY:City Council Meeting (City of Fife)
@@ -1561,7 +1408,7 @@ URL:https://www.fifewa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:006af55fa8cd@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270127T030000Z
 DTEND:20270127T040000Z
 SUMMARY:2nd - Regular Council Meeting (City of Edgewood)
@@ -1570,7 +1417,7 @@ URL:https://edgewoodwa.portal.civicclerk.com/event/1254/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:de2dff97c74d@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270128T000000Z
 DTEND:20270128T010000Z
 SUMMARY:Community Development Committee (City of Sumner)
@@ -1579,7 +1426,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/2089/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:98d2dda3eab4@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270128T023000Z
 DTEND:20270128T033000Z
 SUMMARY:School Board Meeting (University Place School District)
@@ -1588,7 +1435,7 @@ URL:https://upsd83.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:2839fdcba560@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270128T030000Z
 DTEND:20270128T040000Z
 SUMMARY:School Board Meeting (Eatonville School District)
@@ -1597,7 +1444,7 @@ URL:https://www.eatonville.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:9fece29857e0@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270129T020000Z
 DTEND:20270129T030000Z
 SUMMARY:School Board Meeting (Tacoma Public Schools)
@@ -1606,7 +1453,7 @@ URL:https://www.tacomaschools.org/about/school-board/attend
 END:VEVENT
 BEGIN:VEVENT
 UID:5204fa021411@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270202T004500Z
 DTEND:20270202T024500Z
 SUMMARY:Youth Council (City of Lakewood)
@@ -1615,7 +1462,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:9536afc71e68@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270202T010000Z
 DTEND:20270202T020000Z
 SUMMARY:Lakewood Arts Commission (City of Lakewood)
@@ -1624,7 +1471,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:cfd3234d1008@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270202T011500Z
 DTEND:20270202T075900Z
 SUMMARY:Civil Service Commission Meeting (City of Milton)
@@ -1633,7 +1480,7 @@ URL:https://www.miltonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:e56312f3a1be@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270202T020000Z
 DTEND:20270202T030000Z
 SUMMARY:Economic Development Advisory Board Meeting (City of Edgewood)
@@ -1642,7 +1489,7 @@ URL:https://edgewoodwa.portal.civicclerk.com/event/1279/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:3a85e6eefc00@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270202T020000Z
 DTEND:20270202T030000Z
 SUMMARY:City Council Meeting (City of Sumner)
@@ -1651,7 +1498,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/1987/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:0632ae255fc2@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270202T020000Z
 DTEND:20270202T030000Z
 SUMMARY:School Board Regular Meeting (Puyallup School District)
@@ -1660,7 +1507,7 @@ URL:https://www.puyallupsd.org/about-us/school-board
 END:VEVENT
 BEGIN:VEVENT
 UID:59d008e39924@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270202T023000Z
 DTEND:20270202T050000Z
 SUMMARY:City Council Regular Meeting (City of University Place)
@@ -1669,7 +1516,7 @@ URL:https://www.cityofup.com/AgendaCenter
 END:VEVENT
 BEGIN:VEVENT
 UID:283c35167cd7@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270202T030000Z
 DTEND:20270202T050000Z
 SUMMARY:Planning Commission (City of Fife)
@@ -1678,7 +1525,7 @@ URL:https://www.fifewa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:0ae23acb7eaf@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270202T030000Z
 DTEND:20270202T060000Z
 SUMMARY:City Council Meeting (regular meeting) (City of Lakewood)
@@ -1687,7 +1534,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:b2239258fa67@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270202T030000Z
 DTEND:20270202T075900Z
 SUMMARY:Regular City Council Meeting (City of Milton)
@@ -1696,7 +1543,7 @@ URL:https://www.miltonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:fba55c4ef089@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270203T000000Z
 DTEND:20270203T010000Z
 SUMMARY:Public Works Committee (City of Sumner)
@@ -1705,7 +1552,7 @@ URL:https://sumnerwa.portal.civicclerk.com/event/1969/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:3667c33b2a47@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270203T003000Z
 DTEND:20270203T013000Z
 SUMMARY:Community Development Committee Meeting (City of Bonney Lake)
@@ -1714,7 +1561,7 @@ URL:https://bonneylakewa.portal.civicclerk.com/event/1303/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a6f9588ef058@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270203T020000Z
 DTEND:20270203T040000Z
 SUMMARY:City Council Study Session (City of Buckley)
@@ -1723,7 +1570,7 @@ URL:https://www.cityofbuckley.com/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:d2772caf5d47@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:Peninsula School District Board of Directors Meeting (Peninsula School District)
@@ -1732,7 +1579,7 @@ URL:https://psd401.community.diligentoneplatform.com/Portal/MeetingInformation.a
 END:VEVENT
 BEGIN:VEVENT
 UID:457272317ef6@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270203T020000Z
 DTEND:20270203T050000Z
 SUMMARY:Town Council (Town of Steilacoom)
@@ -1741,7 +1588,7 @@ URL:https://townofsteilacoom.org/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:4215751f5b04@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270203T030000Z
 DTEND:20270203T040000Z
 SUMMARY:Council Study Session (City of Edgewood)
@@ -1750,7 +1597,7 @@ URL:https://edgewoodwa.portal.civicclerk.com/event/1219/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:21778b001630@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270203T230000Z
 DTEND:20270204T010000Z
 SUMMARY:Board of Health Regular Meeting (Tacoma-Pierce County Health Department)
@@ -1759,7 +1606,7 @@ URL:https://tpchd.org/event/board-of-health-regular-meeting-48/2027-02-03/
 END:VEVENT
 BEGIN:VEVENT
 UID:88a3d628fa4d@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270204T011500Z
 DTEND:20270204T021500Z
 SUMMARY:Public Safety Advisory Committee meeting (City of Lakewood)
@@ -1768,7 +1615,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:64d3b9d24908@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270204T020000Z
 DTEND:20270204T030000Z
 SUMMARY:Planning Commission Meeting (City of Bonney Lake)
@@ -1777,7 +1624,7 @@ URL:https://bonneylakewa.portal.civicclerk.com/event/1213/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:11b54ec518ae@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270204T023000Z
 DTEND:20270204T043000Z
 SUMMARY:Parks Advisory Board (City of Fife)
@@ -1786,7 +1633,7 @@ URL:https://www.fifewa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:80f6dd84fc26@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270204T023000Z
 DTEND:20270204T033000Z
 SUMMARY:Planning Commission meeting (City of Lakewood)
@@ -1795,7 +1642,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:3e6954f09170@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270204T153000Z
 DTEND:20270204T163000Z
 SUMMARY:Lakewood's Promise Advisory Board (City of Lakewood)
@@ -1804,7 +1651,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:469474a1c19c@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270204T173000Z
 DTEND:20270204T183000Z
 SUMMARY:Civil Service Commission meeting (City of Lakewood)
@@ -1813,7 +1660,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:3d4a97a7e007@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270205T000000Z
 DTEND:20270205T020000Z
 SUMMARY:American Lake - Lake Management District Advisory Meeting (City of Lakewood)
@@ -1822,7 +1669,7 @@ URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:7fb8ab1fca84@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270205T020000Z
 DTEND:20270205T030000Z
 SUMMARY:Planning Commission (City of Sumner)
@@ -1831,11 +1678,92 @@ URL:https://sumnerwa.portal.civicclerk.com/event/2108/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:caf056fef7b0@civicswa
-DTSTAMP:20261210T012927Z
+DTSTAMP:20261211T042323Z
 DTSTART:20270205T020000Z
 DTEND:20270205T030000Z
 SUMMARY:Board of Directors' Work Session (Orting School District)
 LOCATION:Orting High School\, 320 Washington Avenue North\, Orting\, Performing Arts Center (PAC)
 URL:https://ortingschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=350
+END:VEVENT
+BEGIN:VEVENT
+UID:abd4581ed8e2@civicswa
+DTSTAMP:20261211T042323Z
+DTSTART:20270208T210000Z
+DTEND:20270208T220000Z
+SUMMARY:Civil Service Commission (City of Ruston)
+LOCATION:City Hall Conference Room\, 5219 North Shirley Street\, Ruston\, WA\, 98407\, Pierce County\, United States
+URL:https://www.rustonwa.org/event/civil-service-commission-2027-02-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:8c9a1dc48e04@civicswa
+DTSTAMP:20261211T042323Z
+DTSTART:20270208T233000Z
+DTEND:20270209T003000Z
+SUMMARY:Civil Service Commission Meeting (City of Bonney Lake)
+LOCATION:9002 Main St. E.\, Bonney Lake
+URL:https://bonneylakewa.portal.civicclerk.com/event/1267/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:4dacbe1fd084@civicswa
+DTSTAMP:20261211T042323Z
+DTSTART:20270209T020000Z
+DTEND:20270209T030000Z
+SUMMARY:Board of Commissioners Meeting (Central Pierce Fire & Rescue)
+LOCATION:Central Pierce Fire & Rescue Headquarters\, 1015 39th Ave. SE\, Suite 120\, Puyallup\, WA\, 98374
+URL:https://www.centralpiercefire.org/event/board-of-commissioners-meeting-18/2027-02-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:6c75723dc133@civicswa
+DTSTAMP:20261211T042323Z
+DTSTART:20270209T020000Z
+DTEND:20270209T030000Z
+SUMMARY:Planning Commission Meeting (City of Edgewood)
+LOCATION:10440 Dom Calata Way E\, Edgewood
+URL:https://edgewoodwa.portal.civicclerk.com/event/1267/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:5cb94116da6a@civicswa
+DTSTAMP:20261211T042323Z
+DTSTART:20270209T020000Z
+DTEND:20270209T075900Z
+SUMMARY:City Council Study Session (City of Milton)
+LOCATION:City Hall-Council Chambers - 1000 Laurel Street Building E Milton WA 98354
+URL:https://www.miltonwa.gov/Calendar.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:e2f563ed9130@civicswa
+DTSTAMP:20261211T042323Z
+DTSTART:20270209T020000Z
+DTEND:20270209T030000Z
+SUMMARY:City Council Study Session (City of Sumner)
+LOCATION:
+URL:https://sumnerwa.portal.civicclerk.com/event/2000/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:38ff1e326438@civicswa
+DTSTAMP:20261211T042323Z
+DTSTART:20270209T020000Z
+DTEND:20270209T030000Z
+SUMMARY:School Board Regular Meeting (Clover Park School District)
+LOCATION:Room 4\, Student Services Center\, 10903 Gravelly Lake Dr. SW\, Lakewood
+URL:https://www.cloverpark.k12.wa.us/152970_3
+END:VEVENT
+BEGIN:VEVENT
+UID:df5534deba09@civicswa
+DTSTAMP:20261211T042323Z
+DTSTART:20270209T023000Z
+DTEND:20270209T075900Z
+SUMMARY:Planning Commission Meeting (City of DuPont)
+LOCATION:DuPont WA 98327
+URL:https://www.dupontwa.gov/Calendar.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:703562344118@civicswa
+DTSTAMP:20261211T042323Z
+DTSTART:20270209T030000Z
+DTEND:20270209T060000Z
+SUMMARY:City Council Meeting (study session) (City of Lakewood)
+LOCATION:Lakewood City Hall\, 6000 Main St SW\, Lakewood\, WA 98499\, USA
+URL:https://cityoflakewood.us/city-council/city-council-agendas/
 END:VEVENT
 END:VCALENDAR
