@@ -3,80 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsWA//Public meetings//EN
 X-WR-CALNAME:CivicsWA Statewide County
 BEGIN:VEVENT
-UID:e4b3e2fceff7@civicswa
-DTSTAMP:20261211T042323Z
-DTSTART:20261210T160000Z
-DTEND:20261210T170000Z
-SUMMARY:House Community Safety (Washington State Legislature)
-LOCATION:House Hearing Rm D and Virtual\, John L. O'Brien Building\, Olympia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34283
-END:VEVENT
-BEGIN:VEVENT
-UID:d7994b3f60ab@civicswa
-DTSTAMP:20261211T042323Z
-DTSTART:20261210T160000Z
-DTEND:20261210T170000Z
-SUMMARY:House Education (Washington State Legislature)
-LOCATION:House Hearing Rm A and Virtual\, John L. O'Brien Building\, Olympia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34268
-END:VEVENT
-BEGIN:VEVENT
-UID:44b8b6836650@civicswa
-DTSTAMP:20261211T042323Z
-DTSTART:20261210T160000Z
-DTEND:20261210T170000Z
-SUMMARY:House Environment & Energy (Washington State Legislature)
-LOCATION:House Hearing Rm B and Virtual\, John L. O'Brien Building\, Olympia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34280
-END:VEVENT
-BEGIN:VEVENT
-UID:7914e093ac3b@civicswa
-DTSTAMP:20261211T042323Z
-DTSTART:20261210T160000Z
-DTEND:20261210T170000Z
-SUMMARY:House Housing (Washington State Legislature)
-LOCATION:House Hearing Rm C and Virtual\, John L. O'Brien Building\, Olympia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34286
-END:VEVENT
-BEGIN:VEVENT
-UID:e5bd9fb1f41d@civicswa
-DTSTAMP:20261211T042323Z
-DTSTART:20261210T213000Z
-DTEND:20261210T223000Z
-SUMMARY:House Capital Budget (Washington State Legislature)
-LOCATION:House Hearing Rm B and Virtual\, John L. O'Brien Building\, Olympia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34297
-END:VEVENT
-BEGIN:VEVENT
-UID:67f706c12e0d@civicswa
-DTSTAMP:20261211T042323Z
-DTSTART:20261210T213000Z
-DTEND:20261210T223000Z
-SUMMARY:House Finance (Washington State Legislature)
-LOCATION:House Hearing Rm A and Virtual\, John L. O'Brien Building\, Olympia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34270
-END:VEVENT
-BEGIN:VEVENT
-UID:1b9527741060@civicswa
-DTSTAMP:20261211T042323Z
-DTSTART:20261211T000000Z
-DTEND:20261211T010000Z
-SUMMARY:House Appropriations (Washington State Legislature)
-LOCATION:House Hearing Rm A and Virtual\, John L. O'Brien Building\, Olympia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34269
-END:VEVENT
-BEGIN:VEVENT
-UID:e2356771e106@civicswa
-DTSTAMP:20261211T042323Z
-DTSTART:20261211T000000Z
-DTEND:20261211T010000Z
-SUMMARY:House Transportation (Washington State Legislature)
-LOCATION:House Hearing Rm B and Virtual\, John L. O'Brien Building\, Olympia
-URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34295
-END:VEVENT
-BEGIN:VEVENT
 UID:0f6bf631bec4@civicswa
-DTSTAMP:20261211T042323Z
+DTSTAMP:20261212T041059Z
 DTSTART:20261211T160000Z
 DTEND:20261211T170000Z
 SUMMARY:CANCELLED: House Consumer Protection & Business (Washington State Legislature)
@@ -85,7 +13,7 @@ URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34302
 END:VEVENT
 BEGIN:VEVENT
 UID:86a5bd19c217@civicswa
-DTSTAMP:20261211T042323Z
+DTSTAMP:20261212T041059Z
 DTSTART:20261211T160000Z
 DTEND:20261211T170000Z
 SUMMARY:House Early Learning & Human Services (Washington State Legislature)
@@ -94,7 +22,7 @@ URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34299
 END:VEVENT
 BEGIN:VEVENT
 UID:0fb28689fe56@civicswa
-DTSTAMP:20261211T042323Z
+DTSTAMP:20261212T041059Z
 DTSTART:20261211T160000Z
 DTEND:20261211T170000Z
 SUMMARY:House Health Care & Wellness (Washington State Legislature)
@@ -103,7 +31,7 @@ URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34285
 END:VEVENT
 BEGIN:VEVENT
 UID:351f39baeaa6@civicswa
-DTSTAMP:20261211T042323Z
+DTSTAMP:20261212T041059Z
 DTSTART:20261211T160000Z
 DTEND:20261211T170000Z
 SUMMARY:House Postsecondary Education & Workforce (Washington State Legislature)
@@ -112,7 +40,7 @@ URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34304
 END:VEVENT
 BEGIN:VEVENT
 UID:494283ca647a@civicswa
-DTSTAMP:20261211T042323Z
+DTSTAMP:20261212T041059Z
 DTSTART:20261211T160000Z
 DTEND:20261211T170000Z
 SUMMARY:House State Government & Tribal Relations (Washington State Legislature)
@@ -121,7 +49,7 @@ URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34321
 END:VEVENT
 BEGIN:VEVENT
 UID:e2ee31cb5394@civicswa
-DTSTAMP:20261211T042323Z
+DTSTAMP:20261212T041059Z
 DTSTART:20261211T183000Z
 DTEND:20261211T193000Z
 SUMMARY:House Agriculture & Natural Resources (Washington State Legislature)
@@ -130,7 +58,7 @@ URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34281
 END:VEVENT
 BEGIN:VEVENT
 UID:582277f1fef6@civicswa
-DTSTAMP:20261211T042323Z
+DTSTAMP:20261212T041059Z
 DTSTART:20261211T183000Z
 DTEND:20261211T193000Z
 SUMMARY:House Civil Rights & Judiciary (Washington State Legislature)
@@ -139,7 +67,7 @@ URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34292
 END:VEVENT
 BEGIN:VEVENT
 UID:41ead77ad57f@civicswa
-DTSTAMP:20261211T042323Z
+DTSTAMP:20261212T041059Z
 DTSTART:20261211T183000Z
 DTEND:20261211T193000Z
 SUMMARY:House Labor & Workplace Standards (Washington State Legislature)
@@ -148,7 +76,7 @@ URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34278
 END:VEVENT
 BEGIN:VEVENT
 UID:d49f960bea6d@civicswa
-DTSTAMP:20261211T042323Z
+DTSTAMP:20261212T041059Z
 DTSTART:20261211T183000Z
 DTEND:20261211T193000Z
 SUMMARY:House Local Government (Washington State Legislature)
@@ -157,7 +85,7 @@ URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34289
 END:VEVENT
 BEGIN:VEVENT
 UID:6cf684f92bbd@civicswa
-DTSTAMP:20261211T042323Z
+DTSTAMP:20261212T041059Z
 DTSTART:20261211T183000Z
 DTEND:20261211T193000Z
 SUMMARY:House Technology\, Economic Development\, & Veterans (Washington State Legislature)
@@ -166,7 +94,7 @@ URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34273
 END:VEVENT
 BEGIN:VEVENT
 UID:9e7091454e27@civicswa
-DTSTAMP:20261211T042323Z
+DTSTAMP:20261212T041059Z
 DTSTART:20261215T180000Z
 DTEND:20261215T190000Z
 SUMMARY:CANCELLED: Select Committee on Pension Policy (Washington State Legislature)
@@ -175,7 +103,7 @@ URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34145
 END:VEVENT
 BEGIN:VEVENT
 UID:10933b413f8f@civicswa
-DTSTAMP:20261211T042323Z
+DTSTAMP:20261212T041059Z
 DTSTART:20261217T220000Z
 DTEND:20261217T230000Z
 SUMMARY:Joint Higher Education Committee (Washington State Legislature)
@@ -184,7 +112,7 @@ URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34325
 END:VEVENT
 BEGIN:VEVENT
 UID:9ed4123c11b5@civicswa
-DTSTAMP:20261211T042323Z
+DTSTAMP:20261212T041059Z
 DTSTART:20261218T210000Z
 DTEND:20261218T220000Z
 SUMMARY:CANCELLED: Joint Committee on Employment Relations (Washington State Legislature)
@@ -193,7 +121,7 @@ URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34317
 END:VEVENT
 BEGIN:VEVENT
 UID:76432e413e64@civicswa
-DTSTAMP:20261211T042323Z
+DTSTAMP:20261212T041059Z
 DTSTART:20270111T170000Z
 DTEND:20270111T180000Z
 SUMMARY:Joint Committee on Employment Relations (Washington State Legislature)
