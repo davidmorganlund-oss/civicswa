@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T20:12:19-08:00",
+ "generated": "2026-12-12T18:52:11-08:00",
  "house": [
   {
    "week": "2026-12-07",
@@ -564,7 +564,7 @@
   {
    "week": "2026-12-14",
    "congress": "119",
-   "updated": "2026-12-11T22:10:05",
+   "updated": "2026-12-12T17:57:12",
    "items": [
     {
      "bill": "S. 4009",
@@ -680,11 +680,11 @@
     },
     {
      "bill": "H.R. 6207",
-     "title": "Chip EQUIP Act",
+     "title": "Chip EQUIP Act, as amended",
      "category": "Items that may be considered under suspension of the rules",
      "kind": "suspension",
      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6207",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/H.R. 6207, Chip EQUIP Act.pdf"
+     "text_url": ""
     },
     {
      "bill": "H.R. 5584",
@@ -767,12 +767,12 @@
      "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119hr11115ih.pdf"
     },
     {
-     "bill": "H.R. ____",
+     "bill": "S. ____",
      "title": "To amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
      "category": "Items that may be considered under suspension of the rules",
      "kind": "suspension",
      "url": "",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/FeeExt_02_xml.pdf"
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/RYA26C89.pdf"
     },
     {
      "bill": "S. 3798",
@@ -855,6 +855,14 @@
      "text_url": "https://docs.house.gov/billsthisweek/20261214/H2385_RH_xml.pdf"
     },
     {
+     "bill": "Senate Amendment to H.R. 2290",
+     "title": "World War II Women's Memorial Location Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "",
+     "text_url": "https://www.congress.gov/119/bills/hr2290/BILLS-119hr2290eas.pdf"
+    },
+    {
      "bill": "S. 4668",
      "title": "Protect College Sports Act of 2026",
      "category": "Items that may be considered pursuant to a rule",
@@ -883,37 +891,6 @@
   }
  ],
  "comments": [
-  {
-   "id": "2026-24143",
-   "title": "Agricultural Foreign Investment Disclosure Act of 1978",
-   "topic": "farms",
-   "agencies": [
-    "Agriculture Department"
-   ],
-   "abstract": "On June 25, 2026, the United States Department of Agriculture (the Agency) published a proposed rule to update its regulations regarding the Agricultural Foreign Investment Disclosure Act of 1978 (AFIDA) (91 FR 38315) and requested public comment by August 10, 2026. The Agency is reopening the comment period in response to a request from stakeholders to extend the comment period to allow additional time for interested parties to review the proposed revisions and submit comments.",
-   "closes": "2026-12-11",
-   "published": "2026-11-27",
-   "comment_url": "http://www.regulations.gov/commenton/USDA-2026-0001-0068",
-   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24143/agricultural-foreign-investment-disclosure-act-of-1978",
-   "significant": false,
-   "docket": "USDA-2026-0001"
-  },
-  {
-   "id": "2026-24129",
-   "title": "Locatable Minerals",
-   "topic": "lands",
-   "agencies": [
-    "Agriculture Department",
-    "Forest Service"
-   ],
-   "abstract": "The U.S. Department of Agriculture, Forest Service (Agency) is reopening the comment period for the proposed rule, \"Locatable Minerals,\" which published in the Federal Register on February 20, 2026 (91 FR 8316). The proposed rule would revise regulations governing occupancy and use of National Forest System lands in connection with prospecting, exploration, development, mining, processing, and reclamation conducted under the mining laws. The Agency is reopening the comment period to allow the public additional time to review the proposed revisions and submit comments. The proposed regulatory t",
-   "closes": "2026-12-11",
-   "published": "2026-11-27",
-   "comment_url": "http://www.regulations.gov/commenton/FS-2018-0052-0651",
-   "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24129/locatable-minerals",
-   "significant": true,
-   "docket": ""
-  },
   {
    "id": "2026-23124",
    "title": "Air Plan Approval; Oregon Department of Environmental Quality; Emission Standards and Controls for Sources Emitting Gasoline Vapors",
