@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T18:52:14-08:00",
+ "generated": "2026-12-13T18:29:07-08:00",
  "declarations": [
   {
    "number": 4962,
@@ -226,41 +226,6 @@
     "Yakima County"
    ],
    "url": "https://www.fema.gov/disaster/4906",
-   "ia_open": false,
-   "centers": [],
-   "local": []
-  },
-  {
-   "number": 3629,
-   "id": "EM-3629-WA",
-   "kind": "EM",
-   "title": "Severe Storms, Straight-Line Winds, Flooding, Landslides, and Mudslides",
-   "incident_type": "Flood",
-   "declared": "2025-12-12",
-   "incident_begin": "2025-12-09",
-   "incident_end": "2025-12-19",
-   "ia_deadline": "",
-   "ia_areas": [],
-   "pa_areas": [
-    "Benton County",
-    "Chelan County",
-    "Clallam County",
-    "Grays Harbor County",
-    "Jefferson County",
-    "King County",
-    "Kittitas County",
-    "Lewis County",
-    "Mason County",
-    "Pierce County",
-    "Samish (TDSA)",
-    "Skagit County",
-    "Snohomish County",
-    "Thurston County",
-    "Wahkiakum County",
-    "Whatcom County",
-    "Yakima County"
-   ],
-   "url": "https://www.fema.gov/disaster/3629",
    "ia_open": false,
    "centers": [],
    "local": []

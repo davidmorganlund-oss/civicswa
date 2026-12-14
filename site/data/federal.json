@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T18:52:11-08:00",
+ "generated": "2026-12-13T18:29:02-08:00",
  "house": [
   {
    "week": "2026-12-07",
@@ -564,7 +564,7 @@
   {
    "week": "2026-12-14",
    "congress": "119",
-   "updated": "2026-12-12T17:57:12",
+   "updated": "2026-12-13T12:14:41",
    "items": [
     {
      "bill": "S. 4009",
@@ -684,7 +684,7 @@
      "category": "Items that may be considered under suspension of the rules",
      "kind": "suspension",
      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6207",
-     "text_url": ""
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/HR6207_SUS_xml (1).pdf"
     },
     {
      "bill": "H.R. 5584",
