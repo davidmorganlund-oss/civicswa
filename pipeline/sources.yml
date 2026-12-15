@@ -1077,7 +1077,7 @@ sources:
 
   - {id: snoqualmie, name: City of Snoqualmie, county: King, area: Snoqualmie, type: civicclerk, tenant: snoqualmiewa, homepage: 'https://snoqualmiewa.portal.civicclerk.com/'}
 
-  - {id: tukwila, name: City of Tukwila, county: King, area: Tukwila, type: ics, url: 'https://www.tukwilawa.gov/events/?ical=1', include: council|commission|board|committee|hearing|meeting|session|workshop, homepage: 'https://www.tukwilawa.gov/events/'}
+  - {id: tukwila, name: City of Tukwila, county: King, area: Tukwila, type: ics, url: 'https://www.tukwilawa.gov/events/list/?ical=1', include: council|commission|board|committee|hearing|meeting|session|workshop, homepage: 'https://www.tukwilawa.gov/events/'}
 
   - {id: bainbridge-island, name: City of Bainbridge Island, county: Kitsap, area: Bainbridge Island, type: civicclerk, tenant: bainbridgeislandwa, homepage: 'https://bainbridgeislandwa.portal.civicclerk.com/'}
 
@@ -1382,7 +1382,25 @@ sources:
 
   - {id: sunnyside, name: City of Sunnyside, county: Yakima, area: Sunnyside, type: primegov, tenant: sunnyside, homepage: 'https://sunnyside.primegov.com/public/portal'}
 
-  - {id: yakima, name: City of Yakima, county: Yakima, area: Yakima, type: ics, url: 'https://www.yakimawa.gov/media/?post_type=tribe_events&ical=1&eventDisplay=list', include: council|commission|board|committee|hearing|meeting|session|workshop, homepage: 'https://www.yakimawa.gov/media/calendar/'}
+  # Yakima's events calendar stopped exporting in Dec 2026 (every iCal address
+  # returns an empty page and its events API is gone), so this is the schedule
+  # the city publishes on its Council Business & Legislation page:
+  # "The Yakima City Council holds regular business meetings on the first,
+  # second and third Tuesdays of each month at 5:30pm ... in the Council
+  # Chambers of the City Hall, located at 129 N. 2nd Street, Yakima, WA."
+  - id: yakima
+    name: City of Yakima
+    type: schedule
+    county: Yakima
+    area: Yakima
+    default_category: council
+    homepage: https://www.yakimawa.gov/council/council-business-legislation/
+    meetings:
+      - title: Yakima City Council business meeting
+        when: 1st, 2nd, 3rd Tuesday
+        time: "17:30"
+        location: "Council Chambers, City Hall, 129 N. 2nd Street, Yakima"
+        url: https://www.yakimawa.gov/council/agendas-and-minutes/
 
   - {id: naches, name: Town of Naches, county: Yakima, area: Naches, type: ics, url: 'https://townofnaches.com/events/?ical=1', include: council|commission|board|committee|hearing|meeting|session|workshop, homepage: 'https://townofnaches.com/events/'}
 
@@ -1471,9 +1489,9 @@ sources:
 
   - {id: ruston, name: City of Ruston, county: Pierce, area: Ruston, type: ics, url: 'https://www.rustonwa.org/events/?ical=1', include: council|commission|board|committee|hearing|meeting|session|workshop, homepage: 'https://www.rustonwa.org/'}
 
-  - {id: gold-bar, name: City of Gold Bar, county: Snohomish, area: Gold Bar, type: ics, url: 'https://cityofgoldbar.us/events/?ical=1', include: council|commission|board|committee|hearing|meeting|session|workshop, homepage: 'https://cityofgoldbar.us/'}
+  - {id: gold-bar, name: City of Gold Bar, county: Snohomish, area: Gold Bar, type: ics, url: 'https://cityofgoldbar.us/events/list/?ical=1', include: council|commission|board|committee|hearing|meeting|session|workshop, homepage: 'https://cityofgoldbar.us/'}
 
-  - {id: sumas, name: City of Sumas, county: Whatcom, area: Sumas, type: ics, url: 'https://www.cityofsumas.com/?post_type=tribe_events&ical=1&eventDisplay=list', include: council|commission|board|committee|hearing|meeting|session|workshop, homepage: 'https://www.cityofsumas.com/', exclude: whatcom county}
+  - {id: sumas, name: City of Sumas, county: Whatcom, area: Sumas, type: ics, url: 'https://www.cityofsumas.com/events/list/?ical=1', include: council|commission|board|committee|hearing|meeting|session|workshop, homepage: 'https://www.cityofsumas.com/', exclude: whatcom county}
 
   # Granicus portals: meetings appear once their agendas are posted.
   - id: lynnwood
