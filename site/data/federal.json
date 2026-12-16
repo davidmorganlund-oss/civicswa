@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-15T21:02:30-08:00",
+ "generated": "2026-12-16T12:17:19-08:00",
  "house": [
   {
    "week": "2026-12-14",
    "congress": "119",
-   "updated": "2026-12-15T10:50:26",
+   "updated": "2026-12-16T13:06:29",
    "items": [
     {
      "bill": "S. 4009",
@@ -16,11 +16,11 @@
     },
     {
      "bill": "H.R. 3307",
-     "title": "Eastern Mediterranean Gateway Act",
+     "title": "Eastern Mediterranean Gateway Act, as amended",
      "category": "Items that may be considered under suspension of the rules",
      "kind": "suspension",
      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3307",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119hr3307ih.pdf"
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/H3307_SUS_xml[96].pdf"
     },
     {
      "bill": "S. 1744",
@@ -76,7 +76,7 @@
      "category": "Items that may be considered under suspension of the rules",
      "kind": "suspension",
      "url": "",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/H2317_SUS_xml.pdf"
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/AMODEI_033_xml.pdf"
     },
     {
      "bill": "S. 3219",
@@ -188,7 +188,7 @@
      "category": "Items that may be considered under suspension of the rules",
      "kind": "suspension",
      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3334",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/H3334_SUS_xml (2).pdf"
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/H3334_SUS_xml (3).pdf"
     },
     {
      "bill": "S. 380",
@@ -319,6 +319,70 @@
      "text_url": "https://docs.house.gov/billsthisweek/20261214/PIH-D.C. Violent Crime Accountability Act.pdf"
     },
     {
+     "bill": "Senate Amendment to H.R. 6703",
+     "title": "America the Beautiful Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "",
+     "text_url": "https://www.congress.gov/119/bills/hr6703/BILLS-119hr6703eas.pdf"
+    },
+    {
+     "bill": "Senate Amendment to H.R. 9237",
+     "title": "Major Richard Star Take Care of America\u2019s Veterans Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "",
+     "text_url": "https://www.congress.gov/119/bills/hr9237/BILLS-119hr9237eas.pdf"
+    },
+    {
+     "bill": "H.R. 7273",
+     "title": "NASA Reauthorization Act of 2026, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/H7273_SUS2_xml.pdf"
+    },
+    {
+     "bill": "Senate Amendment to H.R. 7613",
+     "title": "ROTOR Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/S amdt to HR 7613.pdf"
+    },
+    {
+     "bill": "H.R. 11424",
+     "title": "Water Resources Development Act of 2026",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11424",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/WRDA26_02_xml[3].pdf"
+    },
+    {
+     "bill": "H.R. 11244",
+     "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11244",
+     "text_url": "https://www.congress.gov/119/bills/hr11244/BILLS-119hr11244ih.pdf"
+    },
+    {
+     "bill": "H.R. 11245",
+     "title": "Foreign Intelligence Accountability Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11245",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/H11245_SUS_xml.pdf"
+    },
+    {
+     "bill": "S. 5985",
+     "title": "Export Import Bank Reauthorization of 2027",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5985",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/ROS26J45.pdf"
+    },
+    {
      "bill": "S. 4668",
      "title": "Protect College Sports Act of 2026",
      "category": "Items that may be considered pursuant to a rule",
@@ -371,22 +435,6 @@
   }
  ],
  "comments": [
-  {
-   "id": "2026-21420",
-   "title": "Medicare Program; Implementation of Sections 6219, 6220, and 6224 of the Consolidated Appropriations Act, 2026",
-   "topic": "health",
-   "agencies": [
-    "Health and Human Services Department",
-    "Centers for Medicare & Medicaid Services"
-   ],
-   "abstract": "This proposed rule would implement section 6219 (Adjustments to Medicare Part D Cost-Sharing Reductions for Low-Income Individuals), section 6220 (Requiring Enhanced and Accurate Lists of (REAL) Health Providers Act), and section 6224 (Modernizing and Ensuring Pharmacy Benefit Manager Accountability) of the Consolidated Appropriations Act, 2026.",
-   "closes": "2026-12-15",
-   "published": "2026-10-20",
-   "comment_url": "http://www.regulations.gov/commenton/CMS-2026-3533-0002",
-   "url": "https://www.federalregister.gov/documents/2026/10/20/2026-21420/medicare-program-implementation-of-sections-6219-6220-and-6224-of-the-consolidated-appropriations",
-   "significant": false,
-   "docket": "CMS-4214-P"
-  },
   {
    "id": "2026-22082",
    "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review",
