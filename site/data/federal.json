@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-16T12:17:19-08:00",
+ "generated": "2026-12-17T09:14:08-08:00",
  "house": [
   {
    "week": "2026-12-14",
    "congress": "119",
-   "updated": "2026-12-16T13:06:29",
+   "updated": "2026-12-16T20:52:38",
    "items": [
     {
      "bill": "S. 4009",
@@ -319,12 +319,12 @@
      "text_url": "https://docs.house.gov/billsthisweek/20261214/PIH-D.C. Violent Crime Accountability Act.pdf"
     },
     {
-     "bill": "Senate Amendment to H.R. 6703",
-     "title": "America the Beautiful Act",
+     "bill": "H. Res. ___",
+     "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments. (America the Beautiful Act)",
      "category": "Items that may be considered under suspension of the rules",
      "kind": "suspension",
      "url": "",
-     "text_url": "https://www.congress.gov/119/bills/hr6703/BILLS-119hr6703eas.pdf"
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/WESTER_113_xml.pdf"
     },
     {
      "bill": "Senate Amendment to H.R. 9237",
@@ -352,11 +352,11 @@
     },
     {
      "bill": "H.R. 11424",
-     "title": "Water Resources Development Act of 2026",
+     "title": "Water Resources Development Act of 2026, as amended",
      "category": "Items that may be considered under suspension of the rules",
      "kind": "suspension",
      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11424",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/WRDA26_02_xml[3].pdf"
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/H11424_SUS_xml.pdf"
     },
     {
      "bill": "H.R. 11244",
@@ -367,12 +367,12 @@
      "text_url": "https://www.congress.gov/119/bills/hr11244/BILLS-119hr11244ih.pdf"
     },
     {
-     "bill": "H.R. 11245",
-     "title": "Foreign Intelligence Accountability Act, as amended",
+     "bill": "S. 1353",
+     "title": "Foreign Intelligence Accountability Act",
      "category": "Items that may be considered under suspension of the rules",
      "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11245",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/H11245_SUS_xml.pdf"
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1353",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/S1353_SUS_xml.pdf"
     },
     {
      "bill": "S. 5985",
@@ -381,6 +381,22 @@
      "kind": "suspension",
      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5985",
      "text_url": "https://docs.house.gov/billsthisweek/20261214/ROS26J45.pdf"
+    },
+    {
+     "bill": "S. 6019",
+     "title": "James T. Woods Community Safety Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/SIL26D24.pdf"
+    },
+    {
+     "bill": "Senate Amendment to H.R. 8730",
+     "title": "Connected Vehicle Security Act of 2026",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "",
+     "text_url": "https://docs.house.gov/billsthisweek/20261214/h8730_eas.pdf"
     },
     {
      "bill": "S. 4668",
@@ -435,52 +451,6 @@
   }
  ],
  "comments": [
-  {
-   "id": "2026-22082",
-   "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review",
-   "topic": "environment",
-   "agencies": [
-    "Environmental Protection Agency"
-   ],
-   "abstract": "The U.S. Environmental Protection Agency (EPA) is proposing amendments to the New Source Performance Standards and Emission Guidelines for the Crude Oil and Natural Gas Source Category to address additional concerns raised with prior regulatory amendments finalized in March 2024. Specifically, the EPA is proposing changes in response to certain petitions for reconsideration of the March 2024 amendments, changes based on policy decisions and supporting legal interpretations, and changes that correct and clarify the regulatory text of the new source performance standards and emission guidelines.",
-   "closes": "2026-12-16",
-   "published": "2026-10-29",
-   "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OAR-2025-0163-0001",
-   "url": "https://www.federalregister.gov/documents/2026/10/29/2026-22082/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and",
-   "significant": true,
-   "docket": "EPA-HQ-OAR-2025-0163"
-  },
-  {
-   "id": "2026-23228",
-   "title": "Castle Mountains National Monument and Craters of the Moon National Monument; Hunting",
-   "topic": "lands",
-   "agencies": [
-    "Interior Department",
-    "National Park Service"
-   ],
-   "abstract": "The National Park Service (NPS) proposes to promulgate special regulations to allow hunting in Castle Mountains National Monument and Craters of the Moon National Monument. The regulations would recognize the authority of the States to manage wildlife while also allowing for appropriate management of hunting by the NPS to protect public health and safety, objects of historic and scientific interest that the Monuments were established to protect, and endangered or threatened species. Allowing hunting in these National Monuments is directed by Executive Order 14429, \"Reinvigorating America's Hun",
-   "closes": "2026-12-16",
-   "published": "2026-11-16",
-   "comment_url": "http://www.regulations.gov/commenton/NPS-2026-0265-0001",
-   "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23228/castle-mountains-national-monument-and-craters-of-the-moon-national-monument-hunting",
-   "significant": false,
-   "docket": "NPS-CAMO-CRMO-NPS0043954"
-  },
-  {
-   "id": "2026-23220",
-   "title": "Dole State and Tribal Outreach Grant Program",
-   "topic": "veterans",
-   "agencies": [
-    "Veterans Affairs Department"
-   ],
-   "abstract": "The Department of Veterans Affairs (VA) is proposing regulations to implement the Dole State and Tribal Outreach Grant Program (DSTOGP), as authorized under the Senator Elizabeth Dole 21st Century Veterans Healthcare and Benefits Improvement Act. This program aids veterans and their families by awarding funding to eligible organizations to carry out programs to improve covered outreach and assistance to ensure that veterans and their families are fully informed about, and assisted in applying for, any veterans and veterans-related benefits and programs (including veterans programs of a State o",
-   "closes": "2026-12-16",
-   "published": "2026-11-16",
-   "comment_url": "http://www.regulations.gov/commenton/VA-2026-VBA-0397-0001",
-   "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23220/dole-state-and-tribal-outreach-grant-program",
-   "significant": false,
-   "docket": "VA-2026-VBA-0397"
-  },
   {
    "id": "2026-23364",
    "title": "Discontinuing Premium Collection From Policyholders on Certain National Service Life Insurance Policies",
@@ -836,7 +806,7 @@
    "abstract": "This NPRM proposes to add citizenship and immigration status verification requirements for program recipients to the Head Start Program Performance Standards (Performance Standards), last revised in 2026. The proposed Performance Standards ensure that only U.S. citizens, U.S. nationals, and qualified aliens receive public benefits through the Head Start program.",
    "closes": "2027-01-11",
    "published": "2026-12-11",
-   "comment_url": "http://www.regulations.gov/commenton/ACF_FRDOC_0001-0179",
+   "comment_url": "http://www.regulations.gov/commenton/ACF-2026-0958-0001",
    "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25211/ensuring-program-integrity-for-head-start-programs",
    "significant": false,
    "docket": ""
@@ -985,6 +955,21 @@
    "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23465/proposed-qpam-re-eligibility-options-after-disqualification-qroad-class-prohibited-transaction",
    "significant": false,
    "docket": "Application No. D-12126"
+  },
+  {
+   "id": "2026-25645",
+   "title": "Proposed Rescission of 2022 Charter Schools Program Priorities, Requirements, Definitions, Assurances, and Selection Criteria",
+   "topic": "education",
+   "agencies": [
+    "Education Department"
+   ],
+   "abstract": "The Department of Education (Department) proposes to rescind the final priorities, requirements, definitions, assurances, and selection criteria that were established in the July 6, 2022 notice (87 FR 40406) for the Charter Schools Program State Entity, Developer, and Charter Management Organization grant programs (2022 NFP) under the Expanding Opportunity Through Quality Charter Schools Program (CSP)-- Grants to State Entities (State Entity Grants); Grants to Charter Management Organizations for the Replication and Expansion of High- Quality Charter Schools (CMO Grants); and Grants to Charter",
+   "closes": "2027-01-19",
+   "published": "2026-12-17",
+   "comment_url": "http://www.regulations.gov/commenton/ED-2026-OESE-3303-0001",
+   "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25645/proposed-rescission-of-2022-charter-schools-program-priorities-requirements-definitions-assurances",
+   "significant": false,
+   "docket": "ED-2026-OESE-3303"
   },
   {
    "id": "2026-23351",
