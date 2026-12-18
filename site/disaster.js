@@ -1,8 +1,9 @@
-// Disaster help: federal disaster declarations for Washington that are taking
+// Disaster help (shared by the Civics sites): federal disaster declarations for the state that are taking
 // applications from homeowners and renters, from data/disasters.json
 // (pipeline/disasters.py, rebuilt nightly from OpenFEMA, plus hand-kept
 // recovery centers and local links in pipeline/disaster_help.yml).
 (function () {
+  var STATE = window.CIVICS || { site: 'Civics', state: '', timezone: 'America/Los_Angeles' };  // state.js
   'use strict';
 
   // Pages under es/ set <html lang="es" data-base="../">. FEMA's own pages and
@@ -20,7 +21,7 @@
     addCal: 'Agregar la fecha límite a mi calendario',
     centers: 'Centros de Recuperación de Desastres', centersNote: 'Personal de FEMA y de otras agencias le ayuda a solicitar en persona. No necesita cita.',
     local: 'Ayuda local', source: 'Fuente (en inglés)',
-    none: 'Ahora no hay ninguna declaración federal de desastre en Washington que acepte solicitudes de residentes. Si sufrió daños, comuníquese con la oficina de manejo de emergencias de su condado o llame al 2-1-1.',
+    none: 'Ahora no hay ninguna declaración federal de desastre en ' + STATE.state + ' que acepte solicitudes de residentes. Si sufrió daños, comuníquese con la oficina de manejo de emergencias de su condado o llame al 2-1-1.',
     recentNone: 'Ninguna otra declaración en el último año.',
     pa: 'Solo para gobiernos locales y tribales (asistencia pública): ',
     closed: 'El plazo para solicitar terminó el ',
@@ -35,7 +36,7 @@
     addCal: 'Add the deadline to my calendar',
     centers: 'Disaster Recovery Centers', centersNote: 'FEMA and other agencies help you apply in person. No appointment needed.',
     local: 'Local help', source: 'Source',
-    none: 'No federal disaster declaration in Washington is taking applications from residents right now. If you had damage, contact your county’s emergency management office or call 2-1-1.',
+    none: 'No federal disaster declaration in ' + STATE.state + ' is taking applications from residents right now. If you had damage, contact your county’s emergency management office or call 2-1-1.',
     recentNone: 'No other declarations in the last year.',
     pa: 'For local and tribal governments only (Public Assistance): ',
     closed: 'Applications closed ',
@@ -58,7 +59,7 @@
     if (label) a.setAttribute('aria-label', label);
     return a;
   }
-  function todayKey() { return new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' }).slice(0, 10); }
+  function todayKey() { return new Date().toLocaleDateString('en-CA', { timeZone: STATE.timezone }).slice(0, 10); }
   function daysUntil(key) {
     return Math.round((Date.parse(key + 'T12:00:00Z') - Date.parse(todayKey() + 'T12:00:00Z')) / 864e5);
   }
@@ -81,7 +82,7 @@
     var next = new Date(d.ia_deadline + 'T12:00:00Z');
     next.setUTCDate(next.getUTCDate() + 1);
     var esc = function (s) { return String(s || '').replace(/([\\;,])/g, '\\$1').replace(/\n/g, '\\n'); };
-    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//CivicsWA//EN', 'BEGIN:VEVENT', 'UID:fema-' + d.number + '-ia@civicswa',
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//' + STATE.site + '//EN', 'BEGIN:VEVENT', 'UID:fema-' + d.number + '-ia@' + STATE.site.toLowerCase(),
       'DTSTART;VALUE=DATE:' + day, 'DTEND;VALUE=DATE:' + next.toISOString().slice(0, 10).replace(/-/g, ''),
       'SUMMARY:' + esc('Last day to apply for FEMA help: ' + (d.name || d.title + ' (' + d.ia_areas.join(', ') + ')')),
       'URL:https://www.disasterassistance.gov/', 'END:VEVENT', 'END:VCALENDAR'];
@@ -115,7 +116,7 @@
     if (d.ia_deadline) {
       var cal = el('a', null, S.addCal);
       cal.href = icsLink(d);
-      cal.download = 'civicswa-fema-deadline.ics';
+      cal.download = STATE.site.toLowerCase() + '-fema-deadline.ics';
       cal.setAttribute('aria-label', S.addCal + ': ' + name(d));
       actions.appendChild(cal);
     }
@@ -188,6 +189,7 @@
     if (!r.ok) throw new Error(r.status);
     return r.json();
   }).then(render).catch(function () {
+  var STATE = window.CIVICS || { site: 'Civics', state: '', timezone: 'America/Los_Angeles' };  // state.js
     var box = $('open');
     box.textContent = '';
     box.appendChild(el('p', 'empty', S.failed));

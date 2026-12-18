@@ -1,10 +1,11 @@
-/* CivicsWA coverage page: lists the calendars the nightly run reads, from
+/* Coverage page (shared by the Civics sites): lists the calendars the nightly run reads, from
    data/status.json, grouped by county, plus counties with links only. */
 (function () {
   'use strict';
   // Pages under es/ set <html lang="es" data-base="../">: Spanish wording, data one folder up.
   var ES = (document.documentElement.lang || '').slice(0, 2) === 'es';
   var BASE = document.documentElement.getAttribute('data-base') || '';
+  var STATE = window.CIVICS || {};  // state.js, written by the page builder
   var $ = function (id) { return document.getElementById(id); };
   function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
   function day(iso) {
@@ -25,9 +26,9 @@
     var withData = counties.filter(function (c) { return (by[c] || []).some(function (s) { return s.state !== 'link'; }); }).length;
     $('cov-summary').textContent = ES
       ? sources.length + ' calendarios públicos leídos cada noche, que cubren ' + withData +
-        ' de los 39 condados de Washington, además de la Legislatura estatal. Última lectura: ' + day(res[0].generated) + '.'
+        ' de los ' + counties.length + ' condados de ' + STATE.state + ', además de la Legislatura estatal. Última lectura: ' + day(res[0].generated) + '.'
       : sources.length + ' public calendars read every night, covering ' + withData +
-        ' of Washington’s 39 counties, plus the State Legislature. Last run ' + day(res[0].generated) + '.';
+        ' of ' + STATE.state + '’s ' + counties.length + ' counties, plus the ' + STATE.state + ' Legislature. Last run ' + day(res[0].generated) + '.';
     var list = $('cov-list');
     ['Statewide'].concat(counties).forEach(function (c) {
       var rows = by[c] || [];

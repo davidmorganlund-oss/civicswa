@@ -24,7 +24,7 @@ var SHELL = [
   '/es/about.html', '/es/privacy.html', '/fonts/inter-latin-400-normal.woff2',
   '/fonts/inter-latin-600-normal.woff2', '/fonts/source-serif-4-latin-700-normal.woff2',
   '/fonts/barlow-condensed-latin-500-normal.woff2', '/icon-192.png', '/barnone-phoenix.png',
-  '/manifest.webmanifest', '/app-install.js', '/icon-512.png', '/apple-touch-icon.png'];
+  '/manifest.webmanifest', '/app-install.js', '/icon-512.png', '/apple-touch-icon.png', '/state.js'];
 
 self.addEventListener('install', function (e) {
   // Cache each file on its own, so one missing file can't stop the install.

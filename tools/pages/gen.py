@@ -364,16 +364,6 @@ PAGES = [
      'Who represents me in Washington?', ('#results', 'Skip to results'), 'reps.html',
      "State legislators come from the Washington State Legislature's public member list and members of Congress from a public roster, both refreshed nightly. County links cover all 39 counties, and city links cover 163 cities and towns.",
      REPS_SCRIPTS, '<script src="local.js"></script>\n<script src="districts.js"></script>\n<script src="reps.js"></script>'),
-    ('coverage.html', 'Coverage | CivicsWA',
-     'Which Washington counties, cities, school districts and library boards CivicsWA reads, and when each calendar was last read.',
-     'Coverage', ('#coverage', 'Skip to content'), '',
-     'Guides are written in plain language, list their sources, and are built to work with screen readers.',
-     "", '<script src="coverage.js"></script>'),
-    ('disaster.html', 'Disaster Help: Apply for FEMA Assistance in Washington | CivicsWA',
-     'Federal disaster declarations in Washington that are taking applications from homeowners and renters, with deadlines, recovery centers and where else to get help.',
-     'Disaster Help: Apply for FEMA Assistance in Washington', ('#apply', 'Skip to disaster aid you can apply for'), '',
-     'Declarations and deadlines come from FEMA’s public data (OpenFEMA) and are refreshed every night. <span id="updated"></span> Recovery centers and local links are added by hand from FEMA, state and local government announcements. FEMA can extend a deadline or add counties, so check DisasterAssistance.gov before you act.',
-     "", '<script src="disaster.js"></script>'),
     ('federal.html', 'Congress and Federal Rules: Have Your Say | CivicsWA',
      'What the U.S. House is scheduled to vote on, federal rules open for public comment, and how to reach Washington’s members of Congress.',
      'Congress and Federal Rules: Have Your Say', ('#votes', 'Skip to the votes'), 'federal.html',
@@ -409,16 +399,6 @@ PAGES = [
      'CivicsWA: quién lo representa', ('#results', 'Ir a los resultados'), 'reps.html',
      'Los legisladores estatales vienen de la lista pública de miembros de la Legislatura del Estado de Washington, y los miembros del Congreso vienen de una lista pública. Ambas se actualizan cada noche. Los enlaces de los condados cubren los 39 condados, y los enlaces de las ciudades cubren 163 ciudades y pueblos.',
      REPS_SCRIPTS, '<script src="../local.js"></script>\n<script src="../districts.js"></script>\n<script src="../reps.js"></script>'),
-    ('es/coverage.html', 'Cobertura | CivicsWA',
-     'Qué condados, ciudades, distritos escolares y juntas de bibliotecas de Washington lee CivicsWA, y cuándo se leyó cada calendario por última vez.',
-     'Cobertura', ('#coverage', 'Ir al contenido'), 'coverage.html',
-     'Las guías están escritas en lenguaje sencillo, indican sus fuentes y están hechas para funcionar con lectores de pantalla.',
-     "", '<script src="../coverage.js"></script>'),
-    ('es/disaster.html', 'Ayuda por desastres: solicite asistencia de FEMA en Washington | CivicsWA',
-     'Las declaraciones federales de desastre en Washington que aceptan solicitudes de propietarios e inquilinos, con fechas límite, centros de recuperación y otros lugares donde pedir ayuda.',
-     'Ayuda por desastres: solicite asistencia de FEMA en Washington', ('#apply', 'Ir a la ayuda que puede solicitar'), '',
-     'Las declaraciones y fechas límite vienen de los datos públicos de FEMA (OpenFEMA) y se actualizan cada noche. <span id="updated"></span> Los centros de recuperación y los enlaces locales se agregan a mano a partir de anuncios de FEMA y de los gobiernos estatal y locales. FEMA puede extender una fecha límite o agregar condados, así que revise DisasterAssistance.gov antes de actuar.',
-     "", '<script src="../disaster.js"></script>'),
     ('es/federal.html', 'El Congreso y las reglas federales: dé su opinión | CivicsWA',
      'Qué votará la Cámara de Representantes de EE. UU., qué reglas federales aceptan comentarios del público y cómo comunicarse con los miembros del Congreso de Washington.',
      'El Congreso y las reglas federales: dé su opinión', ('#votes', 'Ir a las votaciones'), 'federal.html',
@@ -455,6 +435,8 @@ for path, title, desc, share, skip, current, foot, scripts, tail in PAGES:
               current=CURRENT.get(current, ""), alt=alt_href, foot=foot, scripts=scripts,
               tail=("\n" + tail) if tail else "")
 print(len(PAGES), "other pages written")
+site.coverage()
+site.disaster()
 
 # es/acerca.html was the Spanish About page's address; send old links on.
 site.write("es/acerca.html", """<!doctype html>
