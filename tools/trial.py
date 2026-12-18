@@ -24,8 +24,10 @@ _seen = threading.local()
 _real_get = build.get
 
 
-def _noting_get(url, params=None, robots=False):
-    r = _real_get(url, params, robots)
+def _noting_get(url, params=None, *args, **kwargs):
+    # Pass get()'s own arguments through as given: the engine's get() takes
+    # (url, params, tries, robots), so a positional robots became tries=False.
+    r = _real_get(url, params, *args, **kwargs)
     getattr(_seen, "log", []).append([r.url[:160], r.status_code, len(r.content)])
     _seen.peek = " ".join(r.text[:700].split())
     return r
