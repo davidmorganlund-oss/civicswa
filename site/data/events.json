@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:54:09-08:00",
+ "generated": "2026-12-18T10:08:56-08:00",
  "events": [
   {
    "id": "523abba6a91b",
@@ -15,24 +15,6 @@
    "all_day": false,
    "location": "",
    "url": "https://www.almirasd.org/",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "1c8197e5e275",
-   "title": "JOINT SPECIAL MEETING with the Jefferson County Board of County Commissioners and the Budget Committee",
-   "host": "Jefferson County",
-   "source": "jefferson-county",
-   "area": "countywide",
-   "county": "Jefferson",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-18T08:30:00-08:00",
-   "end": "2026-12-18T10:00:00-08:00",
-   "all_day": false,
-   "location": "HYBRID 1820 Jefferson St, BoCC Port Townsend WA 98368",
-   "url": "https://www.co.jefferson.wa.us/Calendar.aspx",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -11994,7 +11976,7 @@
    "cancelled": false
   },
   {
-   "id": "433532923a4a",
+   "id": "f662f54303e9",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -12006,7 +11988,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10010",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -20808,7 +20790,7 @@
    "cancelled": false
   },
   {
-   "id": "74ed59e4b7b6",
+   "id": "d3d2af7f58c8",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -20820,7 +20802,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10011",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -21008,6 +20990,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "bd538ed43271",
+   "title": "City Council Budget & Finance Committee Meeting (hybrid meeting)",
+   "host": "City of Lake Forest Park",
+   "source": "lake-forest-park",
+   "area": "Lake Forest Park",
+   "county": "King",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-21T19:00:00-08:00",
+   "end": "2027-01-21T21:00:00-08:00",
+   "all_day": false,
+   "location": "City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155",
+   "url": "https://www.cityoflfp.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "6b978cb7ea92",
@@ -22076,6 +22076,24 @@
    "cancelled": false
   },
   {
+   "id": "0d536761471a",
+   "title": "City Council Committee of the Whole Meeting (hybrid meeting)",
+   "host": "City of Lake Forest Park",
+   "source": "lake-forest-park",
+   "area": "Lake Forest Park",
+   "county": "King",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-25T18:00:00-08:00",
+   "end": "2027-01-25T20:00:00-08:00",
+   "all_day": false,
+   "location": "City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155",
+   "url": "https://www.cityoflfp.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "f791a1b2bd07",
    "title": "Regular City Council Meeting",
    "host": "City of Othello",
@@ -22810,7 +22828,7 @@
    "cancelled": false
   },
   {
-   "id": "992800225e0c",
+   "id": "435412af9da2",
    "title": "Board Regular Session Meeting",
    "host": "Naches Valley School District",
    "source": "naches-valley-schools",
@@ -26941,6 +26959,24 @@
    "cancelled": false
   },
   {
+   "id": "6ff232e9f388",
+   "title": "City Council Regular Meeting (hybrid meeting)",
+   "host": "City of Lake Forest Park",
+   "source": "lake-forest-park",
+   "area": "Lake Forest Park",
+   "county": "King",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-28T19:00:00-08:00",
+   "end": "2027-01-28T21:00:00-08:00",
+   "all_day": false,
+   "location": "City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155",
+   "url": "https://www.cityoflfp.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "44ec843d8f0c",
    "title": "City Council Meeting",
    "host": "City of Stanwood",
@@ -28166,7 +28202,7 @@
    "regular": true
   },
   {
-   "id": "183fbc538881",
+   "id": "6da067bc61ff",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28178,7 +28214,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10009",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10010",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -30693,7 +30729,7 @@
    "regular": true
   },
   {
-   "id": "c175c0595329",
+   "id": "e050efa58462",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -30705,7 +30741,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10006",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false
