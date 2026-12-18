@@ -15,7 +15,7 @@
     'On the agenda': 'En la agenda', 'Read the agenda': 'Ver la agenda', 'Details from the host': 'Detalles del organizador',
     'Add to my calendar': 'Agregar a mi calendario', 'Testify or sign in': 'Testificar o registrar su opinión (en inglés)',
     'How to take part': 'Cómo participar', 'Copy link': 'Copiar enlace', 'Link copied': 'Enlace copiado',
-    'Copy this link:': 'Copie este enlace:', 'Open link': 'Abrir enlace',
+    'Copy this link:': 'Copie este enlace:', 'Open link': 'Abrir enlace', 'Meeting link': 'Enlace de la reunión', 'Hide cancelled meetings': 'Ocultar reuniones canceladas',
     'Subscribe to State Legislature committee meetings': 'Suscribirse a las reuniones de comités de la Legislatura',
     'Pick your county above to subscribe to its meetings. Or follow the Legislature’s committee meetings in your own calendar app.':
       'Elija su condado arriba para suscribirse a sus reuniones. O siga las reuniones de comités de la Legislatura en su propia aplicación de calendario.',
@@ -68,7 +68,7 @@
   function savePlace(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) { /* private mode */ } }
   function slug(c) { return c.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, ''); }
 
-  var state = { events: [], sources: [], local: {}, connected: null, cat: 'all', county: '', city: '', extra: 0, full: false, q: '', focus: '' };
+  var state = { events: [], sources: [], local: {}, connected: null, cat: 'all', county: '', city: '', extra: 0, full: false, q: '', focus: '', showCancelled: false };
   var $ = function (id) { return document.getElementById(id); };
 
   function el(tag, cls, text) {
@@ -113,7 +113,9 @@
     return /^\s*executive sessions?\b/i.test(e.title) || !/\b(meeting|with|followed by|regular|work session|public hearing)\b/i.test(e.title) ? 'closed' : 'part';
   }
 
-  function visible(cat) {
+  // Cancelled meetings and recesses stay out of the list unless someone asks
+  // for them: a week of "Cancelled" cards buries the meetings that happen.
+  function visible(cat, keepCancelled) {
     var from = todayKey(), to = addDays(from, span());
     cat = cat || state.cat;
     return state.events.filter(function (e) {
@@ -121,6 +123,7 @@
       if (key < from || key > to) return false;
       if (cat !== 'all' && e.category !== cat) return false;
       if (state.q && !matches(e, state.q)) return false;
+      if (e.cancelled && !state.showCancelled && !keepCancelled) return false;
       // Legislature meetings belong to everyone: they show statewide, and in a
       // county view when the "State Legislature" filter is on.
       if (e.county === 'Statewide') return !state.county || cat === 'legislature';
@@ -196,13 +199,16 @@
         var url = part.replace(/[.,;:)\]]+$/, '');
         var host = '';
         try { host = new URL(url).hostname.replace(/^www\./, ''); } catch (err) { return; }
-        var a = el('a', null, T('Open link') + ' (' + host + ')');
+        // A shortened address (bit.ly and the like) says nothing about where it goes.
+        var short = /^(bit\.ly|tinyurl\.com|t\.co|ow\.ly|buff\.ly|rb\.gy|is\.gd|goo\.gl|shorturl\.at|tiny\.cc)$/.test(host);
+        var a = el('a', null, short ? T('Meeting link') : T('Open link') + ' (' + host + ')');
         a.href = url;
         a.rel = 'noopener';
         p.appendChild(a);
         return;
       }
       if (budget <= 0) return;
+      part = part.replace(/\*+/g, '');
       var text = part.length > budget ? part.slice(0, budget - 1) + '…' : part;
       budget -= text.length;
       p.appendChild(document.createTextNode(text));
@@ -403,6 +409,25 @@
       var p = parts(e.start);
       if (p.key !== lastDay) { list.appendChild(el('h3', 'day', dayLabel(p))); lastDay = p.key; }
       list.appendChild(card(e));
+    });
+
+    // How many cancelled meetings are being left out, with a way to see them.
+    if (!highlightsOnly) {
+      var off = visible(null, true).filter(function (e) { return e.cancelled; }).length;
+      if (off) {
+        var tog = el('button', 'more cancelled-toggle', state.showCancelled ? T('Hide cancelled meetings')
+          : (LANG === 'es' ? 'Mostrar ' + off + (off === 1 ? ' reunión cancelada' : ' reuniones canceladas')
+            : 'Show ' + off + ' cancelled ' + (off === 1 ? 'meeting' : 'meetings')));
+        tog.type = 'button';
+        tog.addEventListener('click', function () { state.showCancelled = !state.showCancelled; render(); });
+        list.appendChild(tog);
+      }
+    }
+
+    // A banner about one part of the state (data-counties) steps aside once
+    // someone picks a county it doesn't cover.
+    document.querySelectorAll('[data-counties]').forEach(function (b) {
+      b.hidden = !!state.county && b.getAttribute('data-counties').split(',').indexOf(state.county) === -1;
     });
 
     var links = state.county && !highlightsOnly ? portals() : [];

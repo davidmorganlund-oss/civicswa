@@ -259,6 +259,9 @@ def test_highlights_skip_procedure():
     lacey = ["<strong>Transportation Benefit District Presentation</strong><br>Shannon Kelley-Fong",
              "<strong>Recent Acquisitions*</strong><br>Erin Quinn Valcho, Museum Curator", "Approval of the Agenda*"]
     assert build.pick_highlights(lacey) == ["Transportation Benefit District Presentation", "Recent Acquisitions"]
+    kenmore = ["Monday, December 28, 2026 7:00 PM - City Council Regular Meeting - CANCELED",
+               "Click here for information about Potential Quorums of the City Council", "Budget amendment"]
+    assert build.pick_highlights(kenmore) == ["Budget amendment"]
     e = {}
     build.add_highlights(e, ["One item here", "Two item here", "Three item here", "Four item here"])
     assert len(e["highlights"]) == 3 and e["highlights_more"] == 1
@@ -774,3 +777,10 @@ def test_schedule_from_day_counts_from_that_day():
     assert [str(d) for d in days] == ["2026-01-06", "2026-02-10", "2026-03-10", "2026-04-07", "2026-05-05",
                                       "2026-06-09", "2026-07-07", "2026-08-04", "2026-09-08", "2026-10-06",
                                       "2026-11-10", "2026-12-08"]
+
+
+def test_recess_is_not_a_meeting():
+    assert build.is_cancelled("Board of County Commissioners Winter Recess")
+    assert build.is_cancelled("No Council Meeting")
+    assert not build.is_cancelled("Executive Session / Recess")
+    assert not build.is_cancelled("Planning Commission")

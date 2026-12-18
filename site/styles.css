@@ -280,9 +280,9 @@ noscript .empty a { font-weight: 600; }
   /* On a phone the links wrap, so a dot could start a line. Use space instead. */
   .what > .actions { gap: 0 18px; }
   .what > .actions a + a::before, .what > .actions .share::before { content: none; }
-  /* The main menu stays on one line; on the narrowest phones it swipes sideways
-     like the filter chips, so every link stays visible and none is hidden. */
-  .top nav { flex: 1 0 100%; flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding-inline: 8px; scrollbar-width: thin; }
+  /* The main menu wraps onto a second line on phones. A sideways-scrolling
+     menu cut "My representatives" in half and hid that there was more. */
+  .top nav { flex: 1 0 100%; flex-wrap: wrap; margin-inline: -16px; padding-inline: 8px; }
   .top nav a { flex: 0 0 auto; white-space: nowrap; padding-inline: 7px; }
 }
 
@@ -302,3 +302,6 @@ noscript .empty a { font-weight: 600; }
 .event ul.plain { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; }
 .event ul.plain li { overflow-wrap: anywhere; }
 .recent { padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; }
+
+/* "Show 7 cancelled meetings" under the list. */
+.cancelled-toggle { margin-top: 4px; }

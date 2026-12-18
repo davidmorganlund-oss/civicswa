@@ -68,8 +68,17 @@ NOTE_CANCELS = re.compile(
 NOTE_CONDITIONAL = re.compile(r"\bif\b[^.]{0,60}cancel", re.I)
 
 
+# Calendar entries that mark a break, not a meeting ("Board of County
+# Commissioners Winter Recess", "No Council Meeting"). Nothing to attend, so
+# they're handled like cancellations. "Executive session / recess" items on a
+# real agenda are titles of meetings that do happen, so they don't count.
+NO_MEETING = re.compile(r"\b(?:recess|no (?:\w+ )?meetings?|holiday break)\b", re.I)
+
+
 def is_cancelled(title: str, note: str = "") -> bool:
     if re.search(r"cancel", title or "", re.I):
+        return True
+    if NO_MEETING.search(title or "") and not re.search(r"executive session", title or "", re.I):
         return True
     note = note or ""
     return bool(NOTE_CANCELS.search(note)) and not NOTE_CONDITIONAL.search(note)
@@ -219,7 +228,8 @@ PROCEDURAL = re.compile(
     r"confirm(ation of)? (the )?agenda|minutes of|calendar ?/ ?correspondence|page break|reminder|"
     r"record of hearing|approval of (the )?.*(agenda|minutes)$|(city )?council action updates?|"
     r"(intergovernmental|outside|committee|staff|board|member|commissioner)s?(/[a-z ]+)? (committee )?updates?$|"
-    r"administrative items|public access time|issue briefing$)", re.I)
+    r"administrative items|public access time|issue briefing$|click here|.*potential quorums?|"
+    r"(mon|tues|wednes|thurs|fri|satur|sun)day,? [a-z]+\.? \d{1,2}\b)", re.I)
 TIME_PREFIX = re.compile(r"^\d{1,2}(:\d{2})?\s*[ap]\.?m\.?(\s*[–-]\s*\d{1,2}(:\d{2})?\s*[ap]\.?m\.?)?\s*[–:-]?\s*", re.I)
 # Section headings that only count as procedure when they are the whole item.
 HEADING = re.compile(
