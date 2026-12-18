@@ -2,88 +2,61 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com https://geocoding.geo.census.gov; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; font-src 'self'; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-FLPL3LP8XS"></script>
 <script src="analytics.js"></script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CivicsWA: Washington public meetings calendar and guides</title>
 <meta name="description" content="See when your city council, county, school board and the Legislature are meeting, and learn how to speak up.">
-<meta property="og:type" content="website">
 <meta property="og:site_name" content="CivicsWA">
 <meta property="og:title" content="CivicsWA: Washington public meetings calendar and guides">
 <meta property="og:description" content="See when your city council, county, school board and the Legislature are meeting, and learn how to speak up.">
-<meta property="og:url" content="https://civicswa.org/">
-<meta property="og:image" content="https://civicswa.org/og-image.png">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://civicswa.org/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="CivicsWA: Find out what your community is deciding this week.">
-<link rel="canonical" href="https://civicswa.org/">
-<link rel="alternate" hreflang="en" href="https://civicswa.org/">
-<link rel="alternate" hreflang="es" href="https://civicswa.org/es/">
-<link rel="alternate" hreflang="x-default" href="https://civicswa.org/">
+<meta property="og:image:alt" content="CivicsWA: Get Engaged, Washington.">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "WebSite",
-   "@id": "https://civicswa.org/#website",
-   "url": "https://civicswa.org/",
-   "name": "CivicsWA",
-   "inLanguage": [
-    "en",
-    "es"
-   ],
-   "description": "See when your city council, county, school board and the Legislature are meeting, and learn how to speak up.",
-   "publisher": {
-    "@id": "https://civicswa.org/#org"
-   }
-  },
-  {
-   "@type": "Organization",
-   "@id": "https://civicswa.org/#org",
-   "name": "CivicsWA",
-   "url": "https://civicswa.org/",
-   "logo": "https://civicswa.org/icons/icon-512.png",
-   "areaServed": {
-    "@type": "State",
-    "name": "Washington"
-   },
-   "parentOrganization": {
-    "@type": "NGO",
-    "name": "BarNone"
-   }
-  }
- ]
-}
-</script>
-<link rel="stylesheet" href="styles.css">
-<link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#1D5A3B">
-<link rel="icon" type="image/png" href="/icons/favicon-48.png">
-<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-title" content="CivicsWA">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<noscript><style>.js-only { display: none; }</style></noscript>
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-serif-4-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="app-install.js" defer></script>
+<!-- seo -->
+<link rel="canonical" href="https://civicswa.org/">
+<meta property="og:url" content="https://civicswa.org/">
+<link rel="alternate" hreflang="en" href="https://civicswa.org/">
+<link rel="alternate" hreflang="es" href="https://civicswa.org/es/">
+<link rel="alternate" hreflang="x-default" href="https://civicswa.org/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://civicswa.org/#site", "name": "CivicsWA", "alternateName": ["Civics WA", "Civics Washington"], "url": "https://civicswa.org/", "inLanguage": ["en", "es"], "publisher": {"@id": "https://barnoneinc.org/#org"}, "description": "A free calendar of what Washington's city councils, county commissions, school and library boards and the Legislature are deciding, with plain-language guides to taking part."}, {"@type": "NGO", "@id": "https://barnoneinc.org/#org", "name": "BarNone", "url": "https://barnoneinc.org", "logo": "https://civicswa.org/barnone-phoenix.png"}]}</script>
+<!-- seo -->
 </head>
 <body>
 <a class="skip" href="#events">Skip to events</a>
-<div class="notice">A project of BarNone, a nonprofit. Not affiliated with any government agency. <a href="es/" lang="es" hreflang="es">Español</a></div>
+<aside class="notice" aria-label="About CivicsWA">A project of BarNone, a nonprofit. Not affiliated with any government agency.</aside>
 
 <header class="top"><div class="wrap">
   <a class="brand" href="./">Civics<span>WA</span></a>
+  <a class="lang-switch" href="es/" lang="es" hreflang="es">Español</a>
   <nav aria-label="Main">
-    <a href="./" aria-current="page">Community Calendar</a>
+    <a href="./" aria-current="page" aria-label="Community Calendar"><span class="full">Community Calendar</span><span class="short">Calendar</span></a>
     <a href="hearings.html">Legislature</a>
     <a href="federal.html">Congress</a>
     <a href="engage.html">Engage</a>
-    <a href="reps.html">My representatives</a>
+    <a href="reps.html" aria-label="My representatives"><span class="full">My representatives</span><span class="short">My reps</span></a>
   </nav>
 </div></header>
 
-<section class="hero"><div class="wrap">
+<section aria-label="Introduction" class="hero"><div class="wrap">
   <p class="eyebrow light">Community Calendar</p>
   <h1>Find out what your community is deciding this week.</h1>
   <p class="lede">Council meetings, commissions and public hearings across Washington, in one calendar. Pick where you live and we'll show you what's near you.</p>
@@ -176,11 +149,9 @@
 <footer><div class="wrap">
   <p>Listings come straight from public agency calendars and are refreshed every night. <span id="updated"></span> Schedules change, so confirm with the host before you go.</p>
   <p class="by-barnone"><a href="https://barnoneinc.org"><img src="barnone-phoenix.png" alt="" width="28" height="28"><span>A service of <strong>BarNone, Inc.</strong></span></a> An independent nonprofit. CivicsWA is not a government website, is not affiliated with any government agency, and does not speak for any public office.</p>
-  <p class="site-links"><a href="about.html">About</a> <a href="coverage.html">Coverage</a> <a href="privacy.html">Privacy</a> <a href="about.html#accessibility">Accessibility</a> <a href="mailto:admin@barnoneinc.org?subject=CivicsWA%20correction">Report a correction</a></p>
+  <p class="footer-links"><a href="about.html">About</a> · <a href="coverage.html">Coverage</a> · <a href="disaster.html">Disaster help</a> · <a href="privacy.html">Privacy</a> · <a href="about.html#accessibility">Accessibility</a> · <a href="mailto:admin@barnoneinc.org?subject=CivicsWA%3A%20report%20a%20problem">Report a problem or a missing meeting</a></p>
 </div></footer>
-
 <script src="app.js"></script>
 <script src="spotlight.js"></script>
-<script src="/pwa.js" defer></script>
 </body>
 </html>

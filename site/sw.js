@@ -17,11 +17,14 @@ var SHELL_CACHE = PREFIX + 'shell-' + BUILD;
 var RECENT_CACHE = PREFIX + 'recent';
 var RECENT_MAX = 60;
 var SHELL = [
-  '/', '/index.html', '/hearings.html', '/es/', '/es/index.html', '/es/hearings.html', '/styles.css',
-  '/app.js', '/hearings.js', '/local.js', '/pwa.js', '/spotlight.js', '/data/calendar.json',
-  '/fonts/montserrat-latin-wght-normal.woff2', '/icons/icon-192.png', '/barnone-phoenix.png',
-  '/manifest.webmanifest', '/icons/icon-512.png', '/icons/apple-touch-icon.png', '/reps.html', '/reps.js',
-  '/districts.js', '/engage.html', '/es/engage.html', '/es/reps.html', '/about.html'];
+  '/', '/index.html', '/styles.css', '/app.js', '/engage.html', '/reps.html', '/reps.js', '/districts.js',
+  '/privacy.html', '/about.html', '/coverage.html', '/coverage.js', '/federal.html', '/federal.js',
+  '/disaster.html', '/disaster.js', '/hearings.html', '/hearings.js', '/spotlight.js', '/data/calendar.json',
+  '/es/hearings.html', '/local.js', '/es/', '/es/index.html', '/es/reps.html', '/es/engage.html',
+  '/es/about.html', '/es/privacy.html', '/fonts/inter-latin-400-normal.woff2',
+  '/fonts/inter-latin-600-normal.woff2', '/fonts/source-serif-4-latin-700-normal.woff2',
+  '/fonts/barlow-condensed-latin-500-normal.woff2', '/icon-192.png', '/barnone-phoenix.png',
+  '/manifest.webmanifest', '/app-install.js', '/icon-512.png', '/apple-touch-icon.png'];
 
 self.addEventListener('install', function (e) {
   // Cache each file on its own, so one missing file can't stop the install.

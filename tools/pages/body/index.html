@@ -1,0 +1,91 @@
+
+<section class="hero"><div class="wrap">
+  <p class="eyebrow light">Community Calendar</p>
+  <h1>Find out what your community is deciding this week.</h1>
+  <p class="lede">Council meetings, commissions and public hearings across Washington, in one calendar. Pick where you live and we'll show you what's near you.</p>
+  <form class="search" id="search">
+    <div class="field">
+      <label for="county">County</label>
+      <select id="county"><option value="">Pick your county</option></select>
+    </div>
+    <div class="field">
+      <label for="city">City</label>
+      <select id="city" disabled><option value="">Choose a county first</option></select>
+    </div>
+  </form>
+  <p class="small"><span id="coverage">Covering more of Washington every month.</span> No account needed, and your choice stays in your browser.</p>
+</div></section>
+
+<aside class="spotlight" data-until="2027-01-31T08:00:00Z" data-counties="Okanogan,Spokane,Stevens,Yakima,Klickitat,Ferry" aria-labelledby="spotlight-fema"><div class="wrap spotlight-inner">
+  <div class="spotlight-text">
+    <p class="spotlight-eyebrow">Disaster help &middot; Apply by January 30, 2027 &middot; Eastern and Central Washington</p>
+    <h2 id="spotlight-fema">Lost your home or belongings in this summer's wildfires? FEMA is taking applications</h2>
+    <p>Federal major disaster declarations for the July and August wildfires, including the Spokane Complex fires, let homeowners and renters in Okanogan, Spokane and Stevens counties and on the Colville and Yakama reservations apply for help with temporary housing, repairs and lost property. File with your insurance first, then apply.</p>
+    <p class="spotlight-note">Run by FEMA, not CivicsWA. Our disaster help page has the deadlines, the recovery center and local help.</p>
+  </div>
+  <a class="btn spotlight-btn" href="disaster.html">How to apply</a>
+</div></aside>
+
+<aside class="spotlight" data-until="2026-12-15T21:00:00Z" aria-labelledby="spotlight-bfj"><div class="wrap spotlight-inner">
+  <div class="spotlight-text">
+    <p class="spotlight-eyebrow">Community event &middot; Tuesday, December 15, 11 a.m. to 1 p.m. &middot; Tacoma</p>
+    <h2 id="spotlight-bfj">Billy Frank Jr. Statue Unveiling Celebration</h2>
+    <p>Washington's statue of Billy Frank Jr., the Nisqually leader who fought for treaty rights, Tribal sovereignty and the environment, is unveiled in National Statuary Hall at the U.S. Capitol. Watch the livestream together at the Washington State History Museum and hear from the people who made the statue happen. Free with registration.</p>
+    <p class="spotlight-note">Hosted by the Washington State History Museum, not CivicsWA. We're passing it along.</p>
+  </div>
+  <a class="btn spotlight-btn" href="https://www.washingtonhistory.org/event/billy-frank-jr/" target="_blank" rel="noopener">See details and register</a>
+</div></aside>
+
+<aside class="spotlight" data-until="2027-01-05T08:00:00Z" aria-labelledby="spotlight-title"><div class="wrap spotlight-inner">
+  <div class="spotlight-text">
+    <p class="spotlight-eyebrow">Grant opportunity &middot; Apply by January 4, 2027</p>
+    <h2 id="spotlight-title">$2,000 to $5,000 to host a community conversation</h2>
+    <p>The Project for Civic Health's Community Microgrant Program funds nonpartisan events in Washington that bring people with different views together: dialogues, forums, service projects, shared meals. Community groups, nonprofits, libraries, faith communities, schools and local governments can apply.</p>
+    <p class="spotlight-note">Run by the Project for Civic Health, not CivicsWA. We're passing it along.</p>
+  </div>
+  <a class="btn spotlight-btn" href="https://projectforcivichealth.org/community-microgrant-program/" target="_blank" rel="noopener">See details and apply</a>
+</div></aside>
+
+<div class="wrap layout">
+  <main class="main" id="events">
+    <div class="heading">
+      <h2 id="heading">Coming up across Washington</h2>
+      <span id="range"></span>
+    </div>
+    <p class="muted" id="place-msg" role="status" hidden></p>
+    <div class="find">
+      <label for="q">Search meetings</label>
+      <input id="q" type="search" placeholder="A topic, board, place or bill: housing, school board, Lacey, HB 1001" autocomplete="off">
+    </div>
+    <div class="chips" role="group" aria-label="Filter by type" id="chips"></div>
+    <div class="list" id="list" aria-live="polite"><p class="empty js-only">Loading events…</p></div>
+    <noscript><p class="empty">This list needs JavaScript, which is turned off in your browser. Your city, county and school district post their meetings on their own websites, and the Legislature posts its committee meetings at <a href="https://app.leg.wa.gov/committeeschedules/">app.leg.wa.gov/committeeschedules</a>.</p></noscript>
+    <button class="more" id="more" type="button" hidden>Show two more weeks</button>
+  </main>
+
+  <aside class="side">
+    <div class="card" id="install" hidden>
+      <h2>Put CivicsWA on your phone</h2>
+      <p id="install-text"></p>
+      <button class="btn" id="install-btn" type="button" hidden>Install the app</button>
+    </div>
+    <div class="card">
+      <h2>Get it on your phone</h2>
+      <p id="subscribe-text">Subscribe once and these meetings show up in the calendar app you already use.</p>
+      <a class="link" id="subscribe" href="data/ics/statewide.ics">Subscribe to State Legislature committee meetings</a>
+    </div>
+    <div class="card">
+      <h2>Following a state bill?</h2>
+      <p>Type its number in the search box, like HB 1001, to see when a committee hears it. Then sign in with your position or testify on the Legislature’s Committee Sign-In page.</p>
+      <a class="link" href="hearings.html">This week in Olympia: every committee meeting</a>
+      <a class="link" href="guides/weigh-in-on-a-state-bill.html">How to weigh in on a bill</a>
+    </div>
+    <div class="card warm">
+      <span class="eyebrow">Engage</span>
+      <h2>First time at a public meeting?</h2>
+      <p>How public comment works, what to say in two minutes, and what happens after you speak.</p>
+      <a class="link" href="guides/speak-at-a-public-meeting.html">Read the guide</a>
+    </div>
+  </aside>
+</div>
+

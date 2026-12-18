@@ -45,6 +45,10 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m pytest -q tests
+      - name: Build the pages
+        # Pages come from tools/pages/gen.py and the shared builder in the
+        # engine, so a change to the engine reaches this site the same night.
+        run: python tools/pages/gen.py
       - name: Get the BoardDocs snapshot
         # Pushed nightly from a volunteer's computer (tools/boarddocs/); BoardDocs
         # refuses GitHub's servers. Without it, those boards use their patterns.
@@ -82,7 +86,7 @@ jobs:
         run: |
           git config user.name "civicswa-bot"
           git config user.email "civicswa-bot@users.noreply.github.com"
-          git add site/data
+          git add -A site
           git diff --cached --quiet || git commit -m "Refresh calendar data"
           # Someone may have pushed while this ran; data files are ours, so rebase onto theirs.
           git pull --rebase -X theirs origin main || git pull --rebase origin main

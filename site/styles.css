@@ -1,65 +1,82 @@
-/* Montserrat, served from this site so no visitor data goes to a font host.
-   SIL Open Font License; see fonts/OFL.txt. */
-@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 100 900; font-display: swap;
-  src: url("/fonts/montserrat-latin-ext-wght-normal.woff2") format("woff2");
-  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
-@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 100 900; font-display: swap;
-  src: url("/fonts/montserrat-latin-wght-normal.woff2") format("woff2");
-  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+/* The shared Civics stylesheet (civics-engine/site/base.css). Each site's
+   colors come from its tools/brand/palette.css, put in where the palette marker
+   is when the pages are built. Edit this file in the engine, not in site/. */
+/* Brand fonts, served from this site (no third-party font requests) */
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/inter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/inter-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/inter-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/inter-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/source-serif-4-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 700; font-display: swap; src: url("fonts/source-serif-4-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-style: normal; font-weight: 500; font-display: swap; src: url("fonts/barlow-condensed-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/barlow-condensed-latin-600-normal.woff2") format("woff2"); }
+
 :root {
-  /* CivicsWA palette, "Evergreen State": forest green, Puget Sound blue, Palouse wheat gold,
-     with a copper for cancellations and warnings. Every text pairing clears WCAG AA (most clear AAA). */
-  --ground: #F4F6F1; --ink: #1D2A24; --petrol: #1D5A3B; --muted: #4A5850;
-  --line: #D3DCD5; --chip-line: #7B8A82; --tint: #E6EFE8; --card: #FFFFFF;
-  --accent: #176887; --accent-soft: #FAEBD1; --accent-ink: #80450D;
-  --brand-accent: #176887; --brand-blue: #1D5A3B; --brand-navy: #0E3322;
-  --brand-gold: #E8B84A; --hero-text: #E2EEE6; --hero-eyebrow: #F2DDA0;
-  /* Wheat-gold buttons with dark text stand out on both the forest banner and white cards. */
-  --btn: #E8B84A; --btn-hover: #D9A43A; --btn-ink: #1D2A24;
-  --display: "Montserrat", Arial, system-ui, sans-serif;
+  /* CivicsWA palette, "Evergreen State", December 2026: forest green as the
+     accent, on mist and sage, with Puget Sound blue for focus and wheat gold
+     as a second accent; copper marks cancellations and warnings. Forest is
+     for text, links, buttons and rules; mist and sage carry the large areas.
+     Every text pairing clears WCAG AA. */
+  --forest: #1D5A3B; --forest-dark: #0E3322; --forest-medium: #2E7A52; --forest-light: #DCEBDF;
+  --sound: #176887; --gold: #E8B84A; --gold-light: #F2DDA0; --sage: #E6EFE8; --sage-light: #EEF4EF; --mist: #F4F6F1;
+
+  --ground: var(--mist); --ink: #1D2A24; --petrol: var(--forest); --muted: #4A5850;
+  --line: #D3DCD5; --chip-line: #7B8A82; --tint: var(--sage-light); --card: #FFFFFF;
+  --accent: var(--forest); --accent-soft: var(--sage-light); --accent-ink: var(--forest-dark);
+  --alert-soft: #FAEBD1; --alert-ink: #80450D;
+  --focus: var(--sound);
+  --hero-bg: var(--sage); --hero-ink: #1D2A24; --hero-heading: var(--forest-dark); --hero-rule: var(--forest);
+  --hero-accent: var(--sound); --field-line: #7B8A82;
+  --btn-bg: var(--forest); --btn-ink: #FFFFFF;
+  --brand-accent: var(--gold); --brand-badge: var(--forest); --brand-navy: var(--forest-dark); --notice-focus: var(--gold-light);
+  --sans: "Inter", Arial, system-ui, sans-serif;
+  --display: "Source Serif 4", "Times New Roman", Times, serif;
+  --condensed: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
 }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --ground: #0D1712; --ink: #E4EDE7; --petrol: #8FD4AC; --muted: #A8BAB0;
-    --line: #23382D; --chip-line: #557063; --tint: #142519; --card: #11201A;
-    --accent: #6DC6E2; --accent-soft: #37290F; --accent-ink: #F0C878; --brand-accent: #6DC6E2;
-  }
-}
+/* Always the light mist look, whatever the device's dark-mode setting.
+   (A dark palette is kept under data-theme="dark" for later use.) */
+:root { color-scheme: light; }
 :root[data-theme="dark"] {
-  --ground: #0D1712; --ink: #E4EDE7; --petrol: #8FD4AC; --muted: #A8BAB0;
+  --ground: #0D1712; --ink: #E4EDE7; --petrol: #8FD4AC; --muted: rgb(228 237 231 / 0.76);
   --line: #23382D; --chip-line: #557063; --tint: #142519; --card: #11201A;
-  --accent: #6DC6E2; --accent-soft: #37290F; --accent-ink: #F0C878; --brand-accent: #6DC6E2;
+  --accent: #8FD4AC; --accent-soft: rgb(143 212 172 / 0.14); --accent-ink: #DCEBDF;
+  --alert-soft: #37290F; --alert-ink: #F0C878; --focus: #6DC6E2;
+  --hero-bg: #142519; --hero-ink: #E4EDE7; --hero-heading: #DCEBDF; --hero-rule: #2E7A52;
+  --hero-accent: #6DC6E2; --field-line: #557063;
+  --btn-bg: #2E7A52; --btn-ink: #FFFFFF; --brand-accent: #E8B84A; --brand-navy: #0A2418;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--ground); color: var(--ink); font: 16px/1.55 Montserrat, Arial, system-ui, sans-serif; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 16px/1.6 var(--sans); }
 a { color: var(--petrol); } a:hover { opacity: 0.8; }
-:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.notice :focus-visible { outline-color: var(--notice-focus); }
+.hero.plain :focus-visible { outline-color: var(--focus); }
 .wrap { max-width: 1160px; margin: 0 auto; padding-inline: 24px; }
 .notice { background: var(--brand-navy); color: #fff; font-size: 13px; padding: 8px 24px; text-align: center; }
-.notice a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; margin-left: 6px; }
 .skip { position: absolute; left: -999px; } .skip:focus { left: 8px; top: 8px; background: var(--card); padding: 8px 12px; z-index: 5; }
 
 .top { background: var(--card); border-bottom: 1px solid var(--line); }
 .top .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; padding-block: 14px; }
-.brand { font-family: var(--display); font-weight: 700; font-size: 26px; text-decoration: none; letter-spacing: -0.01em; }
-.brand span { color: var(--brand-accent); }
+.brand { font-family: var(--display); font-weight: 700; font-size: 28px; text-decoration: none; letter-spacing: -0.01em; color: var(--petrol); }
+.brand span { color: #FFFFFF; background: var(--brand-badge); border-radius: 0.2em; padding: 0 0.2em; margin-left: 0.1em; }
 .top nav { display: flex; flex-wrap: wrap; gap: 4px 8px; flex-grow: 1; }
-.top nav a { padding: 12px; font-weight: 500; text-decoration: none; color: var(--muted); border-bottom: 3px solid transparent; }
+.top nav .short { display: none; }
+.top nav a { padding: 10px 12px; font-family: var(--condensed); font-size: 18px; letter-spacing: 0.03em; text-transform: uppercase; font-weight: 500; text-decoration: none; color: var(--muted); border-bottom: 3px solid transparent; }
 .top nav a[aria-current="page"] { font-weight: 600; color: var(--petrol); border-bottom-color: var(--accent); }
 
-.hero { background: var(--brand-blue); color: #fff; border-bottom: 6px solid var(--brand-gold); }
+.hero { background: var(--hero-bg); color: var(--hero-ink); border-bottom: 4px solid var(--hero-rule); }
+.hero:not(.plain) h1 { color: var(--hero-heading); }
 .hero .wrap { padding-block: 56px 60px; display: flex; flex-direction: column; gap: 20px; }
-h1 { margin: 0; font-family: var(--display); font-weight: 700; font-size: clamp(2.1rem, 5vw, 3.25rem); line-height: 1.05; letter-spacing: -0.02em; max-width: 800px; }
-.hero p { margin: 0; max-width: 640px; color: var(--hero-text); }
+h1 { margin: 0; font-family: var(--display); font-weight: 700; font-size: clamp(2.1rem, 5vw, 3.25rem); line-height: 1.08; letter-spacing: -0.015em; max-width: 800px; text-wrap: balance; }
+.hero p { margin: 0; max-width: 640px; color: var(--hero-ink); }
 .hero .lede { font-size: 1.125rem; }
 .hero .small { font-size: 14px; }
 .search { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; margin-top: 8px; }
 .field { display: flex; flex-direction: column; gap: 6px; flex: 1 1 260px; max-width: 420px; }
 .field label { font-size: 14px; font-weight: 600; }
-.field input, .field select { height: 52px; padding: 0 16px; border-radius: 10px; border: 2px solid #fff; font: inherit; font-size: 17px; color: #2A2E2E; background: #fff; }
-.btn { height: 52px; padding: 0 26px; border: 0; border-radius: 10px; background: var(--btn); color: var(--btn-ink); font: inherit; font-weight: 600; font-size: 17px; cursor: pointer; }
-.btn:hover { background: var(--btn-hover); }
-.hero.plain { background: transparent; color: var(--ink); } .hero.plain p { color: var(--muted); } .hero.plain .wrap { padding-block: 56px 8px; }
+.field input, .field select { height: 52px; padding: 0 16px; border-radius: 10px; border: 2px solid var(--field-line); font: inherit; font-size: 17px; color: #000; background: #fff; }
+.btn { height: 52px; padding: 0 26px; border: 0; border-radius: 10px; background: var(--btn-bg); color: var(--btn-ink); font: inherit; font-weight: 700; font-size: 17px; cursor: pointer; }
+.hero.plain { background: transparent; color: var(--ink); border-bottom: 0; } .hero.plain p { color: var(--muted); } .hero.plain .wrap { padding-block: 56px 8px; }
 
 .layout { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; padding-block: 40px 64px; }
 .main { flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
@@ -70,27 +87,30 @@ h2 { margin: 0; font-family: var(--display); font-weight: 700; font-size: 1.75re
 
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip { min-height: 44px; padding: 0 16px; border-radius: 999px; border: 2px solid var(--chip-line); background: var(--card); color: var(--ink); font: inherit; font-size: 15px; font-weight: 500; cursor: pointer; }
-.chip[aria-pressed="true"] { border-color: var(--petrol); background: var(--petrol); color: var(--ground); font-weight: 600; }
+.chip[aria-pressed="true"] { border-color: var(--petrol); background: var(--petrol); color: var(--card); font-weight: 600; }
 
-.day { margin: 4px 0 -4px; padding: 8px 0; font-family: inherit; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.day { margin: 4px 0 -4px; padding: 8px 0; font-family: var(--condensed); font-size: 17px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
 /* The day stays at the top of the screen while its meetings scroll by. */
 .day { position: sticky; top: 0; z-index: 2; background: var(--ground); }
 .list { display: flex; flex-direction: column; gap: 12px; }
 .event { display: flex; flex-wrap: wrap; gap: 16px 20px; padding: 20px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
-.when { width: 84px; flex-shrink: 0; align-self: flex-start; padding: 10px 6px; border-radius: 10px; background: var(--tint); text-align: center; font-weight: 600; font-size: 15px; }
+.when { width: 92px; flex-shrink: 0; align-self: flex-start; padding: 10px 6px; border-radius: 10px; background: var(--tint); text-align: center; font-weight: 600; font-size: 15px; }
 .what { flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
 .what p, .what h3 { overflow-wrap: anywhere; }
 .tag { align-self: flex-start; font-size: 12px; font-weight: 600; padding: 2px 10px; border-radius: 999px; background: var(--tint); color: var(--petrol); }
-.tag.cancelled { background: var(--accent-soft); color: var(--accent-ink); }
+.tag.cancelled { background: var(--alert-soft); color: var(--alert-ink); }
+.term-note { margin: 0 0 20px; padding: 14px 18px; border-radius: 12px; background: var(--alert-soft); color: var(--alert-ink); font-weight: 500; }
 .event h3 { margin: 0; font-size: 1.125rem; font-weight: 600; line-height: 1.3; }
 .event.is-cancelled h3 { text-decoration: line-through; }
 .event p { margin: 0; font-size: 15px; } .event .meta { color: var(--muted); }
 .actions { display: flex; flex-direction: column; gap: 4px; justify-content: center; flex-shrink: 0; }
-.actions a, .link { padding: 6px 4px; font-weight: 600; font-size: 15px; }
-/* A meeting's links: one row under its text, "Copy link" small at the end */
+.actions a, .link { padding: 10px 4px; font-weight: 600; font-size: 15px; }
+/* A meeting's links: one row under its text, "Report a problem" small at the end */
 .what > .actions { flex-direction: row; flex-wrap: wrap; align-items: baseline; justify-content: flex-start; gap: 0; margin-top: 4px; }
 .what > .actions a { padding: 6px 0; }
 .what > .actions a + a::before { content: "·"; display: inline-block; padding: 0 9px; color: var(--muted); font-weight: 400; text-decoration: none; }
+.what > .actions a.report { margin-left: auto; padding-left: 12px; font-weight: 500; font-size: 13px; color: var(--muted); }
+.what > .actions a.report::before { content: none; }
 .empty { margin: 0; padding: 28px 20px; background: var(--card); border: 1px dashed var(--chip-line); border-radius: 14px; color: var(--muted); }
 .more { align-self: flex-start; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px solid var(--petrol); background: transparent; color: var(--petrol); font: inherit; font-weight: 600; cursor: pointer; }
 
@@ -98,11 +118,11 @@ h2 { margin: 0; font-family: var(--display); font-weight: 700; font-size: 1.75re
 .card.warm { background: var(--accent-soft); border-color: transparent; }
 .card h2, .card h3 { margin: 0; font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-height: 1.2; }
 .card p, .card ul { margin: 0; font-size: 15px; } .card ul { padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
-.eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.eyebrow { font-family: var(--condensed); font-size: 16px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .card.warm .eyebrow { color: var(--accent-ink); }
 .sources { list-style: none; padding: 0 !important; }
 .sources li { display: flex; justify-content: space-between; gap: 12px; }
-.state-ok { color: var(--muted); } .state-quiet, .state-failing { color: var(--accent-ink); font-weight: 600; }
+.state-ok { color: var(--muted); } .state-quiet, .state-failing { color: var(--alert-ink); font-weight: 600; }
 
 .grid { display: flex; flex-wrap: wrap; gap: 16px; }
 .grid .card { flex: 1 1 320px; min-width: 0; }
@@ -115,9 +135,11 @@ footer p { margin: 0; flex: 1 1 320px; }
 .wrap.narrow { max-width: 820px; }
 .field.wide { max-width: 520px; flex-basis: 320px; }
 .people { list-style: none; margin: 0; padding: 0 !important; gap: 10px !important; }
+.districts { list-style: none; margin: 0; padding: 0 !important; gap: 10px !important; }
+.district .muted { display: block; font-size: 14px; }
 .person .contact { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 15px; }
 .person .contact a { padding: 6px 0; }
-.card h4 { margin: 6px 0 0; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.card h4 { margin: 6px 0 0; font-family: var(--condensed); font-size: 16px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 
 .guide { padding-block: 48px 64px; }
 .guide h1 { font-size: clamp(2rem, 4.5vw, 2.75rem); margin-top: 8px; }
@@ -127,6 +149,8 @@ footer p { margin: 0; flex: 1 1 320px; }
 .guide ul, .guide ol { margin: 0 0 14px; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
 .guide .eyebrow a { color: inherit; }
 .guide .sources-list { font-size: 15px; }
+.guide .callout { background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 6px; padding: 14px 18px; margin: 4px 0 18px; }
+.guide .callout p:last-child { margin-bottom: 0; }
 .guide-links { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
 .guide-links a { display: block; padding: 18px 20px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; font-weight: 600; text-decoration: none; }
 .guide-links span { display: block; font-weight: 400; font-size: 15px; color: var(--muted); margin-top: 4px; }
@@ -151,7 +175,7 @@ footer p { margin: 0; flex: 1 1 320px; }
 
 /* Agenda highlights on event cards */
 .agenda { margin: 10px 0 2px; padding: 10px 12px; border-left: 3px solid var(--accent); background: var(--tint); border-radius: 0 8px 8px 0; }
-.agenda-label { margin: 0 0 4px; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.agenda-label { margin: 0 0 4px; font-family: var(--condensed); font-size: 15px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .agenda ul { margin: 0; padding-left: 18px; }
 .agenda li { margin: 2px 0; overflow-wrap: anywhere; }
 .agenda li.more-items { list-style: none; margin-left: -18px; color: var(--muted); font-size: 14px; }
@@ -164,21 +188,25 @@ footer p { margin: 0; flex: 1 1 320px; }
 /* Numbered steps in guides */
 .guide ol.steps { counter-reset: step; list-style: none; padding-left: 0; }
 .guide ol.steps li { counter-increment: step; position: relative; padding: 10px 0 10px 48px; border-left: 2px solid var(--line); margin-left: 15px; }
-.guide ol.steps li::before { content: counter(step); position: absolute; left: -16px; top: 8px; width: 30px; height: 30px; border-radius: 50%; background: var(--brand-blue, #1D5A3B); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: 14px; }
+.guide ol.steps li::before { content: counter(step); position: absolute; left: -16px; top: 8px; width: 30px; height: 30px; border-radius: 50%; background: var(--btn-bg); color: var(--btn-ink); font-weight: 700; display: grid; place-items: center; font-size: 14px; }
 
-.eyebrow.light { color: var(--hero-eyebrow); margin: 0; }
+.eyebrow.light { color: var(--hero-accent); margin: 0; }
 
-.chip[hidden] { display: none; }
+/* Time zone label under an event's time, for states with more than one. */
+.when small { display: block; margin-top: 2px; font-family: var(--condensed); font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.card.warm, .card.warm h2, .card.warm p { color: var(--accent-ink); }
+.card.warm a { color: var(--accent-ink); }
+h3 { font-family: var(--sans); }
+.card h2, .card h3, .notice-card h3 { font-family: var(--display); }
 
-/* Search, meeting links and focus */
-.find { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
-.find label { font-weight: 600; font-size: 15px; }
-.find input { height: 48px; padding: 0 14px; border-radius: 10px; border: 2px solid var(--chip-line); background: var(--card); color: var(--ink); font: inherit; font-size: 16px; }
-.tag.schedule { background: var(--tint); color: var(--petrol); margin-left: 6px; }
-.what > .actions .share { margin-left: auto; background: none; border: 0; padding: 6px 0 6px 12px; font: inherit; font-weight: 500; font-size: 13px; color: var(--muted); text-decoration: underline; cursor: pointer; text-align: left; }
+/* Meetings from a host's regular schedule: lighter, and labeled */
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag.regular { background: transparent; border: 1px dashed var(--chip-line); color: var(--muted); }
+.event.is-regular { background: transparent; border-style: dashed; }
+.event.is-regular .when { background: transparent; border: 1px dashed var(--line); }
 .event .quiet-note { color: var(--muted); font-size: 14px; }
 /* Executive sessions: closed to the public, and labeled so */
-.tag.closed { background: var(--ink); color: var(--card); margin-left: 6px; }
+.tag.closed { background: var(--ink); color: var(--card); }
 .event.is-closed { background: transparent; border-style: dashed; }
 .event.is-closed .when { background: transparent; border: 1px dashed var(--line); }
 /* This week's highlights, shown before a county is picked */
@@ -186,7 +214,80 @@ footer p { margin: 0; flex: 1 1 320px; }
 .view-note[hidden] { display: none; }
 .view-note p { margin: 0; flex: 1 1 260px; font-size: 15px; }
 .view-note .more { background: var(--card); }
-.event.is-focus { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 12px; }
+
+/* Phones: get to the meetings sooner */
+@media (max-width: 640px) {
+  .notice { font-size: 13px; padding-block: 6px; }
+  .top .wrap { gap: 4px 12px; padding-block: 8px; }
+  .brand { font-size: 24px; }
+  .top nav { gap: 0 2px; flex-wrap: nowrap; overflow-x: auto; }
+  .top nav a { padding: 8px 8px; font-size: 16px; white-space: nowrap; }
+  .hero .wrap { padding-block: 24px 28px; gap: 14px; }
+  .hero h1 { font-size: 1.75rem; }
+  .hero .lede { font-size: 1rem; }
+  .hero .eyebrow { display: none; }
+  .top nav .full { display: none; }
+  .top nav .short { display: inline; }
+  .hero .lede, .hero .small { display: none; }
+  .hero .search { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .hero .search .field { min-width: 0; flex: none; width: auto; }
+  .hero .search select { min-width: 0; width: 100%; }
+  .chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
+  .chips .chip { flex: none; }
+  /* Shorter meeting cards: the time sits on one line above the name */
+  .event { padding: 14px 16px; gap: 8px; }
+  .when { width: auto; padding: 3px 10px; display: flex; gap: 6px; align-items: baseline; }
+  .when small { display: inline; margin: 0; }
+  .event h3 { font-size: 1.0625rem; }
+  .what > .actions a.report { margin-left: 0; padding-left: 0; }
+  /* On a phone the links wrap, so a dot could start a line. Use space instead. */
+  .what > .actions { gap: 0 18px; }
+  .what > .actions a + a::before, .what > .actions a.report::before { content: none; }
+}
+.card ol.tight { margin: 0 0 12px; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; }
+
+/* Calendar search */
+.find { display: flex; flex-direction: column; gap: 6px; margin: 4px 0 14px; max-width: 520px; }
+.find label { font-size: 14px; font-weight: 600; }
+.find input { height: 46px; padding: 0 14px; border: 2px solid var(--chip-line); border-radius: 10px; font: inherit; font-size: 16px; background: var(--card); color: var(--ink); }
+.find input:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* County officers on the representatives page */
+.more-officials { margin: 6px 0 10px; }
+.more-officials summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
+.people .office { font-weight: 600; }
+.small-print { font-size: 14px; }
+
+/* Language switch: sits on the brand row, at the far end */
+.top .lang-switch { order: 2; margin-left: auto; font-size: 15px; font-weight: 600; color: var(--petrol); text-underline-offset: 3px; padding: 6px 4px; }
+.top nav { order: 3; }
+@media (min-width: 641px) { .top nav { order: 1; } .top .lang-switch { order: 2; } }
+@media (max-width: 640px) { .top nav { flex-basis: 100%; } }
+/* Five navigation entries (CivicsWA's Congress page) fit a phone a little tighter. */
+@media (max-width: 640px) { .top nav:has(> a:nth-child(5)) a { padding-inline: 5px; font-size: 14.5px; letter-spacing: 0.01em; } }
+
+/* Footer links */
+.footer-links { font-size: 15px; }
+.footer-links a { color: inherit; }
+
+.actions a.report { color: var(--muted); font-weight: 500; font-size: 14px; }
+
+/* Legislature page: day and topic chips, bills on each agenda */
+.tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag.open { background: var(--alert-soft); color: var(--alert-ink); }
+.tag.topic { background: transparent; border: 1px solid var(--line); color: var(--muted); font-weight: 500; }
+.bill-list { display: flex; flex-direction: column; gap: 6px; padding-left: 20px; margin: 0; }
+.bill-list a { font-weight: 700; margin-right: 2px; }
+.bill-kind { display: inline-block; margin-left: 8px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.bill-kind.open { color: var(--alert-ink); }
+.day-head { margin: 12px 0 0; font-size: 1rem; font-weight: 700; color: var(--muted); }
+.day-head:first-child { margin-top: 0; }
+.topics-wrap { display: flex; flex-direction: column; gap: 8px; margin-bottom: 6px; }
+.topics-label { margin: 0; font-weight: 600; font-size: 15px; }
+@media (max-width: 700px) {
+  .chips.scroll { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; margin-inline: -16px; padding-inline: 16px; scrollbar-width: thin; }
+  .chips.scroll .chip { flex: 0 0 auto; }
+}
 
 /* Coverage page */
 .cov { padding: 0; }
@@ -194,34 +295,24 @@ footer p { margin: 0; flex: 1 1 320px; }
 .cov > p, .cov > a { margin: 0 20px 16px; display: block; }
 .cov-rows { margin: 0 20px 16px; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
 .cov-state { color: var(--muted); font-size: 14px; }
-.cov-state.warn { color: var(--accent-ink); font-weight: 600; }
-.site-links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.cov-state.warn { color: #8A3B12; font-weight: 600; }
 
-/* Bills on Legislature agendas */
+/* The hidden attribute always wins, even on elements whose class sets display. */
+[hidden] { display: none !important; }
+
+/* From CivicsWA: spotlight notices, bills on calendar listings, sharing a
+   meeting, the cancelled-meetings toggle, and small list styles. */
+.notice a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; margin-left: 6px; }
+.chip[hidden] { display: none; }
+.tag.schedule { background: var(--tint); color: var(--petrol); margin-left: 6px; }
+.what > .actions .share { margin-left: auto; background: none; border: 0; padding: 6px 0 6px 12px; font: inherit; font-weight: 500; font-size: 13px; color: var(--muted); text-decoration: underline; cursor: pointer; text-align: left; }
+.event.is-focus { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 12px; }
+.site-links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .bills { margin-top: 10px; font-size: 15px; }
 .bills summary { cursor: pointer; font-weight: 600; color: var(--petrol); }
 .bills ul { margin: 6px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; }
 .bills a { font-weight: 600; }
-
-/* This Week in Olympia */
-.tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
-.tag.open { background: var(--accent-soft); color: var(--accent-ink); }
-.tag.topic { background: transparent; border: 1px solid var(--line); color: var(--muted); font-weight: 500; }
-.bill-list { display: flex; flex-direction: column; gap: 6px; }
-.bill-list a { font-weight: 700; margin-right: 2px; }
-.bill-kind { display: inline-block; margin-left: 8px; font-size: 12px; font-weight: 600; color: var(--muted); }
-.bill-kind.open { color: var(--accent-ink); }
 .agenda .more-items { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
-.day-head { margin: 12px 0 0; font-size: 1rem; font-weight: 700; color: var(--muted); }
-.day-head:first-child { margin-top: 0; }
-.topics-wrap { display: flex; flex-direction: column; gap: 8px; margin-bottom: 6px; }
-.topics-label { margin: 0; font-weight: 600; font-size: 15px; }
-@media (max-width: 640px) {
-  .chips.scroll { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; margin-inline: -16px; padding-inline: 16px; scrollbar-width: thin; }
-  .chips.scroll .chip { flex: 0 0 auto; }
-}
-
-/* Spotlight: an outside opportunity we pass along, shown under the hero. */
 .spotlight { background: var(--accent-soft); border-bottom: 1px solid var(--line); }
 .spotlight-inner { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; padding-top: 20px; padding-bottom: 20px; }
 .spotlight-text { flex: 1 1 420px; min-width: 0; }
@@ -232,76 +323,15 @@ footer p { margin: 0; flex: 1 1 320px; }
 .spotlight-btn { flex-shrink: 0; display: inline-flex; align-items: center; text-decoration: none; background: var(--petrol); color: var(--ground); }
 .spotlight-btn:hover { background: var(--brand-navy); color: #fff; }
 @media (prefers-color-scheme: dark) { .spotlight-btn:hover { background: var(--ink); color: var(--ground); } }
-
-/* Links that sit in a line of text still need room for a finger (24px or more). */
 .site-links a, .notice a { display: inline-block; padding-block: 8px; }
-.notice { padding-block: 2px; }
 .note a { display: inline-block; padding-block: 3px; }
-
-/* Phones: get to the meetings sooner. A tighter header and banner, and the
-   grant spotlight keeps its headline and button but folds away the paragraph. */
-@media (max-width: 640px) {
-  .wrap { padding-inline: 16px; }
-  .top .wrap { gap: 0 16px; padding-block: 8px 0; }
-  .brand { font-size: 22px; }
-  .top nav { gap: 0 2px; margin-inline: -8px; }
-  .top nav a { padding: 8px; font-size: 15px; }
-  .hero .wrap { padding-block: 24px 28px; gap: 14px; }
-  .hero .lede { font-size: 1rem; }
-  .hero .small { font-size: 13px; }
-  .search { margin-top: 0; }
-  .field { flex-basis: 140px; }
-  .field input, .field select { height: 48px; padding: 0 10px; font-size: 16px; }
-  .hero.plain .wrap { padding-block: 28px 4px; }
-  .spotlight-inner { padding-block: 14px; gap: 10px; }
-  .spotlight h2 { font-size: 1.1rem; }
-  .spotlight-text p:not(.spotlight-eyebrow):not(.spotlight-note) { display: none; }
-  .spotlight-btn { height: 44px; font-size: 16px; }
-  .layout { padding-block: 24px 48px; gap: 28px; }
-}
-
+@media (max-width: 640px) { .spotlight-inner { padding-block: 14px; gap: 10px; } .spotlight h2 { font-size: 1.1rem; } .spotlight-text p:not(.spotlight-eyebrow):not(.spotlight-note) { display: none; } .spotlight-btn { height: 44px; font-size: 16px; } }
 noscript .empty a { font-weight: 600; }
-.guide .eyebrow a { display: inline-block; padding-block: 6px; }
-@media (max-width: 640px) {
-  .notice a { padding-block: 4px; }
-  .hero .eyebrow, .hero .small { display: none; }
-  h2 { font-size: 1.4rem; }
-  .heading { gap: 2px 16px; }
-  .main { gap: 14px; }
-  .find { margin-bottom: 0; }
-  /* Filter chips in one swipeable row instead of three stacked ones. */
-  #chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; margin-inline: -16px; padding-inline: 16px; scrollbar-width: thin; }
-  #chips .chip { flex: 0 0 auto; }
-  /* Shorter meeting cards: the time sits on one line above the name */
-  .event { padding: 14px 16px; gap: 8px; }
-  .when { width: auto; padding: 3px 10px; }
-  .event h3 { font-size: 1.0625rem; }
-  .what > .actions .share { margin-left: 0; padding-left: 0; }
-  /* On a phone the links wrap, so a dot could start a line. Use space instead. */
-  .what > .actions { gap: 0 18px; }
-  .what > .actions a + a::before, .what > .actions .share::before { content: none; }
-  /* The main menu wraps onto a second line on phones. A sideways-scrolling
-     menu cut "My representatives" in half and hid that there was more. */
-  .top nav { flex: 1 0 100%; flex-wrap: wrap; margin-inline: -16px; padding-inline: 8px; }
-  .top nav a { flex: 0 0 auto; white-space: nowrap; padding-inline: 7px; }
-}
-
-/* "Every district you live in" list on the address lookup */
-.districts { list-style: none; margin: 0; padding: 0 !important; gap: 10px !important; }
-.district .muted { display: block; font-size: 14px; }
-
-/* The hidden attribute always wins, even on elements whose class sets display. */
-[hidden] { display: none !important; }
-
-/* Federal page: the senators list in the side card. */
+@media (max-width: 640px) { .notice a { padding-block: 4px; } #chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; margin-inline: -16px; padding-inline: 16px; scrollbar-width: thin; } #chips .chip { flex: 0 0 auto; } .what > .actions .share { margin-left: 0; padding-left: 0; } .what > .actions a + a::before, .what > .actions .share::before { content: none; } }
 .side ul.plain { list-style: none; padding: 0; margin: 0 0 12px; font-size: 15px; }
 .side ul.plain li { padding: 2px 0; }
-
-/* Disaster help (disaster.html): recovery centers and local links inside a declaration card. */
 .event h4.sub { margin: 10px 0 0; font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .event ul.plain { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; font-size: 15px; }
 .event ul.plain li { overflow-wrap: anywhere; }
 .recent { padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 15px; }
-
-/* "Show 7 cancelled meetings" under the list. */
 .cancelled-toggle { margin-top: 4px; }
