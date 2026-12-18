@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-18T09:47:19-08:00</updated>
+  <updated>2026-12-18T09:54:09-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
   <entry>
     <id>tag:civicswa.org,2026:8a88d26a5fa5:new</id>
@@ -103,5 +103,12 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://bainbridgeislandwa.portal.civicclerk.com/event/8181/overview"/>
     <summary>City of Bainbridge Island · 2027-01-05 09:00 (PT) · Bainbridge BARN, 8890 Three Tree Ln NE, Bainbridge Island</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:7cbfad54d1ce:cancelled</id>
+    <title>Cancelled: Planning Commission Meeting (2026-12-21 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.cityofnapavine.com/Calendar.aspx"/>
+    <summary>City of Napavine · 2026-12-21 18:00 (PT) · 407 Birch Ave SW Napavine WA 98565</summary>
   </entry>
 </feed>
