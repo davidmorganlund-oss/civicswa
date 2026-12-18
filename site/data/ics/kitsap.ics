@@ -4,78 +4,91 @@ PRODID:-//CivicsWA//Public meetings//EN
 X-WR-CALNAME:CivicsWA Kitsap County
 BEGIN:VEVENT
 UID:b3239bf8da7a@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20261221T220000Z
 DTEND:20261221T230000Z
-SUMMARY:CANCELLED: Design Review Board Regular Meeting (City of Bainbridge Island)
+SUMMARY:CANCELLED: Design Review Board Regular Meeting (City of Bainbridge 
+ Island)
 LOCATION:280 Madison Ave. N\, Bainbridge Island
 URL:https://bainbridgeislandwa.portal.civicclerk.com/event/1158/overview
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:b75699eabacd@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART;VALUE=DATE:20261222
 SUMMARY:CANCELLED: Planning Commission (City of Poulsbo)
 LOCATION:
-URL:https://cityofpoulsbo.granicus.com/AgendaViewer.php?view_id=1&event_id=1466
+URL:https://cityofpoulsbo.granicus.com/AgendaViewer.php?view_id=1&event_id=
+ 1466
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:1a28ff2c668a@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20261222T180000Z
 DTEND:20261223T075900Z
 SUMMARY:Commission Meeting - Regular Session (Port of Bremerton)
-LOCATION:In-Person at Bremerton National Airport | Online Via Zoom - Bremerton WA 98312
+LOCATION:In-Person at Bremerton National Airport | Online Via Zoom - Bremer
+ ton WA 98312
 URL:https://www.portofbremerton.org/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:3078ad59ac74@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20261222T213000Z
 DTEND:20261223T075900Z
-SUMMARY:CANCELLED: Finance\, Investment\, & Parking Committee Meeting (City of Bremerton)
+SUMMARY:CANCELLED: Finance\, Investment\, & Parking Committee Meeting (City
+  of Bremerton)
 LOCATION:
 URL:http://www.bremertonwa.gov/Calendar.aspx
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:a7e1543c94c9@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20261223T003000Z
 DTEND:20261223T013000Z
 SUMMARY:CANCELLED: Transportation Committee Meeting (City of Port Orchard)
 LOCATION:Meeting is being held via Zoom\; link to meeting is on the Agenda
 URL:https://portorchardwa.portal.civicclerk.com/event/2586/overview
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:a3b3eb9ace6a@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20261223T020000Z
 DTEND:20261223T030000Z
-SUMMARY:CANCELLED: City Council Business Meeting (City of Bainbridge Island)
+SUMMARY:CANCELLED: City Council Business Meeting (City of Bainbridge Island
+ )
 LOCATION:Council Chambers\, 280 Madison Avenue N.\, Bainbridge Island
 URL:https://bainbridgeislandwa.portal.civicclerk.com/event/7950/overview
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:748c245d44fd@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20261224T000000Z
 DTEND:20261224T010000Z
-SUMMARY:CANCELLED: Environmental Technical Advisory Committee (ETAC) (City of Bainbridge Island)
+SUMMARY:CANCELLED: Environmental Technical Advisory Committee (ETAC) (City 
+ of Bainbridge Island)
 LOCATION:280 Madison Ave N\, Bainbridge Island
 URL:https://bainbridgeislandwa.portal.civicclerk.com/event/7758/overview
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:ef8787eb5ff9@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20261229T013000Z
 DTEND:20261229T023000Z
-SUMMARY:Climate Change Advisory Committee Meeting (City of Bainbridge Island)
+SUMMARY:Climate Change Advisory Committee Meeting (City of Bainbridge Islan
+ d)
 LOCATION:280 Madison Ave N\, Council Chambers\, BAINBRIDGE ISLAND
 URL:https://bainbridgeislandwa.portal.civicclerk.com/event/7982/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:fe40d3da5e41@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270101T014500Z
 DTEND:20270101T024500Z
 SUMMARY:School Board Meeting (Bainbridge Island School District)
@@ -84,34 +97,37 @@ URL:https://www.bisd303.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:912a33bf3fcb@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270104T220000Z
 DTEND:20270104T230000Z
-SUMMARY:Design Review Board Regular Meeting - 1st Monday (City of Bainbridge Island)
+SUMMARY:Design Review Board Regular Meeting - 1st Monday (City of Bainbridg
+ e Island)
 LOCATION:280 Madison Ave. N\, Bainbridge Island
 URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8060/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a8c21473b4bd@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:CANCELLED: City Council Study Session (City of Bainbridge Island)
 LOCATION:Council Chambers\, 280 Madison Avenue N.\, Bainbridge Island
 URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8116/overview
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:0a5f38e58498@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:CANCELLED: Planning Commission Meeting (City of Port Orchard)
 LOCATION:City Hall\, Council Chambers\, 216 Prospect Street\, Port Orchard
 URL:https://portorchardwa.portal.civicclerk.com/event/2615/overview
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:510cea26e039@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270107T000000Z
 DTEND:20270107T010000Z
 SUMMARY:Mobility Advisory Committee Meeting (City of Bainbridge Island)
@@ -120,34 +136,37 @@ URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8020/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:2e4664ede4e4@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270107T013000Z
 DTEND:20270107T075900Z
 SUMMARY:City Council Meeting (City of Bremerton)
-LOCATION:Norm Dicks Government Center - Meeting Chambers 345 6th Street\, 1st Floor Bremerton WA 98337
+LOCATION:Norm Dicks Government Center - Meeting Chambers 345 6th Street\, 1
+ st Floor Bremerton WA 98337
 URL:http://www.bremertonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:0910cccb5197@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270107T013000Z
 DTEND:20270107T023000Z
 SUMMARY:School Board Study Session (South Kitsap School District)
-LOCATION:Administration Office\, South Kitsap School District\, Port Orchard
+LOCATION:Administration Office\, South Kitsap School District\, Port Orchar
+ d
 URL:https://go.boarddocs.com/wa/sksdwa/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:fcedc23fe5e2@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270111T173000Z
 DTEND:20270111T183000Z
-SUMMARY:Economic Development/Tourism Committee Meeting (City of Port Orchard)
+SUMMARY:Economic Development/Tourism Committee Meeting (City of Port Orchar
+ d)
 LOCATION:Meeting is being held via Zoom\; link to meeting is on the Agenda
 URL:https://portorchardwa.portal.civicclerk.com/event/2549/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:0b85b1c776e8@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270111T230000Z
 DTEND:20270112T000000Z
 SUMMARY:Race Equity Advisory Committee Meeting (City of Bainbridge Island)
@@ -156,34 +175,39 @@ URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8007/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:82b478704c14@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270112T013000Z
 DTEND:20270112T023000Z
-SUMMARY:Board of Commissioners Regular Meeting (Kitsap County Board of Commissioners)
-LOCATION:Commissioners Chambers\, 619 Division St.\, Port Orchard\, and on Zoom
+SUMMARY:Board of Commissioners Regular Meeting (Kitsap County Board of Comm
+ issioners)
+LOCATION:Commissioners Chambers\, 619 Division St.\, Port Orchard\, and on 
+ Zoom
 URL:https://www.kitsap.gov/BOC_p
 END:VEVENT
 BEGIN:VEVENT
-UID:f662f54303e9@civicswa
-DTSTAMP:20261218T164607Z
+UID:0bbabddf40b2@civicswa
+DTSTAMP:20261218T170911Z
 DTSTART:20270112T153000Z
 DTEND:20270112T163000Z
-SUMMARY:School Connections - Kingston Middle School (North Kitsap School District)
+SUMMARY:School Connections - Kingston Middle School (North Kitsap School Di
+ strict)
 LOCATION:
-URL:https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001
+URL:https://nkschools.community.diligentoneplatform.com/Portal/MeetingInfor
+ mation.aspx?Org=Cal&Id=10000
 END:VEVENT
 BEGIN:VEVENT
 UID:9d227da3e1d7@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270112T180000Z
 DTEND:20270113T075900Z
 SUMMARY:Commission Meeting - Regular Session (Port of Bremerton)
-LOCATION:In-Person at Bremerton National Airport | Online Via Zoom - Bremerton WA 98312
+LOCATION:In-Person at Bremerton National Airport | Online Via Zoom - Bremer
+ ton WA 98312
 URL:https://www.portofbremerton.org/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:8e14fc1b3f71@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270113T003000Z
 DTEND:20270113T013000Z
 SUMMARY:Utility Committee Meeting (City of Port Orchard)
@@ -192,7 +216,7 @@ URL:https://portorchardwa.portal.civicclerk.com/event/2600/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:5063f58ba19d@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:City Council Business Meeting (City of Bainbridge Island)
@@ -201,7 +225,7 @@ URL:https://bainbridgeislandwa.portal.civicclerk.com/event/7995/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:555178ae782c@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270113T023000Z
 DTEND:20270113T033000Z
 SUMMARY:City Council Regular Meeting (City of Port Orchard)
@@ -210,25 +234,28 @@ URL:https://portorchardwa.portal.civicclerk.com/event/2510/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:cfd969223317@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270114T010000Z
 DTEND:20270114T075900Z
 SUMMARY:City Council Study Session (City of Bremerton)
-LOCATION:Norm Dicks Government Center - Council Conference Room 345 6th Street\, 6th Floor Bremerton WA 98337
+LOCATION:Norm Dicks Government Center - Council Conference Room 345 6th Str
+ eet\, 6th Floor Bremerton WA 98337
 URL:http://www.bremertonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:416c498a7fee@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270115T010000Z
 DTEND:20270115T020000Z
 SUMMARY:Regular Board Meeting (Bremerton School District)
-LOCATION:Administration Building\, Board Room\, 134 Marion Ave. No.\, Bremerton\, WA 98312
-URL:https://bremertonschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=618
+LOCATION:Administration Building\, Board Room\, 134 Marion Ave. No.\, Breme
+ rton\, WA 98312
+URL:https://bremertonschools.community.diligentoneplatform.com/Portal/Meeti
+ ngInformation.aspx?Org=Cal&Id=618
 END:VEVENT
 BEGIN:VEVENT
 UID:b44f63658f91@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270115T014500Z
 DTEND:20270115T024500Z
 SUMMARY:School Board Meeting (Bainbridge Island School District)
@@ -237,16 +264,18 @@ URL:https://www.bisd303.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:65366e757481@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
-SUMMARY:Planning Commission Regular Meeting - 2nd Thursday (City of Bainbridge Island)
+SUMMARY:CANCELLED: Planning Commission Regular Meeting - 2nd Thursday (City
+  of Bainbridge Island)
 LOCATION:City Hall Council Chambers\, 280 Madison Ave N\, Bainbridge Island
 URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8142/overview
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:445ad2b57644@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270120T003000Z
 DTEND:20270120T013000Z
 SUMMARY:Finance Committee Meeting (City of Port Orchard)
@@ -255,7 +284,7 @@ URL:https://portorchardwa.portal.civicclerk.com/event/2561/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:001d00be1d5b@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council Study Session (City of Bainbridge Island)
@@ -264,7 +293,7 @@ URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8129/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:e2d28e576dbe@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270120T023000Z
 DTEND:20270120T033000Z
 SUMMARY:City Council Work Study Session (City of Port Orchard)
@@ -273,7 +302,7 @@ URL:https://portorchardwa.portal.civicclerk.com/event/2678/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:8ba656860300@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270121T004500Z
 DTEND:20270121T014500Z
 SUMMARY:Land Use Committee Meeting (City of Port Orchard)
@@ -282,25 +311,27 @@ URL:https://portorchardwa.portal.civicclerk.com/event/2574/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:591322d63088@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270121T013000Z
 DTEND:20270121T075900Z
 SUMMARY:City Council Meeting (City of Bremerton)
-LOCATION:Norm Dicks Government Center - Meeting Chambers 345 6th Street\, 1st Floor Bremerton WA 98337
+LOCATION:Norm Dicks Government Center - Meeting Chambers 345 6th Street\, 1
+ st Floor Bremerton WA 98337
 URL:http://www.bremertonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:dd461d730162@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270121T013000Z
 DTEND:20270121T023000Z
 SUMMARY:School Board Regular Meeting (South Kitsap School District)
-LOCATION:Administration Office\, South Kitsap School District\, Port Orchard
+LOCATION:Administration Office\, South Kitsap School District\, Port Orchar
+ d
 URL:https://go.boarddocs.com/wa/sksdwa/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:0a59e7a93fcf@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270121T023000Z
 DTEND:20270121T033000Z
 SUMMARY:Ethics Board Meeting (City of Bainbridge Island)
@@ -309,7 +340,7 @@ URL:https://bainbridgeislandwa.portal.civicclerk.com/event/1129/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:30c0e680e8d0@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270122T013000Z
 DTEND:20270122T023000Z
 SUMMARY:Utility Advisory Committee (City of Bainbridge Island)
@@ -317,44 +348,49 @@ LOCATION:280 Madison Avenue N\, Bainbridge Island
 URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8046/overview
 END:VEVENT
 BEGIN:VEVENT
-UID:6108e0efd020@civicswa
-DTSTAMP:20261218T164607Z
+UID:9e9270a2880c@civicswa
+DTSTAMP:20261218T170911Z
 DTSTART:20270122T013000Z
 DTEND:20270122T023000Z
 SUMMARY:Regular Board Meeting (North Kitsap School District)
 LOCATION:18360 Caldart Ave NE\, Poulsbo\, WA 98370\, USA
-URL:https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10016
+URL:https://nkschools.community.diligentoneplatform.com/Portal/MeetingInfor
+ mation.aspx?Org=Cal&Id=10013
 END:VEVENT
 BEGIN:VEVENT
 UID:625f23e2e3da@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270125T180000Z
 DTEND:20270125T190000Z
-SUMMARY:Board of Commissioners Regular Meeting (Kitsap County Board of Commissioners)
-LOCATION:Commissioners Chambers\, 619 Division St.\, Port Orchard\, and on Zoom
+SUMMARY:Board of Commissioners Regular Meeting (Kitsap County Board of Comm
+ issioners)
+LOCATION:Commissioners Chambers\, 619 Division St.\, Port Orchard\, and on 
+ Zoom
 URL:https://www.kitsap.gov/BOC_p
 END:VEVENT
 BEGIN:VEVENT
 UID:a8ba321c70d5@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270126T013000Z
 DTEND:20270126T023000Z
-SUMMARY:Climate Change Advisory Committee Meeting (City of Bainbridge Island)
+SUMMARY:Climate Change Advisory Committee Meeting (City of Bainbridge Islan
+ d)
 LOCATION:280 Madison Ave N\, Council Conference Room\, BAINBRIDGE ISLAND
 URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8033/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:042339f914cb@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270126T180000Z
 DTEND:20270127T075900Z
 SUMMARY:Commission Meeting - Regular Session (Port of Bremerton)
-LOCATION:In-Person at Bremerton National Airport | Online Via Zoom - Bremerton WA 98312
+LOCATION:In-Person at Bremerton National Airport | Online Via Zoom - Bremer
+ ton WA 98312
 URL:https://www.portofbremerton.org/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:b89379759b07@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270127T003000Z
 DTEND:20270127T013000Z
 SUMMARY:Transportation Committee Meeting (City of Port Orchard)
@@ -363,7 +399,7 @@ URL:https://portorchardwa.portal.civicclerk.com/event/2587/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6536305b1e17@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270127T020000Z
 DTEND:20270127T030000Z
 SUMMARY:City Council Business Meeting (City of Bainbridge Island)
@@ -372,7 +408,7 @@ URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8103/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:7db465c5d9ba@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270127T023000Z
 DTEND:20270127T033000Z
 SUMMARY:City Council Regular Meeting (City of Port Orchard)
@@ -381,34 +417,38 @@ URL:https://portorchardwa.portal.civicclerk.com/event/2691/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:8e1bb8e760b3@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270128T000000Z
 DTEND:20270128T010000Z
-SUMMARY:Environmental Technical Advisory Committee (ETAC) (City of Bainbridge Island)
+SUMMARY:Environmental Technical Advisory Committee (ETAC) (City of Bainbrid
+ ge Island)
 LOCATION:280 Madison Ave N\, Bainbridge Island
 URL:https://bainbridgeislandwa.portal.civicclerk.com/event/7786/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:3db2fd583db8@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270128T010000Z
 DTEND:20270128T020000Z
-SUMMARY:Regular Session of the School Board (Central Kitsap School District)
+SUMMARY:Regular Session of the School Board (Central Kitsap School District
+ )
 LOCATION:David McVicker Teaching & Learning Center - Cedar A/B
-URL:https://ckschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=521
+URL:https://ckschools.community.diligentoneplatform.com/Portal/MeetingInfor
+ mation.aspx?Org=Cal&Id=521
 END:VEVENT
 BEGIN:VEVENT
 UID:b78a66fec853@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270128T010000Z
 DTEND:20270128T075900Z
 SUMMARY:City Council Study Session (City of Bremerton)
-LOCATION:Norm Dicks Government Center - Council Conference Room 345 6th Street\, 6th Floor Bremerton WA 98337
+LOCATION:Norm Dicks Government Center - Council Conference Room 345 6th Str
+ eet\, 6th Floor Bremerton WA 98337
 URL:http://www.bremertonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:65e544470f1e@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270129T014500Z
 DTEND:20270129T024500Z
 SUMMARY:School Board Meeting (Bainbridge Island School District)
@@ -417,16 +457,17 @@ URL:https://www.bisd303.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:89f56746fff2@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270129T020000Z
 DTEND:20270129T030000Z
-SUMMARY:Planning Commission Regular Meeting - 4th Thursday (City of Bainbridge Island)
+SUMMARY:Planning Commission Regular Meeting - 4th Thursday (City of Bainbri
+ dge Island)
 LOCATION:City Hall Council Chambers\, 280 Madison Ave N\, Bainbridge Island
 URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8155/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:4d859c430b51@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270201T170000Z
 DTEND:20270201T180000Z
 SUMMARY:Civil Service Commission (City of Bainbridge Island)
@@ -435,25 +476,28 @@ URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8086/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:5018ec7ab51d@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270201T220000Z
 DTEND:20270201T230000Z
-SUMMARY:Design Review Board Regular Meeting - 1st Monday (City of Bainbridge Island)
+SUMMARY:Design Review Board Regular Meeting - 1st Monday (City of Bainbridg
+ e Island)
 LOCATION:280 Madison Ave. N\, Bainbridge Island
 URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8061/overview
 END:VEVENT
 BEGIN:VEVENT
-UID:994bfb26b0f6@civicswa
-DTSTAMP:20261218T164607Z
+UID:84721c2fa42c@civicswa
+DTSTAMP:20261218T170911Z
 DTSTART:20270202T165000Z
 DTEND:20270202T175000Z
-SUMMARY:School Connections - Gordon Elementary (North Kitsap School District)
+SUMMARY:School Connections - Gordon Elementary (North Kitsap School Distric
+ t)
 LOCATION:
-URL:https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017
+URL:https://nkschools.community.diligentoneplatform.com/Portal/MeetingInfor
+ mation.aspx?Org=Cal&Id=10014
 END:VEVENT
 BEGIN:VEVENT
 UID:d85016b72b29@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:City Council Study Session (City of Bainbridge Island)
@@ -462,7 +506,7 @@ URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8117/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:bcb38c954d2a@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:Planning Commission Meeting (City of Port Orchard)
@@ -471,7 +515,7 @@ URL:https://portorchardwa.portal.civicclerk.com/event/2616/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:68265313dcc1@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270204T000000Z
 DTEND:20270204T010000Z
 SUMMARY:Mobility Advisory Committee Meeting (City of Bainbridge Island)
@@ -480,43 +524,48 @@ URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8021/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:054979455858@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270204T013000Z
 DTEND:20270204T075900Z
 SUMMARY:City Council Meeting (City of Bremerton)
-LOCATION:Norm Dicks Government Center - Meeting Chambers 345 6th Street\, 1st Floor Bremerton WA 98337
+LOCATION:Norm Dicks Government Center - Meeting Chambers 345 6th Street\, 1
+ st Floor Bremerton WA 98337
 URL:http://www.bremertonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:eaa35adeea6d@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270205T010000Z
 DTEND:20270205T020000Z
 SUMMARY:Regular Board Meeting (Bremerton School District)
-LOCATION:Administration Building\, Board Room\, 134 Marion Ave. No.\, Bremerton\, WA 98312
-URL:https://bremertonschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=619
+LOCATION:Administration Building\, Board Room\, 134 Marion Ave. No.\, Breme
+ rton\, WA 98312
+URL:https://bremertonschools.community.diligentoneplatform.com/Portal/Meeti
+ ngInformation.aspx?Org=Cal&Id=619
 END:VEVENT
 BEGIN:VEVENT
-UID:e050efa58462@civicswa
-DTSTAMP:20261218T164607Z
+UID:8b86eb295055@civicswa
+DTSTAMP:20261218T170911Z
 DTSTART:20270205T013000Z
 DTEND:20270205T023000Z
 SUMMARY:Regular Board Meeting (North Kitsap School District)
 LOCATION:18360 Caldart Ave NE\, Poulsbo\, WA 98370\, USA
-URL:https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000
+URL:https://nkschools.community.diligentoneplatform.com/Portal/MeetingInfor
+ mation.aspx?Org=Cal&Id=10015
 END:VEVENT
 BEGIN:VEVENT
 UID:5a926c4c3b87@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270208T173000Z
 DTEND:20270208T183000Z
-SUMMARY:Economic Development/Tourism Committee Meeting (City of Port Orchard)
+SUMMARY:Economic Development/Tourism Committee Meeting (City of Port Orchar
+ d)
 LOCATION:Meeting is being held via Zoom\; link to meeting is on the Agenda
 URL:https://portorchardwa.portal.civicclerk.com/event/2550/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:2e9cc0b24e63@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270208T230000Z
 DTEND:20270209T000000Z
 SUMMARY:Race Equity Advisory Committee Meeting (City of Bainbridge Island)
@@ -525,25 +574,28 @@ URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8008/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:8d2ff84c26a1@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270209T013000Z
 DTEND:20270209T023000Z
-SUMMARY:Board of Commissioners Regular Meeting (Kitsap County Board of Commissioners)
-LOCATION:Commissioners Chambers\, 619 Division St.\, Port Orchard\, and on Zoom
+SUMMARY:Board of Commissioners Regular Meeting (Kitsap County Board of Comm
+ issioners)
+LOCATION:Commissioners Chambers\, 619 Division St.\, Port Orchard\, and on 
+ Zoom
 URL:https://www.kitsap.gov/BOC_p
 END:VEVENT
 BEGIN:VEVENT
 UID:86d9ff98824e@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270209T180000Z
 DTEND:20270210T075900Z
 SUMMARY:Commission Meeting - Regular Session (Port of Bremerton)
-LOCATION:In-Person at Bremerton National Airport | Online Via Zoom - Bremerton WA 98312
+LOCATION:In-Person at Bremerton National Airport | Online Via Zoom - Bremer
+ ton WA 98312
 URL:https://www.portofbremerton.org/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:6536632b6a1f@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270210T003000Z
 DTEND:20270210T013000Z
 SUMMARY:Utility Committee Meeting (City of Port Orchard)
@@ -552,7 +604,7 @@ URL:https://portorchardwa.portal.civicclerk.com/event/2601/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:d3b3495bf83b@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270210T020000Z
 DTEND:20270210T030000Z
 SUMMARY:City Council Business Meeting (City of Bainbridge Island)
@@ -561,7 +613,7 @@ URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8090/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:c0410e6c1ea5@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270210T023000Z
 DTEND:20270210T033000Z
 SUMMARY:City Council Regular Meeting (City of Port Orchard)
@@ -570,34 +622,37 @@ URL:https://portorchardwa.portal.civicclerk.com/event/2704/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:81eba85faae1@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270211T010000Z
 DTEND:20270211T020000Z
 SUMMARY:Study Session & Executive Session (Central Kitsap School District)
 LOCATION:Silverdale Center\, Rainier Meeting Room\, Second Floor
-URL:https://ckschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=522
+URL:https://ckschools.community.diligentoneplatform.com/Portal/MeetingInfor
+ mation.aspx?Org=Cal&Id=522
 END:VEVENT
 BEGIN:VEVENT
 UID:23b250b86fbf@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270211T010000Z
 DTEND:20270211T075900Z
 SUMMARY:City Council Study Session (City of Bremerton)
-LOCATION:Norm Dicks Government Center - Council Conference Room 345 6th Street\, 6th Floor Bremerton WA 98337
+LOCATION:Norm Dicks Government Center - Council Conference Room 345 6th Str
+ eet\, 6th Floor Bremerton WA 98337
 URL:http://www.bremertonwa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:49b02055f230@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270211T013000Z
 DTEND:20270211T023000Z
 SUMMARY:School Board Regular Meeting (South Kitsap School District)
-LOCATION:Administration Office\, South Kitsap School District\, Port Orchard
+LOCATION:Administration Office\, South Kitsap School District\, Port Orchar
+ d
 URL:https://go.boarddocs.com/wa/sksdwa/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:3356e7adee2c@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270212T014500Z
 DTEND:20270212T024500Z
 SUMMARY:School Board Meeting (Bainbridge Island School District)
@@ -606,16 +661,17 @@ URL:https://www.bisd303.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:a36971151565@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270212T020000Z
 DTEND:20270212T030000Z
-SUMMARY:Planning Commission Regular Meeting - 2nd Thursday (City of Bainbridge Island)
+SUMMARY:Planning Commission Regular Meeting - 2nd Thursday (City of Bainbri
+ dge Island)
 LOCATION:City Hall Council Chambers\, 280 Madison Ave N\, Bainbridge Island
 URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8143/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:7f03a7824be0@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270217T003000Z
 DTEND:20270217T013000Z
 SUMMARY:Finance Committee Meeting (City of Port Orchard)
@@ -624,7 +680,7 @@ URL:https://portorchardwa.portal.civicclerk.com/event/2651/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:d3025e016fa3@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270217T020000Z
 DTEND:20270217T030000Z
 SUMMARY:City Council Study Session (City of Bainbridge Island)
@@ -633,7 +689,7 @@ URL:https://bainbridgeislandwa.portal.civicclerk.com/event/8130/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:1d85b5953daf@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270217T023000Z
 DTEND:20270217T033000Z
 SUMMARY:City Council Work Study Session (City of Port Orchard)

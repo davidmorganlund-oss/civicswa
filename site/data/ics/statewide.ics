@@ -1,32 +1,37 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//CivicsWA//Public meetings//EN
-X-WR-CALNAME:CivicsWA Statewide County
+X-WR-CALNAME:CivicsWA Washington Legislature
 BEGIN:VEVENT
 UID:9ed4123c11b5@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20261218T210000Z
 DTEND:20261218T220000Z
-SUMMARY:CANCELLED: Joint Committee on Employment Relations (Washington State Legislature)
+SUMMARY:CANCELLED: Joint Committee on Employment Relations (Washington Stat
+ e Legislature)
 LOCATION:Virtual\, Olympia
 URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34317
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:61d1a03400d4@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270107T180000Z
 DTEND:20270107T190000Z
-SUMMARY:Senate Business\, Trade & Economic Development and House State Government & Tribal Relations (Washington State Legislature)
+SUMMARY:Senate Business\, Trade & Economic Development and House State Gove
+ rnment & Tribal Relations (Washington State Legislature)
 LOCATION:Virtual\, Olympia
 URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34329
 END:VEVENT
 BEGIN:VEVENT
 UID:76432e413e64@civicswa
-DTSTAMP:20261218T164607Z
+DTSTAMP:20261218T170911Z
 DTSTART:20270111T170000Z
 DTEND:20270111T180000Z
-SUMMARY:Joint Committee on Employment Relations (Washington State Legislature)
-LOCATION:House Hearing Rm E and Virtual\, John L. O'Brien Building\, Olympia
+SUMMARY:Joint Committee on Employment Relations (Washington State Legislatu
+ re)
+LOCATION:House Hearing Rm E and Virtual\, John L. O'Brien Building\, Olympi
+ a
 URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34348
 END:VEVENT
 END:VCALENDAR
