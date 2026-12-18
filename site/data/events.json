@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:04:28-08:00",
+ "generated": "2026-12-18T11:07:56-08:00",
  "events": [
   {
    "id": "523abba6a91b",
@@ -3381,6 +3381,24 @@
    "cancelled": false
   },
   {
+   "id": "e16c818e368e",
+   "title": "City Council Study Session",
+   "host": "City of Bremerton",
+   "source": "bremerton",
+   "area": "Bremerton",
+   "county": "Kitsap",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-23T17:00:00-08:00",
+   "end": "2026-12-23T23:59:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "http://www.bremertonwa.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
+  },
+  {
    "id": "97281248eb62",
    "title": "Art & Beautification Board",
    "host": "City of Mill Creek",
@@ -6250,6 +6268,24 @@
    "url": "https://bainbridgeislandwa.portal.civicclerk.com/event/8060/overview",
    "agenda_url": "",
    "note": "The Design Review Board meets on the 1st and 3rd Mondays each month, beginning at 2:00 PM.",
+   "cancelled": false
+  },
+  {
+   "id": "2f0413507794",
+   "title": "Council Briefing",
+   "host": "City of Seattle",
+   "source": "seattle",
+   "area": "Seattle",
+   "county": "King",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-04T14:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104",
+   "url": "https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6967&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C",
+   "agenda_url": "",
+   "note": "",
    "cancelled": false
   },
   {
@@ -20844,7 +20880,7 @@
    "cancelled": false
   },
   {
-   "id": "546cc9dfded7",
+   "id": "bb3a9f02d70a",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -20856,7 +20892,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10015",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10009",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -22882,7 +22918,7 @@
    "cancelled": false
   },
   {
-   "id": "abf3f625bf47",
+   "id": "435412af9da2",
    "title": "Board Regular Session Meeting",
    "host": "Naches Valley School District",
    "source": "naches-valley-schools",
@@ -28274,7 +28310,7 @@
    "regular": true
   },
   {
-   "id": "994bfb26b0f6",
+   "id": "230b5479de61",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28286,7 +28322,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -30801,7 +30837,7 @@
    "regular": true
   },
   {
-   "id": "b3454c02521a",
+   "id": "952a71539842",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -30813,7 +30849,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10016",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10007",
    "agenda_url": "",
    "note": "",
    "cancelled": false

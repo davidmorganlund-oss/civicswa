@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-18T11:04:28-08:00</updated>
+  <updated>2026-12-18T11:07:56-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
   <entry>
     <id>tag:civicswa.org,2026:8a88d26a5fa5:new</id>
@@ -152,6 +152,27 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=88"/>
     <summary>Seattle Public Schools · 2027-01-04 18:30 (PT) · Sacajawea Elementary School</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2f0413507794:new</id>
+    <title>New meeting: Council Briefing (2027-01-04 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6967&amp;GID=393&amp;G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C"/>
+    <summary>City of Seattle · 2027-01-04 14:00 (PT) · Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:e16c818e368e:new</id>
+    <title>New meeting: City Council Study Session (2026-12-23 17:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="http://www.bremertonwa.gov/Calendar.aspx"/>
+    <summary>City of Bremerton · 2026-12-23 17:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:e16c818e368e:cancelled</id>
+    <title>Cancelled: City Council Study Session (2026-12-23 17:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="http://www.bremertonwa.gov/Calendar.aspx"/>
+    <summary>City of Bremerton · 2026-12-23 17:00 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:7cbfad54d1ce:cancelled</id>
