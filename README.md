@@ -9,6 +9,10 @@ Washington Secretary of State or any government agency.
 ## How it works
 
 - `pipeline/sources.yml` lists the public calendars the site reads.
+- The calendar code is shared with the other Civics sites and lives in
+  [civics-engine](https://github.com/davidmorganlund-oss/civics-engine). This
+  site's own settings (name, time zones, holidays, robots.txt policy) are in
+  `state.yml`. To run locally, clone the engine into `engine/` first.
 - `pipeline/build.py` reads each one and writes `site/data/events.json`
   (plus a trimmed copy, `calendar.json`, that the calendar pages load),
   `site/data/status.json` and `site/data/thurston.ics`.
