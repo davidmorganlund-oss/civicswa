@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-18T10:08:56-08:00</updated>
+  <updated>2026-12-18T11:04:28-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
   <entry>
     <id>tag:civicswa.org,2026:8a88d26a5fa5:new</id>
@@ -84,6 +84,13 @@
     <summary>City of Lake Forest Park · 2027-01-12 19:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
   </entry>
   <entry>
+    <id>tag:civicswa.org,2026:666a52ca1681:new</id>
+    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-06 18:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=90"/>
+    <summary>Seattle Public Schools · 2027-01-06 18:30 (PT) · Rainier View Elementary</summary>
+  </entry>
+  <entry>
     <id>tag:civicswa.org,2026:80f9292bc34c:new</id>
     <title>New meeting: Tree Board Meeting (hybrid meeting) (2027-01-06 18:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
@@ -91,10 +98,24 @@
     <summary>City of Lake Forest Park · 2027-01-06 18:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
   </entry>
   <entry>
+    <id>tag:civicswa.org,2026:a8a974b8042e:new</id>
+    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-05 18:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=89"/>
+    <summary>Seattle Public Schools · 2027-01-05 18:30 (PT) · Stevens Elementary School</summary>
+  </entry>
+  <entry>
     <id>tag:civicswa.org,2026:9c650071c15b:new</id>
     <title>New meeting: Parks and Recreation Advisory Board Meeting (hybrid meeting) (2027-01-05 16:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
     <summary>City of Lake Forest Park · 2027-01-05 16:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2635659dcc4c:new</id>
+    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-04 18:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=88"/>
+    <summary>Seattle Public Schools · 2027-01-04 18:30 (PT) · Sacajawea Elementary School</summary>
   </entry>
 </feed>
