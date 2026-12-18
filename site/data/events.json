@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T17:06:01-08:00",
+ "generated": "2026-12-17T17:15:07-08:00",
  "events": [
   {
    "id": "0641429917ee",
@@ -875,7 +875,7 @@
    "all_day": false,
    "location": "7121 E Loop Road, Stevenson",
    "url": "https://stevensonwa.portal.civicclerk.com/event/553/overview",
-   "agenda_url": "https://stevensonwa.portal.civicclerk.com/event/553/files/agenda/1515",
+   "agenda_url": "https://stevensonwa.portal.civicclerk.com/event/553/files/agenda/1517",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -884,7 +884,7 @@
     "Critical Areas Ordinance Update \u2014 The development of the Critical Areas Ordinance (CAO) has been a multi-year effort involving extensive\u2026"
    ],
    "highlights_more": 9,
-   "agenda_text": "Public Hearing - 2026 Budget Amendment Hearing \u00b7 Public Hearing - 2027 Final Budget Hearing \u00b7 Critical Areas Ordinance Update \u2014 The development of the Critical Areas Ordinance (CAO) has been a multi-year effort involving extensive\u2026 \u00b7 Interlocal Agreement for Law Enforcement - Mayor Taylor presents the Interlocal Agreement with Skamania County Sheriff's Office for law\u2026 \u00b7 Interlocal Agreement for Planning Services - An agreement with Skamania County to provide a half-time planning services to City of\u2026 \u00b7 Interlocal Agreement for Building Inspection Services - Skamania County provides building inspection and plan review services for the City\u2026 \u00b7 Interlocal Agreement for Emergency Management Services - The Skamania County Sheriff's Office provides dispatch services to local fire\u2026 \u00b7 WAGAP Reports - The Washington Gorge Action Programs reports for the months of July - September 2026 \u00b7 Financial Report - The Treasurer's Report and year-to-date revenues and expenses through the prior month are p"
+   "agenda_text": "Public Hearing - 2026 Budget Amendment Hearing \u00b7 Public Hearing - 2027 Final Budget Hearing \u00b7 Critical Areas Ordinance Update \u2014 The development of the Critical Areas Ordinance (CAO) has been a multi-year effort involving extensive\u2026 \u00b7 Interlocal Agreement for Law Enforcement - Mayor Taylor presents the Interlocal Agreement with Skamania County Sheriff's Office for law\u2026 \u00b7 Interlocal Agreement for Planning Services - An agreement with Skamania County to provide a half-time planning services to City of\u2026 \u00b7 Interlocal Agreement for Building Inspection Services - Skamania County provides building inspection and plan review services for the City\u2026 \u00b7 Interlocal Agreement for Emergency Management Services: Establishes the City\u2019s participation in Skamania County\u2019s emergency management\u2026 \u00b7 WAGAP Reports - The Washington Gorge Action Programs reports for the months of July - September 2026 \u00b7 Financial Report - The Treasurer's Report and year-to-date revenues and expenses through the prior month are p"
   },
   {
    "id": "aadfa408608e",
@@ -1563,6 +1563,23 @@
    "location": "OISD Library and via zoom",
    "url": "https://orcasislandschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=228",
    "agenda_url": "https://orcasislandschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=228",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "8568b3498795",
+   "title": "General",
+   "host": "City of Prosser",
+   "source": "prosser",
+   "area": "Prosser",
+   "county": "Benton",
+   "category": "other",
+   "start": "2026-12-18T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://prosserwa.portal.civicclerk.com/event/329/overview",
+   "agenda_url": "",
    "note": "",
    "cancelled": false
   },
@@ -12464,7 +12481,7 @@
    "cancelled": false
   },
   {
-   "id": "f662f54303e9",
+   "id": "0bbabddf40b2",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -12475,7 +12492,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -20624,7 +20641,7 @@
    "cancelled": false
   },
   {
-   "id": "63ec28b31021",
+   "id": "ffb66de137f3",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -20635,7 +20652,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -27441,7 +27458,7 @@
    "cancelled": false
   },
   {
-   "id": "577faa163326",
+   "id": "994bfb26b0f6",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -27452,7 +27469,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10002",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -29770,7 +29787,7 @@
    "cancelled": false
   },
   {
-   "id": "8b86eb295055",
+   "id": "c8ca1a033977",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -29781,7 +29798,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10015",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10004",
    "agenda_url": "",
    "note": "",
    "cancelled": false
