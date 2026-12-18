@@ -60,6 +60,26 @@ pages:
     then_es:
       - "<strong>Preguntas de seguros</strong>: el <a href=\"https://www.insurance.wa.gov/natural-disasters\" rel=\"noopener\" hreflang=\"en\">Comisionado de Seguros de Washington (en inglés)</a> explica los reclamos después de un desastre."
       - "<strong>Impuestos</strong>: el <a href=\"https://dor.wa.gov/get-form-or-publication/publications-subject/tax-topics/disaster-relief-taxpayers\" rel=\"noopener\" hreflang=\"en\">Departamento de Hacienda (en inglés)</a> explica el alivio para personas y negocios afectados por un desastre."
+  # The "Help & opportunities" box on the homepage: what we pass along from other
+  # organizations. Each item disappears on its own after "until" (UTC).
+  opportunities:
+    - until: "2027-01-31T08:00:00Z"
+      counties: [Okanogan, Spokane, Stevens, Yakima, Klickitat, Ferry]
+      link: disaster.html
+      kind: "Disaster aid · Apply by Jan. 30"
+      kind_es: "Ayuda por desastres · Hasta el 30 de enero"
+      title: "Summer wildfires: FEMA is taking applications"
+      title_es: "Incendios de este verano: FEMA acepta solicitudes"
+      text: "Homeowners and renters in Okanogan, Spokane and Stevens counties and on the Colville and Yakama reservations can apply for help with housing, repairs and lost property. File with insurance first."
+      text_es: "Propietarios e inquilinos de los condados de Okanogan, Spokane y Stevens y de las reservas Colville y Yakama pueden pedir ayuda para vivienda, reparaciones y pertenencias perdidas. Primero presente un reclamo a su seguro."
+    - until: "2027-01-05T08:00:00Z"
+      link: https://projectforcivichealth.org/community-microgrant-program/
+      kind: "Grant · Apply by Jan. 4"
+      kind_es: "Subvención · Hasta el 4 de enero"
+      title: "$2,000 to $5,000 to host a community conversation"
+      title_es: "De $2,000 a $5,000 para organizar una conversación comunitaria (en inglés)"
+      text: "The Project for Civic Health funds nonpartisan dialogues, forums, service projects and shared meals. Community groups, nonprofits, libraries, faith communities, schools and local governments can apply."
+      text_es: "El Project for Civic Health financia diálogos, foros, proyectos de servicio y comidas compartidas apartidistas. Pueden solicitar grupos comunitarios, organizaciones sin fines de lucro, bibliotecas, comunidades de fe, escuelas y gobiernos locales."
   # The Legislature page (engine pages/framework.py legislature(), site/legislature.js).
   legislature:
     capitol: Olympia
