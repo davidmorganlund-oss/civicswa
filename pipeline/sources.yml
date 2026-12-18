@@ -19,6 +19,7 @@ sources:
 
   - id: olympia
     name: City of Olympia
+    county: Thurston
     type: legistar
     client: olympia
     area: Olympia
@@ -26,6 +27,7 @@ sources:
 
   - id: lacey
     name: City of Lacey
+    county: Thurston
     type: civicclerk
     tenant: laceywa
     area: Lacey
@@ -33,6 +35,7 @@ sources:
 
   - id: thurston-county
     name: Thurston County
+    county: Thurston
     type: ics
     url: https://outlook.office365.com/owa/calendar/37be4328991e4674ac13e314c7275ee2@co.thurston.wa.us/9dc269f43ccb4c5cb935e2a5c4456c2c17500354631400643582/calendar.ics
     area: countywide
@@ -43,6 +46,7 @@ sources:
   # about a week ahead, so Tumwater meetings appear closer to the date.
   - id: tumwater
     name: City of Tumwater
+    county: Thurston
     type: govaccess_rss
     url: https://www.ci.tumwater.wa.us/Home/Components/RssFeeds/RssFeed/View?ctID=6&cateIDs=2
     area: Tumwater
@@ -51,6 +55,7 @@ sources:
 
   - id: port-of-olympia
     name: Port of Olympia
+    county: Thurston
     type: mec_rss
     url: https://portolympia.com/events/feed/
     area: countywide
@@ -63,11 +68,13 @@ sources:
   # the like). Storytimes and classes are left out.
   - id: timberland-library
     name: Timberland Regional Library
+    county: Thurston
     type: bibliocommons
     library: timberland
     locations: [OL, WO, LA, HA, TU, TE, YE]   # the Thurston County branches
     searches: [trustees]                       # the library board meets across the region
     city_areas: {Olympia: Olympia, Lacey: Lacey, Tumwater: Tumwater}
+    branch_suffix: " Timberland Library"   # "Lacey" -> "Lacey Timberland Library"
     area: countywide
     homepage: https://timberland.bibliocommons.com/v2/events
 
