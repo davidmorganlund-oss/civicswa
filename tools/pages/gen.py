@@ -364,11 +364,6 @@ PAGES = [
      'Who represents me in Washington?', ('#results', 'Skip to results'), 'reps.html',
      "State legislators come from the Washington State Legislature's public member list and members of Congress from a public roster, both refreshed nightly. County links cover all 39 counties, and city links cover 163 cities and towns.",
      REPS_SCRIPTS, '<script src="local.js"></script>\n<script src="districts.js"></script>\n<script src="reps.js"></script>'),
-    ('federal.html', 'Congress and Federal Rules: Have Your Say | CivicsWA',
-     'What the U.S. House is scheduled to vote on, federal rules open for public comment, and how to reach Washington’s members of Congress.',
-     'Congress and Federal Rules: Have Your Say', ('#votes', 'Skip to the votes'), 'federal.html',
-     'The House floor schedule comes from the House’s own “Bills This Week” feed and proposed rules from the Federal Register; both are refreshed every night. <span id="updated"></span> CivicsWA lists what’s scheduled and links the official text. We don’t take positions on bills or rules. Schedules change, so check the official page before you act.',
-     "", '<script src="federal.js"></script>'),
     ('hearings.html', 'This Week in Olympia | CivicsWA',
      'Every Washington Legislature committee meeting by day: which bills are up, which hearings take public testimony, and where to sign in.',
      'This Week in Olympia', ('#hearings', 'Skip to the meetings'), 'hearings.html',
@@ -399,11 +394,6 @@ PAGES = [
      'CivicsWA: quién lo representa', ('#results', 'Ir a los resultados'), 'reps.html',
      'Los legisladores estatales vienen de la lista pública de miembros de la Legislatura del Estado de Washington, y los miembros del Congreso vienen de una lista pública. Ambas se actualizan cada noche. Los enlaces de los condados cubren los 39 condados, y los enlaces de las ciudades cubren 163 ciudades y pueblos.',
      REPS_SCRIPTS, '<script src="../local.js"></script>\n<script src="../districts.js"></script>\n<script src="../reps.js"></script>'),
-    ('es/federal.html', 'El Congreso y las reglas federales: dé su opinión | CivicsWA',
-     'Qué votará la Cámara de Representantes de EE. UU., qué reglas federales aceptan comentarios del público y cómo comunicarse con los miembros del Congreso de Washington.',
-     'El Congreso y las reglas federales: dé su opinión', ('#votes', 'Ir a las votaciones'), 'federal.html',
-     'El calendario de la Cámara viene de su propia lista “Bills This Week” y las reglas propuestas del Federal Register (Registro Federal); ambos se actualizan cada noche. <span id="updated"></span> CivicsWA muestra lo que está programado y enlaza el texto oficial. No tomamos posición sobre proyectos de ley ni reglas. Los calendarios cambian, así que revise la página oficial antes de actuar.',
-     "", '<script src="../federal.js"></script>'),
     ('es/hearings.html', 'Esta semana en Olympia | CivicsWA',
      'Cada reunión de los comités de la Legislatura de Washington, día por día: qué proyectos de ley se tratan, qué audiencias reciben testimonio del público y dónde registrarse.',
      'Esta semana en Olympia', ('#hearings', 'Ir a las reuniones'), 'hearings.html',
@@ -437,6 +427,7 @@ for path, title, desc, share, skip, current, foot, scripts, tail in PAGES:
 print(len(PAGES), "other pages written")
 site.coverage()
 site.disaster()
+site.federal()
 
 # es/acerca.html was the Spanish About page's address; send old links on.
 site.write("es/acerca.html", """<!doctype html>

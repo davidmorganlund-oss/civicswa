@@ -2,6 +2,7 @@
 // and federal rules open for public comment, from data/federal.json
 // (pipeline/federal.py, rebuilt nightly). Lists and links only; no positions.
 (function () {
+  var STATE = window.CIVICS || { site: 'Civics', timezone: 'America/Los_Angeles' };  // state.js
   'use strict';
 
   // Pages under es/ set <html lang="es" data-base="../">. Bill titles, rule
@@ -105,7 +106,7 @@
     return a;
   }
   function cap(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
-  function todayKey() { return new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' }).slice(0, 10); }
+  function todayKey() { return new Date().toLocaleDateString('en-CA', { timeZone: STATE.timezone }).slice(0, 10); }
   function daysUntil(key) {
     return Math.round((Date.parse(key + 'T12:00:00Z') - Date.parse(todayKey() + 'T12:00:00Z')) / 864e5);
   }
@@ -243,7 +244,7 @@
     var next = new Date(r.closes + 'T12:00:00Z');
     next.setUTCDate(next.getUTCDate() + 1);
     var esc = function (s) { return String(s || '').replace(/([\\;,])/g, '\\$1').replace(/\n/g, '\\n'); };
-    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//CivicsWA//EN', 'BEGIN:VEVENT', 'UID:fr-' + r.id + '@civicswa',
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//' + STATE.site + '//EN', 'BEGIN:VEVENT', 'UID:fr-' + r.id + '@' + STATE.site.toLowerCase(),
       'DTSTART;VALUE=DATE:' + d, 'DTEND;VALUE=DATE:' + next.toISOString().slice(0, 10).replace(/-/g, ''),
       'SUMMARY:' + esc('Comments close: ' + r.title), 'URL:' + safeUrl(r.comment_url), 'END:VEVENT', 'END:VCALENDAR'];
     return 'data:text/calendar;charset=utf-8,' + encodeURIComponent(lines.join('\r\n'));
@@ -281,7 +282,7 @@
     if (u && u !== c) actions.appendChild(outLink(u, S.read, S.read + ': ' + r.title));
     var cal = el('a', null, S.addCal);
     cal.href = icsLink(r);
-    cal.download = 'civicswa-comment-deadline.ics';
+    cal.download = STATE.site.toLowerCase() + '-comment-deadline.ics';
     cal.setAttribute('aria-label', S.addCal + ': ' + r.title);
     actions.appendChild(cal);
     what.appendChild(actions);
