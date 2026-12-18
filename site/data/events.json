@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T12:48:34-08:00",
+ "generated": "2026-12-17T17:06:01-08:00",
  "events": [
   {
    "id": "0641429917ee",
@@ -283,23 +283,6 @@
    "cancelled": false
   },
   {
-   "id": "81ad208b46bb",
-   "title": "Civil Service Commission Regular Meeting",
-   "host": "City of Oak Harbor",
-   "source": "oak-harbor",
-   "area": "Oak Harbor",
-   "county": "Island",
-   "category": "council",
-   "start": "2026-12-17T13:00:00-08:00",
-   "end": "2026-12-17T14:00:00-08:00",
-   "all_day": false,
-   "location": "City Hall > Council Chambers - 865 SE Barrington Drive Oak Harbor WA 98277",
-   "url": "https://oakharbor.gov/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "c220dacdca73",
    "title": "Board of Health",
    "host": "King County",
@@ -331,40 +314,6 @@
    "url": "https://www.ncwlibraries.org/boardoftrustees/",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
-   "cancelled": false
-  },
-  {
-   "id": "d391dfa96394",
-   "title": "Examiner's Hearing: My Haunted Forest Oral Argument, App. 1076925",
-   "host": "Pierce County",
-   "source": "pierce-county",
-   "area": "countywide",
-   "county": "Pierce",
-   "category": "hearing",
-   "start": "2026-12-17T13:00:00-08:00",
-   "end": "2026-12-17T15:00:00-08:00",
-   "all_day": false,
-   "location": "Tacoma WA 98405",
-   "url": "https://www.piercecountywa.gov/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "c6f3851802ac",
-   "title": "Hearing Examiner",
-   "host": "Douglas County",
-   "source": "douglas-county",
-   "area": "countywide",
-   "county": "Douglas",
-   "category": "hearing",
-   "start": "2026-12-17T13:30:00-08:00",
-   "end": "2026-12-17T17:00:00-08:00",
-   "all_day": false,
-   "location": "Public Services Building - 140 19th Street NW East Wenatchee WA 98802",
-   "url": "https://www.douglascountywa.gov/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
    "cancelled": false
   },
   {
@@ -437,23 +386,6 @@
    ]
   },
   {
-   "id": "383c45db119c",
-   "title": "Jefferson County Board of Health Monthly Meeting",
-   "host": "Jefferson County",
-   "source": "jefferson-county",
-   "area": "countywide",
-   "county": "Jefferson",
-   "category": "council",
-   "start": "2026-12-17T14:30:00-08:00",
-   "end": "2026-12-17T16:30:00-08:00",
-   "all_day": false,
-   "location": "Port Townsend WA 98368",
-   "url": "https://www.co.jefferson.wa.us/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "1409cc935ee6",
    "title": "City Council Study Session",
    "host": "City of Gig Harbor",
@@ -473,40 +405,6 @@
     "Manganese Feasibility Study"
    ],
    "highlights_more": 0
-  },
-  {
-   "id": "ea47a4d2ef45",
-   "title": "Human Services Commission",
-   "host": "City of Kent",
-   "source": "kent",
-   "area": "Kent",
-   "county": "King",
-   "category": "council",
-   "start": "2026-12-17T15:00:00-08:00",
-   "end": "2026-12-17T17:00:00-08:00",
-   "all_day": false,
-   "location": "",
-   "url": "https://www.kentwa.gov/Home/Components/Calendar/Event/7229/",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "a761ba556264",
-   "title": "Examiner's Hearing: Crucerescu Administrative Appeal, App. 1074825 (Continuance)",
-   "host": "Pierce County",
-   "source": "pierce-county",
-   "area": "countywide",
-   "county": "Pierce",
-   "category": "hearing",
-   "start": "2026-12-17T15:00:00-08:00",
-   "end": "2026-12-17T17:00:00-08:00",
-   "all_day": false,
-   "location": "Tacoma WA 98405",
-   "url": "https://www.piercecountywa.gov/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "b64c05abf56a",
@@ -530,23 +428,6 @@
     "Energy Services Updates"
    ],
    "highlights_more": 0
-  },
-  {
-   "id": "c2a37674e8d6",
-   "title": "Economic Development Committee",
-   "host": "City of Longview",
-   "source": "longview",
-   "area": "Longview",
-   "county": "Cowlitz",
-   "category": "council",
-   "start": "2026-12-17T16:00:00-08:00",
-   "end": "2026-12-17T17:00:00-08:00",
-   "all_day": false,
-   "location": "",
-   "url": "https://www.mylongview.com/",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "adb1f0694642",
@@ -583,7 +464,7 @@
    "cancelled": false
   },
   {
-   "id": "8953e0b4beec",
+   "id": "809f2b0fdb46",
    "title": "Intergovernmental Collaborative Group (ICG) Regular Meetinging & Social",
    "host": "Port of Port Townsend",
    "source": "port-of-port-townsend",
@@ -593,7 +474,7 @@
    "start": "2026-12-17T16:00:00-08:00",
    "end": "2026-12-17T16:00:00-08:00",
    "all_day": false,
-   "location": "Point Hudson Pavilion Building, 355 Hudson Street, Port Townsend, WA, United States",
+   "location": "Point Hudson Pavilion Building, 355 Hudson Street, Port Townsend",
    "url": "https://portofpt.com/event/intergovernmental-collaborative-group-icg-regular-meetinging-social/",
    "agenda_url": "",
    "note": "",
@@ -994,7 +875,7 @@
    "all_day": false,
    "location": "7121 E Loop Road, Stevenson",
    "url": "https://stevensonwa.portal.civicclerk.com/event/553/overview",
-   "agenda_url": "https://stevensonwa.portal.civicclerk.com/event/553/files/agenda/1504",
+   "agenda_url": "https://stevensonwa.portal.civicclerk.com/event/553/files/agenda/1515",
    "note": "",
    "cancelled": false,
    "highlights": [
@@ -1003,7 +884,7 @@
     "Critical Areas Ordinance Update \u2014 The development of the Critical Areas Ordinance (CAO) has been a multi-year effort involving extensive\u2026"
    ],
    "highlights_more": 9,
-   "agenda_text": "Public Hearing - 2026 Budget Amendment Hearing \u00b7 Public Hearing - 2027 Final Budget Hearing \u00b7 Critical Areas Ordinance Update \u2014 The development of the Critical Areas Ordinance (CAO) has been a multi-year effort involving extensive\u2026 \u00b7 Interlocal Agreement for Law Enforcement - Mayor Taylor presents the Interlocal Agreement with Skamania County Sheriff's Office for law\u2026 \u00b7 Interlocal Agreement for Plannig Services - An agreement with Skamania County to provide a half-time planning services to City of Stevenson\u2026 \u00b7 Interlocal Agreement for Building Inspection Services - Skamania County provides building inspection and plan review services for the City\u2026 \u00b7 Interlocal Agreement for Emergency Management Services - The Skamania County Sheriff's Office provides dispatch services to local fire\u2026 \u00b7 WAGAP Reports - The Washington Gorge Action Programs reports for the months of July - September 2026 \u00b7 Financial Report - The Treasurer's Report and year-to-date revenues and expenses through the prior mo"
+   "agenda_text": "Public Hearing - 2026 Budget Amendment Hearing \u00b7 Public Hearing - 2027 Final Budget Hearing \u00b7 Critical Areas Ordinance Update \u2014 The development of the Critical Areas Ordinance (CAO) has been a multi-year effort involving extensive\u2026 \u00b7 Interlocal Agreement for Law Enforcement - Mayor Taylor presents the Interlocal Agreement with Skamania County Sheriff's Office for law\u2026 \u00b7 Interlocal Agreement for Planning Services - An agreement with Skamania County to provide a half-time planning services to City of\u2026 \u00b7 Interlocal Agreement for Building Inspection Services - Skamania County provides building inspection and plan review services for the City\u2026 \u00b7 Interlocal Agreement for Emergency Management Services - The Skamania County Sheriff's Office provides dispatch services to local fire\u2026 \u00b7 WAGAP Reports - The Washington Gorge Action Programs reports for the months of July - September 2026 \u00b7 Financial Report - The Treasurer's Report and year-to-date revenues and expenses through the prior month are p"
   },
   {
    "id": "aadfa408608e",
@@ -1329,7 +1210,7 @@
    "start": "2026-12-17T19:00:00-08:00",
    "end": "2026-12-17T20:00:00-08:00",
    "all_day": false,
-   "location": "City Hall > City Hall - Council Chambers - 1339 Griffin Avenue Enumclaw WA 98022",
+   "location": "City Hall - Council Chambers - 1339 Griffin Avenue Enumclaw WA 98022",
    "url": "https://cityofenumclaw.net/Calendar.aspx",
    "agenda_url": "",
    "note": "",
@@ -1737,6 +1618,23 @@
    "cancelled": false
   },
   {
+   "id": "998456aeb51f",
+   "title": "Record of the Proceedings - Monday Session",
+   "host": "Skagit County",
+   "source": "skagit-county",
+   "area": "countywide",
+   "county": "Skagit",
+   "category": "other",
+   "start": "2026-12-21T00:00:00-08:00",
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "url": "https://skagit.granicus.com/AgendaViewer.php?view_id=2&event_id=1077",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "c6dde111ccdf",
    "title": "Board of County Commissioners Winter Recess",
    "host": "Thurston County",
@@ -1751,7 +1649,7 @@
    "url": "https://www.thurstoncountywa.gov/meetings-and-agendas",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "27c99357a0f6",
@@ -2008,10 +1906,11 @@
    "note": "",
    "cancelled": false,
    "highlights": [
-    "Monday, December 28, 2026 7:00 PM - City Council Regular Meeting - CANCELED",
-    "Click here for information about Potential Quorums of the City Council . Now found on the City website under City Council Meetings"
+    "CALL SPECIAL MEETING TO ORDER - 12:00 PM"
    ],
-   "highlights_more": 0
+   "highlights_more": 0,
+   "agenda_read": 1,
+   "agenda_src": "https://kenmorewa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3266,plainText=false)"
   },
   {
    "id": "b3239bf8da7a",
@@ -2548,6 +2447,23 @@
    "cancelled": false
   },
   {
+   "id": "7f585c48661e",
+   "title": "School Board meeting",
+   "host": "Willapa Valley School District",
+   "source": "willapa-valley-schools",
+   "area": "Menlo",
+   "county": "Pacific",
+   "category": "school",
+   "start": "2026-12-21T18:00:00-08:00",
+   "end": "2026-12-21T19:00:00-08:00",
+   "all_day": false,
+   "location": "Room 171",
+   "url": "https://www.willapavalley.org/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "15d59b77b638",
    "title": "County Commissioner Meeting",
    "host": "Asotin County",
@@ -2717,9 +2633,16 @@
    "all_day": false,
    "location": "501 N Anderson Street, Council Chambers , Ellensburg",
    "url": "https://ellensburgwa.portal.civicclerk.com/event/1581/overview",
-   "agenda_url": "",
+   "agenda_url": "https://ellensburgwa.portal.civicclerk.com/event/1581/files/agenda/5193",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Election of Mayor and Mayor Pro-Tem",
+    "Affordable Housing Commission Reappointment \u2014 Courtney Garzone (Public Comment Opportunity)",
+    "Lodging Tax Advisory Committee Reappointments - Steve Townsend, Lacie Dawson, and Carmen Wiggins (Public Comment Opportunity)"
+   ],
+   "highlights_more": 15,
+   "agenda_text": "Election of Mayor and Mayor Pro-Tem \u00b7 Affordable Housing Commission Reappointment \u2014 Courtney Garzone (Public Comment Opportunity) \u00b7 Lodging Tax Advisory Committee Reappointments - Steve Townsend, Lacie Dawson, and Carmen Wiggins (Public Comment Opportunity) \u00b7 Planning Commission Appointment \u2014 Robyn Scott (Public Comment Opportunity) \u00b7 Comprehensive Economic Development Strategy Update \u00b7 Ordinance 4999 (Second Reading) \u2013 Environmental Commission, Amending Section 1.60.120 (Public Comment Opportunity) \u00b7 Ordinance No. 5006 (Second Reading) \u2014 Electric Service Agreements for New Large Loads (Public Comment Opportunity) \u00b7 Ordinance 5008 (Second Reading) Approving Rezone of Parcels 206133 and 491533 from Residential Low (R-L) to Residential High (R-H). (Public\u2026 \u00b7 Ordinance 5010 (Second Reading) - Amending the 2025/2026 Biennial Budget (Public Comment Opportunity) \u00b7 Ordinance 5009 (First Reading) Police Volunteers, Youth Cadets, and Specially Commissioned Officers (Public Comment Opportunity) "
   },
   {
    "id": "7b5ba720c53d",
@@ -2873,6 +2796,23 @@
    "agenda_url": "",
    "note": "",
    "cancelled": true
+  },
+  {
+   "id": "ae3c34a901a8",
+   "title": "Record of the Proceedings - Tuesday Session",
+   "host": "Skagit County",
+   "source": "skagit-county",
+   "area": "countywide",
+   "county": "Skagit",
+   "category": "other",
+   "start": "2026-12-22T00:00:00-08:00",
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "url": "https://skagit.granicus.com/AgendaViewer.php?view_id=2&event_id=1079",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "18b16522b58a",
@@ -6026,23 +5966,6 @@
    "all_day": false,
    "location": "45672 Main St, Concrete, WA 98237, USA",
    "url": "https://www.townofconcrete.com/",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "17ec2b5d4091",
-   "title": "School Board meeting",
-   "host": "Willapa Valley School District",
-   "source": "willapa-valley-schools",
-   "area": "Menlo",
-   "county": "Pacific",
-   "category": "school",
-   "start": "2026-12-28T18:00:00-08:00",
-   "end": "2026-12-28T19:00:00-08:00",
-   "all_day": false,
-   "location": "Room 171",
-   "url": "https://www.willapavalley.org/",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -10289,12 +10212,12 @@
    "all_day": false,
    "location": "",
    "url": "https://bentoncowa.portal.civicclerk.com/event/1396/overview",
-   "agenda_url": "https://bentoncowa.portal.civicclerk.com/event/1396/files/agenda/2033",
+   "agenda_url": "https://bentoncowa.portal.civicclerk.com/event/1396/files/agenda/2093",
    "note": "",
    "cancelled": false,
    "highlights": [
     "E-050-26 Commercial Appeal",
-    "E-046-26 Commercial Appeal"
+    "E-046-26 Commercial Appeal (WITHDREW)"
    ],
    "highlights_more": 0
   },
@@ -10901,6 +10824,23 @@
    "all_day": false,
    "location": "119 West First Street, Cle Elum",
    "url": "https://cleelumwa.portal.civicclerk.com/event/1250/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "bdc5edfa3acd",
+   "title": "City Council Special Meeting - Architectural Standards Tour",
+   "host": "City of Issaquah",
+   "source": "issaquah",
+   "area": "Issaquah",
+   "county": "King",
+   "category": "council",
+   "start": "2027-01-09T09:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Various Locations (See Agenda)",
+   "url": "https://issaquah.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=21795",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -12524,7 +12464,7 @@
    "cancelled": false
   },
   {
-   "id": "f61c62e4c4d0",
+   "id": "f662f54303e9",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -12535,7 +12475,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -15414,6 +15354,23 @@
    "cancelled": false
   },
   {
+   "id": "2baa3c346836",
+   "title": "Human Services Commission",
+   "host": "City of Sammamish",
+   "source": "sammamish",
+   "area": "Sammamish",
+   "county": "King",
+   "category": "council",
+   "start": "2027-01-13T18:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "City Hall Council Chambers",
+   "url": "https://sammamishwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=5021",
+   "agenda_url": "https://sammamishwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=5021",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "b856fc7a7712",
    "title": "City Council Regular Meeting",
    "host": "City of Walla Walla",
@@ -16431,7 +16388,7 @@
    "url": "https://www.wilsoncreekwa.com/",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "ce3db2f86f99",
@@ -16788,23 +16745,6 @@
    "url": "https://spokanecowa.portal.civicclerk.com/event/2301/overview",
    "agenda_url": "",
    "note": "Meets 1st & 3rd Mondays at 9:00 AM",
-   "cancelled": false
-  },
-  {
-   "id": "c05710be92c2",
-   "title": "Design Review Board Regular Meeting - 3rd Monday",
-   "host": "City of Bainbridge Island",
-   "source": "bainbridge-island",
-   "area": "Bainbridge Island",
-   "county": "Kitsap",
-   "category": "council",
-   "start": "2027-01-18T14:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "280 Madison Ave. N, Bainbridge Island",
-   "url": "https://bainbridgeislandwa.portal.civicclerk.com/event/8073/overview",
-   "agenda_url": "",
-   "note": "The Design Review Board meets on the 1st and 3rd Mondays each month, beginning at 2:00 PM.",
    "cancelled": false
   },
   {
@@ -20514,6 +20454,23 @@
    "cancelled": false
   },
   {
+   "id": "ad2f6a48e04d",
+   "title": "Finance Committee Meeting",
+   "host": "City of Newcastle",
+   "source": "newcastle",
+   "area": "Newcastle",
+   "county": "King",
+   "category": "council",
+   "start": "2027-01-21T16:00:00-08:00",
+   "end": "2027-01-21T17:00:00-08:00",
+   "all_day": false,
+   "location": "Newcastle City Hall, 12835 Newcastle Way, Newcastle, WA, 98056, United States",
+   "url": "https://newcastlewa.gov/event/finance-committee-meeting-3/2027-01-21/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "e0736d8122a2",
    "title": "Transportation Commission",
    "host": "City of Spokane boards and commissions",
@@ -20667,7 +20624,7 @@
    "cancelled": false
   },
   {
-   "id": "1f22c14d3aa8",
+   "id": "63ec28b31021",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -20678,7 +20635,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10010",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -25614,23 +25571,6 @@
    "cancelled": false
   },
   {
-   "id": "c67e66522231",
-   "title": "Finance Committee Meeting",
-   "host": "City of Newcastle",
-   "source": "newcastle",
-   "area": "Newcastle",
-   "county": "King",
-   "category": "council",
-   "start": "2027-01-28T16:00:00-08:00",
-   "end": "2027-01-28T17:00:00-08:00",
-   "all_day": false,
-   "location": "Newcastle City Hall, 12835 Newcastle Way, Newcastle, WA, 98056, United States",
-   "url": "https://newcastlewa.gov/event/finance-committee-meeting-2/2027-01-28/",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
    "id": "08c56c0cfa9a",
    "title": "Historic Preservation Commission Regular Meeting",
    "host": "City of Oak Harbor",
@@ -26736,23 +26676,6 @@
    "cancelled": false
   },
   {
-   "id": "baa9e72e153f",
-   "title": "BoCC Strategic Planning Meeting",
-   "host": "Spokane County",
-   "source": "spokane-county",
-   "area": "countywide",
-   "county": "Spokane",
-   "category": "other",
-   "start": "2027-02-01T09:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane",
-   "url": "https://spokanecowa.portal.civicclerk.com/event/2389/overview",
-   "agenda_url": "",
-   "note": "Meets on Monday at 9:00 AM",
-   "cancelled": false
-  },
-  {
    "id": "39173b9c0635",
    "title": "BoCC Strategic Planning Meeting - 1st Monday",
    "host": "Spokane County",
@@ -27518,7 +27441,7 @@
    "cancelled": false
   },
   {
-   "id": "230b5479de61",
+   "id": "577faa163326",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -27529,7 +27452,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10002",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -29694,6 +29617,23 @@
    "cancelled": false
   },
   {
+   "id": "7a149964b325",
+   "title": "Finance Committee Meeting",
+   "host": "City of Newcastle",
+   "source": "newcastle",
+   "area": "Newcastle",
+   "county": "King",
+   "category": "council",
+   "start": "2027-02-04T16:00:00-08:00",
+   "end": "2027-02-04T17:00:00-08:00",
+   "all_day": false,
+   "location": "Newcastle City Hall, 12835 Newcastle Way, Newcastle, WA, 98056, United States",
+   "url": "https://newcastlewa.gov/event/finance-committee-meeting-3/2027-02-04/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "570cf43543bf",
    "title": "Wildfire & Emergency Preparedness Committee",
    "host": "City of White Salmon",
@@ -29830,7 +29770,7 @@
    "cancelled": false
   },
   {
-   "id": "335f9e4b222b",
+   "id": "8b86eb295055",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -29841,7 +29781,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10015",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -30201,23 +30141,6 @@
    "url": "https://www.masoncountywa.gov/government/county_commissioners/index.php",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. Regular commission meetings are every other Tuesday at 9 a.m.; see the county's page for dates.",
-   "cancelled": false
-  },
-  {
-   "id": "9a2cc6725649",
-   "title": "BoCC Strategic Planning Meeting",
-   "host": "Spokane County",
-   "source": "spokane-county",
-   "area": "countywide",
-   "county": "Spokane",
-   "category": "other",
-   "start": "2027-02-08T09:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane",
-   "url": "https://spokanecowa.portal.civicclerk.com/event/2390/overview",
-   "agenda_url": "",
-   "note": "Meets on Monday at 9:00 AM",
    "cancelled": false
   },
   {
@@ -35135,7 +35058,7 @@
   },
   {
    "id": "21fc93250e29",
-   "title": "BoCC Strategic Planning Meeting",
+   "title": "There will be no BoCC Strategic Planning Meeting - President's Day Holiday",
    "host": "Spokane County",
    "source": "spokane-county",
    "area": "countywide",
@@ -35148,40 +35071,6 @@
    "url": "https://spokanecowa.portal.civicclerk.com/event/2391/overview",
    "agenda_url": "",
    "note": "Meets on Monday at 9:00 AM",
-   "cancelled": false
-  },
-  {
-   "id": "b86143e67076",
-   "title": "BoCC Strategic Planning Meeting - 3rd Monday",
-   "host": "Spokane County",
-   "source": "spokane-county",
-   "area": "countywide",
-   "county": "Spokane",
-   "category": "other",
-   "start": "2027-02-15T09:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane",
-   "url": "https://spokanecowa.portal.civicclerk.com/event/2302/overview",
-   "agenda_url": "",
-   "note": "Meets 1st & 3rd Mondays at 9:00 AM",
-   "cancelled": false
-  },
-  {
-   "id": "9cf70fff4cb2",
-   "title": "Design Review Board Regular Meeting - 3rd Monday",
-   "host": "City of Bainbridge Island",
-   "source": "bainbridge-island",
-   "area": "Bainbridge Island",
-   "county": "Kitsap",
-   "category": "council",
-   "start": "2027-02-15T14:00:00-08:00",
-   "end": null,
-   "all_day": false,
-   "location": "280 Madison Ave. N, Bainbridge Island",
-   "url": "https://bainbridgeislandwa.portal.civicclerk.com/event/8074/overview",
-   "agenda_url": "",
-   "note": "The Design Review Board meets on the 1st and 3rd Mondays each month, beginning at 2:00 PM.",
    "cancelled": false
   },
   {
