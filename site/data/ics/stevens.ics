@@ -4,7 +4,7 @@ PRODID:-//CivicsWA//Public meetings//EN
 X-WR-CALNAME:CivicsWA Stevens County
 BEGIN:VEVENT
 UID:5f5d7ef6b924@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20261221T163000Z
 DTEND:20261221T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -13,7 +13,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:5bdcbc69f7bf@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20261222T163000Z
 DTEND:20261222T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -22,7 +22,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:0385e9f61aa8@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20261224T020000Z
 DTEND:20261224T030000Z
 SUMMARY:School Board Meeting (Columbia School District (Stevens County))
@@ -31,7 +31,7 @@ URL:https://www.columbia206.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:ad08411c4305@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20261225T020000Z
 DTEND:20261225T030000Z
 SUMMARY:School Board Regular Meeting (Mary Walker School District)
@@ -40,7 +40,7 @@ URL:https://go.boarddocs.com/wa/marywalker/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:b6cc531033cd@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20261228T163000Z
 DTEND:20261228T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -49,7 +49,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:f3ca2f3364c3@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20261229T030000Z
 DTEND:20261229T040000Z
 SUMMARY:School Board Meeting (Kettle Falls School District)
@@ -58,7 +58,7 @@ URL:https://www.kfschools.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:e88711a9a764@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20261229T163000Z
 DTEND:20261229T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -67,7 +67,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:04bdb5a153a2@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270104T163000Z
 DTEND:20270104T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -76,7 +76,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:ff2e219d2ab3@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270105T163000Z
 DTEND:20270105T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -85,7 +85,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:c2aa16d45e03@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270107T023000Z
 DTEND:20270107T075900Z
 SUMMARY:Chewelah City Council Meeting (City of Chewelah)
@@ -95,7 +95,7 @@ URL:https://www.cityofchewelah.org/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:29f680c7d9ca@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270111T163000Z
 DTEND:20270111T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -104,7 +104,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:5375e867c721@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270112T163000Z
 DTEND:20270112T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -113,7 +113,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:32ef1bf7b6e0@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270119T163000Z
 DTEND:20270119T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -122,7 +122,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:31285ab1ea20@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270121T000000Z
 DTEND:20270121T010000Z
 SUMMARY:School Board Meeting (Loon Lake School District)
@@ -130,8 +130,19 @@ LOCATION:Loon Lake School library
 URL:https://www.loonlakeschool.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:ad4a4ae0eb72@civicswa
+DTSTAMP:20261218T202555Z
+DTSTART:20270121T020000Z
+DTEND:20270121T030000Z
+SUMMARY:Regular Business Meeting (Chewelah School District)
+LOCATION:Gess Elementary School\, 405 E Lincoln Ave.\, and virtually via Zo
+ om
+URL:https://chewelahsd.community.diligentoneplatform.com/Portal/MeetingInfo
+ rmation.aspx?Org=Cal&Id=138
+END:VEVENT
+BEGIN:VEVENT
 UID:298b0bdef7cc@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270121T020000Z
 DTEND:20270121T030000Z
 SUMMARY:School Board Meeting (Summit Valley School District)
@@ -140,7 +151,7 @@ URL:https://www.svalley.k12.wa.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:38ed35828cc0@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270121T020000Z
 DTEND:20270121T030000Z
 SUMMARY:School Board Meeting (Valley School District)
@@ -149,7 +160,7 @@ URL:https://www.valleysd.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:2c1abe7ea49c@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270125T163000Z
 DTEND:20270125T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -158,7 +169,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:aeefc3fa4955@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270126T030000Z
 DTEND:20270126T040000Z
 SUMMARY:School Board Meeting (Kettle Falls School District)
@@ -167,7 +178,7 @@ URL:https://www.kfschools.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:77a98a78ec42@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270126T163000Z
 DTEND:20270126T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -176,7 +187,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:24064cb8c513@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270128T020000Z
 DTEND:20270128T030000Z
 SUMMARY:School Board Meeting (Columbia School District (Stevens County))
@@ -185,7 +196,7 @@ URL:https://www.columbia206.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:94efc832d07a@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270129T020000Z
 DTEND:20270129T033000Z
 SUMMARY:Regular School Board Meeting (Colville School District)
@@ -194,7 +205,7 @@ URL:http://www.colsd.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:714f8ae7176e@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270129T020000Z
 DTEND:20270129T030000Z
 SUMMARY:School Board Regular Meeting (Mary Walker School District)
@@ -203,7 +214,7 @@ URL:https://go.boarddocs.com/wa/marywalker/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:2968e8402512@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270201T163000Z
 DTEND:20270201T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -212,7 +223,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:d518d80e150c@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270202T163000Z
 DTEND:20270202T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -220,8 +231,18 @@ LOCATION:Commissioners' Office\, 230 E. Birch Ave.\, Colville
 URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
+UID:7ffa001eff99@civicswa
+DTSTAMP:20261218T202555Z
+DTSTART:20270204T020000Z
+DTEND:20270204T030000Z
+SUMMARY:Work Session (Chewelah School District)
+LOCATION:District Office\, 210 N Park Street
+URL:https://chewelahsd.community.diligentoneplatform.com/Portal/MeetingInfo
+ rmation.aspx?Org=Cal&Id=139
+END:VEVENT
+BEGIN:VEVENT
 UID:24d44b45a6ec@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270204T023000Z
 DTEND:20270204T075900Z
 SUMMARY:Chewelah City Council Meeting (City of Chewelah)
@@ -231,7 +252,7 @@ URL:https://www.cityofchewelah.org/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:96a31bc0bde0@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270208T163000Z
 DTEND:20270208T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -240,7 +261,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:cd68f9e4e552@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270209T163000Z
 DTEND:20270209T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -249,7 +270,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:436fd8966cf8@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270216T163000Z
 DTEND:20270216T173000Z
 SUMMARY:Board of County Commissioners (Stevens County)
@@ -258,7 +279,7 @@ URL:https://www.stevenscountywa.gov/21148/commissioners-documents
 END:VEVENT
 BEGIN:VEVENT
 UID:fa7ceae972fc@civicswa
-DTSTAMP:20261218T191504Z
+DTSTAMP:20261218T202555Z
 DTSTART:20270217T023000Z
 DTEND:20270217T075900Z
 SUMMARY:Chewelah City Council Meeting (City of Chewelah)

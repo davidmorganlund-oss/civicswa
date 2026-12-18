@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-18T11:15:04-08:00</updated>
+  <updated>2026-12-18T12:25:55-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
   <entry>
     <id>tag:civicswa.org,2026:b00dd566e841:new</id>
@@ -12,6 +12,20 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://bainbridgeislandwa.portal.civicclerk.com/event/8181/overview"/>
     <summary>City of Bainbridge Island · 2027-01-05 09:00 (PT) · Bainbridge BARN, 8890 Three Tree Ln NE, Bainbridge Island</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2cf384debd2f:new</id>
+    <title>New meeting: NO MEETING - City Council Fifth Wednesday (2026-12-30 17:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="http://www.bremertonwa.gov/Calendar.aspx"/>
+    <summary>City of Bremerton · 2026-12-30 17:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2cf384debd2f:cancelled</id>
+    <title>Cancelled: NO MEETING - City Council Fifth Wednesday (2026-12-30 17:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="http://www.bremertonwa.gov/Calendar.aspx"/>
+    <summary>City of Bremerton · 2026-12-30 17:30 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:e16c818e368e:new</id>

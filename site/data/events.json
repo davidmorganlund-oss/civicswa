@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T11:15:04-08:00",
+ "generated": "2026-12-18T12:25:55-08:00",
  "events": [
   {
    "id": "523abba6a91b",
@@ -497,9 +497,11 @@
    "all_day": false,
    "location": "Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane",
    "url": "https://spokanecowa.portal.civicclerk.com/event/2300/overview",
-   "agenda_url": "",
+   "agenda_url": "https://spokanecowa.portal.civicclerk.com/event/2300/files/agenda/2716",
    "note": "Meets 1st & 3rd Mondays at 9:00 AM",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 4,
+   "agenda_src": "https://spokanecowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2716,plainText=false)"
   },
   {
    "id": "d698f1ca9e98",
@@ -1119,6 +1121,24 @@
    "cancelled": false
   },
   {
+   "id": "d431c5a07906",
+   "title": "Special Meeting",
+   "host": "Soap Lake School District",
+   "source": "soap-lake-schools",
+   "area": "Soap Lake",
+   "county": "Grant",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-21T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Soap Lake Middle/High School Library, 527 2nd Ave SW, Soap Lake, WA 98851",
+   "url": "https://slschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=102",
+   "agenda_url": "https://slschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=102",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "eb8c43bd008f",
    "title": "Town Council Meeting",
    "host": "Town of Cathlamet",
@@ -1730,9 +1750,11 @@
    "all_day": false,
    "location": "Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane",
    "url": "https://spokanecowa.portal.civicclerk.com/event/2337/overview",
-   "agenda_url": "",
+   "agenda_url": "https://spokanecowa.portal.civicclerk.com/event/2337/files/agenda/2717",
    "note": "Meets weekly on Tuesday at 9:00 AM",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 4,
+   "agenda_src": "https://spokanecowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2717,plainText=false)"
   },
   {
    "id": "43d94c359305",
@@ -2049,9 +2071,11 @@
    "all_day": false,
    "location": "Public Works Building - 1026 West Broadway Avenue, Lower Level, Commissioners' Hearing Room, Spokane",
    "url": "https://spokanecowa.portal.civicclerk.com/event/2290/overview",
-   "agenda_url": "",
+   "agenda_url": "https://spokanecowa.portal.civicclerk.com/event/2290/files/agenda/2718",
    "note": "Meets weekly on Tuesday at 2:00 PM",
-   "cancelled": false
+   "cancelled": false,
+   "agenda_read": 4,
+   "agenda_src": "https://spokanecowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2718,plainText=false)"
   },
   {
    "id": "ad0dd55232eb",
@@ -4171,6 +4195,24 @@
    "cancelled": false
   },
   {
+   "id": "6b78516beb64",
+   "title": "Budget & Finance Committee",
+   "host": "City of Tumwater",
+   "source": "tumwater",
+   "area": "Tumwater",
+   "county": "Thurston",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-25T12:00:00-08:00",
+   "end": "2026-12-25T14:00:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://www.ci.tumwater.wa.us/Home/Components/Calendar/Event/9783/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
+  },
+  {
    "id": "ae1b1f90761f",
    "title": "School Board Meeting",
    "host": "Star School District",
@@ -5827,6 +5869,24 @@
    "cancelled": true
   },
   {
+   "id": "2cf384debd2f",
+   "title": "NO MEETING - City Council Fifth Wednesday",
+   "host": "City of Bremerton",
+   "source": "bremerton",
+   "area": "Bremerton",
+   "county": "Kitsap",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-30T17:30:00-08:00",
+   "end": "2026-12-30T23:59:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "http://www.bremertonwa.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
+  },
+  {
    "id": "5e6c03ab0d23",
    "title": "School Board Meeting",
    "host": "Tonasket School District",
@@ -6302,9 +6362,9 @@
    "all_day": false,
    "location": "Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104",
    "url": "https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6967&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
+   "agenda_url": "https://legistar2.granicus.com/seattle/meetings/2027/1/6967_A_Council_Briefing_27-01-04_Council_Briefing.pdf",
+   "note": "Cancellation Notice",
+   "cancelled": true
   },
   {
    "id": "7d0fdba967be",
@@ -10385,6 +10445,24 @@
    "cancelled": false
   },
   {
+   "id": "613fee9b0dab",
+   "title": "Board Special Meeting: Public Hearing",
+   "host": "Seattle Public Schools",
+   "source": "seattle-schools",
+   "area": "Seattle",
+   "county": "King",
+   "tz": "PT",
+   "category": "hearing",
+   "start": "2027-01-09T16:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Queen Anne Elementary School",
+   "url": "https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=94",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "29f680c7d9ca",
    "title": "Board of County Commissioners",
    "host": "Stevens County",
@@ -12138,7 +12216,7 @@
    "cancelled": false
   },
   {
-   "id": "0bbabddf40b2",
+   "id": "c2913ed4ebef",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -12150,7 +12228,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10016",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -15321,6 +15399,24 @@
    "cancelled": false
   },
   {
+   "id": "5646b4e302b2",
+   "title": "Board Special Meeting: Public Hearing",
+   "host": "Seattle Public Schools",
+   "source": "seattle-schools",
+   "area": "Seattle",
+   "county": "King",
+   "tz": "PT",
+   "category": "hearing",
+   "start": "2027-01-13T18:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Sanislo Elementary School",
+   "url": "https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=95",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "e1a7f5d190d8",
    "title": "School Board Meeting",
    "host": "Skykomish School District",
@@ -16471,6 +16567,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. Dates are the board's adopted 2026-27 list. Public comment is taken at regular meetings.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "81905d8e6a9e",
+   "title": "Board Special Meeting: Public Hearing",
+   "host": "Seattle Public Schools",
+   "source": "seattle-schools",
+   "area": "Seattle",
+   "county": "King",
+   "tz": "PT",
+   "category": "hearing",
+   "start": "2027-01-14T18:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Sand Point Elementary School",
+   "url": "https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=96",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "09d19b300333",
@@ -19914,6 +20028,24 @@
    "cancelled": false
   },
   {
+   "id": "ad4a4ae0eb72",
+   "title": "Regular Business Meeting",
+   "host": "Chewelah School District",
+   "source": "chewelah-schools",
+   "area": "Chewelah",
+   "county": "Stevens",
+   "tz": "PT",
+   "category": "school",
+   "start": "2027-01-20T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Gess Elementary School, 405 E Lincoln Ave., and virtually via Zoom",
+   "url": "https://chewelahsd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=138",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "59080b0fe60e",
    "title": "Hybrid Planning Commission Meeting",
    "host": "City of Bothell",
@@ -20952,7 +21084,7 @@
    "cancelled": false
   },
   {
-   "id": "0013c213e390",
+   "id": "d3d2af7f58c8",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -20964,7 +21096,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10004",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -28382,7 +28514,7 @@
    "regular": true
   },
   {
-   "id": "131947e1fc16",
+   "id": "ade3f0a54432",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28394,7 +28526,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10015",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -30202,6 +30334,24 @@
    "cancelled": false
   },
   {
+   "id": "7ffa001eff99",
+   "title": "Work Session",
+   "host": "Chewelah School District",
+   "source": "chewelah-schools",
+   "area": "Chewelah",
+   "county": "Stevens",
+   "tz": "PT",
+   "category": "school",
+   "start": "2027-02-03T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "District Office, 210 N Park Street",
+   "url": "https://chewelahsd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=139",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "64d3b9d24908",
    "title": "Planning Commission Meeting",
    "host": "City of Bonney Lake",
@@ -30909,7 +31059,7 @@
    "regular": true
   },
   {
-   "id": "180a27837cd9",
+   "id": "e050efa58462",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -30921,7 +31071,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10011",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false

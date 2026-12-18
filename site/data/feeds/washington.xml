@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-18T11:15:04-08:00</updated>
+  <updated>2026-12-18T12:25:55-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
   <entry>
     <id>tag:civicswa.org,2026:8a88d26a5fa5:new</id>
@@ -40,6 +40,13 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
     <summary>City of Lake Forest Park · 2027-02-03 18:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:7ffa001eff99:new</id>
+    <title>New meeting: Work Session (2027-02-03 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://chewelahsd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=139"/>
+    <summary>Chewelah School District · 2027-02-03 18:00 (PT) · District Office, 210 N Park Street</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:3b491e84f915:new</id>
@@ -84,6 +91,13 @@
     <summary>City of Lake Forest Park · 2027-01-21 19:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
   </entry>
   <entry>
+    <id>tag:civicswa.org,2026:ad4a4ae0eb72:new</id>
+    <title>New meeting: Regular Business Meeting (2027-01-20 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://chewelahsd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=138"/>
+    <summary>Chewelah School District · 2027-01-20 18:00 (PT) · Gess Elementary School, 405 E Lincoln Ave., and virtually via Zoom</summary>
+  </entry>
+  <entry>
     <id>tag:civicswa.org,2026:235bd3c5e360:new</id>
     <title>New meeting: City Council Regular Meeting (hybrid meeting) (2027-01-14 19:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
@@ -91,11 +105,25 @@
     <summary>City of Lake Forest Park · 2027-01-14 19:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
   </entry>
   <entry>
+    <id>tag:civicswa.org,2026:81905d8e6a9e:new</id>
+    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-14 18:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=96"/>
+    <summary>Seattle Public Schools · 2027-01-14 18:30 (PT) · Sand Point Elementary School</summary>
+  </entry>
+  <entry>
     <id>tag:civicswa.org,2026:8e4476a5ccd3:new</id>
     <title>New meeting: City Council Work Session (hybrid meeting) (2027-01-14 18:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
     <summary>City of Lake Forest Park · 2027-01-14 18:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:5646b4e302b2:new</id>
+    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-13 18:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=95"/>
+    <summary>Seattle Public Schools · 2027-01-13 18:30 (PT) · Sanislo Elementary School</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:8685e0856a94:new</id>
@@ -110,6 +138,13 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://piercetransit.org/event/board-of-commissioners/2027-01-11/"/>
     <summary>Pierce Transit · 2027-01-11 16:00 (PT) · Pierce Transit Training Center, 3720 96th St. SW, Lakewood</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:613fee9b0dab:new</id>
+    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-09 16:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=94"/>
+    <summary>Seattle Public Schools · 2027-01-09 16:00 (PT) · Queen Anne Elementary School</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:4e737f271e53:new</id>
@@ -182,11 +217,53 @@
     <summary>City of Seattle · 2027-01-04 14:00 (PT) · Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104</summary>
   </entry>
   <entry>
+    <id>tag:civicswa.org,2026:2f0413507794:agenda</id>
+    <title>Agenda posted: Council Briefing (2027-01-04 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://legistar2.granicus.com/seattle/meetings/2027/1/6967_A_Council_Briefing_27-01-04_Council_Briefing.pdf"/>
+    <summary>City of Seattle · 2027-01-04 14:00 (PT) · Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2f0413507794:cancelled</id>
+    <title>Cancelled: Council Briefing (2027-01-04 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6967&amp;GID=393&amp;G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C"/>
+    <summary>City of Seattle · 2027-01-04 14:00 (PT) · Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2cf384debd2f:new</id>
+    <title>New meeting: NO MEETING - City Council Fifth Wednesday (2026-12-30 17:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="http://www.bremertonwa.gov/Calendar.aspx"/>
+    <summary>City of Bremerton · 2026-12-30 17:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2cf384debd2f:cancelled</id>
+    <title>Cancelled: NO MEETING - City Council Fifth Wednesday (2026-12-30 17:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="http://www.bremertonwa.gov/Calendar.aspx"/>
+    <summary>City of Bremerton · 2026-12-30 17:30 (PT)</summary>
+  </entry>
+  <entry>
     <id>tag:civicswa.org,2026:8564dbae2fc8:agenda</id>
     <title>Agenda posted: Special City Council Meeting (2026-12-29 18:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://oceanshores.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=12752"/>
     <summary>City of Ocean Shores · 2026-12-29 18:00 (PT) · Convention Center</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:6b78516beb64:new</id>
+    <title>New meeting: Budget &amp; Finance Committee (2026-12-25 12:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.ci.tumwater.wa.us/Home/Components/Calendar/Event/9783/"/>
+    <summary>City of Tumwater · 2026-12-25 12:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:6b78516beb64:cancelled</id>
+    <title>Cancelled: Budget &amp; Finance Committee (2026-12-25 12:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.ci.tumwater.wa.us/Home/Components/Calendar/Event/9783/"/>
+    <summary>City of Tumwater · 2026-12-25 12:00 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:e16c818e368e:new</id>
@@ -201,6 +278,20 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="http://www.bremertonwa.gov/Calendar.aspx"/>
     <summary>City of Bremerton · 2026-12-23 17:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:8d7d3fd4b820:agenda</id>
+    <title>Agenda posted: There will be no BoCC Regular Legislative Session Meeting (2026-12-22 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://spokanecowa.portal.civicclerk.com/event/2290/files/agenda/2718"/>
+    <summary>Spokane County · 2026-12-22 14:00 (PT) · Public Works Building - 1026 West Broadway Avenue, Lower Level, Commissioners' Hearing Room, Spokane</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:09a4396de006:agenda</id>
+    <title>Agenda posted: There will be no BoCC Board Briefing Meeting (2026-12-22 09:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://spokanecowa.portal.civicclerk.com/event/2337/files/agenda/2717"/>
+    <summary>Spokane County · 2026-12-22 09:00 (PT) · Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:023c47b56c83:new</id>
@@ -222,5 +313,26 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.cityofnapavine.com/Calendar.aspx"/>
     <summary>City of Napavine · 2026-12-21 18:00 (PT) · 407 Birch Ave SW Napavine WA 98565</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:d431c5a07906:new</id>
+    <title>New meeting: Special Meeting (2026-12-21 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://slschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=102"/>
+    <summary>Soap Lake School District · 2026-12-21 18:00 (PT) · Soap Lake Middle/High School Library, 527 2nd Ave SW, Soap Lake, WA 98851</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:d431c5a07906:agenda</id>
+    <title>Agenda posted: Special Meeting (2026-12-21 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://slschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=102"/>
+    <summary>Soap Lake School District · 2026-12-21 18:00 (PT) · Soap Lake Middle/High School Library, 527 2nd Ave SW, Soap Lake, WA 98851</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:6eacc93dddae:agenda</id>
+    <title>Agenda posted: There will be no BoCC Strategic Planning Meeting (2026-12-21 09:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://spokanecowa.portal.civicclerk.com/event/2300/files/agenda/2716"/>
+    <summary>Spokane County · 2026-12-21 09:00 (PT) · Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane</summary>
   </entry>
 </feed>
