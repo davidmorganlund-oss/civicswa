@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T09:45:20-08:00",
+ "generated": "2026-12-18T09:47:19-08:00",
  "events": [
   {
    "id": "523abba6a91b",
@@ -10791,6 +10791,24 @@
    "cancelled": false
   },
   {
+   "id": "7f0673b51b67",
+   "title": "Board of Commissioners Meeting",
+   "host": "Pierce Transit",
+   "source": "pierce-transit",
+   "area": "countywide",
+   "county": "Pierce",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-11T16:00:00-08:00",
+   "end": "2027-01-11T16:00:00-08:00",
+   "all_day": false,
+   "location": "Pierce Transit Training Center, 3720 96th St. SW, Lakewood",
+   "url": "https://piercetransit.org/event/board-of-commissioners/2027-01-11/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "c60444929d99",
    "title": "School Board Workshop",
    "host": "Camas School District",
@@ -16037,6 +16055,24 @@
    "cancelled": false
   },
   {
+   "id": "8e4476a5ccd3",
+   "title": "City Council Work Session (hybrid meeting)",
+   "host": "City of Lake Forest Park",
+   "source": "lake-forest-park",
+   "area": "Lake Forest Park",
+   "county": "King",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-14T18:00:00-08:00",
+   "end": "2027-01-14T19:00:00-08:00",
+   "all_day": false,
+   "location": "City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155",
+   "url": "https://www.cityoflfp.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "313b8feaa2ee",
    "title": "City Council Regular Meeting - Thursday",
    "host": "City of Longview",
@@ -20772,7 +20808,7 @@
    "cancelled": false
   },
   {
-   "id": "d3d2af7f58c8",
+   "id": "63ec28b31021",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -20784,7 +20820,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -22774,7 +22810,7 @@
    "cancelled": false
   },
   {
-   "id": "a8359abb5465",
+   "id": "435412af9da2",
    "title": "Board Regular Session Meeting",
    "host": "Naches Valley School District",
    "source": "naches-valley-schools",
@@ -26355,6 +26391,24 @@
    "regular": true
   },
   {
+   "id": "3d5642b14bb4",
+   "title": "Community Transportation Advisory Group Meeting",
+   "host": "Pierce Transit",
+   "source": "pierce-transit",
+   "area": "countywide",
+   "county": "Pierce",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-28T17:30:00-08:00",
+   "end": "2027-01-28T19:00:00-08:00",
+   "all_day": false,
+   "location": "Pierce Transit Training Center, 3720 96th St. SW, Lakewood",
+   "url": "https://piercetransit.org/event/ctag/2027-01-28/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "39934482a664",
    "title": "Planning Commission",
    "host": "Town of Friday Harbor",
@@ -28112,7 +28166,7 @@
    "regular": true
   },
   {
-   "id": "e199c944e510",
+   "id": "5a0f3a443bc0",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28124,7 +28178,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10006",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10013",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -30639,7 +30693,7 @@
    "regular": true
   },
   {
-   "id": "952a71539842",
+   "id": "886cb88deb9e",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -30651,7 +30705,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10007",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -31326,6 +31380,24 @@
    "all_day": false,
    "location": "White Salmon City Hall - 100 N. Main Avenue White Salmon WA 98672",
    "url": "https://www.whitesalmonwa.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "fc7aa74b29fd",
+   "title": "Board of Commissioners Meeting",
+   "host": "Pierce Transit",
+   "source": "pierce-transit",
+   "area": "countywide",
+   "county": "Pierce",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-08T16:00:00-08:00",
+   "end": "2027-02-08T16:00:00-08:00",
+   "all_day": false,
+   "location": "Pierce Transit Training Center, 3720 96th St. SW, Lakewood",
+   "url": "https://piercetransit.org/event/board-of-commissioners/2027-02-08/",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -35872,6 +35944,24 @@
    "all_day": false,
    "location": "Des Moines City Hall, 21630 11th Avenue S, Suite C, Des Moines",
    "url": "https://desmoineswa.portal.civicclerk.com/event/6318/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "de6a24c5c0fc",
+   "title": "City Council Work Session (hybrid meeting)",
+   "host": "City of Lake Forest Park",
+   "source": "lake-forest-park",
+   "area": "Lake Forest Park",
+   "county": "King",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-11T18:00:00-08:00",
+   "end": "2027-02-11T19:00:00-08:00",
+   "all_day": false,
+   "location": "City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155",
+   "url": "https://www.cityoflfp.gov/Calendar.aspx",
    "agenda_url": "",
    "note": "",
    "cancelled": false

@@ -4,7 +4,27 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-18T09:45:20-08:00</updated>
+  <updated>2026-12-18T09:47:19-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicswa.org,2026:fc7aa74b29fd:new</id>
+    <title>New meeting: Board of Commissioners Meeting (2027-02-08 16:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://piercetransit.org/event/board-of-commissioners/2027-02-08/"/>
+    <summary>Pierce Transit · 2027-02-08 16:00 (PT) · Pierce Transit Training Center, 3720 96th St. SW, Lakewood</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3d5642b14bb4:new</id>
+    <title>New meeting: Community Transportation Advisory Group Meeting (2027-01-28 17:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://piercetransit.org/event/ctag/2027-01-28/"/>
+    <summary>Pierce Transit · 2027-01-28 17:30 (PT) · Pierce Transit Training Center, 3720 96th St. SW, Lakewood</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:7f0673b51b67:new</id>
+    <title>New meeting: Board of Commissioners Meeting (2027-01-11 16:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://piercetransit.org/event/board-of-commissioners/2027-01-11/"/>
+    <summary>Pierce Transit · 2027-01-11 16:00 (PT) · Pierce Transit Training Center, 3720 96th St. SW, Lakewood</summary>
+  </entry>
 </feed>

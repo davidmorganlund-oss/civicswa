@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-18T09:45:20-08:00</updated>
+  <updated>2026-12-18T09:47:19-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
   <entry>
     <id>tag:civicswa.org,2026:8a88d26a5fa5:new</id>
@@ -14,11 +14,25 @@
     <summary>City of Lake Forest Park · 2027-02-11 19:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
   </entry>
   <entry>
+    <id>tag:civicswa.org,2026:de6a24c5c0fc:new</id>
+    <title>New meeting: City Council Work Session (hybrid meeting) (2027-02-11 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
+    <summary>City of Lake Forest Park · 2027-02-11 18:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
+  </entry>
+  <entry>
     <id>tag:civicswa.org,2026:099556442980:new</id>
     <title>New meeting: Planning Commission Meeting (hybrid meeting) (2027-02-09 19:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
     <summary>City of Lake Forest Park · 2027-02-09 19:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:fc7aa74b29fd:new</id>
+    <title>New meeting: Board of Commissioners Meeting (2027-02-08 16:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://piercetransit.org/event/board-of-commissioners/2027-02-08/"/>
+    <summary>Pierce Transit · 2027-02-08 16:00 (PT) · Pierce Transit Training Center, 3720 96th St. SW, Lakewood</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:811cc1d1204a:new</id>
@@ -35,6 +49,13 @@
     <summary>City of Lake Forest Park · 2027-02-02 16:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
   </entry>
   <entry>
+    <id>tag:civicswa.org,2026:3d5642b14bb4:new</id>
+    <title>New meeting: Community Transportation Advisory Group Meeting (2027-01-28 17:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://piercetransit.org/event/ctag/2027-01-28/"/>
+    <summary>Pierce Transit · 2027-01-28 17:30 (PT) · Pierce Transit Training Center, 3720 96th St. SW, Lakewood</summary>
+  </entry>
+  <entry>
     <id>tag:civicswa.org,2026:235bd3c5e360:new</id>
     <title>New meeting: City Council Regular Meeting (hybrid meeting) (2027-01-14 19:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
@@ -42,11 +63,25 @@
     <summary>City of Lake Forest Park · 2027-01-14 19:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
   </entry>
   <entry>
+    <id>tag:civicswa.org,2026:8e4476a5ccd3:new</id>
+    <title>New meeting: City Council Work Session (hybrid meeting) (2027-01-14 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
+    <summary>City of Lake Forest Park · 2027-01-14 18:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
+  </entry>
+  <entry>
     <id>tag:civicswa.org,2026:8685e0856a94:new</id>
     <title>New meeting: Planning Commission Meeting (hybrid meeting) (2027-01-12 19:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
     <summary>City of Lake Forest Park · 2027-01-12 19:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:7f0673b51b67:new</id>
+    <title>New meeting: Board of Commissioners Meeting (2027-01-11 16:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://piercetransit.org/event/board-of-commissioners/2027-01-11/"/>
+    <summary>Pierce Transit · 2027-01-11 16:00 (PT) · Pierce Transit Training Center, 3720 96th St. SW, Lakewood</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:80f9292bc34c:new</id>
