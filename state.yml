@@ -43,10 +43,10 @@ pages:
   theme_color: "#1D5A3B"
   share_alt: {en: "CivicsWA: Get Engaged, Washington.", es: "CivicsWA: Participe, Washington."}
   alternate_names: [Civics WA, Civics Washington]
-  nav: [calendar, hearings, federal, engage, reps]
+  nav: [calendar, legislature, federal, engage, reps]
   footer: [about, coverage, disaster, privacy]
-  spanish: [index.html, engage.html, reps.html, about.html, privacy.html, coverage.html, disaster.html, federal.html, hearings.html]
-  not_in_sitemap: [es/acerca.html, playbook.html]
+  spanish: [index.html, engage.html, reps.html, about.html, privacy.html, coverage.html, disaster.html, federal.html, legislature.html]
+  not_in_sitemap: [es/acerca.html, playbook.html, hearings.html, es/hearings.html]
   reviewed_es: "Revisado por última vez en noviembre de 2026. Esta guía es información general, no asesoría legal. Las reglas cambian, así que consulte las fuentes enlazadas antes de confiar en una fecha límite."
   # The state's own entries in the disaster page's "More help" card.
   disaster_help:
@@ -60,3 +60,49 @@ pages:
     then_es:
       - "<strong>Preguntas de seguros</strong>: el <a href=\"https://www.insurance.wa.gov/natural-disasters\" rel=\"noopener\" hreflang=\"en\">Comisionado de Seguros de Washington (en inglés)</a> explica los reclamos después de un desastre."
       - "<strong>Impuestos</strong>: el <a href=\"https://dor.wa.gov/get-form-or-publication/publications-subject/tax-topics/disaster-relief-taxpayers\" rel=\"noopener\" hreflang=\"en\">Departamento de Hacienda (en inglés)</a> explica el alivio para personas y negocios afectados por un desastre."
+  # The Legislature page (engine pages/framework.py legislature(), site/legislature.js).
+  legislature:
+    capitol: Olympia
+    session_start: "2027-01-11"
+    example: HB 1001
+    bill_url: "https://app.leg.wa.gov/billsummary?BillNumber={num}&Year={year}"
+    vote_word: executive
+    testify_url: https://app.leg.wa.gov/csi
+    watch_url: https://tvw.org/
+    watch_home: https://tvw.org/
+    schedule_url: https://app.leg.wa.gov/committeeschedules/
+    schedule_label: app.leg.wa.gov/committeeschedules
+    en:
+      title: This Week in Olympia
+      desc: "Every Washington Legislature committee meeting by day: which bills are up, which hearings take public testimony, and where to sign in."
+      eyebrow: State Legislature
+      h1: This week in Olympia.
+      lede: Every committee meeting at the Legislature, day by day. See which bills are up, which hearings take public testimony, and where to sign in before it closes.
+      terms:
+        - [Public hearing, "The committee takes public testimony on the bill. This is your chance to speak, send written comments or sign in for or against it."]
+        - [Executive session, "The committee votes on whether to move the bill forward. There's no public testimony, but you can watch."]
+        - [Work session, "A briefing for the committee, usually from agencies or experts. No votes and usually no public testimony."]
+      testify_title: Ready to weigh in?
+      testify_text: "Use the Legislature’s Committee Sign-In page to sign in with your position, send written testimony or sign up to testify in person or remotely. Sign-in closes before the meeting starts, so don’t wait until the last minute."
+      testify_link: Committee Sign-In
+      watch_text: "TVW, Washington’s public affairs network, streams most committee meetings live and keeps the recordings."
+      watch_link: Watch on TVW
+      watch: Watch on TVW
+      between: Between sessions, committees meet only a few days a month. The 2027 session starts Monday, January 11, and most committees meet every weekday after that.
+    es:
+      title: Esta semana en Olympia
+      desc: "Cada reunión de los comités de la Legislatura de Washington, día por día: qué proyectos de ley se tratan, qué audiencias reciben testimonio del público y dónde registrarse."
+      eyebrow: Legislatura estatal
+      h1: Esta semana en Olympia.
+      lede: Cada reunión de los comités de la Legislatura, día por día. Vea qué proyectos de ley se tratan, qué audiencias reciben testimonio del público y dónde registrarse antes de que se cierre el registro.
+      terms:
+        - [Audiencia pública (public hearing), "El comité recibe testimonio del público sobre el proyecto de ley. Es su oportunidad de hablar, enviar comentarios por escrito o registrar su postura a favor o en contra."]
+        - [Sesión ejecutiva (executive session), "El comité vota si el proyecto de ley sigue adelante. No hay testimonio del público, pero usted puede observar."]
+        - [Sesión de trabajo (work session), "Una sesión informativa para el comité, por lo general de agencias o de expertos. No hay votaciones y por lo general no hay testimonio del público."]
+      testify_title: ¿Listo para opinar?
+      testify_text: "Use la página de registro de comités de la Legislatura (Committee Sign-In) para registrar su postura, enviar testimonio por escrito o inscribirse para testificar en persona o a distancia. El registro se cierra antes de que empiece la reunión, así que no espere hasta el último minuto."
+      testify_link: Committee Sign-In (en inglés)
+      watch_text: "TVW, la red de asuntos públicos de Washington, transmite en vivo la mayoría de las reuniones de los comités y guarda las grabaciones."
+      watch_link: Ver en TVW (en inglés)
+      watch: Ver en TVW
+      between: Entre sesiones, los comités se reúnen solo unos pocos días al mes. La sesión de 2027 empieza el lunes 11 de enero, y la mayoría de los comités se reúnen todos los días hábiles después de esa fecha.

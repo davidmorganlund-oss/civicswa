@@ -352,7 +352,7 @@ site.engage(SECTIONS_ES, GE, lang="es", title="Participe | CivicsWA",
 # footer line, extra script hosts, scripts after the footer. The main part of
 # each page is in tools/pages/body/ (es_ in front for the Spanish ones).
 REPS_SCRIPTS = " https://webgis.dor.wa.gov https://services.arcgis.com"
-CURRENT = {"./": "calendar", "reps.html": "reps", "federal.html": "federal", "hearings.html": "hearings", "coverage.html": ""}
+CURRENT = {"./": "calendar", "reps.html": "reps", "federal.html": "federal", "coverage.html": ""}
 PAGES = [
     ('index.html', 'CivicsWA: Washington public meetings calendar and guides',
      'See when your city council, county, school board and the Legislature are meeting, and learn how to speak up.',
@@ -364,11 +364,6 @@ PAGES = [
      'Who represents me in Washington?', ('#results', 'Skip to results'), 'reps.html',
      "State legislators come from the Washington State Legislature's public member list and members of Congress from a public roster, both refreshed nightly. County links cover all 39 counties, and city links cover 163 cities and towns.",
      REPS_SCRIPTS, '<script src="local.js"></script>\n<script src="districts.js"></script>\n<script src="reps.js"></script>'),
-    ('hearings.html', 'This Week in Olympia | CivicsWA',
-     'Every Washington Legislature committee meeting by day: which bills are up, which hearings take public testimony, and where to sign in.',
-     'This Week in Olympia', ('#hearings', 'Skip to the meetings'), 'hearings.html',
-     'Committee meetings come from the Legislature’s own committee schedule and are refreshed every night. <span id="updated"></span> Topics are matched by keyword from the committee’s name and each bill’s description, so they’re a guide, not an official category. Agendas change, so check the Legislature’s page before you go.',
-     "", '<script src="hearings.js"></script>'),
     ('playbook.html', 'Playbook moved to Engage | CivicsWA',
      'The CivicsWA playbook is now Engage: plain-language guides to how government works in Washington and where you can step in.',
      'Engage', ('#moved', 'Skip to content'), '',
@@ -394,11 +389,6 @@ PAGES = [
      'CivicsWA: quién lo representa', ('#results', 'Ir a los resultados'), 'reps.html',
      'Los legisladores estatales vienen de la lista pública de miembros de la Legislatura del Estado de Washington, y los miembros del Congreso vienen de una lista pública. Ambas se actualizan cada noche. Los enlaces de los condados cubren los 39 condados, y los enlaces de las ciudades cubren 163 ciudades y pueblos.',
      REPS_SCRIPTS, '<script src="../local.js"></script>\n<script src="../districts.js"></script>\n<script src="../reps.js"></script>'),
-    ('es/hearings.html', 'Esta semana en Olympia | CivicsWA',
-     'Cada reunión de los comités de la Legislatura de Washington, día por día: qué proyectos de ley se tratan, qué audiencias reciben testimonio del público y dónde registrarse.',
-     'Esta semana en Olympia', ('#hearings', 'Ir a las reuniones'), 'hearings.html',
-     'Las reuniones de los comités vienen del propio calendario de comités de la Legislatura y se actualizan cada noche. <span id="updated"></span> Los temas se asignan por palabras clave del nombre del comité y de la descripción de cada proyecto de ley, así que son una guía, no una categoría oficial. Las agendas cambian, así que revise la página de la Legislatura antes de ir.',
-     "", '<script src="../hearings.js"></script>'),
     ('es/about.html', 'Acerca de CivicsWA',
      'Quién maneja CivicsWA, de dónde vienen los listados de reuniones, qué tan actualizados están y cómo reportar un error.',
      'Acerca de CivicsWA', ('#about', 'Ir al contenido'), '',
@@ -428,6 +418,17 @@ print(len(PAGES), "other pages written")
 site.coverage()
 site.disaster()
 site.federal()
+site.legislature()
+
+# Old addresses: send links on to the pages that replaced them.
+for old, new, title in (("hearings.html", "legislature.html", "This Week in Olympia"),
+                        ("es/hearings.html", "legislature.html", "Esta semana en Olympia")):
+    site.write(old, f"""<!doctype html>
+<html lang="{'es' if old.startswith('es/') else 'en'}"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url={new}"><link rel="canonical" href="https://civicswa.org/{old.replace('hearings', 'legislature')}">
+<title>{title}</title></head>
+<body><p><a href="{new}">{title}</a></p></body></html>
+""")
 
 # es/acerca.html was the Spanish About page's address; send old links on.
 site.write("es/acerca.html", """<!doctype html>

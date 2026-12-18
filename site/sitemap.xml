@@ -199,16 +199,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/guides/your-school-board.html"/>
   </url>
   <url>
-    <loc>https://civicswa.org/es/hearings.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/hearings.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/hearings.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/hearings.html"/>
-  </url>
-  <url>
     <loc>https://civicswa.org/es/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/"/>
+  </url>
+  <url>
+    <loc>https://civicswa.org/es/legislature.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/legislature.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/legislature.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/legislature.html"/>
   </url>
   <url>
     <loc>https://civicswa.org/es/privacy.html</loc>
@@ -373,16 +373,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/guides/your-school-board.html"/>
   </url>
   <url>
-    <loc>https://civicswa.org/hearings.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/hearings.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/hearings.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/hearings.html"/>
-  </url>
-  <url>
     <loc>https://civicswa.org/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/"/>
+  </url>
+  <url>
+    <loc>https://civicswa.org/legislature.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/legislature.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/legislature.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/legislature.html"/>
   </url>
   <url>
     <loc>https://civicswa.org/privacy.html</loc>

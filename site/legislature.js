@@ -1,9 +1,11 @@
-// This Week in Olympia: Legislature committee meetings by day, with the bills
+// The Legislature, day by day (shared by the Civics sites): committee meetings by day, with the bills
 // on each agenda, topic filters and the links people need to weigh in.
 (function () {
   'use strict';
 
-  var SESSION_START = '2027-01-11'; // second Monday in January
+  var CIVICS = window.CIVICS || {};  // state.js, written by the page builder from state.yml
+  var LEG = CIVICS.legislature || {};
+  var SESSION_START = LEG.session_start || '';  // the next session's first day
   // Pages under es/ set <html lang="es" data-base="../">: Spanish wording,
   // dates in es-US, and data one folder up. Committee names, bill titles and
   // agenda text come from the Legislature and stay in English.
@@ -39,7 +41,6 @@
     business: 'Business, consumers & tech',
     local: 'Cities & counties'
   };
-  var CSI = 'https://app.leg.wa.gov/csi';
   // Our own wording in Spanish. Plural forms are picked by count where used.
   var S = ES ? {
     today: 'Hoy', tomorrow: 'Mañana', hearingOpen: 'Audiencia pública: se aceptan testimonios',
@@ -48,15 +49,15 @@
     otherBills: function (n) { return 'y ' + n + (n === 1 ? ' proyecto de ley más' : ' proyectos de ley más') + ' en esta agenda'; },
     tba: 'Hora por confirmar', cancelled: 'Cancelada', publicHearing: 'Audiencia pública', committee: 'Reunión de comité', workSession: 'Sesión de trabajo',
     onAgenda: 'En la agenda', more: function (n) { return 'y ' + n + ' más'; },
-    agenda: 'Agenda completa (en inglés)', testify: 'Testificar o registrarse (en inglés)', tvw: 'Ver en TVW (en inglés)', addCal: 'Agregar a mi calendario',
+    agenda: 'Agenda completa (en inglés)', testify: 'Testificar o registrarse (en inglés)', tvw: (LEG.watch_es || 'Ver en vivo') + ' (en inglés)', addCal: 'Agregar a mi calendario',
     allUpcoming: 'Todas las próximas', meetings: function (n) { return n + (n === 1 ? ' reunión' : ' reuniones'); },
     hearings: function (n) { return n + (n === 1 ? ' audiencia pública' : ' audiencias públicas'); },
     noBills: 'Ninguna agenda de comité incluye proyectos de ley en este momento. Las audiencias de proyectos de ley aparecerán aquí cuando la Legislatura las programe, sobre todo durante la sesión que empieza cada enero.',
     noMatch: 'Ninguna reunión de comité próxima coincide. Pruebe otra palabra u otro tema, o vuelva a revisar cuando los comités publiquen sus agendas.',
     noneDay: function (today) { return 'No hay reuniones de comités programadas ' + (today ? 'hoy' : 'en este día') + '.'; },
-    between: ' Entre sesiones, los comités se reúnen solo unos pocos días al mes. La sesión de 2027 empieza el lunes 11 de enero, y la mayoría de los comités se reúnen todos los días hábiles después de esa fecha.',
+    between: ' ' + (LEG.between_es || 'Entre sesiones, los comités se reúnen solo unos pocos días al mes.'),
     topicAll: function (t) { return t + ': todas las próximas'; }, allMeetings: 'Todas las próximas reuniones de comités',
-    refreshed: 'Actualizado el ', failed: 'La lista de reuniones no se cargó. Actualice la página o consulte el calendario de comités de la Legislatura en leg.wa.gov (en inglés).'
+    refreshed: 'Actualizado el ', failed: 'La lista de reuniones no se cargó. Actualice la página o consulte el calendario de comités de la Legislatura en ' + (LEG.schedule_label || 'su sitio') + ' (en inglés).'
   } : {
     today: 'Today', tomorrow: 'Tomorrow', hearingOpen: 'Public hearing: testimony welcome',
     possibleVote: 'Possible committee vote', vote: 'Committee vote', briefing: 'Briefing',
@@ -64,15 +65,15 @@
     otherBills: function (n) { return 'and ' + n + ' other ' + (n === 1 ? 'bill' : 'bills') + ' on this agenda'; },
     tba: 'Time TBA', cancelled: 'Cancelled', publicHearing: 'Public hearing', committee: 'Committee meeting', workSession: 'Work session',
     onAgenda: 'On the agenda', more: function (n) { return 'and ' + n + ' more'; },
-    agenda: 'Full agenda', testify: 'Testify or sign in', tvw: 'Watch on TVW', addCal: 'Add to my calendar',
+    agenda: 'Full agenda', testify: LEG.testify_label || 'Testify or sign in', tvw: LEG.watch || 'Watch live', addCal: 'Add to my calendar',
     allUpcoming: 'All upcoming', meetings: function (n) { return n + (n === 1 ? ' meeting' : ' meetings'); },
     hearings: function (n) { return n + (n === 1 ? ' public hearing' : ' public hearings'); },
     noBills: 'No committee agenda lists bills right now. Bill hearings show up here once the Legislature schedules them, mostly during the session that starts each January.',
     noMatch: 'No upcoming committee meetings match. Try another word or topic, or check back as committees post their agendas.',
     noneDay: function (today) { return 'No committee meetings are scheduled ' + (today ? 'today' : 'on this day') + '.'; },
-    between: ' Between sessions, committees meet only a few days a month. The 2027 session starts Monday, January 11, and most committees meet every weekday after that.',
+    between: ' ' + (LEG.between || 'Between sessions, committees meet only a few days a month.'),
     topicAll: function (t) { return t + ': all upcoming'; }, allMeetings: 'All upcoming committee meetings',
-    refreshed: 'Last refreshed ', failed: 'The meeting list didn’t load. Refresh the page, or see the Legislature’s committee schedule at leg.wa.gov.'
+    refreshed: 'Last refreshed ', failed: 'The meeting list didn’t load. Refresh the page, or see the Legislature’s committee schedule at ' + (LEG.schedule_label || 'its website') + '.'
   };
 
   var state = { events: [], day: '', topic: '', q: '' };
@@ -92,7 +93,7 @@
     var h = p.h % 12 || 12;
     return h + (p.mi ? ':' + String(p.mi).padStart(2, '0') : '') + (p.h < 12 ? (ES ? ' a. m.' : ' AM') : (ES ? ' p. m.' : ' PM'));
   }
-  function todayKey() { return new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' }).slice(0, 10); }
+  function todayKey() { return new Date().toLocaleDateString('en-CA', { timeZone: CIVICS.timezone || 'America/Los_Angeles' }).slice(0, 10); }
   function addDays(key, n) {
     var d = new Date(key + 'T12:00:00Z');
     d.setUTCDate(d.getUTCDate() + n);
@@ -115,12 +116,26 @@
   // What a bill's agenda line means for someone who wants to take part.
   function kindLabel(kind) {
     if (/public hearing/i.test(kind)) return S.hearingOpen;
-    if (/executive/i.test(kind)) return /possible/i.test(kind) ? S.possibleVote : S.vote;
-    if (/work session/i.test(kind)) return S.briefing;
+    // The word for the meeting where a committee votes: "executive session"
+    // in Washington, "work session" in Oregon (pages.legislature.vote_word).
+    var vote = new RegExp(LEG.vote_word || 'executive', 'i');
+    if (vote.test(kind)) return /possible/i.test(kind) ? S.possibleVote : S.vote;
+    if (/work session|informational/i.test(kind)) return S.briefing;
     return kind || '';
   }
+  // A bill's page: its own link, or the state's address pattern (state.yml
+  // pages.legislature.bill_url: {num} 1001, {pad} the number padded
+  // as Idaho writes it (H0101, SCR015), {prefix} H, {id} HB 1001,
+  // {idns} HB1001, {year}, {session}).
   function billUrl(b, e) {
-    return 'https://app.leg.wa.gov/billsummary?BillNumber=' + encodeURIComponent(b.id.replace(/^\D+\s*/, '')) + '&Year=' + e.start.slice(0, 4);
+    if (b.url) return b.url;
+    var m = /^(\D+?)\s*(\d+)$/.exec(b.id || '');
+    if (!LEG.bill_url || !m) return '';
+    if (/\{session\}/.test(LEG.bill_url) && !b.session) return '';
+    return LEG.bill_url.replace('{pad}', ('000' + m[2]).slice(m[1].length > 1 ? -3 : -4)).replace('{num}', m[2])
+      .replace('{prefix}', encodeURIComponent(m[1])).replace('{idns}', encodeURIComponent(m[1] + m[2]))
+      .replace('{id}', encodeURIComponent(b.id)).replace('{year}', e.start.slice(0, 4))
+      .replace('{session}', encodeURIComponent(b.session || ''));
   }
   function billMatches(b) {
     if (state.topic && (b.topics || []).indexOf(state.topic) === -1) return false;
@@ -146,8 +161,8 @@
     var p = parts(e.start);
     var stamp = '' + p.y + String(p.mo).padStart(2, '0') + String(p.d).padStart(2, '0') + 'T' + String(p.h).padStart(2, '0') + String(p.mi).padStart(2, '0') + '00';
     var esc = function (s) { return String(s || '').replace(/([\\;,])/g, '\\$1').replace(/\n/g, '\\n'); };
-    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//CivicsWA//EN', 'BEGIN:VEVENT', 'UID:' + e.id + '@civicswa',
-      'DTSTART;TZID=America/Los_Angeles:' + stamp, 'SUMMARY:' + esc(e.title + ' (Legislature)'),
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//' + CIVICS.site + '//EN', 'BEGIN:VEVENT', 'UID:' + e.id + '@' + String(CIVICS.site).toLowerCase(),
+      'DTSTART;TZID=' + (CIVICS.timezone || 'America/Los_Angeles') + ':' + stamp, 'SUMMARY:' + esc(e.title + ' (Legislature)'),
       'LOCATION:' + esc(e.location), 'URL:' + (safeUrl(e.url) || ''), 'END:VEVENT', 'END:VCALENDAR'];
     return 'data:text/calendar;charset=utf-8,' + encodeURIComponent(lines.join('\r\n'));
   }
@@ -163,9 +178,9 @@
     var ul = el('ul', 'bill-list');
     shown.forEach(function (b) {
       var li = el('li');
-      var a = el('a', null, b.id);
-      a.href = billUrl(b, e);
-      a.rel = 'noopener';
+      var href = billUrl(b, e);
+      var a = el(href ? 'a' : 'strong', null, b.id);
+      if (href) { a.href = href; a.rel = 'noopener'; if (ES) a.hreflang = 'en'; }
       li.appendChild(a);
       if (b.about) li.appendChild(document.createTextNode(' ' + b.about));
       var k = kindLabel(b.kind || '');
@@ -194,7 +209,7 @@
     tops.slice(0, 2).forEach(function (t) { tags.appendChild(el('span', 'tag topic', TOPICS[t])); });
     what.appendChild(tags);
     what.appendChild(el('h3', null, e.title));
-    what.appendChild(el('p', 'meta', e.location || 'Olympia'));
+    what.appendChild(el('p', 'meta', e.location || LEG.capitol || ''));
     if ((e.bills || []).length) what.appendChild(billBlock(e));
     else if ((e.highlights || []).length) {
       var box = el('div', 'agenda');
@@ -217,9 +232,11 @@
       actions.appendChild(a);
     };
     if (safeUrl(e.url)) link(e.url, S.agenda, null, true);
-    if (!e.cancelled && isHearing(e)) link(CSI, S.testify, null, true);
-    if (!e.cancelled) link('https://tvw.org/', S.tvw, null, true);
-    if (!e.cancelled) link(icsLink(e), S.addCal, 'civicswa-hearing.ics');
+    if (!e.cancelled && isHearing(e) && LEG.testify_url) link(LEG.testify_url, S.testify, null, true);
+    // Oregon streams each meeting on its own OLIS page (watch_url: agenda).
+    var watch = LEG.watch_url === 'agenda' ? safeUrl(e.url) : LEG.watch_url;
+    if (!e.cancelled && watch) link(watch, S.tvw, null, true);
+    if (!e.cancelled) link(icsLink(e), S.addCal, String(CIVICS.site).toLowerCase() + '-hearing.ics');
     art.appendChild(actions);
     return art;
   }
@@ -372,5 +389,7 @@
     });
   }
 
+  var note = $('session-note');
+  if (note && SESSION_START && todayKey() >= SESSION_START) note.hidden = true;
   start();
 })();
