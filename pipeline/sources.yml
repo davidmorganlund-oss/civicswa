@@ -1021,6 +1021,12 @@ sources:
     homepage: https://www.cityofbg.org/Calendar.aspx
 
   - {id: la-center, name: City of La Center, county: Clark, area: La Center, type: civicweb, tenant: lacenter, homepage: 'https://lacenter.civicweb.net/Portal/MeetingSchedule.aspx'}
+  # Dec 2026: these sites show people a Cloudflare bot check, so the build reads
+  # their meeting portals instead, which publish the same meetings.
+  - {id: woodland, name: City of Woodland, county: Cowlitz, area: Woodland, type: civicweb, tenant: woodland, homepage: 'https://woodland.civicweb.net/Portal/MeetingSchedule.aspx'}
+  - {id: toppenish, name: City of Toppenish, county: Yakima, area: Toppenish, type: civicclerk, tenant: toppenishwa, homepage: 'https://toppenishwa.portal.civicclerk.com/'}
+  - {id: esd105, name: ESD 105, county: Yakima, area: countywide, category: school, type: civicweb, base: 'https://esd105.community.diligentoneplatform.com', homepage: 'https://esd105.community.diligentoneplatform.com/Portal/MeetingSchedule.aspx'}
+  - {id: esd113, name: Capital Region ESD 113, county: Thurston, area: countywide, category: school, type: civicweb, base: 'https://esd113.community.diligentoneplatform.com', homepage: 'https://esd113.community.diligentoneplatform.com/Portal/MeetingSchedule.aspx'}
 
   - {id: ridgefield, name: City of Ridgefield, county: Clark, area: Ridgefield, type: civicclerk, tenant: ridgefieldwa, homepage: 'https://ridgefieldwa.portal.civicclerk.com/'}
 
@@ -2811,6 +2817,7 @@ sources:
   - id: monroe-schools
     name: Monroe School District
     type: schedule
+    boarddocs: mpswa   # posted meetings come from the BoardDocs snapshot
     county: Snohomish
     area: Monroe
     category: school
@@ -3847,6 +3854,7 @@ sources:
   - id: tahoma-schools
     name: Tahoma School District
     type: schedule
+    boarddocs: tahoma   # posted meetings come from the BoardDocs snapshot
     county: King
     area: Maple Valley
     category: school
