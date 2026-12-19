@@ -2,7 +2,7 @@ name: Full site audit (one-off)
 on:
   push:
     branches: [audit/full-site-audit]
-    paths: [.github/workflows/audit.yml, audit/reps.py]
+    paths: [.github/workflows/audit.yml, audit/urls.txt]
 permissions:
   contents: read
 jobs:
@@ -19,10 +19,10 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install playwright==1.49.1 requests && python -m playwright install --with-deps chromium
       - run: npm install --no-save axe-core@4.10.2
-      - run: python audit/reps.py
+      - run: python audit/urls.py
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: "audit-${{ matrix.site }}", path: "audit-results/reps.json" }
+        with: { name: "audit-${{ matrix.site }}", path: "audit-results/urls.json" }
   save:
     needs: crawl
     if: always()
