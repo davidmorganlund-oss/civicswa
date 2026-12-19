@@ -481,6 +481,102 @@ G = {
             ('https://www.sos.wa.gov/es/elecciones', 'Elecciones (Secretario de Estado de Washington)'),
         ],
     },
+    'open-public-meetings': {
+        'title': 'La Ley de Reuniones Públicas Abiertas de Washington: qué exige',
+        'short': 'La Ley de Reuniones Públicas Abiertas de Washington',
+        'cat': 'Local',
+        'lede': 'Cuando un concejo municipal, una comisión de condado, una junta escolar o una junta estatal trata asuntos públicos, la ley de Washington dice que debe hacerlo a la vista de todos. Esto es lo que significa, y qué hacer si un órgano no cumple.',
+        'desc': 'Qué exige la Ley de Reuniones Públicas Abiertas de Washington: avisos, agendas, comentarios del público, sesiones cerradas, reuniones a distancia y qué hacer ante una violación.',
+        'body': '''
+  <h2>A quién cubre</h2>
+  <p>La Ley de Reuniones Públicas Abiertas (Open Public Meetings Act) cubre a los órganos de gobierno de las agencias públicas (RCW 42.30.020). Eso incluye las juntas y comisiones estatales creadas por ley, los condados, las ciudades, los distritos escolares, los puertos y otros distritos especiales, y los órganos que estos crean, como las comisiones de planificación y las juntas de parques. No cubre a las cortes ni a la Legislatura.</p>
+  <p>Un comité también está cubierto cuando actúa en nombre del órgano completo, realiza audiencias o recibe testimonios o comentarios del público.</p>
+
+  <h2>Qué cuenta como reunión</h2>
+  <p>Según la ley, una reunión es cualquier encuentro en el que el órgano toma una "acción" (RCW 42.30.020). Una acción es más que una votación. Incluye los testimonios del público, las conversaciones, las deliberaciones, las revisiones y las evaluaciones, además de las decisiones finales.</p>
+  <ul>
+    <li><strong>Hace falta una mayoría.</strong> La Oficina del Procurador General (Attorney General's Office) explica que hay una reunión cuando la mayoría de las personas integrantes, con la intención de reunirse, tratan juntas los asuntos del órgano.</li>
+    <li><strong>No tiene que ser en una sala.</strong> Según la Oficina del Procurador General, un intercambio de correos electrónicos entre una mayoría en el que se tratan asuntos del órgano puede ser una reunión. Solo recibir un correo no lo es.</li>
+    <li><strong>Los eventos sociales están permitidos.</strong> Una mayoría puede viajar junta o asistir al mismo evento siempre que no tome ninguna acción (RCW 42.30.070).</li>
+    <li><strong>Algunas cosas quedan fuera,</strong> como las órdenes sobre licencias y sanciones disciplinarias, las disputas entre partes específicas ante un órgano cuasijudicial, y las sesiones y la estrategia de negociación colectiva (RCW 42.30.140).</li>
+  </ul>
+
+  <h2>Avisos y agendas</h2>
+  <ul>
+    <li><strong>Las reuniones ordinarias</strong> siguen un calendario que el órgano fija por ordenanza, resolución, estatutos o reglamento (RCW 42.30.070). Las agencias estatales publican su calendario anual en el Registro del Estado de Washington (Washington State Register) (RCW 42.30.075).</li>
+    <li><strong>Las agendas de las reuniones ordinarias</strong> deben publicarse en línea al menos 24 horas antes de la hora de inicio (RCW 42.30.077). Algunas ciudades, pueblos y distritos especiales muy pequeños están exentos. Una agenda puede cambiar después de publicarse.</li>
+    <li><strong>Las reuniones extraordinarias (special meetings)</strong> requieren un aviso de al menos 24 horas con la hora, el lugar y los asuntos que se tratarán (RCW 42.30.080). El aviso se publica en el sitio web de la agencia (con algunas excepciones), en la entrada principal de su oficina principal y en el lugar de la reunión, y se envía a los medios de comunicación que lo pidieron por escrito. En una reunión extraordinaria, el órgano no puede tomar una decisión final sobre nada que no esté en el aviso.</li>
+    <li><strong>Las emergencias,</strong> como un incendio, una inundación o un terremoto, pueden suspender las reglas de aviso (RCW 42.30.070).</li>
+  </ul>
+  <p>La agenda es su mejor aviso anticipado. <a href="read-a-bill-or-agenda.html">Cómo leer una agenda</a> explica las agendas de consentimiento y los paquetes de documentos.</p>
+  <p>Las agendas y los documentos casi siempre están en inglés.</p>
+
+  <section class="near-you" data-show="meetings" data-title="Reuniones cerca de usted" aria-label="Reuniones cerca de usted"></section>
+
+  <h2>Sus derechos en una reunión</h2>
+  <ul>
+    <li><strong>Puede asistir.</strong> Todas las reuniones de un órgano de gobierno están abiertas al público, salvo lo que la ley permite (RCW 42.30.030).</li>
+    <li><strong>No tiene que registrarse.</strong> Una agencia no puede exigirle que dé su nombre, que llene una encuesta ni que cumpla ninguna otra condición para asistir (RCW 42.30.040). Sí puede fijar reglas que se aplican a todos cuando son necesarias por salud, por seguridad o para mantener el orden.</li>
+    <li><strong>Las decisiones se toman en público.</strong> Las ordenanzas, resoluciones, reglamentos, órdenes y directivas solo pueden aprobarse en una reunión abierta. No se permite el voto secreto. Una decisión tomada de otra forma es nula y sin efecto (RCW 42.30.060).</li>
+    <li><strong>Queda constancia.</strong> Las actas de las reuniones ordinarias y extraordinarias deben registrarse pronto y estar abiertas al público (RCW 42.30.035). Las juntas escolares además deben grabar en audio las reuniones en las que toman una decisión final o reciben testimonios formales, guardar la grabación al menos un año y entregarla cuando se pida.</li>
+    <li><strong>Puede grabar.</strong> La Oficina del Procurador General dice que usted puede grabar una reunión en audio o en video, siempre que no la interrumpa.</li>
+    <li><strong>Las interrupciones tienen reglas.</strong> Si un grupo interrumpe una reunión y no se puede restablecer el orden, el órgano puede desalojar la sala o cambiar la reunión de lugar. Los medios de comunicación que no participaron en la interrupción pueden quedarse, y el órgano solo puede tomar decisiones finales sobre asuntos de la agenda (RCW 42.30.050).</li>
+  </ul>
+
+  <h2>Comentarios del público</h2>
+  <ul>
+    <li><strong>Los comentarios son obligatorios en las reuniones ordinarias con una decisión final.</strong> En cada reunión ordinaria en la que toma una decisión final, o antes de ella, el órgano debe dar al público la oportunidad de comentar (RCW 42.30.240). Puede recibir comentarios hablados en la reunión o comentarios por escrito antes de la reunión o durante ella.</li>
+    <li><strong>Los comentarios por escrito deben llegar a las personas integrantes.</strong> Si el órgano recibe comentarios por escrito, debe compartirlos con sus integrantes. Puede fijar una fecha límite razonable para recibirlos.</li>
+    <li><strong>Puede pedir comentar a distancia.</strong> Si una discapacidad, la movilidad limitada u otro obstáculo le dificulta asistir, puede pedir hacer un comentario hablado a distancia. El órgano debe permitirlo cuando sea factible, si recibe comentarios hablados de otras personas en esa reunión.</li>
+    <li><strong>El órgano fija las reglas.</strong> Puede limitar el tiempo para los comentarios y decidir cómo se reciben. También puede permitir comentarios sobre temas que no están en la agenda.</li>
+    <li><strong>Excepciones.</strong> Este requisito no se aplica en una emergencia, y cubre las reuniones ordinarias, no las extraordinarias.</li>
+  </ul>
+  <p>Las reuniones casi siempre son en inglés. Si necesita un intérprete para hablar, pregunte con anticipación a la secretaría del órgano (clerk) qué ofrecen.</p>
+  <p>¿Quiere hablar? <a href="speak-at-a-public-meeting.html">Cómo hablar en una reunión pública</a> le explica los pasos.</p>
+
+  <h2>Sesiones ejecutivas (a puerta cerrada)</h2>
+  <p>Un órgano puede cerrar parte de una reunión solo por las razones que la ley enumera (RCW 42.30.110). Las más comunes:</p>
+  <ul>
+    <li>Escoger un sitio o comprar un inmueble, o fijar el precio mínimo para vender o arrendar una propiedad, cuando el conocimiento público probablemente cambiaría el precio.</li>
+    <li>Revisar negociaciones de contratos licitados públicamente, cuando el conocimiento público probablemente aumentaría los costos.</li>
+    <li>Recibir y evaluar quejas contra una persona que ocupa un cargo público o trabaja para la agencia.</li>
+    <li>Evaluar a las personas que solicitan un empleo o revisar el desempeño de una persona empleada.</li>
+    <li>Evaluar a las personas candidatas a un nombramiento para un cargo electivo.</li>
+    <li>Hablar con la asesoría legal de la agencia sobre medidas de cumplimiento, una demanda o una posible demanda, cuando el conocimiento público probablemente perjudicaría a la agencia legal o económicamente.</li>
+  </ul>
+  <p>Algunas otras razones tienen que ver con la seguridad y con juntas estatales específicas. Antes de cerrar la puerta, quien preside debe anunciar en público el motivo y la hora en que terminará la sesión. La sesión solo puede extenderse anunciando una nueva hora de término, y el motivo se anota en el acta.</p>
+  <p>La votación sigue siendo en público. La contratación, el despido, las sanciones disciplinarias y el salario de una persona empleada, la venta o el arrendamiento de una propiedad pública, y el nombramiento de alguien a un cargo electivo deben decidirse en una reunión abierta (RCW 42.30.110). Las entrevistas para un nombramiento a un cargo electivo también son públicas.</p>
+
+  <h2>Reuniones a distancia</h2>
+  <ul>
+    <li><strong>Se recomienda el acceso gratuito a distancia.</strong> La ley anima a las agencias a permitir que el público observe o participe por teléfono, por internet o por otros medios, sin costo adicional (RCW 42.30.030).</li>
+    <li><strong>Las reuniones totalmente a distancia requieren una emergencia.</strong> Después de que se declara una emergencia, una agencia que no puede reunirse en persona con una seguridad razonable puede reunirse sin un lugar físico, o limitar la asistencia en persona (RCW 42.30.230). En ese caso, debe darle al público una forma gratuita de escuchar en vivo, y el aviso debe explicar cómo. Si no lo hace, no puede tomar acciones.</li>
+    <li><strong>Una excepción.</strong> Un órgano que celebraba algunas reuniones ordinarias a distancia antes del 1 de marzo de 2020 puede seguir haciéndolo, siempre que el público pueda escuchar en vivo gratis (RCW 42.30.230).</li>
+    <li><strong>Las personas integrantes pueden conectarse a distancia.</strong> Pueden participar por teléfono o por video. La Oficina del Procurador General dice que, en ese caso, el lugar de la reunión debe tener un altavoz o una pantalla para que el público pueda escuchar.</li>
+  </ul>
+
+  <h2>Si cree que no se cumplió la ley</h2>
+  <ol>
+    <li><strong>Anote lo que pasó:</strong> el órgano, la fecha y qué se decidió o se habló fuera de la vista del público.</li>
+    <li><strong>Plantéeselo al órgano.</strong> Una carta a la secretaría y a las personas integrantes que cite la sección de la ley muchas veces logra que se corrija.</li>
+    <li><strong>Pida una opinión informal.</strong> La Defensoría de Gobierno Abierto (Open Government Ombuds) de la Oficina del Procurador General responde preguntas del público sobre si una reunión debía ser abierta. Da consejos. No toma decisiones obligatorias ni actúa en su nombre.</li>
+    <li><strong>Vaya a la corte si es necesario.</strong> Cualquier persona puede demandar para detener o prevenir violaciones (RCW 42.30.130). Cualquier persona también puede demandar para que una persona integrante que asistió a sabiendas a una reunión ilegal pague una multa civil: $500, o $1,000 por una violación posterior después de una sentencia anterior (RCW 42.30.120). Si usted le gana a la agencia, la corte debe concederle sus costos y honorarios razonables de abogado. La agencia solo puede recuperar sus honorarios si la jueza o el juez decide que la demanda fue frívola. Una violación no es un delito.</li>
+  </ol>
+  <p>La Ley de Reuniones Públicas Abiertas no fija su propio plazo para demandar, pero no espere: consulte con asesoría legal sobre los plazos. No publicar la agenda en línea, por sí solo, no anula una decisión ni sirve de base para una demanda por honorarios (RCW 42.30.077).</p>
+''',
+        'sources': [
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30', 'Chapter 42.30 RCW, Open Public Meetings Act: Ley de Reuniones Públicas Abiertas (Legislatura del Estado de Washington, en inglés)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30.020', 'RCW 42.30.020, Definitions: definiciones (en inglés)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30.077', 'RCW 42.30.077, Agendas of regular meetings: agendas de las reuniones ordinarias (en inglés)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30.080', 'RCW 42.30.080, Special meetings: reuniones extraordinarias (en inglés)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30.110', 'RCW 42.30.110, Executive sessions: sesiones ejecutivas (en inglés)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30.120', 'RCW 42.30.120, Violations: violaciones, multas y honorarios de abogado (en inglés)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30.230', 'RCW 42.30.230, Remote meetings: reuniones a distancia (en inglés)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30.240', 'RCW 42.30.240, Public comment: comentarios del público (en inglés)'),
+            ('https://www.atg.wa.gov/Open-Government-Resource-Manual/Chapter-3', 'Open Government Resource Manual, Chapter 3: manual de gobierno abierto, capítulo sobre la Ley de Reuniones Públicas Abiertas (Oficina del Procurador General, en inglés)'),
+            ('https://www.atg.wa.gov/open-government-ombuds-function', 'Open Government Ombuds: Defensoría de Gobierno Abierto (Oficina del Procurador General, en inglés)'),
+        ],
+    },
     'problem-to-policy': {
         'title': 'Cómo convertir un problema personal en una propuesta de política pública',
         'cat': 'Resolver problemas',
@@ -550,6 +646,92 @@ G = {
         'sources': [
             ('https://www.pdc.wa.gov/about-pdc', 'About the PDC: sobre la PDC (Public Disclosure Commission, en inglés)'),
             ('https://www.pdc.wa.gov/registration-reporting/candidates-committees/candidate-faq', 'Candidate FAQ: preguntas frecuentes para candidatos (Public Disclosure Commission, en inglés)'),
+        ],
+    },
+    'public-records-requests': {
+        'title': 'Cómo pedir registros públicos en Washington',
+        'short': 'Cómo pedir registros públicos en Washington',
+        'cat': 'Local',
+        'lede': 'Correos electrónicos, contratos, presupuestos, informes: casi todo lo que guardan los gobiernos estatales y locales de Washington le pertenece al público. Así se piden, cuánto tardan en responder, cuánto cuestan y qué hacer si le dicen que no.',
+        'desc': 'Cómo pedir registros públicos a las agencias estatales y locales de Washington, cuánto tardan en responder, cuánto cuesta y qué hacer si le dicen que no.',
+        'body': '''
+  <h2>Qué puede pedir</h2>
+  <p>La Ley de Registros Públicos de Washington (Public Records Act) cubre a todas las agencias estatales y a todos los gobiernos locales: condados, ciudades, pueblos, distritos escolares, puertos, distritos de bomberos y otros distritos especiales (RCW 42.56.010). Un registro público es cualquier escrito sobre asuntos del gobierno que una agencia prepara, tiene, usa o guarda, en cualquier forma: papel, correo electrónico, fotos, grabaciones o datos.</p>
+  <p>La ley favorece la transparencia. Debe "interpretarse en forma amplia, y sus excepciones en forma restringida" (RCW 42.56.030).</p>
+  <ul>
+    <li><strong>Cualquier persona puede pedirlos.</strong> Las agencias no pueden tratar a una persona solicitante de forma distinta que a otra (RCW 42.56.080).</li>
+    <li><strong>No tiene que decir por qué.</strong> Una agencia no puede exigirle que dé un motivo, salvo en unos pocos casos en que una ley limita quién puede recibir un registro, como una lista de personas que podría usarse con fines comerciales (RCW 42.56.080).</li>
+    <li><strong>Pida registros, no respuestas.</strong> Una agencia no tiene que crear un registro que no existe ni contestar preguntas, explica la Oficina del Procurador General (Attorney General's Office). Pida documentos.</li>
+  </ul>
+
+  <h2>Cómo hacer una solicitud</h2>
+  <ol>
+    <li><strong>Encuentre a la persona encargada de los registros públicos (public records officer).</strong> Cada agencia estatal y local debe nombrar a una y darla a conocer al público (RCW 42.56.580). Busque "public records request" en el sitio web de la agencia. Muchas agencias tienen un formulario o un portal en línea.</li>
+    <li><strong>Envíe su solicitud.</strong> Las agencias deben aceptar solicitudes en persona en horario de oficina, por correo postal y por correo electrónico. No se exige un formulario oficial, aunque una agencia puede sugerir uno (RCW 42.56.080).</li>
+    <li><strong>Describa claramente los registros.</strong> La ley exige pedir "registros identificables" (identifiable records). Puede pedir todos los registros sobre un tema, una palabra clave o un nombre, pero no todos o casi todos los registros de una agencia. Los nombres y un rango de fechas ayudan. Una agencia no puede negar una solicitud solo porque es amplia.</li>
+    <li><strong>Diga cómo los quiere.</strong> Pida copias electrónicas, o pida ver los registros en persona. Verlos es gratis (RCW 42.56.120).</li>
+  </ol>
+  <p>Las agencias responden en inglés, y la mayoría de sus formularios están en inglés. Puede escribir su solicitud en inglés con este modelo:</p>
+  <div class="callout">
+    <p><strong>Una solicitud sencilla (en inglés, con su traducción abajo)</strong></p>
+    <p lang="en">"This is a public records request under the Public Records Act, chapter 42.56 RCW. Please provide electronic copies of [describe the records] from [start date] to [end date]. If you withhold or black out any part, please cite the specific exemption, explain how it applies, and release the rest. Please send the records to [your email or mailing address]."</p>
+    <p>"Esta es una solicitud de registros públicos según la Ley de Registros Públicos, capítulo 42.56 RCW. Por favor, envíenme copias electrónicas de [describa los registros] desde [fecha de inicio] hasta [fecha final]. Si retienen o tachan alguna parte, por favor citen la excepción específica, expliquen cómo se aplica y entreguen el resto. Por favor, envíen los registros a [su correo electrónico o dirección postal]."</p>
+  </div>
+
+  <section class="near-you" data-show="site" data-title="Los sitios web de su ciudad y su condado" aria-label="Los sitios web de su ciudad y su condado"></section>
+
+  <h2>Cuánto tienen para responder</h2>
+  <p>Dentro de los <strong>5 días hábiles</strong> después de recibir su solicitud, la agencia debe hacer una de estas cosas (RCW 42.56.520):</p>
+  <ul>
+    <li>Entregarle los registros.</li>
+    <li>Enviarle un enlace a los registros específicos en su sitio web.</li>
+    <li>Confirmar que recibió la solicitud y estimar cuánto tardará.</li>
+    <li>Confirmar que recibió la solicitud y pedirle que la aclare, con un estimado.</li>
+    <li>Negar la solicitud por escrito, con los motivos.</li>
+  </ul>
+  <p>La primera respuesta muchas veces es solo un estimado. Las agencias pueden necesitar más tiempo para aclarar una solicitud, encontrar los registros, avisar a las personas de quienes tratan los registros o revisar si aplica alguna excepción. Las solicitudes grandes muchas veces se entregan por partes (RCW 42.56.080). Si usted no responde a un pedido de aclaración, la agencia no tiene que terminar las partes que no están claras. Si no paga ni revisa una entrega parcial, la Oficina del Procurador General dice que la agencia puede dejar de trabajar en la solicitud.</p>
+
+  <h2>Cuánto cuesta</h2>
+  <ul>
+    <li><strong>Ver los registros es gratis.</strong> No se cobra por inspeccionar registros ni por buscar los registros que usted va a inspeccionar (RCW 42.56.120).</li>
+    <li><strong>Las copias cuestan lo que le cuestan a la agencia.</strong> Las agencias cobran sus costos reales según una lista de tarifas publicada.</li>
+    <li><strong>Límites por defecto.</strong> Si una agencia no ha calculado sus propios costos, la ley limita los cobros a 15 centavos por página para copias en papel, 10 centavos por página para escanear, 5 centavos por cada cuatro archivos o anexos electrónicos y 10 centavos por gigabyte para enviar archivos electrónicamente, más el costo real de los medios de almacenamiento, los sobres y el envío por correo.</li>
+    <li><strong>Tarifa fija.</strong> En lugar de eso, una agencia puede cobrar hasta $2 por solicitud si sus costos serían por lo menos esa cantidad.</li>
+    <li><strong>Trabajo especial.</strong> Una solicitud que necesita conocimientos técnicos para extraer datos puede tener un cargo por el costo real. La agencia debe avisarle antes y darle un estimado.</li>
+    <li><strong>Depósitos.</strong> Una agencia puede pedir un depósito de hasta el 10 por ciento del costo estimado.</li>
+    <li><strong>Pregunte antes.</strong> Puede pedir un resumen de los cargos antes de que se haga cualquier copia.</li>
+  </ul>
+  <p>Otras tarifas varían según la agencia, así que revise su lista de tarifas. Las copias electrónicas, o ver los registros en persona, por lo general cuestan menos.</p>
+
+  <h2>Qué pueden retener</h2>
+  <p>Una agencia solo puede retener un registro si se aplica una excepción específica de la Ley de Registros Públicos o de otra ley (RCW 42.56.070). La ley tiene decenas de excepciones. Incluyen alguna información personal, algunos registros policiales y de víctimas de delitos, algunos registros de empleo, borradores y notas preliminares, algunos registros relacionados con una demanda en la que la agencia es parte, algunos registros de transacciones de bienes raíces e información de seguridad.</p>
+  <ul>
+    <li><strong>Deben explicar.</strong> Por cada cosa que retengan o tachen, la respuesta debe nombrar la excepción específica y explicar brevemente cómo se aplica (RCW 42.56.210).</li>
+    <li><strong>Por lo general tachan, no retienen todo.</strong> Cuando solo una parte de un registro está exenta, la agencia por lo general debe quitar esa parte y entregarle el resto (RCW 42.56.210).</li>
+  </ul>
+
+  <h2>Si le dicen que no</h2>
+  <ol>
+    <li><strong>Lea la negativa.</strong> Debe ser por escrito y nombrar la excepción en la que se basa.</li>
+    <li><strong>Intente limitar o aclarar su solicitud.</strong> Muchos retrasos y estimados altos vienen de solicitudes demasiado amplias.</li>
+    <li><strong>Pida a la agencia que la revise.</strong> Cada agencia debe tener una forma de revisar las negativas. La revisión se considera terminada al final del segundo día hábil después de la negativa, así que después de eso puede ir a la corte aunque la agencia no haya terminado (RCW 42.56.520).</li>
+    <li><strong>Si es una agencia estatal, pida la opinión del Procurador General.</strong> Puede pedirle a la Oficina del Procurador General una opinión por escrito sobre si el registro está exento (RCW 42.56.530). No es obligatoria, y no la necesita antes de ir a la corte.</li>
+    <li><strong>Reciba respuestas gratis.</strong> La Defensoría de Gobierno Abierto (Open Government Ombuds) de la Oficina del Procurador General responde preguntas del público sobre la Ley de Registros Públicos. Da consejos. No toma decisiones obligatorias ni actúa en su nombre.</li>
+    <li><strong>Vaya a la corte si es necesario.</strong> Puede pedirle a la corte superior que obligue a la agencia a justificar una negativa, o un costo o un tiempo estimado que usted cree que no es razonable. La agencia tiene que demostrar que cumplió la ley. Si usted gana, la corte debe concederle sus costos y honorarios razonables de abogado, y puede concederle hasta $100 por cada día en que se le negó el acceso. Debe presentar la demanda dentro de <strong>un año</strong> a partir de que la agencia invocó la excepción o de su última entrega parcial de registros (RCW 42.56.550).</li>
+  </ol>
+  <p>Las agendas y las actas de las reuniones públicas también son registros públicos. <a href="open-public-meetings.html">La Ley de Reuniones Públicas Abiertas de Washington</a> explica sus derechos en las reuniones.</p>
+''',
+        'sources': [
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56', 'Chapter 42.56 RCW, Public Records Act: Ley de Registros Públicos (Legislatura del Estado de Washington, en inglés)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.080', 'RCW 42.56.080, Identifiable records: registros identificables y cómo se hacen las solicitudes (en inglés)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.120', 'RCW 42.56.120, Charges for copying: cobros por copias (en inglés)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.210', 'RCW 42.56.210, Certain personal and other records exempt: registros exentos y cómo explicar una negativa (en inglés)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.520', 'RCW 42.56.520, Prompt responses required: plazos de respuesta (en inglés)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.530', 'RCW 42.56.530, Review of agency denial: revisión de la negativa de una agencia estatal (en inglés)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.550', 'RCW 42.56.550, Judicial review: cómo ir a la corte (en inglés)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.580', 'RCW 42.56.580, Public records officers: personas encargadas de los registros públicos (en inglés)'),
+            ('https://www.atg.wa.gov/Open-Government-Resource-Manual/Chapter-1', 'Open Government Resource Manual, Chapter 1: manual de gobierno abierto, capítulo sobre la Ley de Registros Públicos (Oficina del Procurador General, en inglés)'),
+            ('https://www.atg.wa.gov/open-government-ombuds-function', 'Open Government Ombuds: Defensoría de Gobierno Abierto (Oficina del Procurador General, en inglés)'),
         ],
     },
     'read-a-bill-or-agenda': {

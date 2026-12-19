@@ -488,6 +488,100 @@ G = {
             ('https://www.sos.wa.gov/elections', 'Elections (Washington Secretary of State)'),
         ],
     },
+    'open-public-meetings': {
+        'title': "Washington's Open Public Meetings Act: what it requires",
+        'short': 'Washington Open Public Meetings Act explained',
+        'cat': 'Local',
+        'lede': "When a city council, county commission, school board or state board does public business, Washington law says it has to do it in the open. Here's what that means, and what to do if a body gets it wrong.",
+        'desc': "What Washington's Open Public Meetings Act requires: notice, agendas, public comment, closed sessions, remote meetings, and what to do about a violation.",
+        'body': '''
+  <h2>Who it covers</h2>
+  <p>The Open Public Meetings Act covers the governing bodies of public agencies (RCW 42.30.020). That includes state boards and commissions created by law, counties, cities, school districts, ports and other special districts, and bodies they create, like planning commissions and park boards. It does not cover the courts or the Legislature.</p>
+  <p>A committee is covered too when it acts for the full body, holds hearings, or takes testimony or public comment.</p>
+
+  <h2>What counts as a meeting</h2>
+  <p>Under the law, a meeting is any gathering where the body takes "action" (RCW 42.30.020). Action is more than a vote. It includes public testimony, discussion, deliberation, reviews and evaluations, as well as final decisions.</p>
+  <ul>
+    <li><strong>It takes a majority.</strong> The Attorney General's Office explains that a meeting happens when a majority of the members, intending to meet, do the body's business together.</li>
+    <li><strong>It doesn't have to be in a room.</strong> An email exchange among a majority where business gets done can be a meeting, according to the Attorney General's Office. Just receiving an email is not.</li>
+    <li><strong>Social events are fine.</strong> A majority can travel together or attend the same event as long as they take no action (RCW 42.30.070).</li>
+    <li><strong>A few things are left out,</strong> like licensing and discipline orders, disputes between named parties heard by a quasi-judicial body, and collective bargaining sessions and strategy (RCW 42.30.140).</li>
+  </ul>
+
+  <h2>Notice and agendas</h2>
+  <ul>
+    <li><strong>Regular meetings</strong> follow a schedule the body sets by ordinance, resolution, bylaws or rule (RCW 42.30.070). State agencies publish their yearly schedule in the Washington State Register (RCW 42.30.075).</li>
+    <li><strong>Agendas for regular meetings</strong> must be posted online at least 24 hours before the start time (RCW 42.30.077). Some very small cities, towns and special districts are exempt. An agenda can still change after it is posted.</li>
+    <li><strong>Special meetings</strong> need at least 24 hours' notice giving the time, the place and the business to be done (RCW 42.30.080). The notice goes on the agency's website (with a few exceptions), at the main entrance of its main office and at the meeting site, and to news outlets that asked for it in writing. At a special meeting, the body can't make a final decision on anything that wasn't in the notice.</li>
+    <li><strong>Emergencies</strong> like a fire, flood or earthquake can suspend the notice rules (RCW 42.30.070).</li>
+  </ul>
+  <p>The agenda is your best early warning. <a href="read-a-bill-or-agenda.html">How to read an agenda</a> explains consent agendas and packets.</p>
+
+  <section class="near-you" data-show="meetings" data-title="Meetings near you" aria-label="Meetings near you"></section>
+
+  <h2>Your rights at a meeting</h2>
+  <ul>
+    <li><strong>You can attend.</strong> All meetings of a governing body are open to the public, except as the law allows (RCW 42.30.030).</li>
+    <li><strong>You don't have to sign in.</strong> An agency can't make you give your name, fill out a survey or meet any other condition to attend (RCW 42.30.040). It can set rules that apply to everyone when they are needed for health, safety or to keep order.</li>
+    <li><strong>Decisions happen in public.</strong> Ordinances, resolutions, rules, orders and directives can only be adopted in an open meeting. Secret ballots are not allowed. A decision made the wrong way is null and void (RCW 42.30.060).</li>
+    <li><strong>There's a record.</strong> Minutes of regular and special meetings must be recorded promptly and open to the public (RCW 42.30.035). School boards must also audio record meetings where they take final action or formal testimony, keep the recording at least one year, and provide it on request.</li>
+    <li><strong>You can record.</strong> The Attorney General's Office says you may record a meeting with audio or video, as long as you don't disrupt it.</li>
+    <li><strong>Disruptions have rules.</strong> If a group disrupts a meeting and order can't be restored, the body can clear the room or move the meeting. News media not involved in the disruption can stay, and the body can only take final action on agenda items (RCW 42.30.050).</li>
+  </ul>
+
+  <h2>Public comment</h2>
+  <ul>
+    <li><strong>Comment is required at regular meetings with a final action.</strong> At or before every regular meeting where it takes final action, the body must give the public a chance to comment (RCW 42.30.240). It can take spoken comment at the meeting or written comment before or at the meeting.</li>
+    <li><strong>Written comment has to reach the members.</strong> If the body takes written comment, it must share it with the members. It can set a reasonable deadline for written comment.</li>
+    <li><strong>You can ask to comment remotely.</strong> If a disability, limited mobility or another barrier makes it hard to attend, you can ask to give spoken comment remotely. The body must allow it when feasible, if it takes spoken comment from others at that meeting.</li>
+    <li><strong>The body sets the rules.</strong> It can limit the time for comment and decide how comment is taken. It can also allow comment on topics that aren't on the agenda.</li>
+    <li><strong>Exceptions.</strong> The requirement doesn't apply in an emergency, and it covers regular meetings, not special meetings.</li>
+  </ul>
+  <p>Ready to speak? <a href="speak-at-a-public-meeting.html">How to speak at a public meeting</a> walks through it.</p>
+
+  <h2>Executive sessions (closed doors)</h2>
+  <p>A body can close part of a meeting only for reasons the law lists (RCW 42.30.110). Common ones:</p>
+  <ul>
+    <li>Choosing a site or buying real estate, or setting the lowest price to sell or lease property, when public knowledge would likely change the price.</li>
+    <li>Reviewing negotiations on publicly bid contracts, when public knowledge would likely raise costs.</li>
+    <li>Hearing and evaluating complaints against a public officer or employee.</li>
+    <li>Evaluating job applicants or reviewing an employee's performance.</li>
+    <li>Evaluating candidates for appointment to an elected office.</li>
+    <li>Talking with the agency's lawyer about enforcement, a lawsuit or a possible lawsuit, when public knowledge would likely hurt the agency legally or financially.</li>
+  </ul>
+  <p>A few other reasons cover security and specific state boards. Before closing the doors, the presiding officer must announce in public why and what time the session will end. The session can be extended only by announcing a new end time, and the purpose goes in the minutes.</p>
+  <p>The vote still happens in public. Hiring, firing, discipline and pay for an employee, selling or leasing public property, and appointing someone to an elected office must all be decided in an open meeting (RCW 42.30.110). Interviews for an appointment to elected office are public too.</p>
+
+  <h2>Remote meetings</h2>
+  <ul>
+    <li><strong>Free remote access is encouraged.</strong> The law encourages agencies to let the public watch or take part by phone, internet or other means, at no extra cost (RCW 42.30.030).</li>
+    <li><strong>Fully remote meetings need an emergency.</strong> After an emergency is declared, an agency that can't meet in person with reasonable safety may meet with no physical location, or limit in-person attendance (RCW 42.30.230). It must then give the public a free way to listen live, and the notice must say how. Without that, it can't take action.</li>
+    <li><strong>One exception.</strong> A body that held some regular meetings remotely before March 1, 2020 can keep doing so, as long as the public can listen live for free (RCW 42.30.230).</li>
+    <li><strong>Members can call in.</strong> Members may take part by phone or video. The Attorney General's Office says the meeting place should then have a speakerphone or screen so the public can hear.</li>
+  </ul>
+
+  <h2>If you think the law was broken</h2>
+  <ol>
+    <li><strong>Write down what happened:</strong> the body, the date, and what was decided or discussed out of public view.</li>
+    <li><strong>Raise it with the body.</strong> A letter to the clerk and members that names the section of law often gets a fix.</li>
+    <li><strong>Ask for an informal opinion.</strong> The Attorney General's Open Government Ombuds answers questions from the public about whether a meeting had to be open. It gives advice. It doesn't make binding decisions or act for you.</li>
+    <li><strong>Go to court if you need to.</strong> Any person can sue to stop or prevent violations (RCW 42.30.130). Any person can also sue to make a member who knowingly attended an illegal meeting pay a civil penalty: $500, or $1,000 for a later violation after an earlier court judgment (RCW 42.30.120). If you win against the agency, the court must award your costs and reasonable attorney fees. The agency can recover its fees only if the judge finds the suit was frivolous. A violation is not a crime.</li>
+  </ol>
+  <p>The Open Public Meetings Act itself doesn't list a deadline for filing suit, but don't wait: talk to a lawyer about timing. A missed online agenda posting alone doesn't void a decision or support a suit for fees (RCW 42.30.077).</p>
+''',
+        'sources': [
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30', 'Chapter 42.30 RCW, Open Public Meetings Act (Washington State Legislature)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30.020', 'RCW 42.30.020, definitions'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30.077', 'RCW 42.30.077, agendas of regular meetings'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30.080', 'RCW 42.30.080, special meetings'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30.110', 'RCW 42.30.110, executive sessions'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30.120', 'RCW 42.30.120, violations, penalties and attorney fees'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30.230', 'RCW 42.30.230, remote meetings'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.30.240', 'RCW 42.30.240, public comment'),
+            ('https://www.atg.wa.gov/Open-Government-Resource-Manual/Chapter-3', 'Open Government Resource Manual, Chapter 3: Open Public Meetings Act (Washington Attorney General)'),
+            ('https://www.atg.wa.gov/open-government-ombuds-function', 'Open Government Ombuds (Washington Attorney General)'),
+        ],
+    },
     'problem-to-policy': {
         'title': 'Turning a personal problem into a policy ask',
         'cat': 'Problem solving',
@@ -558,6 +652,90 @@ G = {
         'sources': [
             ('https://www.pdc.wa.gov/about-pdc', 'About the PDC (Public Disclosure Commission)'),
             ('https://www.pdc.wa.gov/registration-reporting/candidates-committees/candidate-faq', 'Candidate FAQ (Public Disclosure Commission)'),
+        ],
+    },
+    'public-records-requests': {
+        'title': 'How to request public records in Washington',
+        'short': 'Washington public records requests: how to ask',
+        'cat': 'Local',
+        'lede': "Emails, contracts, budgets, reports: most of what Washington's state and local governments keep belongs to the public. Here's how to ask, how fast they must answer, what it costs and what to do about a no.",
+        'desc': 'How to ask Washington state and local agencies for public records, how fast they must answer, what it costs, and what to do if they say no.',
+        'body': '''
+  <h2>What you can ask for</h2>
+  <p>Washington's Public Records Act covers every state agency and every local government: counties, cities, towns, school districts, ports, fire districts and other special districts (RCW 42.56.010). A public record is any writing about government business that an agency prepares, owns, uses or keeps, in any form: paper, email, photos, recordings or data.</p>
+  <p>The law leans toward openness. It must be "liberally construed and its exemptions narrowly construed" (RCW 42.56.030).</p>
+  <ul>
+    <li><strong>Anyone can ask.</strong> Agencies can't treat one requester differently from another (RCW 42.56.080).</li>
+    <li><strong>You don't have to say why.</strong> An agency can't make you give a reason, except in a few cases where a law limits who can get a record, like a list of people that could be used for commercial purposes (RCW 42.56.080).</li>
+    <li><strong>Ask for records, not answers.</strong> An agency doesn't have to create a record that doesn't exist or answer questions, the Attorney General's Office explains. Ask for documents.</li>
+  </ul>
+
+  <h2>How to make a request</h2>
+  <ol>
+    <li><strong>Find the public records officer.</strong> Every state and local agency must appoint one and tell the public who it is (RCW 42.56.580). Search the agency's website for "public records request." Many agencies have an online form or portal.</li>
+    <li><strong>Send your request.</strong> Agencies must take requests in person during office hours, by mail and by email. No official form is required, though an agency can suggest one (RCW 42.56.080).</li>
+    <li><strong>Describe the records clearly.</strong> The law requires a request for "identifiable records." You can ask for all records on a topic, keyword or name, but not for all or nearly all of an agency's records. Names and a date range help. An agency can't deny a request only because it's broad.</li>
+    <li><strong>Say how you want them.</strong> Ask for electronic copies, or ask to look at the records in person. Looking is free (RCW 42.56.120).</li>
+  </ol>
+  <div class="callout">
+    <p><strong>A simple request</strong></p>
+    <p>"This is a public records request under the Public Records Act, chapter 42.56 RCW. Please provide electronic copies of [describe the records] from [start date] to [end date]. If you withhold or black out any part, please cite the specific exemption, explain how it applies, and release the rest. Please send the records to [your email or mailing address]."</p>
+  </div>
+
+  <section class="near-you" data-show="site" data-title="Your city and county websites" aria-label="Your city and county websites"></section>
+
+  <h2>How fast they have to answer</h2>
+  <p>Within <strong>5 business days</strong> of receiving your request, the agency must do one of these (RCW 42.56.520):</p>
+  <ul>
+    <li>Give you the records.</li>
+    <li>Send a link to the specific records on its website.</li>
+    <li>Acknowledge the request and estimate how long it will take.</li>
+    <li>Acknowledge the request and ask you to clarify it, with an estimate.</li>
+    <li>Deny the request in writing, with the reasons.</li>
+  </ul>
+  <p>The first answer is often just an estimate. Agencies may need more time to clarify a request, find the records, notify people the records are about, or check for exemptions. Large requests are often filled in installments (RCW 42.56.080). If you don't answer a request to clarify, the agency doesn't have to finish the unclear parts. If you don't pay for or look at an installment, the Attorney General's Office says the agency can stop working on the request.</p>
+
+  <h2>What it costs</h2>
+  <ul>
+    <li><strong>Looking at records is free.</strong> There is no fee to inspect records or to find records for you to inspect (RCW 42.56.120).</li>
+    <li><strong>Copies cost what they cost the agency.</strong> Agencies charge actual costs from a published fee schedule.</li>
+    <li><strong>Default limits.</strong> If an agency hasn't calculated its own costs, the law caps charges at 15 cents a page for paper copies, 10 cents a page for scanning, 5 cents for each four electronic files or attachments, and 10 cents a gigabyte for sending files electronically, plus the actual cost of storage media, envelopes and postage.</li>
+    <li><strong>Flat fee.</strong> Instead, an agency can charge up to $2 for a request if its costs would be at least that much.</li>
+    <li><strong>Special work.</strong> A request that needs technical expertise to pull data can carry a charge for actual cost. The agency must tell you first and give an estimate.</li>
+    <li><strong>Deposits.</strong> An agency can ask for a deposit of up to 10 percent of the estimated cost.</li>
+    <li><strong>Ask first.</strong> You can ask for a summary of the charges before any copies are made.</li>
+  </ul>
+  <p>Other fees vary by agency, so check its fee schedule. Electronic copies, or looking in person, usually cost the least.</p>
+
+  <h2>What they can hold back</h2>
+  <p>An agency can withhold a record only if a specific exemption in the Public Records Act or another law applies (RCW 42.56.070). The act has dozens of exemptions. They include some personal information, some law enforcement and crime victim records, some employment records, preliminary drafts and notes, some records relevant to a lawsuit the agency is part of, some real estate transaction records, and security information.</p>
+  <ul>
+    <li><strong>They must explain.</strong> For anything withheld or blacked out, the response must name the specific exemption and briefly explain how it applies (RCW 42.56.210).</li>
+    <li><strong>Usually they black out, not withhold.</strong> When only part of a record is exempt, the agency generally must remove that part and give you the rest (RCW 42.56.210).</li>
+  </ul>
+
+  <h2>If they say no</h2>
+  <ol>
+    <li><strong>Read the denial.</strong> It must be in writing and name the exemption it relies on.</li>
+    <li><strong>Try narrowing or clarifying.</strong> Many delays and big estimates come from requests that are too broad.</li>
+    <li><strong>Ask the agency to review it.</strong> Every agency must have a way to review denials. The review counts as done at the end of the second business day after the denial, so you can go to court after that even if the agency hasn't finished (RCW 42.56.520).</li>
+    <li><strong>For a state agency, ask the Attorney General.</strong> You can ask the Attorney General's Office for a written opinion on whether the record is exempt (RCW 42.56.530). It isn't binding, and you don't need it before going to court.</li>
+    <li><strong>Get free answers.</strong> The Attorney General's Open Government Ombuds answers questions from the public about the Public Records Act. It gives advice. It doesn't make binding decisions or act for you.</li>
+    <li><strong>Go to court if you need to.</strong> You can ask superior court to make the agency justify a denial, or a cost or time estimate you think is unreasonable. The agency has to prove it followed the law. If you win, the court must award your costs and reasonable attorney fees, and can award up to $100 for each day you were denied access. You must file within <strong>one year</strong> of the agency's claim of exemption or its last installment of records (RCW 42.56.550).</li>
+  </ol>
+  <p>Agendas and minutes of public meetings are public records too. <a href="open-public-meetings.html">Washington's Open Public Meetings Act</a> explains your rights at meetings.</p>
+''',
+        'sources': [
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56', 'Chapter 42.56 RCW, Public Records Act (Washington State Legislature)'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.080', 'RCW 42.56.080, identifiable records and how requests are made'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.120', 'RCW 42.56.120, charges for copying'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.210', 'RCW 42.56.210, exempt records and explaining a denial'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.520', 'RCW 42.56.520, prompt responses required'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.530', 'RCW 42.56.530, review of a state agency denial'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.550', 'RCW 42.56.550, going to court'),
+            ('https://app.leg.wa.gov/RCW/default.aspx?cite=42.56.580', 'RCW 42.56.580, public records officers'),
+            ('https://www.atg.wa.gov/Open-Government-Resource-Manual/Chapter-1', 'Open Government Resource Manual, Chapter 1: Public Records Act (Washington Attorney General)'),
+            ('https://www.atg.wa.gov/open-government-ombuds-function', 'Open Government Ombuds (Washington Attorney General)'),
         ],
     },
     'read-a-bill-or-agenda': {
