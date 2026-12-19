@@ -8,16 +8,21 @@ permissions:
 jobs:
   retry:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 80
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install playwright==1.49.1 requests cryptography && python -m playwright install --with-deps chromium
-      - run: python retry/retry.py
+      - run: timeout 70m python retry/retry.py ${{ matrix.shard }} 6
       - if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          git add retry/results.json
-          git commit -m "Retry results [skip ci]" && git push
+          git add retry/results-*.json
+          git commit -m "Retry results ${{ matrix.shard }} [skip ci]"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((RANDOM % 10 + 5)); done

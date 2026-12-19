@@ -13,6 +13,9 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 H = {"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
      "Accept-Language": "en-US,en;q=0.9"}
 failed = json.load(open("retry/failed.json"))
+SHARD, N = int(sys.argv[1]), int(sys.argv[2])
+failed = {u: v for i, (u, v) in enumerate(sorted(failed.items())) if i % N == SHARD}
+OUT = f"retry/results-{SHARD}.json"
 
 def get(u):
     last = None
@@ -54,10 +57,11 @@ def diag(u):
     for scheme in ("https", "http"):
         for h in {host, host[4:] if host.startswith("www.") else "www." + host}:
             variants.append(f"{scheme}://{h}/")
-    d["variants"] = {v: get(v) for v in variants}
+    d["variants"] = {v: get(v) for v in variants[:4]}
     return d
 
 res = {}
+import atexit
 with ThreadPoolExecutor(16) as ex:
     for u, r in zip(failed, ex.map(get, list(failed))):
         res[u] = {"before": failed[u], "requests": r}
@@ -72,13 +76,14 @@ with sync_playwright() as p:
         ctx = br.new_context()
         pg = ctx.new_page()
         try:
-            resp = pg.goto(u, timeout=45000, wait_until="domcontentloaded")
-            pg.wait_for_timeout(4000)  # let an interstitial finish if it is a plain JS redirect
+            resp = pg.goto(u, timeout=25000, wait_until="domcontentloaded")
+            pg.wait_for_timeout(2500)  # let an interstitial finish if it is a plain JS redirect
             res[u]["browser"] = {"status": resp.status if resp else 0, "final": pg.url,
                                  "title": (pg.title() or "")[:100]}
         except Exception as e:
             res[u]["browser"] = {"status": 0, "error": repr(e)[:200]}
         ctx.close()
+        json.dump(res, open(OUT, "w"), indent=1)
     br.close()
 
 for u in still:
@@ -87,4 +92,4 @@ for u in still:
     if r.get("status") == 0 and b.get("status", 0) == 0:
         res[u]["diag"] = diag(u)
 
-json.dump(res, open("retry/results.json", "w"), indent=1)
+json.dump(res, open(OUT, "w"), indent=1)
