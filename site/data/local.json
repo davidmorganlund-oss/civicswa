@@ -219,7 +219,7 @@
       ],
       "emergency": {
         "office": "Chelan County Emergency Management",
-        "url": "https://chelancountywa.gov/emergency-management",
+        "url": "https://www.co.chelan.wa.us/emergency-management",
         "alerts": "Everbridge",
         "alerts_url": "https://member.everbridge.net/406411280384261/login",
         "zones": "Evacuation levels map",
@@ -967,7 +967,7 @@
         {
           "name": "King County Library System",
           "kind": "library",
-          "site": "https://kcls.org/about-kcls/board-of-trustees/"
+          "site": "https://kcls.org/library-board-members/"
         },
         {
           "name": "The Seattle Public Library",
@@ -2535,7 +2535,7 @@
     },
     "Coulee City": {
       "county": "Grant",
-      "site": "https://www.couleecitywa.org/"
+      "site": "https://couleecitywa.com/"
     },
     "Coulee Dam": {
       "county": "Okanogan",

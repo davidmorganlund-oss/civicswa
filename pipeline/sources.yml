@@ -2711,13 +2711,13 @@ sources:
     area: Ritzville
     category: school
     default_category: school
-    homepage: https://www.ritzville.wednet.edu/
+    homepage: https://www.lrschools.org/
     meetings:
       - title: School Board Meeting
         when: 4th Monday
         time: "18:30"
         location: "See the district's board page"
-        url: https://www.ritzville.wednet.edu/
+        url: https://www.lrschools.org/
         note: "Lind and Ritzville boards meet together; the location alternates between the districts."
 
   - id: loon-lake-schools
