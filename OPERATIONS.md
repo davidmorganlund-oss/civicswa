@@ -77,19 +77,18 @@ November 2026).
 
 ## Pages that need a hand edit
 
-- `site/404.html`: the "page not found" page GitHub Pages serves for a bad address.
-  It uses root-relative links (`/index.html`) because it can appear at any path.
-  If the header or footer changes, change it here too.
-- Fonts: Montserrat is served from `site/fonts/` (SIL Open Font License, in
-  `site/fonts/OFL.txt`), not from Google, so no visitor data goes to a font host.
-
-- `site/sitemap.xml`: run `python3 tools/sitemap.py` after you add, rename or edit a page. It lists every page by its canonical address, with its English/Spanish pair.
+- `site/404.html` and `site/sitemap.xml` are written by the shared page builder
+  (`python tools/pages/gen.py`, which runs every night), so don't edit them by hand.
+  The sitemap lists every page by its canonical address, with its English/Spanish pair.
+- Fonts (Inter, Source Serif 4, Barlow Condensed) are served from `site/fonts/`
+  (SIL Open Font License, in `site/fonts/OFL.txt`), not from Google, so no visitor
+  data goes to a font host.
 - Spanish pages live in `site/es/`, with the same file names as the English pages
   (the About page is `es/acerca.html`). When you change an English page, change its
   Spanish twin too, and have a fluent speaker check the Spanish. Each pair links to
   the other ("Español" / "English") and lists both in `hreflang` tags. A new page
-  needs both; then rebuild the sitemap. The shared scripts (`app.js`,
-  `hearings.js`, `coverage.js`, `reps.js`, `districts.js`, `local.js`) read
+  needs both; then rebuild the pages. The shared scripts (`app.js`,
+  `legislature.js`, `coverage.js`, `reps.js`, `districts.js`, `local.js`) read
   `<html lang>` and keep their Spanish text next to the English.
 - `site/data/local.json`: county and city links for the "Near you" boxes.
 
