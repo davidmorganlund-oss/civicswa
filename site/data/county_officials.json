@@ -353,7 +353,7 @@
      "role": null
     },
     {
-     "name": "Rhonda Lewis",
+     "name": "Rebecca Saldaña",
      "district": "2",
      "role": null
     },
@@ -397,7 +397,8 @@
    "executive": {
     "name": "Girmay Zahilay",
     "source_url": "https://kingcounty.gov/en/dept/executive"
-   }
+   },
+   "checked": "2026-12-19"
   },
   "Kitsap": {
    "body": "Board of County Commissioners",
@@ -522,12 +523,15 @@
      "name": "Pat Tarzwell",
      "district": "2",
      "role": "Chair"
+    },
+    {
+     "name": "Miguel Gutierrez",
+     "district": "3",
+     "role": null
     }
    ],
    "source_url": "https://www.masoncountywa.gov/government/county_commissioners/index.php",
-   "vacant": [
-    "3"
-   ]
+   "checked": "2026-12-19"
   },
   "Okanogan": {
    "body": "Board of County Commissioners",
