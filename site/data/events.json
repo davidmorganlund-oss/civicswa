@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T11:29:27-08:00",
+ "generated": "2026-12-19T11:46:44-08:00",
  "events": [
   {
    "id": "30ff49d0791b",
@@ -1856,11 +1856,11 @@
    "start": "2026-12-22T11:00:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "Agenda Review Meeting is canceled. Next meeting January 5, 2027 at 11 a.m",
+   "location": "",
    "url": "https://my.spokanecity.org/citycouncil/meetings/2026/12/22/agenda-review-meeting/",
    "agenda_url": "",
-   "note": "",
-   "cancelled": false
+   "note": "Agenda Review Meeting is canceled. Next meeting January 5, 2027 at 11 a.m",
+   "cancelled": true
   },
   {
    "id": "48ba4d1bd470",
@@ -3561,11 +3561,11 @@
    "start": "2026-12-23T18:00:00-08:00",
    "end": null,
    "all_day": false,
-   "location": "Legislative Meeting is canceled. Next meeting January 6, 2026 at 6 p.m",
+   "location": "",
    "url": "https://my.spokanecity.org/citycouncil/meetings/2026/12/23/legislative-meeting/",
    "agenda_url": "",
-   "note": "",
-   "cancelled": false
+   "note": "Legislative Meeting is canceled. Next meeting January 6, 2026 at 6 p.m",
+   "cancelled": true
   },
   {
    "id": "f10f9b78cb86",
@@ -4673,6 +4673,25 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
+  },
+  {
+   "id": "12c6e474789b",
+   "title": "School Board Meeting",
+   "host": "North Franklin School District",
+   "source": "north-franklin-schools",
+   "area": "Connell",
+   "county": "Franklin",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-28T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "District Office, 1100 W. Clark St, Connell",
+   "url": "https://www.nfsd.org/page/school-board",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
   },
   {
    "id": "96ca9567759b",
@@ -11290,6 +11309,25 @@
    "regular": true
   },
   {
+   "id": "f261c01295ae",
+   "title": "School Board Meeting",
+   "host": "North Franklin School District",
+   "source": "north-franklin-schools",
+   "area": "Connell",
+   "county": "Franklin",
+   "tz": "PT",
+   "category": "school",
+   "start": "2027-01-11T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "District Office, 1100 W. Clark St, Connell",
+   "url": "https://www.nfsd.org/page/school-board",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
    "id": "5155a8a8719c",
    "title": "2026-27 Board Meetings",
    "host": "Arlington School District",
@@ -12200,7 +12238,7 @@
    "cancelled": false
   },
   {
-   "id": "0bbabddf40b2",
+   "id": "46a31fe01b7b",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -12212,7 +12250,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10008",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -21107,7 +21145,7 @@
    "cancelled": false
   },
   {
-   "id": "ffb66de137f3",
+   "id": "63ec28b31021",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -21119,7 +21157,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -22167,6 +22205,25 @@
    "all_day": false,
    "location": "Jr./Sr. High School Media Center, 500 B St., Mabton",
    "url": "https://www.msd120.org/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
+   "id": "894480436573",
+   "title": "School Board Meeting",
+   "host": "North Franklin School District",
+   "source": "north-franklin-schools",
+   "area": "Connell",
+   "county": "Franklin",
+   "tz": "PT",
+   "category": "school",
+   "start": "2027-01-25T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "District Office, 1100 W. Clark St, Connell",
+   "url": "https://www.nfsd.org/page/school-board",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
@@ -28612,7 +28669,7 @@
    "regular": true
   },
   {
-   "id": "c01a2513538f",
+   "id": "fd8ad79a7b8b",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28624,7 +28681,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10016",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10007",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -32119,6 +32176,25 @@
    "all_day": false,
    "location": "Commissioners Chambers, 619 Division St., Port Orchard, and on Zoom",
    "url": "https://www.kitsap.gov/BOC_p",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
+   "id": "aa3a7c1a7a28",
+   "title": "School Board Meeting",
+   "host": "North Franklin School District",
+   "source": "north-franklin-schools",
+   "area": "Connell",
+   "county": "Franklin",
+   "tz": "PT",
+   "category": "school",
+   "start": "2027-02-08T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "District Office, 1100 W. Clark St, Connell",
+   "url": "https://www.nfsd.org/page/school-board",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
