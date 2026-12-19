@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:07:28-08:00",
+ "generated": "2026-12-19T00:21:11-08:00",
  "events": [
   {
    "id": "e705d351baed",
@@ -21106,7 +21106,7 @@
    "cancelled": false
   },
   {
-   "id": "ffb66de137f3",
+   "id": "546cc9dfded7",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -21118,7 +21118,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10015",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -28592,7 +28592,7 @@
    "regular": true
   },
   {
-   "id": "230b5479de61",
+   "id": "994bfb26b0f6",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28604,7 +28604,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -31156,7 +31156,7 @@
    "regular": true
   },
   {
-   "id": "c175c0595329",
+   "id": "b3454c02521a",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -31168,7 +31168,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10006",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10016",
    "agenda_url": "",
    "note": "",
    "cancelled": false
