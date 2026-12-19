@@ -114,12 +114,22 @@ sources:
   # no location is set.
   - id: tenino
     name: City of Tenino
-    type: drupal_meetings
-    site: https://www.cityoftenino.us
+    # The city's meetings page (Drupal) answers 403 to the nightly build, so the
+    # reader can't use it. These are the council meetings that page lists
+    # (read 2026-12-19; Dec 22 is cancelled). Re-read it and add dates as the
+    # city posts them, or switch back to type: drupal_meetings with
+    # site: https://www.cityoftenino.us if the page lets the build in.
+    type: schedule
     county: Thurston
     area: Tenino
     default_category: council
     homepage: https://www.cityoftenino.us/meetings
+    meetings:
+      - title: City Council meeting
+        dates: [2027-01-12, 2027-01-26, 2027-02-09, 2027-02-23]
+        time: "18:30"
+        url: https://www.cityoftenino.us/meetings
+        note: From the city's meetings page; check it for the agenda and place.
 
   # Library programs are filtered to civic ones (board meetings, hearings,
   # Friends of the Library meetings, and titles about voting, government and
