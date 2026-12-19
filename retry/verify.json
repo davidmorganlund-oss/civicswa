@@ -1,0 +1,557 @@
+{
+ "https://www.lrschools.org/": {
+  "dns": [
+   "104.17.162.123",
+   "104.17.163.123",
+   "104.17.164.123",
+   "104.17.165.123",
+   "104.17.166.123",
+   "2606:4700::6811:a27b",
+   "2606:4700::6811:a37b",
+   "2606:4700::6811:a47b",
+   "2606:4700::6811:a57b",
+   "2606:4700::6811:a67b"
+  ],
+  "requests": [
+   403,
+   "https://www.lrschools.org/",
+   "text/html; charset=UTF-8",
+   "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+  ],
+  "browser": [
+   403,
+   "https://www.lrschools.org/",
+   "Just a moment..."
+  ]
+ },
+ "https://lrschools.org/": {
+  "dns": [
+   "15.197.225.128",
+   "3.33.251.168"
+  ],
+  "requests": [
+   403,
+   "https://www.lrschools.org/",
+   "text/html; charset=UTF-8",
+   "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+  ],
+  "browser": [
+   403,
+   "https://www.lrschools.org/",
+   "Just a moment..."
+  ]
+ },
+ "https://www.cityofhines.gov/": {
+  "dns": [
+   "207.38.79.218"
+  ],
+  "requests": [
+   200,
+   "https://www.cityofhines.gov/",
+   "text/html; charset=utf-8",
+   "\r\n<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n\r\n\t<meta http-equiv=\"Content-type\" content=\"text/html; charset=UTF-8\" />\r\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n\t<!-- Google Tag Manager for GA4 -->\r\n\t\t\t\t<script>(function(w,d,s,l,i){w.GAMeasurementID='G-XTKQ2YKSTM';w[l]="
+  ]
+ },
+ "https://www.cityofhines.gov/1196/City-Council": {
+  "dns": [
+   "207.38.79.218"
+  ],
+  "requests": [
+   200,
+   "https://www.cityofhines.gov/1196/City-Council",
+   "text/html; charset=utf-8",
+   "\r\n<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n\r\n\t<meta http-equiv=\"Content-type\" content=\"text/html; charset=UTF-8\" />\r\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n\t<!-- Google Tag Manager for GA4 -->\r\n\t\t\t\t<script>(function(w,d,s,l,i){w.GAMeasurementID='G-XTKQ2YKSTM';w[l]="
+  ]
+ },
+ "https://www.cityofhines.gov/AgendaCenter": {
+  "dns": [
+   "207.38.79.218"
+  ],
+  "requests": [
+   200,
+   "https://www.cityofhines.gov/AgendaCenter",
+   "text/html; charset=utf-8",
+   "\r\n\r\n\r\n\r\n\r\n\r\n<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n\r\n\t<meta http-equiv=\"Content-type\" content=\"text/html; charset=UTF-8\" />\r\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n\t<!-- Google Tag Manager for GA4 -->\r\n\t\t\t\t<script>(function(w,d,s,l,i){w.GAMeasurementID='G-XTKQ2YK"
+  ]
+ },
+ "https://www.cityofhines.gov/calendar.aspx": {
+  "dns": [
+   "207.38.79.218"
+  ],
+  "requests": [
+   200,
+   "https://www.cityofhines.gov/calendar.aspx",
+   "text/html; charset=utf-8",
+   "\r\n<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n\r\n\t<meta http-equiv=\"Content-type\" content=\"text/html; charset=UTF-8\" />\r\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n\t<!-- Google Tag Manager for GA4 -->\r\n\t\t\t\t<script>(function(w,d,s,l,i){w.GAMeasurementID='G-XTKQ2YKSTM';w[l]="
+  ]
+ },
+ "https://www.cityofhines.gov/RSSFeed.aspx?ModID=58&CID=All-calendar.xml": {
+  "dns": [
+   "207.38.79.218"
+  ],
+  "requests": [
+   200,
+   "https://www.cityofhines.gov/RSSFeed.aspx?ModID=58&CID=All-calendar.xml",
+   "text/xml; charset=utf-8",
+   "<?xml version=\"1.0\"?><rss version=\"2.0\" xmlns:calendarEvent=\"https://www.cityofhines.gov/Calendar.aspx\"><channel>\r\n\t<title>Hines, OR - Calendar</title>\r\n\t<link>https://www.cityofhines.gov/Calendar.aspx</link>\r\n\t<lastBuildDate>Sat, 19 Dec 2026 11:18:31 -0800</lastBuildDate>\r\n\t<description>Hines, OR -"
+  ]
+ },
+ "https://www.cityofhines.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar": {
+  "dns": [
+   "207.38.79.218"
+  ],
+  "requests": [
+   200,
+   "https://www.cityofhines.gov/common/modules/iCalendar/iCalendar.aspx?catID=14&feed=calendar",
+   "text/calendar; charset=utf-8",
+   "BEGIN:VCALENDAR\r\nPRODID:iCalendar-Ruby\r\nVERSION:2.0\r\nX-WR-TIMEZONE:America/Los_Angeles\r\nBEGIN:VTIMEZONE\r\nTZID:America/Los_Angeles\r\nX-LIC-LOCATION:America/Los_Angeles\r\nBEGIN:STANDARD\r\nDTSTART:20241103T020000\r\nRRULE:FREQ=YEARLY;BYDAY=1SU;BYMONTH=11\r\nTZNAME:PST\r\nTZOFFSETFROM:-0700\r\nTZOFFSETTO:-0800\r\nEN"
+  ]
+ },
+ "https://lebanonoregon.gov/citycouncil": {
+  "dns": [
+   "208.90.189.106"
+  ],
+  "requests": [
+   404,
+   "https://lebanonoregon.gov/citycouncil",
+   "text/html; charset=utf-8",
+   "\r\n\r\n\r\n\r\n\r\n\r\n<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n\r\n\t<meta http-equiv=\"Content-type\" content=\"text/html; charset=UTF-8\" />\r\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n\t<!-- Google Tag Manager for GA4 -->\r\n\t\t\t\t<script>(function(w,d,s,l,i){w.GAMeasurementID='G-DNRLZYH"
+  ],
+  "browser": [
+   404,
+   "https://lebanonoregon.gov/citycouncil",
+   "Custom404 \u2022 Lebanon, OR \u2022 CivicEngage"
+  ]
+ },
+ "https://lebanonoregon.gov/meetings": {
+  "dns": [
+   "208.90.189.106"
+  ],
+  "requests": [
+   404,
+   "https://lebanonoregon.gov/meetings",
+   "text/html; charset=utf-8",
+   "\r\n\r\n\r\n\r\n\r\n\r\n<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n\r\n\t<meta http-equiv=\"Content-type\" content=\"text/html; charset=UTF-8\" />\r\n\t\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n\t<!-- Google Tag Manager for GA4 -->\r\n\t\t\t\t<script>(function(w,d,s,l,i){w.GAMeasurementID='G-DNRLZYH"
+  ],
+  "browser": [
+   404,
+   "https://lebanonoregon.gov/meetings",
+   "Custom404 \u2022 Lebanon, OR \u2022 CivicEngage"
+  ]
+ },
+ "https://lebanonor.api.civicclerk.com/v1/Events?$top=5&$orderby=startDateTime%20desc": {
+  "dns": [
+   "104.18.34.59",
+   "172.64.153.197",
+   "2a06:98c1:3102::6812:223b",
+   "2a06:98c1:3105::ac40:99c5"
+  ],
+  "requests": [
+   200,
+   "https://lebanonor.api.civicclerk.com/v1/Events?$top=5&$orderby=startDateTime%20desc",
+   "application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8",
+   "{\"@odata.context\":\"https://lebanonor.api.civicclerk.com/v1/$metadata#Events\",\"value\":[{\"id\":54,\"eventName\":\"Library Advisory Committee Meeting \",\"eventDescription\":\"\",\"eventTemplateId\":26,\"eventDate\":\"2028-02-08T16:30:00Z\",\"startDateTime\":\"2028-02-08T16:30:00Z\",\"secondaryIanaTimeZone\":\"\",\"secondaryA"
+  ]
+ },
+ "https://lebanonor.portal.civicclerk.com/": {
+  "dns": [
+   "104.18.34.59",
+   "172.64.153.197",
+   "2a06:98c1:3102::6812:223b",
+   "2a06:98c1:3105::ac40:99c5"
+  ],
+  "requests": [
+   200,
+   "https://lebanonor.portal.civicclerk.com/",
+   "text/html",
+   "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <link rel=\"icon\" href=\"/favicon.ico\" />\n    <meta\n      name=\"viewport\"\n      content=\"viewport-fit=cover, width=device-width, initial-scale=1\"\n    />\n    <meta name=\"theme-color\" content=\"currentColor\" />\n    <meta\n      nam"
+  ]
+ },
+ "https://www.dayscreek.k12.or.us/": {
+  "dns": [
+   "198.237.16.58"
+  ],
+  "requests": [
+   200,
+   "https://www.dayscreek.k12.or.us/",
+   "text/html; charset=UTF-8",
+   "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n<meta name=\"description\" content=\"\" /><meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\t<link rel=\"pingback\" href=\"https://www.dayscreek.k12.or.us/xmlrpc.php\" />\n\n\t<script type=\"text/javascript\">\n\t\tdocument.documentElement.cla"
+  ]
+ },
+ "https://www.dayscreek.k12.or.us/district-board/": {
+  "dns": [
+   "198.237.16.58"
+  ],
+  "requests": [
+   200,
+   "https://www.dayscreek.k12.or.us/district-board/",
+   "text/html; charset=UTF-8",
+   "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\" />\n<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\">\n\t<link rel=\"pingback\" href=\"https://www.dayscreek.k12.or.us/xmlrpc.php\" />\n\n\t<script type=\"text/javascript\">\n\t\tdocument.documentElement.className = 'js';\n\t</script>\n\n\t<title>Dis"
+  ]
+ },
+ "https://www.fgsdk12.org/": {
+  "dns": [
+   "104.16.43.42",
+   "104.16.44.42",
+   "2606:4700::6810:2b2a",
+   "2606:4700::6810:2c2a"
+  ],
+  "requests": [
+   200,
+   "https://www.fgsdk12.org/",
+   "text/html;charset=utf-8",
+   "\n\n\n\n\n\n\n\n    \n<!DOCTYPE html>\n<!-- Powered by Edlio -->\n    \n        <html lang=\"en\" class=\"edlio desktop\">\n    \n    <!-- prod-cms-tomcat-v2026121802-002 -->\n<head>\n<script>\nedlioCorpDataLayer = [{\n\"CustomerType\": \"DWS Parent\",\n\"AccountExternalId\": \"0010b00002HIiW3AAL\",\n\"WebsiteName\": \"Forest Grove S"
+  ]
+ },
+ "https://www.grantschooldistrict.org/": {
+  "dns": [
+   "104.17.162.123",
+   "104.17.163.123",
+   "104.17.164.123",
+   "104.17.165.123",
+   "104.17.166.123",
+   "2606:4700::6811:a27b",
+   "2606:4700::6811:a37b",
+   "2606:4700::6811:a47b",
+   "2606:4700::6811:a57b",
+   "2606:4700::6811:a67b"
+  ],
+  "requests": [
+   403,
+   "https://www.grantschooldistrict.org/",
+   "text/html; charset=UTF-8",
+   "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+  ],
+  "browser": [
+   403,
+   "https://www.grantschooldistrict.org/",
+   "Just a moment..."
+  ]
+ },
+ "https://grantschooldistrict.org/": {
+  "dns": [
+   "104.17.71.73"
+  ],
+  "requests": [
+   403,
+   "https://grantschooldistrict.org/",
+   "text/html; charset=UTF-8",
+   "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scal"
+  ],
+  "browser": [
+   403,
+   "https://grantschooldistrict.org/",
+   "Just a moment..."
+  ]
+ },
+ "https://prairiecitysd.org/": {
+  "dns": [
+   "208.91.197.27"
+  ],
+  "requests": [
+   200,
+   "https://prairiecitysd.org/",
+   "text/html",
+   "<html>\n<head ><style>*{margin: 0; padding: 0;}</style><meta  name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\" content=\"\"><script>\n  if (!\"gdprAppliesGlobally\" in window) {\n    window.gdprAppliesGlobally = true\n  }\n  if (!(\"cmp_id\" in window) || window.cmp_id < 1) {\n    "
+  ]
+ },
+ "https://twinfallspubliclibrary.org/": {
+  "dns": [
+   "216.83.74.3"
+  ],
+  "requests": [
+   0,
+   "SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'twinfallspubliclibrary.org\\', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_F"
+  ],
+  "browser": [
+   0,
+   "Error('Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://twinfallspubliclibrary.org/\\nCall log:\\n  - navigating to \"https://twinfallspubliclibrary.org/\", waiting until \"domcontentloaded\"\\n')"
+  ]
+ },
+ "https://twinfallspubliclibrary.org/libraryboard/": {
+  "dns": [
+   "216.83.74.3"
+  ],
+  "requests": [
+   0,
+   "SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'twinfallspubliclibrary.org\\', port=443): Max retries exceeded with url: /libraryboard/ (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFI"
+  ],
+  "browser": [
+   0,
+   "Error('Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://twinfallspubliclibrary.org/libraryboard/\\nCall log:\\n  - navigating to \"https://twinfallspubliclibrary.org/libraryboard/\", waiting until "
+  ]
+ },
+ "http://twinfallspubliclibrary.org/libraryboard/": {
+  "dns": [
+   "216.83.74.3"
+  ],
+  "requests": [
+   404,
+   "http://twinfallspubliclibrary.org/libraryboard/",
+   "text/html; charset=UTF-8",
+   "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<title>Page not found &#8211; Twin Falls Public Library</title>\n<link rel='stylesheet' id='kadence-blocks-adv"
+  ],
+  "browser": [
+   404,
+   "http://twinfallspubliclibrary.org/libraryboard/",
+   "Page not found \u2013 Twin Falls Public Library"
+  ]
+ },
+ "http://www.twinfallspubliclibrary.org/libraryboard/": {
+  "dns": [
+   "216.83.74.3"
+  ],
+  "requests": [
+   404,
+   "http://www.twinfallspubliclibrary.org/libraryboard/",
+   "text/html; charset=UTF-8",
+   "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<title>Page not found &#8211; Twin Falls Public Library</title>\n<link rel='stylesheet' id='kadence-blocks-adv"
+  ],
+  "browser": [
+   404,
+   "http://www.twinfallspubliclibrary.org/libraryboard/",
+   "Page not found \u2013 Twin Falls Public Library"
+  ]
+ },
+ "http://greenleaf-idaho.us/": {
+  "dns": [
+   "216.110.144.105"
+  ],
+  "requests": [
+   200,
+   "http://greenleaf-idaho.us/",
+   "text/html; charset=UTF-8",
+   "<!DOCTYPE html>\n<html  lang=\"en\">\n<head>\n\t\t\t<script type=\"text/javascript\" src=\"https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js\"></script>\n\t\t\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n"
+  ]
+ },
+ "https://couleecitywa.org/": {
+  "dns": [
+   "91.195.240.94"
+  ],
+  "requests": [
+   200,
+   "https://couleecitywa.org/",
+   "text/html; charset=UTF-8",
+   "<!DOCTYPE html><html lang=\"en\"  data-adblockkey=MFwwDQYJKoZIhvcNAQEBBQADSwAwSAJBANnylWw2vLY4hUn9w06zQKbhKBfvjFUCsdFlb6TdQhxb9RXWXuI4t31c+o8fYOv/s8q1LGPga3DE1L/tHU4LENMCAwEAAQ==_K8Nul7fGtJIqN8ZWAX1edF3wNo/n5m4uXq+gQMlhgFoVNOCgHD6QyipMZc3sazGT5uL2yPwpjtxoKHgfxBvWBQ==><head><meta charset=\"utf-8\"><title"
+  ]
+ },
+ "https://www.co.chelan.wa.us/emergency-management": {
+  "dns": [
+   "206.130.136.14"
+  ],
+  "requests": [
+   200,
+   "https://www.co.chelan.wa.us/emergency-management",
+   "text/html;charset=UTF-8",
+   "<!DOCTYPE html>\r\n\r\n<html lang=\"en\">\r\n\r\n\r\n<head>\r\n<!-- Title -->\r\n<title>County of Chelan, Washington</title>\r\n<!-- Required Meta Tags Always Come First -->\r\n<meta charset=\"utf-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n<meta http-equiv=\"x-ua-compatible\" content=\"ie=ed"
+  ]
+ },
+ "https://www.co.chelan.wa.us/emergency-management/news": {
+  "dns": [
+   "206.130.136.14"
+  ],
+  "requests": [
+   200,
+   "https://www.co.chelan.wa.us/emergency-management/news",
+   "text/html;charset=UTF-8",
+   "<!DOCTYPE html>\r\n\r\n<html lang=\"en\">\r\n\r\n\r\n<head>\r\n<!-- Title -->\r\n<title>County of Chelan, Washington</title>\r\n<!-- Required Meta Tags Always Come First -->\r\n<meta charset=\"utf-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n<meta http-equiv=\"x-ua-compatible\" content=\"ie=ed"
+  ]
+ },
+ "https://co.chelan.wa.us/emergency-management/pages/emergency-alerts": {
+  "dns": [
+   "206.130.136.14"
+  ],
+  "requests": [
+   200,
+   "https://co.chelan.wa.us/emergency-management/pages/emergency-alerts",
+   "text/html;charset=UTF-8",
+   "<!DOCTYPE html>\r\n\r\n<html lang=\"en\">\r\n\r\n\r\n<head>\r\n<!-- Title -->\r\n<title>County of Chelan, Washington</title>\r\n<!-- Required Meta Tags Always Come First -->\r\n<meta charset=\"utf-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n<meta http-equiv=\"x-ua-compatible\" content=\"ie=ed"
+  ]
+ },
+ "https://idaho.gov/counties/lewis": {
+  "dns": [
+   "164.165.66.150"
+  ],
+  "requests": [
+   404,
+   "https://idaho.gov/counties/lewis",
+   "text/html; charset=UTF-8",
+   "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\" />\t\t<title>404 - Page not found - The Official Website of the State of Idaho</title>\n<meta name=\"robots\" content=\"follow, noindex\">\n<link rel="
+  ],
+  "browser": [
+   404,
+   "https://idaho.gov/counties/lewis#gsc.tab=0",
+   "404 - Page not found - The Official Website of the State of Idaho"
+  ]
+ },
+ "https://kcls.org/library-board-members/": {
+  "dns": [
+   "104.20.37.147",
+   "172.66.170.69",
+   "2606:4700:10::6814:2593",
+   "2606:4700:10::ac42:aa45"
+  ],
+  "requests": [
+   200,
+   "https://kcls.org/library-board-members/",
+   "text/html; charset=UTF-8",
+   "<!DOCTYPE html>\n<html lang=\"en-US\">\n<head>\n    <meta charset=\"UTF-8\"/>\n<title>Board of Trustees | King County Library System</title>\n<meta name=\"google-site-verification\" content=\"\"/>\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"/>\n<meta name=\"description\" content=\"Board of T"
+  ]
+ },
+ "https://www.ccrld.org/": {
+  "dns": [
+   "34.149.36.179",
+   "34.160.81.203",
+   "35.190.31.54",
+   "35.227.194.51"
+  ],
+  "requests": [
+   502,
+   "https://www.ccrld.org/",
+   "text/html",
+   "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding t"
+  ],
+  "browser": [
+   502,
+   "https://www.ccrld.org/",
+   "502 Bad Gateway"
+  ]
+ },
+ "https://ccrld.org/": {
+  "dns": [
+   "34.149.120.3",
+   "34.160.17.71",
+   "34.160.81.203",
+   "35.227.194.51"
+  ],
+  "requests": [
+   502,
+   "https://ccrld.org/",
+   "text/html",
+   "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding to disable MSIE and Chrome friendly error page -->\r\n<!-- a padding t"
+  ],
+  "browser": [
+   502,
+   "https://ccrld.org/",
+   "502 Bad Gateway"
+  ]
+ },
+ "http://www.starbuck.k12.wa.us/": {
+  "dns": [
+   "64.207.184.31"
+  ],
+  "requests": [
+   0,
+   "ConnectTimeout(MaxRetryError(\"HTTPConnectionPool(host='www.starbuck.k12.wa.us', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='www.starbuck.k12.wa.us',"
+  ],
+  "browser": [
+   0,
+   "TimeoutError('Page.goto: Timeout 30000ms exceeded.\\nCall log:\\n  - navigating to \"http://www.starbuck.k12.wa.us/\", waiting until \"domcontentloaded\"\\n')"
+  ]
+ },
+ "https://starbuck.k12.wa.us/": {
+  "dns": [
+   "64.207.184.31"
+  ],
+  "requests": [
+   0,
+   "ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='starbuck.k12.wa.us', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='starbuck.k12.wa.us', port"
+  ],
+  "browser": [
+   0,
+   "TimeoutError('Page.goto: Timeout 30000ms exceeded.\\nCall log:\\n  - navigating to \"https://starbuck.k12.wa.us/\", waiting until \"domcontentloaded\"\\n')"
+  ]
+ },
+ "http://townofnespelem.com/": {
+  "dns": [
+   "206.188.192.101"
+  ],
+  "requests": [
+   0,
+   "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='townofnespelem.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] cer"
+  ],
+  "browser": [
+   0,
+   "Error('Page.goto: net::ERR_CERT_DATE_INVALID at http://townofnespelem.com/\\nCall log:\\n  - navigating to \"http://townofnespelem.com/\", waiting until \"domcontentloaded\"\\n')"
+  ]
+ },
+ "http://www.townofnespelem.com/": {
+  "dns": [
+   "206.188.192.101"
+  ],
+  "requests": [
+   0,
+   "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.townofnespelem.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED]"
+  ],
+  "browser": [
+   0,
+   "Error('Page.goto: net::ERR_CERT_DATE_INVALID at http://www.townofnespelem.com/\\nCall log:\\n  - navigating to \"http://www.townofnespelem.com/\", waiting until \"domcontentloaded\"\\n')"
+  ]
+ },
+ "https://sos.oregon.gov/blue-book/Pages/local/cities/a-d/bonanza.aspx": {
+  "dns": [
+   "199.107.32.78",
+   "206.16.21.81"
+  ],
+  "requests": [
+   404,
+   "https://sos.oregon.gov/blue-book/Pages/local/cities/a-d/bonanza.aspx",
+   "text/html; charset=utf-8",
+   "<!DOCTYPE html>\r\n<!-- SE2022  -->\r\n<!-- DO NOT ALTER OR DETACH FROM SITE DEFINITION WITHOUT CONSULTING NIC CREATIVE SERVICES -->\r\n\r\n\r\n<!-- Legacy Controls -->\r\n\r\n<!-- Necessary to use TemplateSettings -->\r\n\r\n<!-- HTML -->\r\n\r\n<html lang='en-us'>\r\n<!-- HEAD -->\r\n<head>\r\n                <script src=\"ht"
+  ],
+  "browser": [
+   404,
+   "https://sos.oregon.gov/blue-book/Pages/local/cities/a-d/bonanza.aspx",
+   "404 Error - Page Not Found | Oregon Secretary of State | State of Oregon"
+  ]
+ },
+ "https://www.northbannockfire.gov/": {
+  "dns": "gaierror(-5, 'No address associated with hostname')",
+  "requests": [
+   0,
+   "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'www.northbannockfire.gov\\', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host=\\'www.northbannoc"
+  ],
+  "browser": [
+   0,
+   "Error('Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.northbannockfire.gov/\\nCall log:\\n  - navigating to \"https://www.northbannockfire.gov/\", waiting until \"domcontentloaded\"\\n')"
+  ]
+ },
+ "https://northbannockfire.gov/": {
+  "dns": "gaierror(-5, 'No address associated with hostname')",
+  "requests": [
+   0,
+   "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'northbannockfire.gov\\', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host=\\'northbannockfire.go"
+  ],
+  "browser": [
+   0,
+   "Error('Page.goto: net::ERR_NAME_NOT_RESOLVED at https://northbannockfire.gov/\\nCall log:\\n  - navigating to \"https://northbannockfire.gov/\", waiting until \"domcontentloaded\"\\n')"
+  ]
+ },
+ "http://www.nezperceswcd.org/": {
+  "dns": [
+   "65.156.152.16"
+  ],
+  "requests": [
+   403,
+   "http://www.nezperceswcd.org/",
+   "text/html; charset=iso-8859-1",
+   "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.</p>\n</body></html>\n"
+  ],
+  "browser": [
+   403,
+   "http://www.nezperceswcd.org/",
+   "403 Forbidden"
+  ]
+ },
+ "https://swc.idaho.gov/what-we-do/district-support/": {
+  "dns": [
+   "164.165.66.150"
+  ],
+  "requests": [
+   200,
+   "https://swc.idaho.gov/home/what-we-do/district-support-sowing-seeds-of-stewardship/",
+   "text/html; charset=UTF-8",
+   "\n<!DOCTYPE html>\n<html lang=\"en-US\" class=\"no-js\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<head>\n    <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n\r\n\t<!-- This site is optimized with the Yoast SEO plugin v2"
+  ]
+ }
+}
