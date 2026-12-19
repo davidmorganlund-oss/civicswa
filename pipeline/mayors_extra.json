@@ -1,5 +1,5 @@
 {
- "_note": "Mayors the MRSC directory doesn't give us, read on each city's own website. mayors.py adds a city from here only when MRSC returns no mayor for it. Recheck in January 2027. Not listed: Shoreline and Kenmore (their sites refuse automated reads, so not confirmed), Wilson Creek (seat vacant since Sept. 29, 2026; appointment not yet posted).",
+ "_note": "Mayors the MRSC directory doesn't give us, read on each city's own website. mayors.py adds a city from here only when MRSC returns no mayor for it. Recheck in January 2027. Shoreline and Kenmore turn away automated reads, so they were found through a search of the city's own site and its saved pages. Not listed: Wilson Creek (the town lists the mayor seat as vacant since Sept. 29, 2026).",
  "checked": "2026-12-19",
  "mayors": {
   "Algona": {
@@ -18,6 +18,10 @@
    "name": "Matt Hartman",
    "source": "https://www.ci.granite-falls.wa.us/government/city_council.php"
   },
+  "Kenmore": {
+   "name": "Nigel Herbig",
+   "source": "https://www.kenmorewa.gov/Home/Components/StaffDirectory/StaffDirectory/84/161"
+  },
   "Longview": {
    "name": "Erik Halvorson",
    "source": "https://www.mylongview.com/497/City-Council"
@@ -29,6 +33,10 @@
   "Mountlake Terrace": {
    "name": "Steve Woodard",
    "source": "https://www.cityofmlt.com/587/City-Council"
+  },
+  "Shoreline": {
+   "name": "Betsy Robertson",
+   "source": "https://www.shorelinewa.gov/government/elected-and-appointed-officials/shoreline-city-council"
   }
  }
 }
