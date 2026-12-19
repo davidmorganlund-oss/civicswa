@@ -90,7 +90,7 @@
         "office": "Asotin County Emergency Services (Emergency Management)",
         "url": "https://www.asotincountywa.gov/206/Emergency-Services",
         "alerts": "Hyper-Reach",
-        "alerts_url": "http://hyper-reach.com/waasotinsignup.html"
+        "alerts_url": "https://hyper-reach.com/waasotinsignup.html"
       }
     },
     "Benton": {
@@ -431,7 +431,7 @@
         {
           "name": "Kalama Public Library",
           "kind": "library",
-          "site": "http://www.kalamalibrary.com/"
+          "site": "https://www.kalamalibrary.com/"
         },
         {
           "name": "Yale Valley Library District (Fort Vancouver Regional Libraries)",
@@ -723,7 +723,7 @@
         {
           "name": "Port of Royal Slope",
           "kind": "port",
-          "site": "http://www.portofroyal.com"
+          "site": "https://www.portofroyal.com"
         }
       ],
       "schools": [
@@ -885,7 +885,7 @@
         {
           "name": "Public Utility District No. 1 of Jefferson County",
           "kind": "utility",
-          "site": "http://www.jeffpud.org"
+          "site": "https://www.jeffpud.org"
         },
         {
           "name": "Jefferson Transit Authority",
@@ -1337,7 +1337,7 @@
         "office": "Lincoln County Department of Emergency Management",
         "url": "https://www.lincolncountywa.com/271/Lincoln-County-Emergency-Plans",
         "alerts": "AlertSense",
-        "alerts_url": "http://public.alertsense.com/SignUp/public.aspx?regionid=1105"
+        "alerts_url": "https://public.alertsense.com/SignUp/public.aspx?regionid=1105"
       }
     },
     "Mason": {
@@ -1431,7 +1431,7 @@
         },
         {
           "name": "Oroville School District",
-          "site": "http://www.oroville.wednet.edu"
+          "site": "https://www.oroville.wednet.edu"
         },
         {
           "name": "Pateros School District",
@@ -1527,7 +1527,7 @@
         {
           "name": "Port of Willapa Harbor",
           "kind": "port",
-          "site": "http://www.portofwillapaharbor.com"
+          "site": "https://www.portofwillapaharbor.com"
         },
         {
           "name": "Timberland Regional Library",
@@ -1909,7 +1909,7 @@
         {
           "name": "Everett Transit (City of Everett)",
           "kind": "transit",
-          "site": "http://www.everetttransit.org/"
+          "site": "https://www.everetttransit.org/"
         },
         {
           "name": "Sound Transit (Central Puget Sound Regional Transit Authority)",
@@ -1982,7 +1982,7 @@
         {
           "name": "Spokane Transit Authority",
           "kind": "transit",
-          "site": "http://www.spokanetransit.com"
+          "site": "https://www.spokanetransit.com"
         }
       ],
       "schools": [
@@ -2100,7 +2100,7 @@
         {
           "name": "Port of Wahkiakum County No. 1 (Elochoman Slough Marina)",
           "kind": "port",
-          "site": "http://www.cathlametmarina.org"
+          "site": "https://www.cathlametmarina.org"
         },
         {
           "name": "Port of Wahkiakum County No. 2 (Vista Park)",
@@ -2118,7 +2118,7 @@
         "office": "Wahkiakum County Department of Emergency Management",
         "url": "https://www.co.wahkiakum.wa.us/198/Emergency-Management",
         "alerts": "Hyper-Reach",
-        "alerts_url": "http://hyper-reach.com/wawahkiakumsignup.html"
+        "alerts_url": "https://hyper-reach.com/wawahkiakumsignup.html"
       }
     },
     "Walla Walla": {
@@ -2186,7 +2186,7 @@
         {
           "name": "Whatcom Transportation Authority",
           "kind": "transit",
-          "site": "http://www.ridewta.com/"
+          "site": "https://www.ridewta.com/"
         },
         {
           "name": "Point Roberts Clinic (Point Roberts Public Hospital District)",
@@ -2398,7 +2398,7 @@
     },
     "Black Diamond": {
       "county": "King",
-      "site": "http://www.blackdiamondwa.gov/"
+      "site": "https://www.blackdiamondwa.gov/"
     },
     "Blaine": {
       "county": "Whatcom",
@@ -2414,7 +2414,7 @@
     },
     "Bremerton": {
       "county": "Kitsap",
-      "site": "http://www.bremertonwa.gov/"
+      "site": "https://www.bremertonwa.gov/"
     },
     "Brewster": {
       "county": "Okanogan",
@@ -2471,7 +2471,7 @@
     },
     "Centralia": {
       "county": "Lewis",
-      "site": "http://www.cityofcentralia.com/"
+      "site": "https://www.cityofcentralia.com/"
     },
     "Chehalis": {
       "county": "Lewis",
@@ -2523,7 +2523,7 @@
     },
     "Concrete": {
       "county": "Skagit",
-      "site": "http://www.townofconcrete.com/"
+      "site": "https://www.townofconcrete.com/"
     },
     "Connell": {
       "county": "Franklin",
@@ -2630,7 +2630,7 @@
     },
     "Ephrata": {
       "county": "Grant",
-      "site": "http://www.ephrata.org/"
+      "site": "https://www.ephrata.org/"
     },
     "Everett": {
       "county": "Snohomish",
@@ -2708,7 +2708,7 @@
     },
     "Granite Falls": {
       "county": "Snohomish",
-      "site": "http://ci.granite-falls.wa.us/"
+      "site": "https://ci.granite-falls.wa.us/"
     },
     "Hamilton": {
       "county": "Skagit",
@@ -2736,7 +2736,7 @@
     },
     "Issaquah": {
       "county": "King",
-      "site": "http://www.issaquahwa.gov/"
+      "site": "https://www.issaquahwa.gov/"
     },
     "Kalama": {
       "county": "Cowlitz",
@@ -2771,11 +2771,11 @@
     },
     "Kittitas": {
       "county": "Kittitas",
-      "site": "http://www.cityofkittitas.com/"
+      "site": "https://www.cityofkittitas.com/"
     },
     "La Center": {
       "county": "Clark",
-      "site": "http://ci.lacenter.wa.us/"
+      "site": "https://ci.lacenter.wa.us/"
     },
     "La Conner": {
       "county": "Skagit",
@@ -2783,7 +2783,7 @@
     },
     "LaCrosse": {
       "county": "Whitman",
-      "site": "http://www.lacrossewa.us/"
+      "site": "https://www.lacrossewa.us/"
     },
     "Lacey": {
       "county": "Thurston",
@@ -2894,7 +2894,7 @@
     },
     "Monroe": {
       "county": "Snohomish",
-      "site": "http://monroewa.gov/"
+      "site": "https://monroewa.gov/"
     },
     "Montesano": {
       "county": "Grays Harbor",
@@ -2914,7 +2914,7 @@
     },
     "Mount Vernon": {
       "county": "Skagit",
-      "site": "http://www.mountvernonwa.gov/"
+      "site": "https://www.mountvernonwa.gov/"
     },
     "Mountlake Terrace": {
       "county": "Snohomish",
@@ -2934,7 +2934,7 @@
     },
     "Napavine": {
       "county": "Lewis",
-      "site": "http://www.cityofnapavine.com/"
+      "site": "https://www.cityofnapavine.com/"
     },
     "Nespelem": {
       "county": "Okanogan",
@@ -2942,7 +2942,7 @@
     },
     "Newcastle": {
       "county": "King",
-      "site": "http://www.newcastlewa.gov/"
+      "site": "https://www.newcastlewa.gov/"
     },
     "Newport": {
       "county": "Pend Oreille",
@@ -2958,7 +2958,7 @@
     },
     "North Bend": {
       "county": "King",
-      "site": "http://www.northbendwa.gov/"
+      "site": "https://www.northbendwa.gov/"
     },
     "North Bonneville": {
       "county": "Skamania",
@@ -2974,11 +2974,11 @@
     },
     "Oakville": {
       "county": "Grays Harbor",
-      "site": "http://www.oakvillecityhall.com/"
+      "site": "https://www.oakvillecityhall.com/"
     },
     "Ocean Shores": {
       "county": "Grays Harbor",
-      "site": "http://www.osgov.com/"
+      "site": "https://www.osgov.com/"
     },
     "Odessa": {
       "county": "Lincoln",
@@ -2995,7 +2995,7 @@
     },
     "Omak": {
       "county": "Okanogan",
-      "site": "http://www.omakcity.com/"
+      "site": "https://www.omakcity.com/"
     },
     "Oroville": {
       "county": "Okanogan",
@@ -3007,7 +3007,7 @@
     },
     "Othello": {
       "county": "Adams",
-      "site": "http://www.othellowa.gov/"
+      "site": "https://www.othellowa.gov/"
     },
     "Pacific": {
       "county": "King",
@@ -3060,7 +3060,7 @@
     },
     "Pullman": {
       "county": "Whitman",
-      "site": "http://www.pullman-wa.gov/"
+      "site": "https://www.pullman-wa.gov/"
     },
     "Puyallup": {
       "county": "Pierce",
@@ -3068,11 +3068,11 @@
     },
     "Quincy": {
       "county": "Grant",
-      "site": "http://www.quincywashington.us/"
+      "site": "https://www.quincywashington.us/"
     },
     "Rainier": {
       "county": "Thurston",
-      "site": "http://www.cityofrainierwa.org/"
+      "site": "https://www.cityofrainierwa.org/"
     },
     "Raymond": {
       "county": "Pacific",
@@ -3123,7 +3123,7 @@
     },
     "Roslyn": {
       "county": "Kittitas",
-      "site": "http://www.ci.roslyn.wa.us/"
+      "site": "https://www.ci.roslyn.wa.us/"
     },
     "Roy": {
       "county": "Pierce",
@@ -3144,7 +3144,7 @@
     },
     "SeaTac": {
       "county": "King",
-      "site": "http://www.seatacwa.gov/"
+      "site": "https://www.seatacwa.gov/"
     },
     "Seattle": {
       "county": "King",
@@ -3161,7 +3161,7 @@
     },
     "Sequim": {
       "county": "Clallam",
-      "site": "http://www.sequimwa.gov/"
+      "site": "https://www.sequimwa.gov/"
     },
     "Shelton": {
       "county": "Mason",
@@ -3273,7 +3273,7 @@
     },
     "Toledo": {
       "county": "Lewis",
-      "site": "http://www.toledowa.us/"
+      "site": "https://www.toledowa.us/"
     },
     "Tonasket": {
       "county": "Okanogan",
@@ -3306,7 +3306,7 @@
     },
     "University Place": {
       "county": "Pierce",
-      "site": "http://www.cityofup.com/"
+      "site": "https://www.cityofup.com/"
     },
     "Vader": {
       "county": "Lewis",
@@ -3371,7 +3371,7 @@
     },
     "Wilson Creek": {
       "county": "Grant",
-      "site": "http://www.wilsoncreekwa.com/"
+      "site": "https://www.wilsoncreekwa.com/"
     },
     "Winlock": {
       "county": "Lewis",
@@ -3379,7 +3379,7 @@
     },
     "Winthrop": {
       "county": "Okanogan",
-      "site": "http://www.townofwinthrop.com/"
+      "site": "https://www.townofwinthrop.com/"
     },
     "Woodinville": {
       "county": "King",
