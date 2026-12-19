@@ -1,0 +1,136 @@
+{
+ "civicswa.org/601 4th Ave E, Olympia": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicswa.org/600 4th Ave, Seattle, WA 98104": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicswa.org/808 W Spokane Falls Blvd, Spokane, WA": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicswa.org/210 E 13th St, Vancouver, WA": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicswa.org/129 N 2nd St, Yakima, WA": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicswa.org/301 S Thor St, Spokane, WA": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicswa.org/es/601 4th Ave E, Olympia": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Buscando sus distritos\u2026"
+ },
+ "civicswa.org/es/600 4th Ave, Seattle, WA 98104": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Buscando sus distritos\u2026"
+ },
+ "civicsid.org/700 W Jefferson St, Boise": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicsid.org/710 E Mullan Ave, Coeur d'Alene, ID": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicsid.org/911 N 7th Ave, Pocatello, ID": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicsid.org/321 2nd Ave E, Twin Falls, ID": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicsid.org/308 Constitution Way, Idaho Falls, ID": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicsid.org/es/700 W Jefferson St, Boise": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [
+   "Refused to evaluate a string as JavaScript because 'unsafe-eval' is not an allowed source of script in the following Content Security Policy directive: \"script-src 'self' https://www.googletagmanager."
+  ],
+  "bad": [],
+  "text": "Buscando sus distritos\u2026"
+ },
+ "civicsid.org/es/710 E Mullan Ave, Coeur d'Alene, ID": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Buscando sus distritos\u2026"
+ },
+ "civicsor.org/900 Court St NE, Salem": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicsor.org/1221 SW 4th Ave, Portland, OR": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicsor.org/710 NW Wall St, Bend, OR": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicsor.org/125 E 8th Ave, Eugene, OR": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicsor.org/411 W 8th St, Medford, OR": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Looking up your districts\u2026"
+ },
+ "civicsor.org/es/900 Court St NE, Salem": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Buscando sus distritos\u2026"
+ },
+ "civicsor.org/es/1221 SW 4th Ave, Portland, OR": {
+  "error": "Error('Page.wait_for_function: EvalError: Refused to evaluate a string as JavaScript because \\'unsafe-eval\\' is not an allowed source of script in the following Content Security Policy directive: \"scr",
+  "errors": [],
+  "bad": [],
+  "text": "Buscando sus distritos\u2026"
+ }
+}
