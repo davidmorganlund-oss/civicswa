@@ -2,7 +2,7 @@ name: Full site audit (one-off)
 on:
   push:
     branches: [audit/full-site-audit]
-    paths: [audit/*.py, .github/workflows/audit.yml]
+    paths: [.github/workflows/audit.yml]
 permissions:
   contents: read
 jobs:
@@ -12,16 +12,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        site: [civicswa.org, civicsid.org, civicsor.org]
+        site: [civicswa.org, civicsor.org]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install playwright==1.49.1 requests && python -m playwright install --with-deps chromium
       - run: npm install --no-save axe-core@4.10.2
-      - run: python audit/functional.py ${{ matrix.site }}
-        continue-on-error: true
-      - run: python audit/crawl.py ${{ matrix.site }}
+      - run: rm -f audit-results/${{ matrix.site }}.json && python audit/crawl.py ${{ matrix.site }} && ls -la audit-results
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "audit-${{ matrix.site }}", path: audit-results/ }
@@ -34,7 +32,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
-        with: { path: audit-results, merge-multiple: true }
+        with: { path: new-results, merge-multiple: true }
+      - run: cp -r new-results/. audit-results/ && ls -laR audit-results | head -30
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
