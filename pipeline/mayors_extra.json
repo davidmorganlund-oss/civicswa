@@ -1,0 +1,34 @@
+{
+ "_note": "Mayors the MRSC directory doesn't give us, read on each city's own website. mayors.py adds a city from here only when MRSC returns no mayor for it. Recheck in January 2027. Not listed: Shoreline and Kenmore (their sites refuse automated reads, so not confirmed), Wilson Creek (seat vacant since Sept. 29, 2026; appointment not yet posted).",
+ "checked": "2026-12-19",
+ "mayors": {
+  "Algona": {
+   "name": "Troy Linnell",
+   "source": "https://www.algonawa.gov/government/mayor/index.php"
+  },
+  "Bainbridge Island": {
+   "name": "Clarence Moriwaki",
+   "source": "https://www.bainbridgewa.gov/217/City-Council"
+  },
+  "Granger": {
+   "name": "Hilda González",
+   "source": "https://www.grangerwashington.org/m/directory/employee?eid=13"
+  },
+  "Granite Falls": {
+   "name": "Matt Hartman",
+   "source": "https://www.ci.granite-falls.wa.us/government/city_council.php"
+  },
+  "Longview": {
+   "name": "Erik Halvorson",
+   "source": "https://www.mylongview.com/497/City-Council"
+  },
+  "Mercer Island": {
+   "name": "Dave Rosenbaum",
+   "source": "https://www.mercerisland.gov/221/City-Council"
+  },
+  "Mountlake Terrace": {
+   "name": "Steve Woodard",
+   "source": "https://www.cityofmlt.com/587/City-Council"
+  }
+ }
+}
