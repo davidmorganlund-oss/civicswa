@@ -3749,6 +3749,7 @@ sources:
         url: https://www.fwps.org/about-us/school-board/board-meeting-schedule
       - title: School Board Meeting
         dates: [2026-12-15]
+        one_off: true
         time: "18:00"
         location: "Sacajawea Middle School, Federal Way"
         url: https://www.fwps.org/about-us/school-board/board-meeting-schedule
@@ -3854,6 +3855,7 @@ sources:
         url: https://www.tahomasd.us/about/school-board
       - title: School Board Special Meeting
         dates: [2026-12-15]
+        one_off: true
         time: "19:10"
         location: "Board Room, Central Services Center, 25720 Maple Valley-Black Diamond Rd. SE, Maple Valley"
         url: https://www.tahomasd.us/about/school-board
@@ -4294,6 +4296,7 @@ sources:
     meetings:
       - title: Billy Frank Jr. Statue Unveiling Celebration
         dates: [2026-12-15]
+        one_off: true
         time: "11:00"
         end: "13:00"
         location: "Washington State History Museum, 1911 Pacific Ave., Tacoma"
@@ -4314,6 +4317,7 @@ sources:
     meetings:
       - title: Community Resource Event for Spokane Complex Fire Survivors
         dates: [2026-12-14]
+        one_off: true
         time: "18:00"
         end: "19:00"
         location: "Flett Middle School, 5020 W. Wellesley Ave., Spokane"
@@ -4321,6 +4325,7 @@ sources:
         note: "Hosted by the City of Spokane. Connects residents and households affected by the fires with services, information and recovery resources."
       - title: "Supporting Neighbors After the Fires: Community Training"
         dates: [2026-12-22]
+        one_off: true
         time: "18:00"
         end: "19:00"
         location: "NAMI Spokane, 152 S. Jefferson St., Spokane"
