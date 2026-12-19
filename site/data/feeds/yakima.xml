@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-19T00:04:55-08:00</updated>
+  <updated>2026-12-19T00:07:28-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
   <entry>
     <id>tag:civicswa.org,2026:fb1d358038bc:new</id>
@@ -12,5 +12,89 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="http://www.gsd.wednet.edu/"/>
     <summary>Granger School District · 2027-02-17 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:5ff256d7d95b:new</id>
+    <title>New meeting: Board of Yakima County Commissioners Work Session (2026-12-31)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter"/>
+    <summary>Yakima County · 2026-12-31 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:5ff256d7d95b:agenda</id>
+    <title>Agenda posted: Board of Yakima County Commissioners Work Session (2026-12-31)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12312026-2014?html=true"/>
+    <summary>Yakima County · 2026-12-31 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:5ff256d7d95b:cancelled</id>
+    <title>Cancelled: Board of Yakima County Commissioners Work Session (2026-12-31)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter"/>
+    <summary>Yakima County · 2026-12-31 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:4c2a489e8293:new</id>
+    <title>New meeting: Board of Yakima County Commissioners Work Session (2026-12-28)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter"/>
+    <summary>Yakima County · 2026-12-28 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:4c2a489e8293:agenda</id>
+    <title>Agenda posted: Board of Yakima County Commissioners Work Session (2026-12-28)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12282026-2013?html=true"/>
+    <summary>Yakima County · 2026-12-28 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b14105a19e6d:new</id>
+    <title>New meeting: Board of Yakima County Commissioners Work Session (2026-12-24)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter"/>
+    <summary>Yakima County · 2026-12-24 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b14105a19e6d:agenda</id>
+    <title>Agenda posted: Board of Yakima County Commissioners Work Session (2026-12-24)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12242026-2012?html=true"/>
+    <summary>Yakima County · 2026-12-24 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b14105a19e6d:cancelled</id>
+    <title>Cancelled: Board of Yakima County Commissioners Work Session (2026-12-24)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter"/>
+    <summary>Yakima County · 2026-12-24 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:716c9181f2ef:new</id>
+    <title>New meeting: Board of Yakima County Commissioners Work Session (2026-12-22)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter"/>
+    <summary>Yakima County · 2026-12-22 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:716c9181f2ef:agenda</id>
+    <title>Agenda posted: Board of Yakima County Commissioners Work Session (2026-12-22)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12222026-2017?html=true"/>
+    <summary>Yakima County · 2026-12-22 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:566470bfcf34:new</id>
+    <title>New meeting: Board of Yakima County Commissioners Work Session (2026-12-21)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter"/>
+    <summary>Yakima County · 2026-12-21 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:566470bfcf34:agenda</id>
+    <title>Agenda posted: Board of Yakima County Commissioners Work Session (2026-12-21)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12212026-2007?html=true"/>
+    <summary>Yakima County · 2026-12-21 (PT)</summary>
   </entry>
 </feed>

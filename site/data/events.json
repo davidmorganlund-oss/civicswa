@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:04:55-08:00",
+ "generated": "2026-12-19T00:07:28-08:00",
  "events": [
   {
    "id": "e705d351baed",
@@ -90,6 +90,24 @@
    "agenda_url": "",
    "note": "",
    "cancelled": true
+  },
+  {
+   "id": "566470bfcf34",
+   "title": "Board of Yakima County Commissioners Work Session",
+   "host": "Yakima County",
+   "source": "yakima-county",
+   "area": "countywide",
+   "county": "Yakima",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-21T00:00:00-08:00",
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "url": "https://www.yakimacounty.us/AgendaCenter",
+   "agenda_url": "https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12212026-2007?html=true",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "27c99357a0f6",
@@ -1438,6 +1456,24 @@
    "location": "",
    "url": "https://skagit.granicus.com/AgendaViewer.php?view_id=2&event_id=1079",
    "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "716c9181f2ef",
+   "title": "Board of Yakima County Commissioners Work Session",
+   "host": "Yakima County",
+   "source": "yakima-county",
+   "area": "countywide",
+   "county": "Yakima",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-22T00:00:00-08:00",
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "url": "https://www.yakimacounty.us/AgendaCenter",
+   "agenda_url": "https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12222026-2017?html=true",
    "note": "",
    "cancelled": false
   },
@@ -3735,6 +3771,24 @@
    "regular": true
   },
   {
+   "id": "b14105a19e6d",
+   "title": "Board of Yakima County Commissioners Work Session",
+   "host": "Yakima County",
+   "source": "yakima-county",
+   "area": "countywide",
+   "county": "Yakima",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-24T00:00:00-08:00",
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "url": "https://www.yakimacounty.us/AgendaCenter",
+   "agenda_url": "https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12242026-2012?html=true",
+   "note": "",
+   "cancelled": true
+  },
+  {
    "id": "6e8a66223307",
    "title": "Benton County Emergency Services Executive Board Meeting",
    "host": "City of Richland",
@@ -4085,6 +4139,24 @@
    "agenda_url": "",
    "note": "",
    "cancelled": true
+  },
+  {
+   "id": "4c2a489e8293",
+   "title": "Board of Yakima County Commissioners Work Session",
+   "host": "Yakima County",
+   "source": "yakima-county",
+   "area": "countywide",
+   "county": "Yakima",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-28T00:00:00-08:00",
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "url": "https://www.yakimacounty.us/AgendaCenter",
+   "agenda_url": "https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12282026-2013?html=true",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "ae1b1f90761f",
@@ -5815,6 +5887,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "5ff256d7d95b",
+   "title": "Board of Yakima County Commissioners Work Session",
+   "host": "Yakima County",
+   "source": "yakima-county",
+   "area": "countywide",
+   "county": "Yakima",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-31T00:00:00-08:00",
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "url": "https://www.yakimacounty.us/AgendaCenter",
+   "agenda_url": "https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12312026-2014?html=true",
+   "note": "",
+   "cancelled": true
   },
   {
    "id": "fe40d3da5e41",
@@ -8743,6 +8833,25 @@
    "agenda_url": "https://kingcounty.legistar1.com/kingcounty/meetings/2027/1/12877_A_Law_and_Justice_Committee_27-01-06_Meeting_Agenda.pdf",
    "note": "CANCELLATION NOTICE",
    "cancelled": true
+  },
+  {
+   "id": "d4baf99fe21c",
+   "title": "Board of Trustees special meeting",
+   "host": "Sno-Isle Libraries",
+   "source": "sno-isle-board",
+   "area": "countywide",
+   "county": "Snohomish",
+   "tz": "PT",
+   "category": "library",
+   "start": "2027-01-06T12:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Sno-Isle Libraries Service Center, 7312 35th Avenue NE, Marysville",
+   "url": "https://www.sno-isle.org/leadership/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
   },
   {
    "id": "5f932ccfa774",
@@ -20997,7 +21106,7 @@
    "cancelled": false
   },
   {
-   "id": "546cc9dfded7",
+   "id": "ffb66de137f3",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -21009,7 +21118,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10015",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -22082,6 +22191,25 @@
    "regular": true
   },
   {
+   "id": "ad28ce52e811",
+   "title": "Board of Trustees regular meeting",
+   "host": "Sno-Isle Libraries",
+   "source": "sno-isle-board",
+   "area": "countywide",
+   "county": "Snohomish",
+   "tz": "PT",
+   "category": "library",
+   "start": "2027-01-25T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Sno-Isle Libraries Service Center, 7312 35th Avenue NE, Marysville",
+   "url": "https://www.sno-isle.org/leadership/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
    "id": "e73ba0b8b239",
    "title": "2026-27 Board Meetings",
    "host": "Arlington School District",
@@ -23035,7 +23163,7 @@
    "cancelled": false
   },
   {
-   "id": "a8359abb5465",
+   "id": "435412af9da2",
    "title": "Board Regular Session Meeting",
    "host": "Naches Valley School District",
    "source": "naches-valley-schools",
@@ -28464,7 +28592,7 @@
    "regular": true
   },
   {
-   "id": "fd8ad79a7b8b",
+   "id": "230b5479de61",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28476,7 +28604,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10007",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false
