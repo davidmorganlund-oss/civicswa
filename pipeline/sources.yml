@@ -1169,7 +1169,7 @@ sources:
     county: Kitsap
     area: Bremerton
     type: civicplus
-    site: http://www.bremertonwa.gov
+    site: https://www.bremertonwa.gov
     categories: [46, 53, 37, 42, 52, 43, 14, 40, 51, 24, 41, 25, 44, 39, 29, 49, 27, 26]
     drop_uncategorized: true
     homepage: https://www.bremertonwa.gov/Calendar.aspx
@@ -3086,13 +3086,19 @@ sources:
     area: Satsop
     category: school
     default_category: school
-    homepage: http://www.satsopschool.org/
+    # The district's own site (satsopschool.org) gave no answer on Dec. 5 or
+    # Dec. 19, 2026, so this links the state report card, which lists the
+    # district office's address and phone. The meeting day and time were read
+    # on the district's site before it went quiet.
+    homepage: https://reportcard.ospi.k12.wa.us/ReportCard/ViewSchoolOrDistrict/100228
+    coverage_note: "The district's own website wasn't answering in December 2026, so we link the state report card page with its address and phone (360-482-5330). Call to confirm a meeting"
+    coverage_note_es: "El sitio web del distrito no respondía en diciembre de 2026, así que enlazamos la página del informe escolar del estado con su dirección y teléfono (360-482-5330). Llame para confirmar una reunión"
     meetings:
       - title: School Board Meeting
         when: 3rd Monday
         time: "18:30"
-        location: "See the district's board page"
-        url: http://www.satsopschool.org/
+        location: "Satsop School District, 853 Monte Elma Rd, Satsop (call 360-482-5330 to confirm)"
+        url: https://reportcard.ospi.k12.wa.us/ReportCard/ViewSchoolOrDistrict/100228
 
   - id: shelton-schools
     name: Shelton School District
