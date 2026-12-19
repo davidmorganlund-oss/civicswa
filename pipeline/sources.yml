@@ -1587,7 +1587,7 @@ sources:
     category: library
     county: King
     area: countywide
-    homepage: https://kcls.org/about-kcls/board-of-trustees/
+    homepage: https://kcls.org/library-board-members/
 
   - id: sno-isle-board
     name: Sno-Isle Libraries
@@ -1770,13 +1770,13 @@ sources:
     county: Columbia
     area: Dayton
     default_category: council
-    homepage: https://daytonwa.com/inside-city-hall/departments/city-clerk/public-notices
+    homepage: https://www.daytonwa.com/agendacenter
     meetings:
       - title: City Council Meeting
         when: 2nd Tuesday
         time: "18:00"
         location: "Dayton City Hall, 111 S. 1st St., Dayton"
-        url: https://daytonwa.com/inside-city-hall/departments/city-clerk/public-notices
+        url: https://www.daytonwa.com/agendacenter
 
   - id: republic
     name: City of Republic
@@ -1868,14 +1868,14 @@ sources:
     county: Pend Oreille
     area: Cusick
     default_category: council
-    homepage: https://www.townofcusick.com/meetings/recent
+    homepage: https://www.townofcusick.com/
     meetings:
       - title: Town Council Meeting
         when: 1st Tuesday
         time: "18:00"
         end: "20:00"
         location: "Cusick Town Hall and Community Center, 111 First Ave., Cusick"
-        url: https://www.townofcusick.com/meetings/recent
+        url: https://www.townofcusick.com/
 
   # Ione's website refused our checks; schedule as listed by Range Media's
   # local government guide.
