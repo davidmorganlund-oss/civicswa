@@ -1,0 +1,3650 @@
+[
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "asd5.org",
+"name": "aberdeen-schools",
+"cat": "hand",
+"ids": [
+"aberdeen-schools"
+],
+"slugs": [
+"aberdeenschools",
+"aberdeenschoolswa",
+"asd5"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "bces.wa.gov",
+"name": "bces",
+"cat": "none",
+"ids": [],
+"slugs": [
+"bces",
+"bceswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "bellinghamschools.org",
+"name": "bellingham-schools",
+"cat": "hand",
+"ids": [
+"bellingham-schools"
+],
+"slugs": [
+"bellinghamschools",
+"bellinghamschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "boistfortschool.org",
+"name": "Boistfort School District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"boistfort",
+"boistfortschool",
+"boistfortwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "cashmere.wednet.edu",
+"name": "cashmere-schools",
+"cat": "hand",
+"ids": [
+"cashmere-schools"
+],
+"slugs": [
+"cashmere",
+"cashmereschools",
+"cashmereschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "chelancountywa.gov",
+"name": "chelancountywa",
+"cat": "none",
+"ids": [],
+"slugs": [
+"chelancountywa",
+"chelancountywawa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "ci.chehalis.wa.us",
+"name": "Chehalis",
+"cat": "none",
+"ids": [],
+"slugs": [
+"chehalis",
+"chehaliswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "ci.lacenter.wa.us",
+"name": "La Center",
+"cat": "none",
+"ids": [],
+"slugs": [
+"lacenter",
+"lacenterwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "ci.woodland.wa.us",
+"name": "Woodland",
+"cat": "none",
+"ids": [],
+"slugs": [
+"woodland",
+"woodlandwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "cityofcashmere.org",
+"name": "Cashmere",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cashmere",
+"cashmerewa",
+"cityofcashmere"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "cityofelma.com",
+"name": "Elma",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofelma",
+"elma",
+"elmawa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "cityofleavenworth.com",
+"name": "Leavenworth",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofleavenworth",
+"leavenworth",
+"leavenworthwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "cityofmabton.com",
+"name": "Mabton",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofmabton",
+"mabton",
+"mabtonwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "cityofmoxee.us",
+"name": "Moxee",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofmoxee",
+"moxee",
+"moxeewa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "cityoforting.org",
+"name": "Orting",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityoforting",
+"orting",
+"ortingwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "cityoftenino.us",
+"name": "Tenino",
+"cat": "hand",
+"ids": [
+"tenino"
+],
+"slugs": [
+"cityoftenino",
+"tenino",
+"teninowa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "cityoftieton.com",
+"name": "Tieton",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityoftieton",
+"tieton",
+"tietonwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "columbia206.com",
+"name": "columbia-stevens-schools",
+"cat": "hand",
+"ids": [
+"columbia-stevens-schools"
+],
+"slugs": [
+"columbia206",
+"columbiastevensschools",
+"columbiastevensschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "coupeville.k12.wa.us",
+"name": "coupeville-schools",
+"cat": "hand",
+"ids": [
+"coupeville-schools"
+],
+"slugs": [
+"coupeville",
+"coupevilleschools",
+"coupevilleschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "dieringer.wednet.edu",
+"name": "dieringer-schools",
+"cat": "hand",
+"ids": [
+"dieringer-schools"
+],
+"slugs": [
+"dieringer",
+"dieringerschools",
+"dieringerschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "douglaspud.org",
+"name": "Public Utility District No. 1 of Douglas County",
+"cat": "none",
+"ids": [],
+"slugs": [
+"douglaspud",
+"utility1douglascounty",
+"utility1douglascountywa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "eagles.edu",
+"name": "Elma School District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"eagles",
+"elma",
+"elmawa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "eatonville.wednet.edu",
+"name": "eatonville-schools",
+"cat": "hand",
+"ids": [
+"eatonville-schools"
+],
+"slugs": [
+"eatonville",
+"eatonvilleschools",
+"eatonvilleschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "edmonds.wednet.edu",
+"name": "edmonds-schools",
+"cat": "hand",
+"ids": [
+"edmonds-schools"
+],
+"slugs": [
+"edmonds",
+"edmondsschools",
+"edmondsschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "esd105.org",
+"name": "ESD 105",
+"cat": "none",
+"ids": [],
+"slugs": [
+"esd105",
+"esd105wa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "esd113.org",
+"name": "Capital Region ESD 113",
+"cat": "none",
+"ids": [],
+"slugs": [
+"capitalregionesd113",
+"capitalregionesd113wa",
+"esd113"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "everettwa.gov",
+"name": "Everett",
+"cat": "hand",
+"ids": [
+"everett"
+],
+"slugs": [
+"everett",
+"everettwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "evergreenhealth.com",
+"name": "EvergreenHealth (King County Public Hospital District No. 2)",
+"cat": "none",
+"ids": [],
+"slugs": [
+"evergreenhealth",
+"evergreenhealthkingcountyhospital2",
+"evergreenhealthkingcountyhospital2wa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "fifeschools.com",
+"name": "Fife School District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"fife",
+"fifeschools",
+"fifewa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "fwps.org",
+"name": "federal-way-schools",
+"cat": "hand",
+"ids": [
+"federal-way-schools"
+],
+"slugs": [
+"federalwayschools",
+"federalwayschoolswa",
+"fwps"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "garfieldcountywa.gov",
+"name": "Garfield",
+"cat": "hand",
+"ids": [
+"garfield-county"
+],
+"slugs": [
+"garfield",
+"garfieldcounty",
+"garfieldcountywa",
+"garfieldcowa",
+"garfieldwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "gcdsd.org",
+"name": "Grand Coulee Dam School District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"gcdsd",
+"grandcouleedam",
+"grandcouleedamwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "ghtransit.com",
+"name": "Grays Harbor Transportation Authority (Grays Harbor Transit)",
+"cat": "none",
+"ids": [],
+"slugs": [
+"ghtransit",
+"graysharbortransportationauthoritygraysharbortransit",
+"graysharbortransportationauthoritygraysharbortransitwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "goldendaleschools.org",
+"name": "Goldendale School District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"goldendale",
+"goldendaleschools",
+"goldendalewa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "highland.wednet.edu",
+"name": "highland-schools",
+"cat": "hand",
+"ids": [
+"highland-schools"
+],
+"slugs": [
+"highland",
+"highlandschools",
+"highlandschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "issaquahwa.gov",
+"name": "Issaquah",
+"cat": "none",
+"ids": [],
+"slugs": [
+"issaquah",
+"issaquahwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "kenmorewa.gov",
+"name": "Kenmore",
+"cat": "none",
+"ids": [],
+"slugs": [
+"kenmore",
+"kenmorewa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "libertysd.us",
+"name": "Liberty School District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"liberty",
+"libertysd",
+"libertywa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "lkstevens.wednet.edu",
+"name": "Lake Stevens School District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"lakestevens",
+"lakestevenswa",
+"lkstevens"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "longviewschools.com",
+"name": "Longview School District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"longview",
+"longviewschools",
+"longviewwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "lrschools.org",
+"name": "lind-schools",
+"cat": "hand",
+"ids": [
+"lind-schools"
+],
+"slugs": [
+"lindschools",
+"lindschoolswa",
+"lrschools"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "mansfield.wednet.edu",
+"name": "Mansfield School District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"mansfield",
+"mansfieldwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "mattawacommunitymedicalclinic.org",
+"name": "Mattawa Community Medical Clinic (Grant County Public Hospital District No. 5)",
+"cat": "none",
+"ids": [],
+"slugs": [
+"mattawacommunitymedicalclinic",
+"mattawamedicalclinicgrantcountyhospital5",
+"mattawamedicalclinicgrantcountyhospital5wa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "mccleary.wednet.edu",
+"name": "mccleary-schools",
+"cat": "hand",
+"ids": [
+"mccleary-schools"
+],
+"slugs": [
+"mccleary",
+"mcclearyschools",
+"mcclearyschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "mead354.org",
+"name": "mead-schools",
+"cat": "hand",
+"ids": [
+"mead-schools"
+],
+"slugs": [
+"mead354",
+"meadschools",
+"meadschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "millwoodwa.us",
+"name": "Millwood",
+"cat": "none",
+"ids": [],
+"slugs": [
+"millwood",
+"millwoodwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "monroe.wednet.edu",
+"name": "monroe-schools",
+"cat": "hand",
+"ids": [
+"monroe-schools"
+],
+"slugs": [
+"monroe",
+"monroeschools",
+"monroeschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "myrichlandlibrary.org",
+"name": "Richland Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"myrichlandlibrary",
+"richland",
+"richlandwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "newportgriz.com",
+"name": "Newport School District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"newport",
+"newportgriz",
+"newportwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "normandyparkwa.gov",
+"name": "Normandy Park",
+"cat": "none",
+"ids": [],
+"slugs": [
+"normandypark",
+"normandyparkwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "northbeachschools.org",
+"name": "north-beach-schools",
+"cat": "hand",
+"ids": [
+"north-beach-schools"
+],
+"slugs": [
+"northbeachschools",
+"northbeachschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "nsd.org",
+"name": "northshore-schools",
+"cat": "hand",
+"ids": [
+"northshore-schools"
+],
+"slugs": [
+"northshoreschools",
+"northshoreschoolswa",
+"nsd"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "oakvillecityhall.com",
+"name": "Oakville",
+"cat": "none",
+"ids": [],
+"slugs": [
+"oakville",
+"oakvillecityhall",
+"oakvillewa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "oceanbeachhealth.com",
+"name": "Ocean Beach Health (Pacific County Public Hospital District No. 3)",
+"cat": "none",
+"ids": [],
+"slugs": [
+"oceanbeachhealth",
+"oceanbeachhealthpacificcountyhospital3",
+"oceanbeachhealthpacificcountyhospital3wa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "odessa.wednet.edu",
+"name": "Odessa School District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"odessa",
+"odessawa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "oksd.wednet.edu",
+"name": "okanogan-schools",
+"cat": "hand",
+"ids": [
+"okanogan-schools"
+],
+"slugs": [
+"okanoganschools",
+"okanoganschoolswa",
+"oksd"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "othelloschools.org",
+"name": "Othello School District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"othello",
+"othelloschools",
+"othellowa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "portangelesschools.org",
+"name": "port-angeles-schools",
+"cat": "hand",
+"ids": [
+"port-angeles-schools"
+],
+"slugs": [
+"portangelesschools",
+"portangelesschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "portofanacortes.com",
+"name": "Port of Anacortes",
+"cat": "none",
+"ids": [],
+"slugs": [
+"portanacortes",
+"portanacorteswa",
+"portofanacortes"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "portofkalama.com",
+"name": "Port of Kalama",
+"cat": "none",
+"ids": [],
+"slugs": [
+"portkalama",
+"portkalamawa",
+"portofkalama"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "portofmattawa.org",
+"name": "Port of Mattawa",
+"cat": "none",
+"ids": [],
+"slugs": [
+"portmattawa",
+"portmattawawa",
+"portofmattawa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "portofpeninsula.us",
+"name": "Port of Peninsula",
+"cat": "none",
+"ids": [],
+"slugs": [
+"portofpeninsula",
+"portpeninsula",
+"portpeninsulawa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "portofwoodland.com",
+"name": "Port of Woodland",
+"cat": "none",
+"ids": [],
+"slugs": [
+"portofwoodland",
+"portwoodland",
+"portwoodlandwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "psd1.org",
+"name": "pasco-schools",
+"cat": "hand",
+"ids": [
+"pasco-schools"
+],
+"slugs": [
+"pascoschools",
+"pascoschoolswa",
+"psd1"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "psesd.org",
+"name": "Puget Sound ESD",
+"cat": "none",
+"ids": [],
+"slugs": [
+"psesd",
+"pugetsoundesd",
+"pugetsoundesdwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "puyallupsd.org",
+"name": "puyallup-schools",
+"cat": "hand",
+"ids": [
+"puyallup-schools"
+],
+"slugs": [
+"puyallupschools",
+"puyallupschoolswa",
+"puyallupsd"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "rentonschools.us",
+"name": "renton-schools",
+"cat": "hand",
+"ids": [
+"renton-schools"
+],
+"slugs": [
+"rentonschools",
+"rentonschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "richlandwa.gov",
+"name": "Richland",
+"cat": "none",
+"ids": [],
+"slugs": [
+"richland",
+"richlandwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "rsd.edu",
+"name": "richland-schools",
+"cat": "hand",
+"ids": [
+"richland-schools"
+],
+"slugs": [
+"richlandschools",
+"richlandschoolswa",
+"rsd"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "selahschools.org",
+"name": "selah-schools",
+"cat": "hand",
+"ids": [
+"selah-schools"
+],
+"slugs": [
+"selahschools",
+"selahschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "shorelinewa.gov",
+"name": "Shoreline",
+"cat": "hand",
+"ids": [
+"shoreline"
+],
+"slugs": [
+"shoreline",
+"shorelinewa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "skagitregionalhealth.org",
+"name": "Skagit Regional Health (Skagit County Public Hospital District No. 1)",
+"cat": "none",
+"ids": [],
+"slugs": [
+"skagitregionalhealth",
+"skagitregionalhealthskagitcountyhospital1",
+"skagitregionalhealthskagitcountyhospital1wa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "skamaniacounty.gov",
+"name": "Skamania",
+"cat": "none",
+"ids": [],
+"slugs": [
+"skamania",
+"skamaniacounty",
+"skamaniacountywa",
+"skamaniacowa",
+"skamaniawa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "skamaniacounty.org",
+"name": "skamania-county",
+"cat": "hand",
+"ids": [
+"skamania-county"
+],
+"slugs": [
+"skamaniacounty",
+"skamaniacountywa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "sno.wednet.edu",
+"name": "snohomish-schools",
+"cat": "hand",
+"ids": [
+"snohomish-schools"
+],
+"slugs": [
+"sno",
+"snohomishschools",
+"snohomishschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "southbendschools.org",
+"name": "South Bend School District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"southbend",
+"southbendschools",
+"southbendwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "spokanecounty.gov",
+"name": "Spokane",
+"cat": "none",
+"ids": [],
+"slugs": [
+"spokane",
+"spokanecounty",
+"spokanecountywa",
+"spokanecowa",
+"spokanewa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "spokanelibrary.org",
+"name": "Spokane Public Library",
+"cat": "hand",
+"ids": [
+"spokane-library-board"
+],
+"slugs": [
+"spokane",
+"spokanelibrary",
+"spokanewa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "spokanetransit.com",
+"name": "Spokane Transit Authority",
+"cat": "none",
+"ids": [],
+"slugs": [
+"spokanetransit",
+"spokanetransitauthority",
+"spokanetransitauthoritywa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "stanwood.wednet.edu",
+"name": "stanwood-camano-schools",
+"cat": "hand",
+"ids": [
+"stanwood-camano-schools"
+],
+"slugs": [
+"stanwood",
+"stanwoodcamanoschools",
+"stanwoodcamanoschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "starbuck.k12.wa.us",
+"name": "star-schools",
+"cat": "hand",
+"ids": [
+"star-schools"
+],
+"slugs": [
+"starbuck",
+"starschools",
+"starschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "sumnersd.org",
+"name": "sumner-bonney-lake-schools",
+"cat": "hand",
+"ids": [
+"sumner-bonney-lake-schools"
+],
+"slugs": [
+"sumnerbonneylakeschools",
+"sumnerbonneylakeschoolswa",
+"sumnersd"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "svsd410.org",
+"name": "snoqualmie-valley-schools",
+"cat": "hand",
+"ids": [
+"snoqualmie-valley-schools"
+],
+"slugs": [
+"snoqualmievalleyschools",
+"snoqualmievalleyschoolswa",
+"svsd410"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "sw.wednet.edu",
+"name": "south-whidbey-schools",
+"cat": "hand",
+"ids": [
+"south-whidbey-schools"
+],
+"slugs": [
+"southwhidbeyschools",
+"southwhidbeyschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "tacomaschools.org",
+"name": "tacoma-schools",
+"cat": "hand",
+"ids": [
+"tacoma-schools"
+],
+"slugs": [
+"tacomaschools",
+"tacomaschoolswa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "tahomasd.us",
+"name": "tahoma-schools",
+"cat": "hand",
+"ids": [
+"tahoma-schools"
+],
+"slugs": [
+"tahomaschools",
+"tahomaschoolswa",
+"tahomasd"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "toppenish.gov",
+"name": "Toppenish",
+"cat": "none",
+"ids": [],
+"slugs": [
+"toppenish",
+"toppenishwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "townofnespelem.com",
+"name": "Nespelem",
+"cat": "none",
+"ids": [],
+"slugs": [
+"nespelem",
+"nespelemwa",
+"townofnespelem"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "troutlake.k12.wa.us",
+"name": "Trout Lake School District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"troutlake",
+"troutlakewa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "verdanthealth.org",
+"name": "Verdant Health Commission (Snohomish County Public Hospital District No. 2)",
+"cat": "none",
+"ids": [],
+"slugs": [
+"verdanthealth",
+"verdanthealthcommissionsnohomishcountyhospital2",
+"verdanthealthcommissionsnohomishcountyhospital2wa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "wallawallapubliclibrary.org",
+"name": "Walla Walla Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"wallawalla",
+"wallawallapubliclibrary",
+"wallawallawa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "wallawallawa.gov",
+"name": "Walla Walla",
+"cat": "hand",
+"ids": [
+"walla-walla"
+],
+"slugs": [
+"wallawalla",
+"wallawallawa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "watervillewa.com",
+"name": "Waterville",
+"cat": "none",
+"ids": [],
+"slugs": [
+"waterville",
+"watervillewa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "whatcomcounty.us",
+"name": "Whatcom",
+"cat": "none",
+"ids": [],
+"slugs": [
+"whatcom",
+"whatcomcounty",
+"whatcomcountywa",
+"whatcomcowa",
+"whatcomwa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "woodinville.gov",
+"name": "Woodinville",
+"cat": "none",
+"ids": [],
+"slugs": [
+"woodinville",
+"woodinvillewa"
+]
+},
+{
+"repo": "civicswa",
+"state": "wa",
+"host": "ysd7.org",
+"name": "yakima-schools",
+"cat": "hand",
+"ids": [
+"yakima-schools"
+],
+"slugs": [
+"yakimaschools",
+"yakimaschoolswa",
+"ysd7"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "aberdeen.lili.org",
+"name": "Aberdeen District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"aberdeen",
+"aberdeenid",
+"aberdeenlib",
+"aberdeenlibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "achdidaho.org",
+"name": "Ada County Highway District",
+"cat": "hand",
+"ids": [
+"achd"
+],
+"slugs": [
+"achdidaho",
+"adacountyhighway",
+"adacountyhighwayid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "bearlake.lili.org",
+"name": "Bear Lake County District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"bearlake",
+"bearlakecounty",
+"bearlakecountyid",
+"bearlakelib",
+"bearlakelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "bellevue.lili.org",
+"name": "Bellevue Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"bellevue",
+"bellevueid",
+"bellevuelib",
+"bellevuelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "bellevueidaho.gov",
+"name": "Bellevue",
+"cat": "none",
+"ids": [],
+"slugs": [
+"bellevue",
+"bellevueid",
+"bellevueidaho"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "blainecountyid.gov",
+"name": "Blaine",
+"cat": "hand",
+"ids": [
+"blaine-county"
+],
+"slugs": [
+"blaine",
+"blainecoid",
+"blainecounty",
+"blainecountyid",
+"blaineid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "blaineschools.org",
+"name": "blaine-schools",
+"cat": "hand",
+"ids": [
+"blaine-schools"
+],
+"slugs": [
+"blaineschools",
+"blaineschoolsid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "boisebasin.lili.org",
+"name": "boise-basin-library",
+"cat": "hand",
+"ids": [
+"boise-basin-library"
+],
+"slugs": [
+"boisebasin",
+"boisebasinid",
+"boisebasinlib",
+"boisebasinlibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "boisecounty.us",
+"name": "Boise",
+"cat": "hand",
+"ids": [
+"boise-county"
+],
+"slugs": [
+"boise",
+"boisecoid",
+"boisecounty",
+"boisecountyid",
+"boiseid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "bruneau.lili.org",
+"name": "Bruneau Valley District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"bruneau",
+"bruneaulib",
+"bruneaulibrary",
+"bruneauvalley",
+"bruneauvalleyid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "buttecountyid.us",
+"name": "Butte",
+"cat": "hand",
+"ids": [
+"butte-county"
+],
+"slugs": [
+"butte",
+"buttecoid",
+"buttecounty",
+"buttecountyid",
+"butteid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "camas.lili.org",
+"name": "camas-library",
+"cat": "hand",
+"ids": [
+"camas-library"
+],
+"slugs": [
+"camas",
+"camasid",
+"camaslib",
+"camaslibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "cambridge.lili.org",
+"name": "Cambridge Community Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cambridge",
+"cambridgeid",
+"cambridgelib",
+"cambridgelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "canyonhd4.org",
+"name": "Canyon Highway District No. 4",
+"cat": "none",
+"ids": [],
+"slugs": [
+"canyonhd4",
+"canyonhighway4",
+"canyonhighway4id"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "cascade.lili.org",
+"name": "Cascade Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cascade",
+"cascadeid",
+"cascadelib",
+"cascadelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "ccfldatweippe.lili.org",
+"name": "clearwater-library",
+"cat": "hand",
+"ids": [
+"clearwater-library"
+],
+"slugs": [
+"ccfldatweippe",
+"ccfldatweippelib",
+"ccfldatweippelibrary",
+"clearwater",
+"clearwaterid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "challis.lili.org",
+"name": "Challis Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"challis",
+"challisid",
+"challislib",
+"challislibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "cityofdover.id.gov",
+"name": "Dover",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofdover",
+"dover",
+"doverid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "cityofhansen.org",
+"name": "Hansen",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofhansen",
+"hansen",
+"hansenid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "cityofnampa.us",
+"name": "Nampa",
+"cat": "hand",
+"ids": [
+"nampa"
+],
+"slugs": [
+"cityofnampa",
+"nampa",
+"nampaid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "cityoforofino.org",
+"name": "Orofino",
+"cat": "hand",
+"ids": [
+"orofino"
+],
+"slugs": [
+"cityoforofino",
+"orofino",
+"orofinoid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "cityofucon.us",
+"name": "Ucon",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofucon",
+"ucon",
+"uconid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "clarkcounty.lili.org",
+"name": "clark-county-library",
+"cat": "hand",
+"ids": [
+"clark-county-library"
+],
+"slugs": [
+"clarkcounty",
+"clarkcountyid",
+"clarkcountylib",
+"clarkcountylibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "clarkia.lili.org",
+"name": "Clarkia District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"clarkia",
+"clarkiaid",
+"clarkialib",
+"clarkialibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "council.lili.org",
+"name": "Council Valley District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"council",
+"councillib",
+"councillibrary",
+"councilvalley",
+"councilvalleyid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "d181.k12.id.us",
+"name": "Challis Joint School District 181",
+"cat": "none",
+"ids": [],
+"slugs": [
+"challis181",
+"challis181id",
+"d181"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "donnelly.lili.org",
+"name": "Donnelly Public Library District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"donnelly",
+"donnellyid",
+"donnellylib",
+"donnellylibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "eastowyhee.lili.org",
+"name": "eastern-owyhee-library",
+"cat": "hand",
+"ids": [
+"eastern-owyhee-library"
+],
+"slugs": [
+"easternowyhee",
+"easternowyheeid",
+"eastowyhee",
+"eastowyheelib",
+"eastowyheelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "elkriver.lili.org",
+"name": "Elk River District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"elkriver",
+"elkriverid",
+"elkriverlib",
+"elkriverlibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "filer.lili.org",
+"name": "Filer Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"filer",
+"filerid",
+"filerlib",
+"filerlibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "fremont.lili.org",
+"name": "Fremont County District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"fremont",
+"fremontcounty",
+"fremontcountyid",
+"fremontlib",
+"fremontlibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "fremontcountyid.gov",
+"name": "Fremont",
+"cat": "hand",
+"ids": [
+"fremont-county"
+],
+"slugs": [
+"fremont",
+"fremontcoid",
+"fremontcounty",
+"fremontcountyid",
+"fremontid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "gardenvalley.lili.org",
+"name": "Garden Valley District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"gardenvalley",
+"gardenvalleyid",
+"gardenvalleylib",
+"gardenvalleylibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "glennsferryidaho.org",
+"name": "Glenns Ferry",
+"cat": "none",
+"ids": [],
+"slugs": [
+"glennsferry",
+"glennsferryid",
+"glennsferryidaho"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "glennsferrylibrary.lili.org",
+"name": "Glenns Ferry Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"glennsferry",
+"glennsferryid",
+"glennsferrylibrary",
+"glennsferrylibrarylib",
+"glennsferrylibrarylibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "gooding.lili.org",
+"name": "gooding-library",
+"cat": "hand",
+"ids": [
+"gooding-library"
+],
+"slugs": [
+"gooding",
+"goodingid",
+"goodinglib",
+"goodinglibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "grace.lili.org",
+"name": "grace-library",
+"cat": "hand",
+"ids": [
+"grace-library"
+],
+"slugs": [
+"grace",
+"graceid",
+"gracelib",
+"gracelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "hansen.lili.org",
+"name": "hansen-library",
+"cat": "hand",
+"ids": [
+"hansen-library"
+],
+"slugs": [
+"hansen",
+"hansenid",
+"hansenlib",
+"hansenlibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "homedale.lili.org",
+"name": "Gypsy Jackson Memorial Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"gypsyjackson",
+"gypsyjacksonid",
+"homedale",
+"homedalelib",
+"homedalelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "horseshoebend.lili.org",
+"name": "Horseshoe Bend District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"horseshoebend",
+"horseshoebendid",
+"horseshoebendlib",
+"horseshoebendlibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "inkomcity.org",
+"name": "Inkom",
+"cat": "none",
+"ids": [],
+"slugs": [
+"inkom",
+"inkomcity",
+"inkomid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "jerome.lili.org",
+"name": "Jerome Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"jerome",
+"jeromeid",
+"jeromelib",
+"jeromelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "kellogg.lili.org",
+"name": "kellogg-library",
+"cat": "hand",
+"ids": [
+"kellogg-library"
+],
+"slugs": [
+"kellogg",
+"kelloggid",
+"kellogglib",
+"kellogglibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "kimberly.lili.org",
+"name": "Kimberly Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"kimberly",
+"kimberlyid",
+"kimberlylib",
+"kimberlylibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "lewiscountyid.us",
+"name": "Lewis",
+"cat": "none",
+"ids": [],
+"slugs": [
+"lewis",
+"lewiscoid",
+"lewiscounty",
+"lewiscountyid",
+"lewisid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "lewisville.lili.org",
+"name": "Lewisville Legacy Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"lewisville",
+"lewisvillelegacy",
+"lewisvillelegacyid",
+"lewisvillelib",
+"lewisvillelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "lincolncountyid.gov",
+"name": "Lincoln",
+"cat": "hand",
+"ids": [
+"lincoln-county"
+],
+"slugs": [
+"lincoln",
+"lincolncoid",
+"lincolncounty",
+"lincolncountyid",
+"lincolnid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "lizardbutte.lili.org",
+"name": "Lizard Butte District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"lizardbutte",
+"lizardbutteid",
+"lizardbuttelib",
+"lizardbuttelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "mackay.lili.org",
+"name": "Mackay District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"mackay",
+"mackayid",
+"mackaylib",
+"mackaylibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "mackayschools.org",
+"name": "mackay-schools",
+"cat": "hand",
+"ids": [
+"mackay-schools"
+],
+"slugs": [
+"mackayschools",
+"mackayschoolsid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "maladidaho.org",
+"name": "Malad City",
+"cat": "hand",
+"ids": [
+"malad-city"
+],
+"slugs": [
+"maladcity",
+"maladcityid",
+"maladidaho"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "meadowsvalley.lili.org",
+"name": "Meadows Valley Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"meadowsvalley",
+"meadowsvalleyid",
+"meadowsvalleylib",
+"meadowsvalleylibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "meridiancity.org",
+"name": "Meridian",
+"cat": "none",
+"ids": [],
+"slugs": [
+"meridian",
+"meridiancity",
+"meridianid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "midvale.lili.org",
+"name": "Midvale Community Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"midvale",
+"midvaleid",
+"midvalelib",
+"midvalelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "mullan.lili.org",
+"name": "Mullan Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"mullan",
+"mullanid",
+"mullanlib",
+"mullanlibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "newmeadowsidaho.us",
+"name": "New Meadows",
+"cat": "none",
+"ids": [],
+"slugs": [
+"newmeadows",
+"newmeadowsid",
+"newmeadowsidaho"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "newplymouth.lili.org",
+"name": "Armoral Tuttle Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"armoraltuttle",
+"armoraltuttleid",
+"newplymouth",
+"newplymouthlib",
+"newplymouthlibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "nezperceswcd.org",
+"name": "Nez Perce Soil & Water Conservation District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"nezpercesoilwaterconservation",
+"nezpercesoilwaterconservationid",
+"nezperceswcd"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "northernlakesfire.com",
+"name": "Northern Lakes Fire District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"northernlakesfire",
+"northernlakesfireid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "notus.lili.org",
+"name": "notus-library",
+"cat": "hand",
+"ids": [
+"notus-library"
+],
+"slugs": [
+"notus",
+"notusid",
+"notuslib",
+"notuslibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "oakley.lili.org",
+"name": "Oakley District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"oakley",
+"oakleyid",
+"oakleylib",
+"oakleylibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "oneidacountyid.com",
+"name": "oneidacountyid",
+"cat": "none",
+"ids": [],
+"slugs": [
+"oneidacountyid",
+"oneidacountyidid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "osburn.lili.org",
+"name": "Osburn Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"osburn",
+"osburnid",
+"osburnlib",
+"osburnlibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "parma.lili.org",
+"name": "Patricia Romanko Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"parma",
+"parmalib",
+"parmalibrary",
+"patriciaromanko",
+"patriciaromankoid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "parmaschools.org",
+"name": "Parma School District 137",
+"cat": "none",
+"ids": [],
+"slugs": [
+"parma137",
+"parma137id",
+"parmaschools"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "payette.lili.org",
+"name": "payette-library",
+"cat": "hand",
+"ids": [
+"payette-library"
+],
+"slugs": [
+"payette",
+"payetteid",
+"payettelib",
+"payettelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "pfsd.com",
+"name": "post-falls-schools",
+"cat": "hand",
+"ids": [
+"post-falls-schools"
+],
+"slugs": [
+"pfsd",
+"postfallsschools",
+"postfallsschoolsid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "piercelibrary.lili.org",
+"name": "Pierce District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"pierce",
+"pierceid",
+"piercelibrary",
+"piercelibrarylib",
+"piercelibrarylibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "plummer.lili.org",
+"name": "plummer-library",
+"cat": "hand",
+"ids": [
+"plummer-library"
+],
+"slugs": [
+"plummer",
+"plummerid",
+"plummerlib",
+"plummerlibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "portoflewiston.com",
+"name": "Port of Lewiston",
+"cat": "none",
+"ids": [],
+"slugs": [
+"portlewiston",
+"portlewistonid",
+"portoflewiston"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "priestlake.lili.org",
+"name": "priest-lake-library",
+"cat": "hand",
+"ids": [
+"priest-lake-library"
+],
+"slugs": [
+"priestlake",
+"priestlakeid",
+"priestlakelib",
+"priestlakelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "pwsd.com",
+"name": "Plummer/Worley Joint School District 44",
+"cat": "none",
+"ids": [],
+"slugs": [
+"plummerworley44",
+"plummerworley44id",
+"pwsd"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "richfield.lili.org",
+"name": "Richfield District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"richfield",
+"richfieldid",
+"richfieldlib",
+"richfieldlibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "rigby.lili.org",
+"name": "Rigby City Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"rigby",
+"rigbycity",
+"rigbycityid",
+"rigbylib",
+"rigbylibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "rigginsidaho.org",
+"name": "Salmon River Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"rigginsidaho",
+"salmonriver",
+"salmonriverid"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "ririelibrary.lili.org",
+"name": "Ririe City Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"ririecity",
+"ririecityid",
+"ririelibrary",
+"ririelibrarylib",
+"ririelibrarylibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "roberts.lili.org",
+"name": "Roberts City Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"roberts",
+"robertscity",
+"robertscityid",
+"robertslib",
+"robertslibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "sandpointidaho.gov",
+"name": "Sandpoint",
+"cat": "hand",
+"ids": [
+"sandpoint"
+],
+"slugs": [
+"sandpoint",
+"sandpointid",
+"sandpointidaho"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "shoshone.lili.org",
+"name": "Shoshone Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"shoshone",
+"shoshoneid",
+"shoshonelib",
+"shoshonelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "stanley.lili.org",
+"name": "Stanley District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"stanley",
+"stanleyid",
+"stanleylib",
+"stanleylibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "stmarieslibrary.lili.org",
+"name": "St Maries Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"stmaries",
+"stmariesid",
+"stmarieslibrary",
+"stmarieslibrarylib",
+"stmarieslibrarylibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "tricommunity.lili.org",
+"name": "Benewah County District Library (Myrtle Mellen UpRiver Community Library)",
+"cat": "none",
+"ids": [],
+"slugs": [
+"benewahcountymyrtlemellenupriver",
+"benewahcountymyrtlemellenupriverid",
+"tricommunity",
+"tricommunitylib",
+"tricommunitylibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "wallace.lili.org",
+"name": "Wallace Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"wallace",
+"wallaceid",
+"wallacelib",
+"wallacelibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "wendell.lili.org",
+"name": "Sherburn Smith Memorial Library (Wendell Public Library)",
+"cat": "none",
+"ids": [],
+"slugs": [
+"sherburnsmithwendell",
+"sherburnsmithwendellid",
+"wendell",
+"wendelllib",
+"wendelllibrary"
+]
+},
+{
+"repo": "civicsid",
+"state": "id",
+"host": "wilder.lili.org",
+"name": "Wilder District Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"wilder",
+"wilderid",
+"wilderlib",
+"wilderlibrary"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "albany.k12.or.us",
+"name": "Greater Albany Public SD",
+"cat": "none",
+"ids": [],
+"slugs": [
+"albany",
+"greateralbany",
+"greateralbanyor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "aumsville.us",
+"name": "Aumsville",
+"cat": "none",
+"ids": [],
+"slugs": [
+"aumsville",
+"aumsvilleor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "bendoregon.gov",
+"name": "Bend",
+"cat": "hand",
+"ids": [
+"bend"
+],
+"slugs": [
+"bend",
+"bendor",
+"bendoregon"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "blschools.org",
+"name": "Bend-LaPine Admin SD 1",
+"cat": "none",
+"ids": [],
+"slugs": [
+"bendlapine1",
+"bendlapine1or",
+"blschools"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "buttefalls.k12.or.us",
+"name": "Butte Falls SD 91",
+"cat": "none",
+"ids": [],
+"slugs": [
+"buttefalls",
+"buttefalls91",
+"buttefalls91or"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cavejunctionoregon.us",
+"name": "Cave Junction",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cavejunction",
+"cavejunctionor",
+"cavejunctionoregon"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "ci.aurora.or.us",
+"name": "Aurora",
+"cat": "none",
+"ids": [],
+"slugs": [
+"aurora",
+"auroraor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "ci.bay-city.or.us",
+"name": "Bay City",
+"cat": "none",
+"ids": [],
+"slugs": [
+"bay-city",
+"baycity",
+"baycityor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "ci.cannon-beach.or.us",
+"name": "Cannon Beach",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cannon-beach",
+"cannonbeach",
+"cannonbeachor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "ci.gladstone.or.us",
+"name": "Gladstone",
+"cat": "none",
+"ids": [],
+"slugs": [
+"gladstone",
+"gladstoneor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "ci.independence.or.us",
+"name": "Independence Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"independence",
+"independenceor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "ci.mill-city.or.us",
+"name": "Mill City",
+"cat": "none",
+"ids": [],
+"slugs": [
+"mill-city",
+"millcity",
+"millcityor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "ci.oakridge.or.us",
+"name": "Oakridge",
+"cat": "none",
+"ids": [],
+"slugs": [
+"oakridge",
+"oakridgeor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "ci.sisters.or.us",
+"name": "Sisters",
+"cat": "none",
+"ids": [],
+"slugs": [
+"sisters",
+"sistersor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cityofchiloquin.org",
+"name": "Chiloquin",
+"cat": "none",
+"ids": [],
+"slugs": [
+"chiloquin",
+"chiloquinor",
+"cityofchiloquin"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cityofculver.net",
+"name": "Culver",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofculver",
+"culver",
+"culveror"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cityofdepoebay.org",
+"name": "Depoe Bay",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofdepoebay",
+"depoebay",
+"depoebayor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cityofdrain.org",
+"name": "Drain",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofdrain",
+"drain",
+"drainor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cityofglendaleor.com",
+"name": "Glendale",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofglendaleor",
+"glendale",
+"glendaleor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cityofhoodriver.gov",
+"name": "Hood River",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofhoodriver",
+"hoodriver",
+"hoodriveror"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cityofhubbard.org",
+"name": "Hubbard",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofhubbard",
+"hubbard",
+"hubbardor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cityoflakeside.org",
+"name": "Lakeside",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityoflakeside",
+"lakeside",
+"lakesideor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cityofmaupin.org",
+"name": "Maupin",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofmaupin",
+"maupin",
+"maupinor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cityofpilotrock.org",
+"name": "Pilot Rock Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofpilotrock",
+"pilotrock",
+"pilotrockor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cityofreedsport.org",
+"name": "Reedsport",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofreedsport",
+"reedsport",
+"reedsportor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cityofsalem.net",
+"name": "Salem Public Library",
+"cat": "hand",
+"ids": [
+"salem"
+],
+"slugs": [
+"cityofsalem",
+"salem",
+"salemor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cityofsublimity.org",
+"name": "Sublimity",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofsublimity",
+"sublimity",
+"sublimityor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "cityofwheeleror.gov",
+"name": "Wheeler",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cityofwheeleror",
+"wheeler",
+"wheeleror"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "clackesd.org",
+"name": "Clackamas ESD",
+"cat": "none",
+"ids": [],
+"slugs": [
+"clackamasesd",
+"clackamasesdor",
+"clackesd"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "coosbayor.gov",
+"name": "Coos Bay",
+"cat": "hand",
+"ids": [
+"coos-bay"
+],
+"slugs": [
+"coosbay",
+"coosbayor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "coquille.k12.or.us",
+"name": "Coquille SD 8",
+"cat": "none",
+"ids": [],
+"slugs": [
+"coquille",
+"coquille8",
+"coquille8or"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "crookcountyschools.org",
+"name": "Crook County SD",
+"cat": "none",
+"ids": [],
+"slugs": [
+"crookcounty",
+"crookcountyor",
+"crookcountyschools"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "currypubliclibrary.org",
+"name": "Curry Public Library District",
+"cat": "none",
+"ids": [],
+"slugs": [
+"curry",
+"curryor",
+"currypubliclibrary"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "dallas.k12.or.us",
+"name": "Dallas SD 2",
+"cat": "none",
+"ids": [],
+"slugs": [
+"dallas",
+"dallas2",
+"dallas2or"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "dayscreekschools.com",
+"name": "Days Creek School District 15",
+"cat": "none",
+"ids": [],
+"slugs": [
+"dayscreek15",
+"dayscreek15or",
+"dayscreekschools"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "daytonk12.org",
+"name": "Dayton SD 8",
+"cat": "none",
+"ids": [],
+"slugs": [
+"dayton8",
+"dayton8or",
+"daytonk12"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "douglascountyor.gov",
+"name": "Douglas",
+"cat": "none",
+"ids": [],
+"slugs": [
+"douglas",
+"douglascoor",
+"douglascounty",
+"douglascountyor",
+"douglasor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "douglasesd.k12.or.us",
+"name": "Douglas ESD",
+"cat": "none",
+"ids": [],
+"slugs": [
+"douglasesd",
+"douglasesdor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "eaglepnt.k12.or.us",
+"name": "Eagle Point SD 9",
+"cat": "none",
+"ids": [],
+"slugs": [
+"eaglepnt",
+"eaglepoint9",
+"eaglepoint9or"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "estacadaschools.org",
+"name": "Estacada SD 108",
+"cat": "none",
+"ids": [],
+"slugs": [
+"estacada108",
+"estacada108or",
+"estacadaschools"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "eugene-or.gov",
+"name": "Eugene Public Library",
+"cat": "hand",
+"ids": [
+"eugene"
+],
+"slugs": [
+"eugene",
+"eugene-or",
+"eugeneor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "fgsd.k12.or.us",
+"name": "Forest Grove SD 15",
+"cat": "none",
+"ids": [],
+"slugs": [
+"fgsd",
+"forestgrove15",
+"forestgrove15or"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "gastonk12.org",
+"name": "Gaston SD 511J",
+"cat": "none",
+"ids": [],
+"slugs": [
+"gaston511j",
+"gaston511jor",
+"gastonk12"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "gervaisoregon.org",
+"name": "Gervais",
+"cat": "none",
+"ids": [],
+"slugs": [
+"gervais",
+"gervaisor",
+"gervaisoregon"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "grantspass.k12.or.us",
+"name": "Grants Pass SD 7",
+"cat": "hand",
+"ids": [
+"grants-pass-sd"
+],
+"slugs": [
+"grantspass",
+"grantspass7",
+"grantspass7or"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "gresham.k12.or.us",
+"name": "Gresham-Barlow SD 10J",
+"cat": "none",
+"ids": [],
+"slugs": [
+"gresham",
+"greshambarlow10j",
+"greshambarlow10jor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "hdesd.org",
+"name": "High Desert ESD",
+"cat": "none",
+"ids": [],
+"slugs": [
+"hdesd",
+"highdesertesd",
+"highdesertesdor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "hillsboro-oregon.gov",
+"name": "Hillsboro Public Library",
+"cat": "hand",
+"ids": [
+"hillsboro"
+],
+"slugs": [
+"hillsboro",
+"hillsboro-oregon",
+"hillsboroor",
+"hillsborooregon"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "hoodriver.k12.or.us",
+"name": "Hood River County SD",
+"cat": "none",
+"ids": [],
+"slugs": [
+"hoodriver",
+"hoodrivercounty",
+"hoodrivercountyor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "jcsd.k12.or.us",
+"name": "Jefferson County SD 509J",
+"cat": "none",
+"ids": [],
+"slugs": [
+"jcsd",
+"jeffersoncounty509j",
+"jeffersoncounty509jor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "jefferson14j.com",
+"name": "Jefferson SD 14J",
+"cat": "none",
+"ids": [],
+"slugs": [
+"jefferson14j",
+"jefferson14jor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "jeffersoncountyor.gov",
+"name": "Jefferson",
+"cat": "none",
+"ids": [],
+"slugs": [
+"jefferson",
+"jeffersoncoor",
+"jeffersoncounty",
+"jeffersoncountyor",
+"jeffersonor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "jeffersonoregon.org",
+"name": "Jefferson",
+"cat": "none",
+"ids": [],
+"slugs": [
+"jefferson",
+"jeffersonor",
+"jeffersonoregon"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "jeffersonpubliclibrary.org",
+"name": "Jefferson Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"jefferson",
+"jeffersonor",
+"jeffersonpubliclibrary"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "keizerlibrary.org",
+"name": "Keizer Community Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"keizer",
+"keizerlibrary",
+"keizeror"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "lebanon.k12.or.us",
+"name": "Lebanon Community SD 9",
+"cat": "none",
+"ids": [],
+"slugs": [
+"lebanon",
+"lebanon9",
+"lebanon9or"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "library.cedarmill.org",
+"name": "Cedar Mill & Bethany Community Libraries",
+"cat": "none",
+"ids": [],
+"slugs": [
+"cedarmillbethany",
+"cedarmillbethanyor",
+"library"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "lincolncityor.gov",
+"name": "Lincoln City",
+"cat": "none",
+"ids": [],
+"slugs": [
+"lincolncity",
+"lincolncityor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "linncountyor.gov",
+"name": "Linn",
+"cat": "none",
+"ids": [],
+"slugs": [
+"linn",
+"linncoor",
+"linncounty",
+"linncountyor",
+"linnor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "losdschools.org",
+"name": "Lake Oswego SD 7J",
+"cat": "none",
+"ids": [],
+"slugs": [
+"lakeoswego7j",
+"lakeoswego7jor",
+"losdschools"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "masd91.org",
+"name": "Mt Angel SD 91",
+"cat": "none",
+"ids": [],
+"slugs": [
+"masd91",
+"mtangel91",
+"mtangel91or"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "miltfree.k12.or.us",
+"name": "Milton-Freewater Unified SD 7",
+"cat": "none",
+"ids": [],
+"slugs": [
+"miltfree",
+"miltonfreewater7",
+"miltonfreewater7or"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "nehalem.gov",
+"name": "Nehalem",
+"cat": "none",
+"ids": [],
+"slugs": [
+"nehalem",
+"nehalemor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "nssd29j.org",
+"name": "North Santiam SD 29J",
+"cat": "none",
+"ids": [],
+"slugs": [
+"northsantiam29j",
+"northsantiam29jor",
+"nssd29j"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "nwresd.org",
+"name": "Northwest Regional ESD",
+"cat": "none",
+"ids": [],
+"slugs": [
+"northwestregionalesd",
+"northwestregionalesdor",
+"nwresd"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "philomathoregon.gov",
+"name": "Philomath",
+"cat": "none",
+"ids": [],
+"slugs": [
+"philomath",
+"philomathor",
+"philomathoregon"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "philomathsd.net",
+"name": "Philomath SD 17J",
+"cat": "none",
+"ids": [],
+"slugs": [
+"philomath17j",
+"philomath17jor",
+"philomathsd"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "phoenix.k12.or.us",
+"name": "Phoenix-Talent SD 4",
+"cat": "none",
+"ids": [],
+"slugs": [
+"phoenix",
+"phoenixtalent4",
+"phoenixtalent4or"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "pleasanthill.k12.or.us",
+"name": "Pleasant Hill SD 1",
+"cat": "none",
+"ids": [],
+"slugs": [
+"pleasanthill",
+"pleasanthill1",
+"pleasanthill1or"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "redmondoregon.gov",
+"name": "Redmond",
+"cat": "hand",
+"ids": [
+"redmond"
+],
+"slugs": [
+"redmond",
+"redmondor",
+"redmondoregon"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "riverdaleschool.com",
+"name": "Riverdale SD 51J",
+"cat": "none",
+"ids": [],
+"slugs": [
+"riverdale51j",
+"riverdale51jor",
+"riverdaleschool"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "rogueriver.k12.or.us",
+"name": "Rogue River SD 35",
+"cat": "none",
+"ids": [],
+"slugs": [
+"rogueriver",
+"rogueriver35",
+"rogueriver35or"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "scappoosek12.org",
+"name": "Scappoose SD 1J",
+"cat": "none",
+"ids": [],
+"slugs": [
+"scappoose1j",
+"scappoose1jor",
+"scappoosek12"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "sciooregon.gov",
+"name": "Scio Public Library",
+"cat": "none",
+"ids": [],
+"slugs": [
+"scio",
+"scioor",
+"sciooregon"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "sprayoregon.us",
+"name": "Spray",
+"cat": "none",
+"ids": [],
+"slugs": [
+"spray",
+"sprayor",
+"sprayoregon"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "springfield.k12.or.us",
+"name": "Springfield SD 19",
+"cat": "hand",
+"ids": [
+"springfield-public-schools"
+],
+"slugs": [
+"springfield",
+"springfield19",
+"springfield19or"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "sthelens.k12.or.us",
+"name": "St Helens SD 502",
+"cat": "none",
+"ids": [],
+"slugs": [
+"sthelens",
+"sthelens502",
+"sthelens502or"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "tigard-or.gov",
+"name": "Tigard Public Library",
+"cat": "hand",
+"ids": [
+"tigard"
+],
+"slugs": [
+"tigard",
+"tigard-or",
+"tigardor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "tillamookor.gov",
+"name": "Tillamook",
+"cat": "none",
+"ids": [],
+"slugs": [
+"tillamook",
+"tillamookor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "wesd.org",
+"name": "Willamette ESD",
+"cat": "none",
+"ids": [],
+"slugs": [
+"wesd",
+"willametteesd",
+"willametteesdor"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "wlwv.k12.or.us",
+"name": "West Linn-Wilsonville SD",
+"cat": "none",
+"ids": [],
+"slugs": [
+"westlinnwilsonville",
+"westlinnwilsonvilleor",
+"wlwv"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "woodburnsd.org",
+"name": "Woodburn SD 103",
+"cat": "none",
+"ids": [],
+"slugs": [
+"woodburn103",
+"woodburn103or",
+"woodburnsd"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "ycsd.k12.or.us",
+"name": "Yamhill Carlton SD 1",
+"cat": "none",
+"ids": [],
+"slugs": [
+"yamhillcarlton1",
+"yamhillcarlton1or",
+"ycsd"
+]
+},
+{
+"repo": "civicsor",
+"state": "or",
+"host": "yoncalla.k12.or.us",
+"name": "Yoncalla SD 32",
+"cat": "none",
+"ids": [],
+"slugs": [
+"yoncalla",
+"yoncalla32",
+"yoncalla32or"
+]
+}
+]
