@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:54:44-08:00",
+ "generated": "2026-12-19T00:58:48-08:00",
  "house": [
   {
    "week": "2026-12-14",
@@ -1125,6 +1125,21 @@
    "docket": "VA-2026-VBA-0463"
   },
   {
+   "id": "2026-25906",
+   "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+   "topic": "energy",
+   "agencies": [
+    "Energy Department"
+   ],
+   "abstract": "The Department of Energy (\"DOE\" or in context, \"the Department\") proposes to update its regulations for occupational radiation protection to enable risk-informed, mission-driven radiation protection. The revisions would ensure that DOE's occupational radiation protection program continues to protect workers and members of the public in a controlled area where a DOE activity is conducted while aligning the program with current scientific understanding and DOE's mission to foster nuclear innovation and technologies. The proposal would eliminate reference to the \"as low as reasonably achievable\" ",
+   "closes": "2027-01-20",
+   "published": "2026-12-21",
+   "comment_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+   "significant": false,
+   "docket": "DOE-HQ-2025-0244"
+  },
+  {
    "id": "2026-21669",
    "title": "Hazard Analysis and Risk-Based Preventive Controls for Human Food; Draft Guidance for Industry; Availability",
    "topic": "health",
@@ -1235,6 +1250,22 @@
    "docket": "FDA-2026-N-3565"
   },
   {
+   "id": "2026-25892",
+   "title": "Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans",
+   "topic": "food",
+   "agencies": [
+    "Agriculture Department",
+    "Food and Nutrition Administration"
+   ],
+   "abstract": "The USDA Food and Nutrition Administration is extending the public comment period for the proposed rule, \"Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans,\" which was published in the Federal Register on December 4, 2026, at 91 FR 79788. This action extends the public comment period by 30 days from January 4, 2027, to February 2, 2027, after considering requests to allow additional time for interested parties to submit comments on the proposed rule.",
+   "closes": "2027-02-02",
+   "published": "2026-12-21",
+   "comment_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25892/child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for",
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25892/child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for",
+   "significant": true,
+   "docket": ""
+  },
+  {
    "id": "2026-25439",
    "title": "Amendments to the Final Rule Regarding the List of Bulk Drug Substances That Can Be Used To Compound Drug Products in Accordance With Section 503A of the Federal Food, Drug, and Cosmetic Act",
    "topic": "health",
@@ -1251,6 +1282,21 @@
    "docket": "FDA-2018-N-4845"
   },
   {
+   "id": "2026-26064",
+   "title": "Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household",
+   "topic": "retirement",
+   "agencies": [
+    "Social Security Administration"
+   ],
+   "abstract": "We propose to revise our Supplemental Security Income (SSI) regulations to remove needs-based payments under the Refugee Act of 1980 (Refugee Act) from the list of public income-maintenance (PIM) payments under our definition of a Public Assistance (PA) household. We are proposing this change to our regulations due to: significant changes in Refugee Cash Assistance (RCA), which have created operational challenges for us when applying our PA household policy and increased the risk of improper SSI payments; the fact that very few PA households are based on one household member's receipt of RCA; ",
+   "closes": "2027-02-19",
+   "published": "2026-12-21",
+   "comment_url": "https://www.federalregister.gov/documents/2026/12/21/2026-26064/removal-of-needs-based-refugee-act-assistance-from-the-list-of-public-income-maintenance-payments-in",
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-26064/removal-of-needs-based-refugee-act-assistance-from-the-list-of-public-income-maintenance-payments-in",
+   "significant": false,
+   "docket": "SSA-2026-1123"
+  },
+  {
    "id": "2026-22273",
    "title": "Infant Formula Nutrient Requirements",
    "topic": "health",
@@ -1265,6 +1311,22 @@
    "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22273/infant-formula-nutrient-requirements",
    "significant": false,
    "docket": "FDA-2026-N-10832"
+  },
+  {
+   "id": "2026-25972",
+   "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
+   "topic": "health",
+   "agencies": [
+    "Health and Human Services Department",
+    "Food and Drug Administration"
+   ],
+   "abstract": "The Food and Drug Administration (FDA, Agency, or we) is proposing to amend the regulations governing the conduct of clinical investigations of drugs and biological products. If finalized, the proposed rule will revise the responsibilities of sponsors and clinical investigators to reflect the modern clinical research ecosystem with a focus on the quality of clinical investigations. The proposed rule is intended to help ensure the rights, safety, and welfare of participants and the reliability of clinical investigation results while facilitating innovation and efficiency in the conduct of those",
+   "closes": "2027-03-22",
+   "published": "2026-12-21",
+   "comment_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
+   "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
+   "significant": false,
+   "docket": "FDA-2026-N-14105"
   }
  ],
  "comments_partial": []
