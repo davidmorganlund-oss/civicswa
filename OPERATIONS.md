@@ -35,7 +35,7 @@ server, database or paid service.
 - **Link check** (`.github/workflows/links.yml`, `pipeline/links.py`) runs Mondays and on
   demand. It opens every outside link in the pages, guides and `site/data/local.json`
   and lists clear failures (404, 410, or no answer) in the run summary. Blocks
-  (403, 429) are not counted as broken. robots.txt is not consulted.
+  (403, 429) and robots.txt exclusions are not counted as broken.
 - **Quiet calendars:** a calendar that answers but lists no meetings is marked "quiet".
   After 14 quiet nights in a row it is added to the same issue, because that usually
   means the site changed its layout or moved its calendar. If a source really is
@@ -64,14 +64,15 @@ Community, PrimeGov, Granicus agenda feeds, GovAccess, Apptegy school sites,
 iCalendar feeds (Google Calendar, WordPress, Finalsite), BiblioCommons library events,
 and published standing schedules (`type: schedule`).
 
-robots.txt: every reader ignores robot exclusions, every time (David, December 19,
-2026; `respect_robots: false` in `state.yml`). Calendars, agenda files, agenda APIs
-and the link check all read pages whatever a site's robots.txt says. Sites whose
-servers actually refuse our reader (BoardDocs, a 403 or a bot wall) still can't be
-read, so those bodies are linked instead. Setting `respect_robots` back to `true`
-or `agendas` would restore the old check: a blocked source then shows as a link
-(state "link" in status.json), a "More meetings in …" box on the calendar and a
-line on the coverage page.
+Rules we keep: respect sites that block automated readers or ask them to stay out
+(BoardDocs, robots.txt), and link to their pages instead. Exception: CivicWeb and
+Diligent Community portals are read even though their robots.txt disallows
+automated readers (David decided this November 30, 2026, matching CivicsOR and
+CivicsID; it reached CivicsWA December 5). Each meeting links to its page on the
+portal, where the agenda and packet are posted. To go back to links only, pass
+`robots=True` in `fetch_civicweb`: a blocked portal then shows as a link (state
+"link" in status.json), a "More meetings in …" box on the calendar and a line on
+the coverage page.
 Removed for that reason: Normandy Park (its events feed began refusing our reader in
 November 2026).
 

@@ -7,8 +7,8 @@ the ones that are clearly broken, so moved pages get fixed.
 
 Only clear failures count as broken: 404 or 410, or a site that doesn't
 answer at all. 401, 403, 429 and 5xx usually mean a bot block or a busy
-server, so they are not listed. robots.txt is not consulted: every Civics
-reader ignores robot exclusions (David Lund, 2026-12-19).
+server, so they are not listed. Pages a site's robots.txt asks automated
+readers to stay out of are skipped.
 """
 from __future__ import annotations
 
@@ -17,6 +17,7 @@ import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib import robotparser
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -25,6 +26,7 @@ UA = "CivicsWA/0.1 (BarNone nonprofit civic calendar; link check; contact admin@
 HREF = re.compile(r'href="(https?://[^"#]+)"')
 JS_URL = re.compile(r"url: '(https?://[^']+)'")
 SKIP_HOSTS = {"civicswa.org", "www.civicswa.org"}
+_robots: dict[str, robotparser.RobotFileParser | None] = {}
 
 
 def site_links() -> list[str]:
@@ -48,8 +50,26 @@ def site_links() -> list[str]:
     return sorted(u for u in urls if urlsplit(u).hostname not in SKIP_HOSTS)
 
 
+def allowed(url: str) -> bool:
+    """False when the site's robots.txt asks automated readers to stay out."""
+    parts = urlsplit(url)
+    base = f"{parts.scheme}://{parts.netloc}"
+    if base not in _robots:
+        import requests
+        parser = robotparser.RobotFileParser()
+        try:
+            r = requests.get(base + "/robots.txt", headers={"User-Agent": UA}, timeout=15)
+            parser.parse(r.text.splitlines() if r.status_code == 200 else [])
+        except Exception:
+            parser.parse([])
+        _robots[base] = parser
+    return _robots[base].can_fetch(UA, url)
+
+
 def check(url: str) -> tuple[str, int, str]:
     import requests
+    if not allowed(url):
+        return url, -1, "robots"
     try:
         r = requests.get(url, headers={"User-Agent": UA}, timeout=20, allow_redirects=True, stream=True)
         r.close()
