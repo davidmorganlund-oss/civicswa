@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-18T23:20:33-08:00</updated>
+  <updated>2026-12-19T00:04:55-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:00bc16b66043:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-17 18:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.toledowa.us/Calendar.aspx"/>
+    <summary>City of Toledo · 2027-02-17 18:00 (PT) · City Hall - 130 N Second Street Toledo WA 98591</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:703be49ad4ef:new</id>
+    <title>New meeting: School Board Workshop (2027-02-17 16:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.onysd.wednet.edu/page/board-of-directors/"/>
+    <summary>Onalaska School District · 2027-02-17 16:30 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:7cbfad54d1ce:cancelled</id>
     <title>Cancelled: Planning Commission Meeting (2026-12-21 18:00)</title>

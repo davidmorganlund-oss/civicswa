@@ -4,7 +4,20 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-18T23:20:33-08:00</updated>
+  <updated>2026-12-19T00:04:55-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicswa.org,2026:9893b652c93f:new</id>
+    <title>New meeting: Agricultural Resources Committee (2027-02-17 16:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://sanjuancowa.portal.civicclerk.com/event/4108/overview"/>
+    <summary>San Juan County · 2027-02-17 16:00 (PT) · 55 Second Street, Small Legislative Conference Room, Friday Harbor</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:58bfc8b74780:new</id>
+    <title>New meeting: Board of Health (2027-02-17 11:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://sanjuancowa.portal.civicclerk.com/event/3971/overview"/>
+    <summary>San Juan County · 2027-02-17 11:30 (PT) · Legislative Hearing Room, Friday Harbor</summary>
+  </entry>
 </feed>

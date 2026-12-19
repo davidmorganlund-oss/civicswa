@@ -4,7 +4,27 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-18T23:20:33-08:00</updated>
+  <updated>2026-12-19T00:04:55-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicswa.org,2026:557394b6cd67:new</id>
+    <title>New meeting: City Council (Third Wednesday) (2027-02-17 19:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://granitefallswa.portal.civicclerk.com/event/2155/overview"/>
+    <summary>City of Granite Falls · 2027-02-17 19:00 (PT) · 215 S Granite Ave., PO Box 1440, Granite Falls</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:609ebd88b802:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-17 18:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://lakestevenswa.portal.civicclerk.com/event/927/overview"/>
+    <summary>City of Lake Stevens · 2027-02-17 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:fa5d55f42ad9:new</id>
+    <title>New meeting: Civil Service - Third Wednesday (2027-02-17 09:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://marysvillewa.portal.civicclerk.com/event/208/overview"/>
+    <summary>City of Marysville · 2027-02-17 09:30 (PT) · 501 Delta Avenue, Council Chambers 2nd Floor, Marysville</summary>
+  </entry>
 </feed>
