@@ -81,6 +81,8 @@
     return node;
   }
   function safeUrl(url) { return /^https?:\/\//i.test(url || '') ? url : ''; }
+  // Links the page builds itself: web, email, calendar download, or a page on this site.
+  function safeHref(url) { url = String(url || ''); return /^(https?:\/\/|mailto:|data:text\/calendar[;,])/i.test(url) || !/^[a-z][a-z0-9+.-]*:/i.test(url) ? url : ''; }
 
   // Event times arrive as local Pacific wall-clock ISO strings; read the parts
   // directly so the page shows Olympia time wherever the visitor is.
@@ -285,7 +287,7 @@
     var actions = el('p', 'actions');
     var link = function (href, text, download, cls) {
       var a = el('a', cls || null, text);
-      a.href = href;
+      a.href = safeHref(href);
       a.setAttribute('aria-label', text + ': ' + e.title + ', ' + dayLabel(p));
       if (download) a.download = download; else a.rel = 'noopener';
       actions.appendChild(a);
@@ -396,8 +398,8 @@
     // One county is the useful subscription. With no county picked, offer the
     // Legislature, which matters to everyone.
     var sub = $('subscribe'), connected = state.county && (!state.connected || state.connected[state.county]);
-    sub.href = BASE + 'data/ics/' + (connected ? slug(state.county) : 'statewide') + '.ics';
-    if ($('feed')) $('feed').href = BASE + 'data/feeds/' + (connected ? slug(state.county) : 'statewide') + '.xml';
+    sub.href = BASE + 'data/ics/' + encodeURIComponent(connected ? slug(state.county) : 'statewide') + '.ics';
+    if ($('feed')) $('feed').href = BASE + 'data/feeds/' + encodeURIComponent(connected ? slug(state.county) : 'statewide') + '.xml';
     sub.textContent = connected ? (LANG === 'es' ? 'Suscribirse a las reuniones del condado de ' + state.county : 'Subscribe to ' + state.county + ' County meetings') : T('Subscribe to State Legislature committee meetings');
     $('subscribe-text').textContent = connected
       ? (LANG === 'es' ? 'Suscríbase una vez y las reuniones del condado de ' + state.county + ' aparecerán en la aplicación de calendario que ya usa.'
@@ -559,7 +561,7 @@
     var box = el('div', 'card notice-card');
     box.appendChild(el('h3', null, LANG === 'es' ? 'Todavía no podemos leer el calendario de reuniones del condado de ' + c : 'We can’t read ' + c + ' County’s meeting calendar yet'));
     box.appendChild(el('p', null, T('The county posts its meetings and agendas on its own website. Until we can add them here, that’s the place to check.')));
-    var href = info.meetings || info.site;
+    var href = safeUrl(info.meetings) || safeUrl(info.site);
     if (href) {
       var a = el('a', 'link', LANG === 'es' ? 'Reuniones y agendas del condado de ' + c : c + ' County meetings and agendas');
       a.href = href; a.rel = 'noopener';
