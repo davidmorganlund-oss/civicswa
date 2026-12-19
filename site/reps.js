@@ -408,6 +408,32 @@
     out.appendChild(fed);
   }
 
+  // Above the results, as on CivicsID and CivicsOR: from election day until a
+  // few weeks after the last swearing-in, a note names the dates. Update after
+  // each general election (county officers January 1, RCW 29A.60.280; the
+  // Legislature the second Monday of January).
+  var TERMS = { election: '2026-11-03', county: COUNTY_TERM, legislature: NEW_TERM.legislature, until: '2027-02-08' };
+  function pacificToday() {
+    try { return new Date().toLocaleDateString('en-CA', { timeZone: 'America/Los_Angeles' }); } catch (e) {}
+    var d = new Date();
+    return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  }
+  function termBanner(today) {
+    if (today < TERMS.election || today >= TERMS.until) return '';
+    if (today < TERMS.county) return L('County officers elected in November take office January 1, 2027, and new state legislators on January 11, 2027. Until then, the people now in office are still serving.',
+      'Los funcionarios del condado elegidos en noviembre asumen el cargo el 1 de enero de 2027, y los legisladores estatales nuevos el 11 de enero de 2027. Hasta entonces, siguen en funciones quienes ocupan los cargos ahora.');
+    if (today < TERMS.legislature) return L('County officers elected in November took office January 1, 2027. New state legislators take office January 11, 2027; until then, the current members are still serving.',
+      'Los funcionarios del condado elegidos en noviembre asumieron el cargo el 1 de enero de 2027. Los legisladores estatales nuevos asumen el cargo el 11 de enero de 2027; hasta entonces, siguen en funciones los miembros actuales.');
+    return L('New state legislators took office January 11, 2027. Phone numbers and emails for new members appear once the Legislature publishes them, so confirm with the Legislature before you call.',
+      'Los legisladores estatales nuevos asumieron el cargo el 11 de enero de 2027. Los teléfonos y correos de los miembros nuevos aparecen cuando la Legislatura los publica, así que confirme con la Legislatura antes de llamar.');
+  }
+  var banner = termBanner(pacificToday());
+  if (banner) {
+    var termP = el('p', 'term-note', banner);
+    termP.setAttribute('role', 'note');
+    $('results').parentNode.insertBefore(termP, $('results'));
+  }
+
   $('lookup').addEventListener('submit', function (ev) {
     ev.preventDefault();
     var address = $('address').value.trim();

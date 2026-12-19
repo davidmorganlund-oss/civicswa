@@ -15,6 +15,9 @@
     'On the agenda': 'En la agenda', 'Read the agenda': 'Ver la agenda', 'Details from the host': 'Detalles del organizador',
     'Add to my calendar': 'Agregar a mi calendario', 'Testify or sign in': 'Testificar o registrar su opinión (en inglés)',
     'How to take part': 'Cómo participar', 'Copy link': 'Copiar enlace', 'Link copied': 'Enlace copiado',
+    'Pacific': 'Pacífico', 'Usually meets': 'Reunión habitual', 'Report a problem': 'Reportar un problema',
+    'CivicsWA: problem with a meeting listing': 'CivicsWA: problema con una reunión',
+    'What looks wrong (time moved, cancelled, wrong place, something else)?': '¿Qué está mal (cambió la hora, se canceló, lugar equivocado, otra cosa)?',
     'Copy this link:': 'Copie este enlace:', 'Open link': 'Abrir enlace', 'Meeting link': 'Enlace de la reunión', 'Hide cancelled meetings': 'Ocultar reuniones canceladas',
     'Subscribe to State Legislature committee meetings': 'Suscribirse a las reuniones de comités de la Legislatura',
     'Pick your county above to subscribe to its meetings. Or follow the Legislature’s committee meetings in your own calendar app.':
@@ -243,13 +246,17 @@
     var closed = closedKind(e);
     var art = el('article', 'event' + (e.cancelled ? ' is-cancelled' : '') + (closed === 'closed' ? ' is-closed' : '') + (state.focus === e.id ? ' is-focus' : ''));
     art.id = 'm-' + e.id;
-    art.appendChild(el('div', 'when', e.all_day ? T('Time not listed') : clock(p)));
+    // The time, with its zone under it as on CivicsID and CivicsOR (all of
+    // Washington is on Pacific time).
+    var when = el('div', 'when', e.all_day ? T('Time not listed') : clock(p));
+    if (!e.all_day) when.appendChild(el('small', null, T('Pacific')));
+    art.appendChild(when);
 
     var what = el('div', 'what');
     what.appendChild(el('span', 'tag' + (e.cancelled ? ' cancelled' : ''), e.cancelled ? T('Cancelled') : T(LABELS[e.category] || 'Other')));
     if (!e.cancelled && closed) what.appendChild(el('span', 'tag closed', T(closed === 'closed' ? 'Closed to the public' : 'Includes a closed session')));
-    var scheduled = (e.note || '').indexOf(SCHEDULE_PREFIX) === 0;
-    if (!e.cancelled && scheduled) what.appendChild(el('span', 'tag schedule', T('Regular schedule: confirm first')));
+    var scheduled = e.regular || (e.note || '').indexOf(SCHEDULE_PREFIX) === 0;
+    if (!e.cancelled && scheduled) what.appendChild(el('span', 'tag schedule', T('Usually meets')));
     what.appendChild(el('h3', null, e.title));
     what.appendChild(el('p', 'meta', e.host + (e.location ? ' · ' + e.location : '')));
     if (e.highlights && e.highlights.length) {
@@ -273,10 +280,11 @@
       what.appendChild(el('p', 'note quiet-note', T('Agenda not posted here yet. Check back closer to the date.')));
     }
 
-    // The links sit on one row under the text; "Copy link" is the small one at the end.
+    // The links sit on one row under the text; "Copy link" and "Report a
+    // problem" are the small ones at the end.
     var actions = el('p', 'actions');
-    var link = function (href, text, download) {
-      var a = el('a', null, text);
+    var link = function (href, text, download, cls) {
+      var a = el('a', cls || null, text);
       a.href = href;
       a.setAttribute('aria-label', text + ': ' + e.title + ', ' + dayLabel(p));
       if (download) a.download = download; else a.rel = 'noopener';
@@ -298,6 +306,10 @@
       else prompt(T('Copy this link:'), url);
     });
     actions.appendChild(share);
+    // A prefilled email to BarNone, so clerks and residents can flag a change.
+    var body = T('What looks wrong (time moved, cancelled, wrong place, something else)?') + '\n\n\n----\n' + e.title + '\n' + dayLabel(p) +
+      (e.all_day ? '' : ', ' + clock(p)) + '\n' + (e.host || '') + '\nSource: ' + (e.source || '') + (safeUrl(e.url) ? '\n' + e.url : '');
+    link('mailto:admin@barnoneinc.org?subject=' + encodeURIComponent(T('CivicsWA: problem with a meeting listing')) + '&body=' + encodeURIComponent(body), T('Report a problem'), null, 'report');
     what.appendChild(actions);
     art.appendChild(what);
     return art;
@@ -385,6 +397,7 @@
     // Legislature, which matters to everyone.
     var sub = $('subscribe'), connected = state.county && (!state.connected || state.connected[state.county]);
     sub.href = BASE + 'data/ics/' + (connected ? slug(state.county) : 'statewide') + '.ics';
+    if ($('feed')) $('feed').href = BASE + 'data/feeds/' + (connected ? slug(state.county) : 'statewide') + '.xml';
     sub.textContent = connected ? (LANG === 'es' ? 'Suscribirse a las reuniones del condado de ' + state.county : 'Subscribe to ' + state.county + ' County meetings') : T('Subscribe to State Legislature committee meetings');
     $('subscribe-text').textContent = connected
       ? (LANG === 'es' ? 'Suscríbase una vez y las reuniones del condado de ' + state.county + ' aparecerán en la aplicación de calendario que ya usa.'
