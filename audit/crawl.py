@@ -167,6 +167,7 @@ def crawl():
         br = pw.chromium.launch()
         desk = br.new_context(viewport={"width": 1280, "height": 900}, user_agent=BROWSER_UA,
                               service_workers="block")
+        axectx = br.new_context(viewport={"width": 1280, "height": 900}, bypass_csp=True, service_workers="block")
         mob = br.new_context(**pw.devices["iPhone 13"], service_workers="block")
         while queue:
             url = queue.pop(0)
@@ -189,16 +190,23 @@ def crawl():
                 rec["final_url"] = pg.url
                 pg.wait_for_timeout(800)
                 info = pg.evaluate(PAGE_JS)
-                pg.add_script_tag(content=AXE)
-                ax = pg.evaluate("""async () => { const r = await axe.run(document, {runOnly: {type: 'tag', values: ['wcag2a','wcag2aa','wcag21a','wcag21aa']}});
-                    return r.violations.map(v => ({id: v.id, impact: v.impact, help: v.help, count: v.nodes.length,
-                       targets: v.nodes.slice(0,4).map(n => n.target.join(' ')), summary: (v.nodes[0]||{}).failureSummary ? v.nodes[0].failureSummary.slice(0,300) : ''})) }""")
-                rec["axe"] = ax
                 rec.update({k: v for k, v in info.items() if k not in ("links", "res", "ids")})
                 rec["links"] = info["links"]; rec["ids"] = info["ids"]; rec["res"] = [r for r in info["res"] if r]
             except Exception as e:
                 rec["error"] = repr(e)[:300]
             pg.close()
+            # accessibility: separate page that ignores the site's CSP so axe can load
+            ap = axectx.new_page()
+            try:
+                ap.goto(url, wait_until="networkidle", timeout=45000)
+                ap.wait_for_timeout(800)
+                ap.evaluate(AXE)
+                rec["axe"] = ap.evaluate("""async () => { const r = await axe.run(document, {runOnly: {type: 'tag', values: ['wcag2a','wcag2aa','wcag21a','wcag21aa']}});
+                    return r.violations.map(v => ({id: v.id, impact: v.impact, help: v.help, count: v.nodes.length,
+                       targets: v.nodes.slice(0,4).map(n => n.target.join(' ')), summary: (v.nodes[0]||{}).failureSummary ? v.nodes[0].failureSummary.slice(0,300) : ''})) }""")
+            except Exception as e:
+                rec["axe_error"] = repr(e)[:300]
+            ap.close()
             # phone
             mp = mob.new_page()
             merr = []
