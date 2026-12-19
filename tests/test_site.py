@@ -53,5 +53,8 @@ def test_link_check_lists_and_judges():
     assert urls and all(u.startswith(("http://", "https://")) for u in urls)
     from urllib.parse import urlparse
     assert not any(urlparse(u).hostname in ("civicswa.org", "www.civicswa.org") for u in urls)
-    out = links.broken([("a", 404, ""), ("b", 403, ""), ("c", 0, "ConnectionError"), ("d", 0, "ReadTimeout"), ("e", -1, "robots")])
-    assert out == ["- Broken (404): a", "- Broken (ConnectionError): c"]
+    # Only 404, 410 or a host name that no longer exists counts as broken. A bot
+    # check, a dropped connection or a timeout still opens for people.
+    out = links.broken([("a", 404, ""), ("b", 403, "bot-check"), ("c", 0, "dropped"), ("d", 0, "ReadTimeout"),
+                        ("e", 410, ""), ("f", 0, "DNS")])
+    assert out == ["- Broken (404): a", "- Broken (410): e", "- Broken (site no longer exists): f"]
