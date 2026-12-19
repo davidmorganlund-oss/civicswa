@@ -1,0 +1,704 @@
+{
+ "site": "civicsor.org",
+ "calendar": {
+  "en/desktop": {
+   "initial_items": 18,
+   "list_text": "MONDAY, DECEMBER 21\n5:30 PM\nPACIFIC\nCouncils and commissions\nDecember 2026 Fair Board Meeting\n\nCrook County \u00b7 1280 S. Main St., Prineville\n\nON THE AGENDA\n\nFair Applicant Discussion\nFairgrounds Leadership Transition- Will Van Vector\nState of Oregon Horse Racing Grant Update- Larry Blanton\n\nPublic Notice Crook County Fair Board Regular Meeting Crook County Fair Board will hold its scheduled Regular ",
+   "heading": "This week across Oregon",
+   "updated": "Last refreshed December 18, 2026.",
+   "counties": {
+    "Multnomah": {
+     "items": 0,
+     "cities": 5,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Corbett": 0,
+      "Fairview": 0,
+      "Gresham": 0,
+      "Portland": 0,
+      "Troutdale": 0
+     }
+    },
+    "Washington": {
+     "items": 3,
+     "cities": 7,
+     "empty_text": null,
+     "city_items": {
+      "Beaverton": 2,
+      "Cornelius": 1,
+      "Forest Grove": 1,
+      "Hillsboro": 1,
+      "Sherwood": 1,
+      "Tigard": 2,
+      "Tualatin": 1
+     }
+    },
+    "Clackamas": {
+     "items": 3,
+     "cities": 6,
+     "empty_text": null,
+     "city_items": {
+      "Canby": 1,
+      "Happy Valley": 1,
+      "Lake Oswego": 1,
+      "Milwaukie": 1,
+      "Oregon City": 2,
+      "Wilsonville": 2
+     }
+    },
+    "Baker": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {}
+    },
+    "Benton": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Corvallis": 1
+     }
+    },
+    "Clatsop": {
+     "items": 1,
+     "cities": 3,
+     "empty_text": null,
+     "city_items": {
+      "Gearhart": 0,
+      "Seaside": 0,
+      "Warrenton": 1
+     }
+    },
+    "Columbia": {
+     "items": 0,
+     "cities": 2,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Scappoose": 0,
+      "St. Helens": 0
+     }
+    },
+    "Coos": {
+     "items": 0,
+     "cities": 3,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Bandon": 0,
+      "Coos Bay": 0,
+      "Coquille": 0
+     }
+    },
+    "Crook": {
+     "items": 10,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Prineville": 10
+     }
+    },
+    "Curry": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Brookings": 0
+     }
+    },
+    "Deschutes": {
+     "items": 3,
+     "cities": 3,
+     "empty_text": null,
+     "city_items": {
+      "Bend": 1,
+      "La Pine": 1,
+      "Redmond": 1
+     }
+    },
+    "Douglas": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Roseburg": 0
+     }
+    },
+    "Gilliam": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Grant": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Harney": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Hood River": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {}
+    },
+    "Jackson": {
+     "items": 8,
+     "cities": 5,
+     "empty_text": null,
+     "city_items": {
+      "Ashland": 2,
+      "Central Point": 1,
+      "Jacksonville": 0,
+      "Medford": 0,
+      "Talent": 5
+     }
+    },
+    "Jefferson": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Madras": 1
+     }
+    },
+    "Josephine": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Grants Pass": 1
+     }
+    },
+    "Klamath": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Klamath Falls": 1
+     }
+    },
+    "Lake": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {}
+    },
+    "Lane": {
+     "items": 4,
+     "cities": 6,
+     "empty_text": null,
+     "city_items": {
+      "Creswell": 1,
+      "Eugene": 1,
+      "Florence": 0,
+      "Junction City": 0,
+      "Springfield": 1,
+      "Veneta": 1
+     }
+    },
+    "Lincoln": {
+     "items": 1,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Toledo": 1,
+      "Yachats": 0
+     }
+    },
+    "Linn": {
+     "items": 4,
+     "cities": 5,
+     "empty_text": null,
+     "city_items": {
+      "Albany": 1,
+      "Lebanon": 0,
+      "Lyons": 1,
+      "Millersburg": 0,
+      "Sweet Home": 2
+     }
+    },
+    "Malheur": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Marion": {
+     "items": 6,
+     "cities": 3,
+     "empty_text": null,
+     "city_items": {
+      "Keizer": 5,
+      "Salem": 0,
+      "Woodburn": 1
+     }
+    },
+    "Morrow": {
+     "items": 0,
+     "cities": 2,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Boardman": 0,
+      "Irrigon": 0
+     }
+    },
+    "Polk": {
+     "items": 2,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Dallas": 1,
+      "Independence": 1
+     }
+    },
+    "Sherman": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Tillamook": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Rockaway Beach": 0
+     }
+    },
+    "Umatilla": {
+     "items": 0,
+     "cities": 2,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Hermiston": 0,
+      "Pendleton": 0
+     }
+    },
+    "Union": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "La Grande": 0
+     }
+    },
+    "Wallowa": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {}
+    },
+    "Wasco": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "The Dalles": 0
+     }
+    },
+    "Wheeler": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Yamhill": {
+     "items": 4,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "McMinnville": 3,
+      "Newberg": 2
+     }
+    }
+   },
+   "search_school": 0,
+   "search_council": 11,
+   "search_housing": 0
+  },
+  "en/phone": {
+   "initial_items": 18,
+   "list_text": "MONDAY, DECEMBER 21\n5:30 PM\nPACIFIC\nCouncils and commissions\nDecember 2026 Fair Board Meeting\n\nCrook County \u00b7 1280 S. Main St., Prineville\n\nON THE AGENDA\n\nFair Applicant Discussion\nFairgrounds Leadership Transition- Will Van Vector\nState of Oregon Horse Racing Grant Update- Larry Blanton\n\nPublic Notice Crook County Fair Board Regular Meeting Crook County Fair Board will hold its scheduled Regular ",
+   "heading": "This week across Oregon",
+   "updated": "Last refreshed December 18, 2026.",
+   "counties": {},
+   "search_school": 63,
+   "search_council": 554,
+   "search_housing": 6
+  },
+  "es/desktop": {
+   "initial_items": 18,
+   "list_text": "LUNES, 21 DE DICIEMBRE\n5:30 PM\nPAC\u00cdFICO\nConcejos y comisiones\nDecember 2026 Fair Board Meeting\n\nCrook County \u00b7 1280 S. Main St., Prineville\n\nEN LA AGENDA\n\nFair Applicant Discussion\nFairgrounds Leadership Transition- Will Van Vector\nState of Oregon Horse Racing Grant Update- Larry Blanton\n\nPublic Notice Crook County Fair Board Regular Meeting Crook County Fair Board will hold its scheduled Regular ",
+   "heading": "Esta semana en todo Oregon",
+   "updated": "\u00daltima actualizaci\u00f3n: 18 de diciembre de 2026.",
+   "counties": {
+    "Multnomah": {
+     "items": 0,
+     "cities": 5,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Corbett": 0,
+      "Fairview": 0,
+      "Gresham": 0,
+      "Portland": 0,
+      "Troutdale": 0
+     }
+    },
+    "Washington": {
+     "items": 3,
+     "cities": 7,
+     "empty_text": null,
+     "city_items": {
+      "Beaverton": 2,
+      "Cornelius": 1,
+      "Forest Grove": 1,
+      "Hillsboro": 1,
+      "Sherwood": 1,
+      "Tigard": 2,
+      "Tualatin": 1
+     }
+    },
+    "Clackamas": {
+     "items": 3,
+     "cities": 6,
+     "empty_text": null,
+     "city_items": {
+      "Canby": 1,
+      "Happy Valley": 1,
+      "Lake Oswego": 1,
+      "Milwaukie": 1,
+      "Oregon City": 2,
+      "Wilsonville": 2
+     }
+    },
+    "Baker": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {}
+    },
+    "Benton": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Corvallis": 1
+     }
+    },
+    "Clatsop": {
+     "items": 1,
+     "cities": 3,
+     "empty_text": null,
+     "city_items": {
+      "Gearhart": 0,
+      "Seaside": 0,
+      "Warrenton": 1
+     }
+    },
+    "Columbia": {
+     "items": 0,
+     "cities": 2,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Scappoose": 0,
+      "St. Helens": 0
+     }
+    },
+    "Coos": {
+     "items": 0,
+     "cities": 3,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Bandon": 0,
+      "Coos Bay": 0,
+      "Coquille": 0
+     }
+    },
+    "Crook": {
+     "items": 10,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Prineville": 10
+     }
+    },
+    "Curry": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Brookings": 0
+     }
+    },
+    "Deschutes": {
+     "items": 3,
+     "cities": 3,
+     "empty_text": null,
+     "city_items": {
+      "Bend": 1,
+      "La Pine": 1,
+      "Redmond": 1
+     }
+    },
+    "Douglas": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Roseburg": 0
+     }
+    },
+    "Gilliam": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Grant": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Harney": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Hood River": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {}
+    },
+    "Jackson": {
+     "items": 8,
+     "cities": 5,
+     "empty_text": null,
+     "city_items": {
+      "Ashland": 2,
+      "Central Point": 1,
+      "Jacksonville": 0,
+      "Medford": 0,
+      "Talent": 5
+     }
+    },
+    "Jefferson": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Madras": 1
+     }
+    },
+    "Josephine": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Grants Pass": 1
+     }
+    },
+    "Klamath": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Klamath Falls": 1
+     }
+    },
+    "Lake": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {}
+    },
+    "Lane": {
+     "items": 4,
+     "cities": 6,
+     "empty_text": null,
+     "city_items": {
+      "Creswell": 1,
+      "Eugene": 1,
+      "Florence": 0,
+      "Junction City": 0,
+      "Springfield": 1,
+      "Veneta": 1
+     }
+    },
+    "Lincoln": {
+     "items": 1,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Toledo": 1,
+      "Yachats": 0
+     }
+    },
+    "Linn": {
+     "items": 4,
+     "cities": 5,
+     "empty_text": null,
+     "city_items": {
+      "Albany": 1,
+      "Lebanon": 0,
+      "Lyons": 1,
+      "Millersburg": 0,
+      "Sweet Home": 2
+     }
+    },
+    "Malheur": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Marion": {
+     "items": 6,
+     "cities": 3,
+     "empty_text": null,
+     "city_items": {
+      "Keizer": 5,
+      "Salem": 0,
+      "Woodburn": 1
+     }
+    },
+    "Morrow": {
+     "items": 0,
+     "cities": 2,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Boardman": 0,
+      "Irrigon": 0
+     }
+    },
+    "Polk": {
+     "items": 2,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Dallas": 1,
+      "Independence": 1
+     }
+    },
+    "Sherman": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Tillamook": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Rockaway Beach": 0
+     }
+    },
+    "Umatilla": {
+     "items": 0,
+     "cities": 2,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Hermiston": 0,
+      "Pendleton": 0
+     }
+    },
+    "Union": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "La Grande": 0
+     }
+    },
+    "Wallowa": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {}
+    },
+    "Wasco": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "The Dalles": 0
+     }
+    },
+    "Wheeler": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Yamhill": {
+     "items": 4,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "McMinnville": 3,
+      "Newberg": 2
+     }
+    }
+   },
+   "search_school": 0,
+   "search_council": 3,
+   "search_housing": 0
+  },
+  "es/phone": {
+   "initial_items": 18,
+   "list_text": "LUNES, 21 DE DICIEMBRE\n5:30 PM\nPAC\u00cdFICO\nConcejos y comisiones\nDecember 2026 Fair Board Meeting\n\nCrook County \u00b7 1280 S. Main St., Prineville\n\nEN LA AGENDA\n\nFair Applicant Discussion\nFairgrounds Leadership Transition- Will Van Vector\nState of Oregon Horse Racing Grant Update- Larry Blanton\n\nPublic Notice Crook County Fair Board Regular Meeting Crook County Fair Board will hold its scheduled Regular ",
+   "heading": "Esta semana en todo Oregon",
+   "updated": "\u00daltima actualizaci\u00f3n: 18 de diciembre de 2026.",
+   "counties": {},
+   "search_school": 61,
+   "search_council": 327,
+   "search_housing": 6
+  }
+ },
+ "reps": {
+  "en/desktop": {
+   "results": "Showing results for 900 COURT ST NE, SALEM, OR, 97301.\n\nYOUR DISTRICTS\nEvery district you live in\nU.S. House: Congressional District 6\nState Senate: Senate District 11\nState House: House District 21\nCounty: Marion County\nCity: City of Salem\nSchool district: Salem-Keizer School District 24J\nAn elected school board runs your public schools.\nFire: Salem Fire Department\nA city or other public fire department covers this address.\nEducation service district: Willamette Education Service District\nGives the school districts in the region special education, technology and other shared services. Run by an elected board.\nCommunity college: Chemeketa Community College\nRun by an elected board. Residents here pay in-district tuition.\nSoil and water conservation: Marion Soil and Water Conservation District, Zone 3\nHelps landowners with erosion, water quality and habitat. Its directors are elected, some by zone.\n\nFire districts come from the Oregon State Fire Marshal\u2019s maps, education districts from the state\u2019s education boundary maps, and conservation districts from the Oregon Department of Agriculture.\n\nNot listed here: county commissioner districts, city council districts, voting precincts, and library, park, water, sanitary, transit, port and Metro districts. Your county elections office can tell you which of those you live in.\n\nCITY\nCity of Salem\nMAYOR\nJulie Hoy\n\nSource: Oregon Blue Book, city page.\n\nMayors elected in November usually take office at the first council meeting in January.",
+   "links": 19
+  },
+  "en/phone": {
+   "results": "Showing results for 900 COURT ST NE, SALEM, OR, 97301.\n\nYOUR DISTRICTS\nEvery district you live in\nU.S. House: Congressional District 6\nState Senate: Senate District 11\nState House: House District 21\nCounty: Marion County\nCity: City of Salem\nSchool district: Salem-Keizer School District 24J\nAn elected school board runs your public schools.\nFire: Salem Fire Department\nA city or other public fire department covers this address.\nEducation service district: Willamette Education Service District\nGives the school districts in the region special education, technology and other shared services. Run by an elected board.\nCommunity college: Chemeketa Community College\nRun by an elected board. Residents here pay in-district tuition.\nSoil and water conservation: Marion Soil and Water Conservation District, Zone 3\nHelps landowners with erosion, water quality and habitat. Its directors are elected, some by zone.\n\nFire districts come from the Oregon State Fire Marshal\u2019s maps, education districts from the state\u2019s education boundary maps, and conservation districts from the Oregon Department of Agriculture.\n\nNot listed here: county commissioner districts, city council districts, voting precincts, and library, park, water, sanitary, transit, port and Metro districts. Your county elections office can tell you which of those you live in.\n\nCITY\nCity of Salem\nMAYOR\nJulie Hoy\n\nSource: Oregon Blue Book, city page.\n\nMayors elected in November usually take office at the first council meeting in January.",
+   "links": 19
+  },
+  "es/desktop": {
+   "results": "Resultados para 900 COURT ST NE, SALEM, OR, 97301.\n\nSUS DISTRITOS\nTodos los distritos donde vive\nC\u00e1mara de Representantes federal: Distrito congresional 6\nSenado estatal: Distrito del Senado 11\nC\u00e1mara estatal: Distrito de la C\u00e1mara 21\nCondado: Condado de Marion\nCiudad: Ciudad de Salem\nDistrito escolar: Salem-Keizer School District 24J\nUna junta escolar electa dirige sus escuelas p\u00fablicas.\nBomberos: Salem Fire Department\nUn departamento de bomberos de la ciudad u otro departamento p\u00fablico cubre esta direcci\u00f3n.\nDistrito de servicios educativos: Willamette Education Service District\nDa a los distritos escolares de la regi\u00f3n educaci\u00f3n especial, tecnolog\u00eda y otros servicios compartidos. Lo dirige una junta electa.\nColegio comunitario: Chemeketa Community College\nLo dirige una junta electa. Los residentes de aqu\u00ed pagan la matr\u00edcula reducida para residentes del distrito (in-district tuition).\nConservaci\u00f3n de suelos y agua: Marion Soil and Water Conservation District, zona 3\nAyuda a los propietarios de terrenos con la erosi\u00f3n, la calidad del agua y los h\u00e1bitats. Sus directores se eligen, algunos por zona.\n\nLos distritos de bomberos vienen de los mapas de la Oficina del Jefe de Bomberos del Estado de Oregon, los distritos de educaci\u00f3n de los mapas de l\u00edmites educativos del estado, y los distritos de conservaci\u00f3n del Departamento de Agricultura de Oregon.\n\nNo aparecen aqu\u00ed: distritos de comisionados del condado, distritos del concejo municipal, precintos electorales ni los distritos de",
+   "links": 19
+  },
+  "es/phone": {
+   "results": "Resultados para 900 COURT ST NE, SALEM, OR, 97301.\n\nSUS DISTRITOS\nTodos los distritos donde vive\nC\u00e1mara de Representantes federal: Distrito congresional 6\nSenado estatal: Distrito del Senado 11\nC\u00e1mara estatal: Distrito de la C\u00e1mara 21\nCondado: Condado de Marion\nCiudad: Ciudad de Salem\nDistrito escolar: Salem-Keizer School District 24J\nUna junta escolar electa dirige sus escuelas p\u00fablicas.\nBomberos: Salem Fire Department\nUn departamento de bomberos de la ciudad u otro departamento p\u00fablico cubre esta direcci\u00f3n.\nDistrito de servicios educativos: Willamette Education Service District\nDa a los distritos escolares de la regi\u00f3n educaci\u00f3n especial, tecnolog\u00eda y otros servicios compartidos. Lo dirige una junta electa.\nColegio comunitario: Chemeketa Community College\nLo dirige una junta electa. Los residentes de aqu\u00ed pagan la matr\u00edcula reducida para residentes del distrito (in-district tuition).\nConservaci\u00f3n de suelos y agua: Marion Soil and Water Conservation District, zona 3\nAyuda a los propietarios de terrenos con la erosi\u00f3n, la calidad del agua y los h\u00e1bitats. Sus directores se eligen, algunos por zona.\n\nLos distritos de bomberos vienen de los mapas de la Oficina del Jefe de Bomberos del Estado de Oregon, los distritos de educaci\u00f3n de los mapas de l\u00edmites educativos del estado, y los distritos de conservaci\u00f3n del Departamento de Agricultura de Oregon.\n\nNo aparecen aqu\u00ed: distritos de comisionados del condado, distritos del concejo municipal, precintos electorales ni los distritos de",
+   "links": 19
+  }
+ },
+ "legislature": {
+  "en/desktop": {
+   "before": "Friday, December 18\n0 meetings\nToday\nAll upcoming\nFind a bill or a word\n\nNo committee meetings are scheduled today. Between sessions, interim committees meet only during Legislative Days, a few days every month or two. Once the 2027 session starts in January, most committees meet several times a week.",
+   "after_search": "All upcoming committee meetings\n0 meetings\nToday\nAll upcoming\nFind a bill or a word\n\nNo upcoming committee meetings match. Try another word or topic, or check back as committees post their agendas."
+  },
+  "en/phone": {
+   "before": "Friday, December 18\n0 meetings\nToday\nAll upcoming\nFind a bill or a word\n\nNo committee meetings are scheduled today. Between sessions, interim committees meet only during Legislative Days, a few days every month or two. Once the 2027 session starts in January, most committees meet several times a week.",
+   "after_search": "All upcoming committee meetings\n0 meetings\nToday\nAll upcoming\nFind a bill or a word\n\nNo upcoming committee meetings match. Try another word or topic, or check back as committees post their agendas."
+  },
+  "es/desktop": {
+   "before": "Viernes, 18 de diciembre\n0 reuniones\nHoy\nTodas las pr\u00f3ximas\nBusque un proyecto de ley o una palabra\n\nLos nombres de los comit\u00e9s, los t\u00edtulos de los proyectos de ley y las agendas vienen de la Legislatura y est\u00e1n en ingl\u00e9s.\n\nNo hay reuniones de comit\u00e9s programadas hoy. Entre sesiones, los comit\u00e9s interinos se re\u00fanen solo durante los D\u00edas Legislativos, unos pocos d\u00edas cada uno o dos meses. Cuando empiece la sesi\u00f3n de 2027 en enero, la mayor\u00eda de los comit\u00e9s se reunir\u00e1n varias veces por semana.",
+   "after_search": "Todas las pr\u00f3ximas reuniones de comit\u00e9s\n0 reuniones\nHoy\nTodas las pr\u00f3ximas\nBusque un proyecto de ley o una palabra\n\nLos nombres de los comit\u00e9s, los t\u00edtulos de los proyectos de ley y las agendas vienen de la Legislatura y est\u00e1n en ingl\u00e9s.\n\nNinguna reuni\u00f3n de comit\u00e9 pr\u00f3xima coincide. Pruebe otra palabra u otro tema, o vuelva a revisar cuando los comit\u00e9s publiquen sus agendas."
+  },
+  "es/phone": {
+   "before": "Viernes, 18 de diciembre\n0 reuniones\nHoy\nTodas las pr\u00f3ximas\nBusque un proyecto de ley o una palabra\n\nLos nombres de los comit\u00e9s, los t\u00edtulos de los proyectos de ley y las agendas vienen de la Legislatura y est\u00e1n en ingl\u00e9s.\n\nNo hay reuniones de comit\u00e9s programadas hoy. Entre sesiones, los comit\u00e9s interinos se re\u00fanen solo durante los D\u00edas Legislativos, unos pocos d\u00edas cada uno o dos meses. Cuando empiece la sesi\u00f3n de 2027 en enero, la mayor\u00eda de los comit\u00e9s se reunir\u00e1n varias veces por semana.",
+   "after_search": "Todas las pr\u00f3ximas reuniones de comit\u00e9s\n0 reuniones\nHoy\nTodas las pr\u00f3ximas\nBusque un proyecto de ley o una palabra\n\nLos nombres de los comit\u00e9s, los t\u00edtulos de los proyectos de ley y las agendas vienen de la Legislatura y est\u00e1n en ingl\u00e9s.\n\nNinguna reuni\u00f3n de comit\u00e9 pr\u00f3xima coincide. Pruebe otra palabra u otro tema, o vuelva a revisar cuando los comit\u00e9s publiquen sus agendas."
+  }
+ },
+ "errors": []
+}

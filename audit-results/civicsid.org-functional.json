@@ -1,0 +1,870 @@
+{
+ "site": "civicsid.org",
+ "calendar": {
+  "en/desktop": {
+   "initial_items": 30,
+   "list_text": "MONDAY, DECEMBER 21\n8:30 AM\nMOUNTAIN\nCouncils and commissions\nBoard of County Commissioners\n\nGem County \u00b7 Commissioners Meeting Room, Gem County Courthouse, 415 E. Main St, Emmett\n\nON THE AGENDA\n\nSpecial event applications - insurance coverage requirements\nDevelopment services fee increase continued public hearing\nDevelopment servicess\nand 2 more items\n\nAgenda\nAdd to my calendar\nReport a problem\n\n",
+   "heading": "This week across Idaho",
+   "updated": "Last refreshed December 18, 2026.",
+   "counties": {
+    "Kootenai": {
+     "items": 10,
+     "cities": 7,
+     "empty_text": null,
+     "city_items": {
+      "Coeur d'Alene": 8,
+      "Dalton Gardens": 7,
+      "Hauser": 7,
+      "Hayden": 9,
+      "Post Falls": 7,
+      "Rathdrum": 7,
+      "Spirit Lake": 7
+     }
+    },
+    "Bonner": {
+     "items": 7,
+     "cities": 4,
+     "empty_text": null,
+     "city_items": {
+      "Clark Fork": 6,
+      "Priest Lake": 6,
+      "Priest River": 7,
+      "Sandpoint": 6
+     }
+    },
+    "Boundary": {
+     "items": 2,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Benewah": {
+     "items": 1,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Plummer": 0,
+      "St. Maries": 1
+     }
+    },
+    "Shoshone": {
+     "items": 2,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Kellogg": 1,
+      "Osburn": 2
+     }
+    },
+    "Ada": {
+     "items": 20,
+     "cities": 6,
+     "empty_text": null,
+     "city_items": {
+      "Boise": 13,
+      "Eagle": 14,
+      "Garden City": 11,
+      "Kuna": 12,
+      "Meridian": 14,
+      "Star": 11
+     }
+    },
+    "Adams": {
+     "items": 1,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Bannock": {
+     "items": 1,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Downey": 1,
+      "Pocatello": 1
+     }
+    },
+    "Bear Lake": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Montpelier": 0
+     }
+    },
+    "Bingham": {
+     "items": 2,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Blackfoot": 1,
+      "Shelley": 2
+     }
+    },
+    "Blaine": {
+     "items": 10,
+     "cities": 4,
+     "empty_text": null,
+     "city_items": {
+      "Carey": 8,
+      "Hailey": 2,
+      "Ketchum": 3,
+      "Sun Valley": 3
+     }
+    },
+    "Boise": {
+     "items": 1,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Crouch": 1,
+      "Idaho City": 1
+     }
+    },
+    "Bonneville": {
+     "items": 21,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Ammon": 21
+     }
+    },
+    "Butte": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Arco": 1
+     }
+    },
+    "Camas": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Fairfield": 1
+     }
+    },
+    "Canyon": {
+     "items": 15,
+     "cities": 4,
+     "empty_text": null,
+     "city_items": {
+      "Caldwell": 14,
+      "Middleton": 9,
+      "Nampa": 10,
+      "Notus": 9
+     }
+    },
+    "Caribou": {
+     "items": 0,
+     "cities": 2,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Grace": 0,
+      "Soda Springs": 0
+     }
+    },
+    "Cassia": {
+     "items": 4,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Burley": 4
+     }
+    },
+    "Clark": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Dubois": 0
+     }
+    },
+    "Clearwater": {
+     "items": 2,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Orofino": 2,
+      "Weippe": 1
+     }
+    },
+    "Custer": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Mackay": 0
+     }
+    },
+    "Elmore": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Mountain Home": 0
+     }
+    },
+    "Franklin": {
+     "items": 1,
+     "cities": 4,
+     "empty_text": null,
+     "city_items": {
+      "Dayton": 0,
+      "Franklin": 0,
+      "Preston": 1,
+      "Weston": 0
+     }
+    },
+    "Fremont": {
+     "items": 1,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "St. Anthony": 1,
+      "Teton": 0
+     }
+    },
+    "Gem": {
+     "items": 8,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Emmett": 8
+     }
+    },
+    "Gooding": {
+     "items": 4,
+     "cities": 3,
+     "empty_text": null,
+     "city_items": {
+      "Gooding": 4,
+      "Hagerman": 3,
+      "Wendell": 3
+     }
+    },
+    "Idaho": {
+     "items": 3,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Grangeville": 3
+     }
+    },
+    "Jefferson": {
+     "items": 5,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Rigby": 5
+     }
+    },
+    "Jerome": {
+     "items": 6,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Jerome": 6
+     }
+    },
+    "Latah": {
+     "items": 4,
+     "cities": 6,
+     "empty_text": null,
+     "city_items": {
+      "Deary": 1,
+      "Genesee": 1,
+      "Juliaetta": 1,
+      "Kendrick": 1,
+      "Moscow": 4,
+      "Troy": 1
+     }
+    },
+    "Lemhi": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Salmon": 0
+     }
+    },
+    "Lewis": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Lincoln": {
+     "items": 1,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Madison": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "Rexburg": 0
+     }
+    },
+    "Minidoka": {
+     "items": 7,
+     "cities": 3,
+     "empty_text": null,
+     "city_items": {
+      "Heyburn": 6,
+      "Paul": 5,
+      "Rupert": 6
+     }
+    },
+    "Nez Perce": {
+     "items": 8,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Lewiston": 8
+     }
+    },
+    "Oneida": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Malad City": 1
+     }
+    },
+    "Owyhee": {
+     "items": 1,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Grand View": 1,
+      "Marsing": 1
+     }
+    },
+    "Payette": {
+     "items": 2,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Fruitland": 1,
+      "Payette": 2
+     }
+    },
+    "Power": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "Nothing of this type is listed for these dates. Try another filter or show more weeks.",
+     "city_items": {
+      "American Falls": 0
+     }
+    },
+    "Teton": {
+     "items": 2,
+     "cities": 3,
+     "empty_text": null,
+     "city_items": {
+      "Driggs": 1,
+      "Tetonia": 1,
+      "Victor": 2
+     }
+    },
+    "Twin Falls": {
+     "items": 22,
+     "cities": 6,
+     "empty_text": null,
+     "city_items": {
+      "Buhl": 11,
+      "Castleford": 11,
+      "Hansen": 11,
+      "Hollister": 12,
+      "Kimberly": 12,
+      "Twin Falls": 20
+     }
+    },
+    "Valley": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "McCall": 1
+     }
+    },
+    "Washington": {
+     "items": 3,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Weiser": 3
+     }
+    }
+   },
+   "search_school": 1,
+   "search_council": 19,
+   "search_housing": 0
+  },
+  "en/phone": {
+   "initial_items": 30,
+   "list_text": "MONDAY, DECEMBER 21\n8:30 AM\nMOUNTAIN\nCouncils and commissions\nBoard of County Commissioners\n\nGem County \u00b7 Commissioners Meeting Room, Gem County Courthouse, 415 E. Main St, Emmett\n\nON THE AGENDA\n\nSpecial event applications - insurance coverage requirements\nDevelopment services fee increase continued public hearing\nDevelopment servicess\nand 2 more items\n\nAgenda\nAdd to my calendar\nReport a problem\n\n",
+   "heading": "This week across Idaho",
+   "updated": "Last refreshed December 18, 2026.",
+   "counties": {},
+   "search_school": 44,
+   "search_council": 859,
+   "search_housing": 2
+  },
+  "es/desktop": {
+   "initial_items": 30,
+   "list_text": "LUNES, 21 DE DICIEMBRE\n8:30 AM\nMONTA\u00d1A\nConcejos y comisiones\nBoard of County Commissioners\n\nGem County \u00b7 Commissioners Meeting Room, Gem County Courthouse, 415 E. Main St, Emmett\n\nEN LA AGENDA\n\nSpecial event applications - insurance coverage requirements\nDevelopment services fee increase continued public hearing\nDevelopment servicess\ny 2 puntos m\u00e1s\n\nAgenda (en ingl\u00e9s)\nAgregar a mi calendario\nRepor",
+   "heading": "Esta semana en todo Idaho",
+   "updated": "\u00daltima actualizaci\u00f3n: 18 de diciembre de 2026.",
+   "counties": {
+    "Kootenai": {
+     "items": 10,
+     "cities": 7,
+     "empty_text": null,
+     "city_items": {
+      "Coeur d'Alene": 8,
+      "Dalton Gardens": 7,
+      "Hauser": 7,
+      "Hayden": 9,
+      "Post Falls": 7,
+      "Rathdrum": 7,
+      "Spirit Lake": 7
+     }
+    },
+    "Bonner": {
+     "items": 7,
+     "cities": 4,
+     "empty_text": null,
+     "city_items": {
+      "Clark Fork": 6,
+      "Priest Lake": 6,
+      "Priest River": 7,
+      "Sandpoint": 6
+     }
+    },
+    "Boundary": {
+     "items": 2,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Benewah": {
+     "items": 1,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Plummer": 0,
+      "St. Maries": 1
+     }
+    },
+    "Shoshone": {
+     "items": 2,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Kellogg": 1,
+      "Osburn": 2
+     }
+    },
+    "Ada": {
+     "items": 20,
+     "cities": 6,
+     "empty_text": null,
+     "city_items": {
+      "Boise": 13,
+      "Eagle": 14,
+      "Garden City": 11,
+      "Kuna": 12,
+      "Meridian": 14,
+      "Star": 11
+     }
+    },
+    "Adams": {
+     "items": 1,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Bannock": {
+     "items": 1,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Downey": 1,
+      "Pocatello": 1
+     }
+    },
+    "Bear Lake": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Montpelier": 0
+     }
+    },
+    "Bingham": {
+     "items": 2,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Blackfoot": 1,
+      "Shelley": 2
+     }
+    },
+    "Blaine": {
+     "items": 10,
+     "cities": 4,
+     "empty_text": null,
+     "city_items": {
+      "Carey": 8,
+      "Hailey": 2,
+      "Ketchum": 3,
+      "Sun Valley": 3
+     }
+    },
+    "Boise": {
+     "items": 1,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Crouch": 1,
+      "Idaho City": 1
+     }
+    },
+    "Bonneville": {
+     "items": 21,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Ammon": 21
+     }
+    },
+    "Butte": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Arco": 1
+     }
+    },
+    "Camas": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Fairfield": 1
+     }
+    },
+    "Canyon": {
+     "items": 15,
+     "cities": 4,
+     "empty_text": null,
+     "city_items": {
+      "Caldwell": 14,
+      "Middleton": 9,
+      "Nampa": 10,
+      "Notus": 9
+     }
+    },
+    "Caribou": {
+     "items": 0,
+     "cities": 2,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Grace": 0,
+      "Soda Springs": 0
+     }
+    },
+    "Cassia": {
+     "items": 4,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Burley": 4
+     }
+    },
+    "Clark": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Dubois": 0
+     }
+    },
+    "Clearwater": {
+     "items": 2,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Orofino": 2,
+      "Weippe": 1
+     }
+    },
+    "Custer": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Mackay": 0
+     }
+    },
+    "Elmore": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Mountain Home": 0
+     }
+    },
+    "Franklin": {
+     "items": 1,
+     "cities": 4,
+     "empty_text": null,
+     "city_items": {
+      "Dayton": 0,
+      "Franklin": 0,
+      "Preston": 1,
+      "Weston": 0
+     }
+    },
+    "Fremont": {
+     "items": 1,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "St. Anthony": 1,
+      "Teton": 0
+     }
+    },
+    "Gem": {
+     "items": 8,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Emmett": 8
+     }
+    },
+    "Gooding": {
+     "items": 4,
+     "cities": 3,
+     "empty_text": null,
+     "city_items": {
+      "Gooding": 4,
+      "Hagerman": 3,
+      "Wendell": 3
+     }
+    },
+    "Idaho": {
+     "items": 3,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Grangeville": 3
+     }
+    },
+    "Jefferson": {
+     "items": 5,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Rigby": 5
+     }
+    },
+    "Jerome": {
+     "items": 6,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Jerome": 6
+     }
+    },
+    "Latah": {
+     "items": 4,
+     "cities": 6,
+     "empty_text": null,
+     "city_items": {
+      "Deary": 1,
+      "Genesee": 1,
+      "Juliaetta": 1,
+      "Kendrick": 1,
+      "Moscow": 4,
+      "Troy": 1
+     }
+    },
+    "Lemhi": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Salmon": 0
+     }
+    },
+    "Lewis": {
+     "items": 0,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Lincoln": {
+     "items": 1,
+     "cities": 0,
+     "empty_text": null,
+     "city_items": {}
+    },
+    "Madison": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "Rexburg": 0
+     }
+    },
+    "Minidoka": {
+     "items": 7,
+     "cities": 3,
+     "empty_text": null,
+     "city_items": {
+      "Heyburn": 6,
+      "Paul": 5,
+      "Rupert": 6
+     }
+    },
+    "Nez Perce": {
+     "items": 8,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Lewiston": 8
+     }
+    },
+    "Oneida": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Malad City": 1
+     }
+    },
+    "Owyhee": {
+     "items": 1,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Grand View": 1,
+      "Marsing": 1
+     }
+    },
+    "Payette": {
+     "items": 2,
+     "cities": 2,
+     "empty_text": null,
+     "city_items": {
+      "Fruitland": 1,
+      "Payette": 2
+     }
+    },
+    "Power": {
+     "items": 0,
+     "cities": 1,
+     "empty_text": "No hay reuniones de este tipo en estas fechas. Pruebe otro filtro o muestre m\u00e1s semanas.",
+     "city_items": {
+      "American Falls": 0
+     }
+    },
+    "Teton": {
+     "items": 2,
+     "cities": 3,
+     "empty_text": null,
+     "city_items": {
+      "Driggs": 1,
+      "Tetonia": 1,
+      "Victor": 2
+     }
+    },
+    "Twin Falls": {
+     "items": 22,
+     "cities": 6,
+     "empty_text": null,
+     "city_items": {
+      "Buhl": 11,
+      "Castleford": 11,
+      "Hansen": 11,
+      "Hollister": 12,
+      "Kimberly": 12,
+      "Twin Falls": 20
+     }
+    },
+    "Valley": {
+     "items": 1,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "McCall": 1
+     }
+    },
+    "Washington": {
+     "items": 3,
+     "cities": 1,
+     "empty_text": null,
+     "city_items": {
+      "Weiser": 3
+     }
+    }
+   },
+   "search_school": 1,
+   "search_council": 2,
+   "search_housing": 0
+  },
+  "es/phone": {
+   "initial_items": 30,
+   "list_text": "LUNES, 21 DE DICIEMBRE\n8:30 AM\nMONTA\u00d1A\nConcejos y comisiones\nBoard of County Commissioners\n\nGem County \u00b7 Commissioners Meeting Room, Gem County Courthouse, 415 E. Main St, Emmett\n\nEN LA AGENDA\n\nSpecial event applications - insurance coverage requirements\nDevelopment services fee increase continued public hearing\nDevelopment servicess\ny 2 puntos m\u00e1s\n\nAgenda (en ingl\u00e9s)\nAgregar a mi calendario\nRepor",
+   "heading": "Esta semana en todo Idaho",
+   "updated": "\u00daltima actualizaci\u00f3n: 18 de diciembre de 2026.",
+   "counties": {},
+   "search_school": 44,
+   "search_council": 358,
+   "search_housing": 2
+  }
+ },
+ "reps": {
+  "en/desktop": {
+   "results": "Showing results for 700 W JEFFERSON ST, BOISE, ID, 83720.\n\nYOUR DISTRICTS\nEvery district you live in\nU.S. House: Congressional District 2\nState Legislature: Legislative District 19\nYou elect one state senator and two state representatives from this district.\nCounty: Ada County\nCity: City of Boise\nSchool district: Boise City Independent School District 1\nElected trustees run your public schools.\nAmbulance: Ada County Ambulance District\nAmbulance and paramedic service, paid for by a property tax here.\nRoads: Ada County Highway District\nBuilds and maintains local roads, run by elected highway commissioners.\nCommunity college: College of Western Idaho\nElected trustees run the college. Residents here pay in-district tuition.\nMosquito control: Southwest Ada County Mosquito Abatement District\nSprays and traps to keep mosquitoes down.\nConvention center: Boise Auditorium District\nAn elected board runs a convention or events center, paid for by a tax on hotel stays.\n\nSpecial districts come from the Idaho State Tax Commission\u2019s taxing district maps (tax code area 0010006 in Ada County, the number on a property tax notice). They show districts that levy a property tax.\n\nNot listed here: county commissioner districts, city council districts, voting precincts, highway district subdistricts, irrigation districts and soil and water conservation districts. Your county clerk can tell you those.\n\nCITY\nCity of Boise\nMAYOR\nLauren McLean\nMayor\u2019s page\n\nCity council members\n\nBoise public meetings: C",
+   "links": 31
+  },
+  "en/phone": {
+   "results": "Showing results for 700 W JEFFERSON ST, BOISE, ID, 83720.\n\nYOUR DISTRICTS\nEvery district you live in\nU.S. House: Congressional District 2\nState Legislature: Legislative District 19\nYou elect one state senator and two state representatives from this district.\nCounty: Ada County\nCity: City of Boise\nSchool district: Boise City Independent School District 1\nElected trustees run your public schools.\nAmbulance: Ada County Ambulance District\nAmbulance and paramedic service, paid for by a property tax here.\nRoads: Ada County Highway District\nBuilds and maintains local roads, run by elected highway commissioners.\nCommunity college: College of Western Idaho\nElected trustees run the college. Residents here pay in-district tuition.\nMosquito control: Southwest Ada County Mosquito Abatement District\nSprays and traps to keep mosquitoes down.\nConvention center: Boise Auditorium District\nAn elected board runs a convention or events center, paid for by a tax on hotel stays.\n\nSpecial districts come from the Idaho State Tax Commission\u2019s taxing district maps (tax code area 0010006 in Ada County, the number on a property tax notice). They show districts that levy a property tax.\n\nNot listed here: county commissioner districts, city council districts, voting precincts, highway district subdistricts, irrigation districts and soil and water conservation districts. Your county clerk can tell you those.\n\nCITY\nCity of Boise\nMAYOR\nLauren McLean\nMayor\u2019s page\n\nCity council members\n\nBoise public meetings: C",
+   "links": 31
+  },
+  "es/desktop": {
+   "results": "Resultados para 700 W JEFFERSON ST, BOISE, ID, 83720.\n\nSUS DISTRITOS\nTodos los distritos donde vive\nC\u00e1mara de Representantes federal: Distrito congresional 2\nLegislatura estatal: Distrito legislativo 19\nUsted elige a un senador estatal y a dos representantes estatales de este distrito.\nCondado: Condado de Ada\nCiudad: Ciudad de Boise\nDistrito escolar: Boise City Independent School District 1\nUna junta escolar electa (trustees) dirige sus escuelas p\u00fablicas.\nAmbulancia: Ada County Ambulance District\nServicio de ambulancia y param\u00e9dicos, pagado con un impuesto a la propiedad.\nCarreteras: Ada County Highway District\nConstruye y mantiene las carreteras locales, a cargo de comisionados electos.\nColegio comunitario: College of Western Idaho\nUna junta directiva electa (trustees) dirige el colegio. Los residentes de aqu\u00ed pagan la matr\u00edcula reducida para residentes del distrito.\nControl de mosquitos: Southwest Ada County Mosquito Abatement District\nFumiga y pone trampas para controlar los mosquitos.\nCentro de convenciones: Boise Auditorium District\nUna junta electa administra un centro de convenciones, pagado con un impuesto a las estad\u00edas en hoteles.\n\nLos distritos especiales vienen de los mapas de distritos fiscales de la Comisi\u00f3n de Impuestos del Estado de Idaho (\u00e1rea de c\u00f3digo fiscal 0010006 en el condado de Ada, el n\u00famero que aparece en el aviso del impuesto a la propiedad). Muestran los distritos que cobran un impuesto a la propiedad.\n\nNo aparecen aqu\u00ed: distritos de comisionados d",
+   "links": 31
+  },
+  "es/phone": {
+   "results": "Resultados para 700 W JEFFERSON ST, BOISE, ID, 83720.\n\nSUS DISTRITOS\nTodos los distritos donde vive\nC\u00e1mara de Representantes federal: Distrito congresional 2\nLegislatura estatal: Distrito legislativo 19\nUsted elige a un senador estatal y a dos representantes estatales de este distrito.\nCondado: Condado de Ada\nCiudad: Ciudad de Boise\nDistrito escolar: Boise City Independent School District 1\nUna junta escolar electa (trustees) dirige sus escuelas p\u00fablicas.\nAmbulancia: Ada County Ambulance District\nServicio de ambulancia y param\u00e9dicos, pagado con un impuesto a la propiedad.\nCarreteras: Ada County Highway District\nConstruye y mantiene las carreteras locales, a cargo de comisionados electos.\nColegio comunitario: College of Western Idaho\nUna junta directiva electa (trustees) dirige el colegio. Los residentes de aqu\u00ed pagan la matr\u00edcula reducida para residentes del distrito.\nControl de mosquitos: Southwest Ada County Mosquito Abatement District\nFumiga y pone trampas para controlar los mosquitos.\nCentro de convenciones: Boise Auditorium District\nUna junta electa administra un centro de convenciones, pagado con un impuesto a las estad\u00edas en hoteles.\n\nLos distritos especiales vienen de los mapas de distritos fiscales de la Comisi\u00f3n de Impuestos del Estado de Idaho (\u00e1rea de c\u00f3digo fiscal 0010006 en el condado de Ada, el n\u00famero que aparece en el aviso del impuesto a la propiedad). Muestran los distritos que cobran un impuesto a la propiedad.\n\nNo aparecen aqu\u00ed: distritos de comisionados d",
+   "links": 31
+  }
+ },
+ "legislature": {
+  "en/desktop": {
+   "before": "Saturday, December 19\n0 meetings\nToday\nAll upcoming\nFind a bill or a word\n\nNo committee meetings are scheduled today. The 2027 session opens Monday, January 11, and standing committees meet most weekday mornings after that.",
+   "after_search": "All upcoming committee meetings\n0 meetings\nToday\nAll upcoming\nFind a bill or a word\n\nNo upcoming committee meetings match. Try another word or topic, or check back as committees post their agendas."
+  },
+  "en/phone": {
+   "before": "Saturday, December 19\n0 meetings\nToday\nAll upcoming\nFind a bill or a word\n\nNo committee meetings are scheduled today. The 2027 session opens Monday, January 11, and standing committees meet most weekday mornings after that.",
+   "after_search": "All upcoming committee meetings\n0 meetings\nToday\nAll upcoming\nFind a bill or a word\n\nNo upcoming committee meetings match. Try another word or topic, or check back as committees post their agendas."
+  },
+  "es/desktop": {
+   "before": "S\u00e1bado, 19 de diciembre\n0 reuniones\nHoy\nTodas las pr\u00f3ximas\nBusque un proyecto de ley o una palabra\n\nLos nombres de los comit\u00e9s, los t\u00edtulos de los proyectos de ley y las agendas vienen de la Legislatura y est\u00e1n en ingl\u00e9s.\n\nNo hay reuniones de comit\u00e9s programadas hoy. La sesi\u00f3n de 2027 empieza el lunes 11 de enero, y despu\u00e9s los comit\u00e9s permanentes se re\u00fanen la mayor\u00eda de las ma\u00f1anas entre semana.",
+   "after_search": "Todas las pr\u00f3ximas reuniones de comit\u00e9s\n0 reuniones\nHoy\nTodas las pr\u00f3ximas\nBusque un proyecto de ley o una palabra\n\nLos nombres de los comit\u00e9s, los t\u00edtulos de los proyectos de ley y las agendas vienen de la Legislatura y est\u00e1n en ingl\u00e9s.\n\nNinguna reuni\u00f3n de comit\u00e9 pr\u00f3xima coincide. Pruebe otra palabra u otro tema, o vuelva a revisar cuando los comit\u00e9s publiquen sus agendas."
+  },
+  "es/phone": {
+   "before": "S\u00e1bado, 19 de diciembre\n0 reuniones\nHoy\nTodas las pr\u00f3ximas\nBusque un proyecto de ley o una palabra\n\nLos nombres de los comit\u00e9s, los t\u00edtulos de los proyectos de ley y las agendas vienen de la Legislatura y est\u00e1n en ingl\u00e9s.\n\nNo hay reuniones de comit\u00e9s programadas hoy. La sesi\u00f3n de 2027 empieza el lunes 11 de enero, y despu\u00e9s los comit\u00e9s permanentes se re\u00fanen la mayor\u00eda de las ma\u00f1anas entre semana.",
+   "after_search": "Todas las pr\u00f3ximas reuniones de comit\u00e9s\n0 reuniones\nHoy\nTodas las pr\u00f3ximas\nBusque un proyecto de ley o una palabra\n\nLos nombres de los comit\u00e9s, los t\u00edtulos de los proyectos de ley y las agendas vienen de la Legislatura y est\u00e1n en ingl\u00e9s.\n\nNinguna reuni\u00f3n de comit\u00e9 pr\u00f3xima coincide. Pruebe otra palabra u otro tema, o vuelva a revisar cuando los comit\u00e9s publiquen sus agendas."
+  }
+ },
+ "errors": []
+}
