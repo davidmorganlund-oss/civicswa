@@ -12,17 +12,17 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        site: [civicswa.org, civicsor.org]
+        site: [reps]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install playwright==1.49.1 requests && python -m playwright install --with-deps chromium
       - run: npm install --no-save axe-core@4.10.2
-      - run: rm -f audit-results/${{ matrix.site }}.json && python audit/crawl.py ${{ matrix.site }} && ls -la audit-results
+      - run: python audit/reps.py
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: "audit-${{ matrix.site }}", path: "audit-results/${{ matrix.site }}.json" }
+        with: { name: "audit-${{ matrix.site }}", path: "audit-results/reps.json" }
   save:
     needs: crawl
     if: always()
