@@ -66,8 +66,7 @@ sources:
   # Yelm, Bucoda: no feed the calendar can read (Yelm's Revize calendar lists
   # council meetings only as a repeating rule that ends Dec. 31, 2026), so these
   # come from the schedules each city publishes and show as "Usually meets".
-  # Checked Dec. 19, 2026. Tenino's site and meeting portal didn't answer that
-  # day; it still needs a source.
+  # Checked Dec. 19, 2026.
   - id: yelm
     name: City of Yelm
     type: schedule
@@ -107,6 +106,20 @@ sources:
         time: "19:00"
         location: South Community Hall, 204 S. Main St., Bucoda
         url: https://bucoda.us/
+
+  # Tenino moved to cityoftenino.us (a CivicPlus site); the old
+  # ci.tenino.wa.us address no longer answers. Its Upcoming Meetings table
+  # lists the council (2nd and 4th Tuesdays, 6:30 pm) and Planning
+  # Commission, with cancellations in the title. The pages name no room, so
+  # no location is set.
+  - id: tenino
+    name: City of Tenino
+    type: drupal_meetings
+    site: https://www.cityoftenino.us
+    county: Thurston
+    area: Tenino
+    default_category: council
+    homepage: https://www.cityoftenino.us/meetings
 
   # Library programs are filtered to civic ones (board meetings, hearings,
   # Friends of the Library meetings, and titles about voting, government and
