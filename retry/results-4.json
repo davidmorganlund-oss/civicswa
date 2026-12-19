@@ -1,0 +1,2398 @@
+{
+ "http://parma.lili.org/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://parma.lili.org/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://parma.lili.org/",
+   "title": "Just a moment..."
+  }
+ },
+ "http://www.lewiscountyid.us/": {
+  "before": {
+   "status": 0,
+   "error": "SSLError: HTTPSConnectionPool(host='www.lewiscountyid.us', port=443): Max retries exceeded with url: / (Caused by SSLErr",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/coverage.html",
+    "https://civicsid.org/data/local.json",
+    "https://civicsid.org/es/coverage.html"
+   ]
+  },
+  "requests": {
+   "status": 0,
+   "error": "SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'www.lewiscountyid.us\\', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED]"
+  },
+  "browser": {
+   "status": 0,
+   "error": "Error('Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at http://www.lewiscountyid.us/\\nCall log:\\n  - navigating to \"http://www.lewiscountyid.us/\", waiting until \"domcontentloaded\"\\n')"
+  },
+  "diag": {
+   "dns": [
+    "65.156.152.16"
+   ],
+   "cert": {
+    "subject": "CN=*.co.nezperce.id.us",
+    "issuer": "CN=GoDaddy TLS Intermediate CA DV - R1v1,O=GoDaddy.com,C=US",
+    "not_after": "2027-05-01T19:52:05+00:00",
+    "names": [
+     "*.co.nezperce.id.us",
+     "co.nezperce.id.us"
+    ]
+   },
+   "variants": {
+    "https://lewiscountyid.us/": {
+     "status": 0,
+     "error": "SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'lewiscountyid.us\\', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] cer"
+    },
+    "https://www.lewiscountyid.us/": {
+     "status": 0,
+     "error": "SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'www.lewiscountyid.us\\', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED]"
+    },
+    "http://lewiscountyid.us/": {
+     "status": 0,
+     "error": "SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'lewiscountyid.us\\', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] cer"
+    },
+    "http://www.lewiscountyid.us/": {
+     "status": 0,
+     "error": "SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'www.lewiscountyid.us\\', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED]"
+    }
+   }
+  }
+ },
+ "http://www.seatacwa.gov/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.seatacwa.gov/",
+   "server": "",
+   "cf": false
+  },
+  "browser": {
+   "status": 200,
+   "final": "https://www.seatacwa.gov/Home",
+   "title": "Home | City of SeaTac"
+  }
+ },
+ "https://albany.k12.or.us/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://albany.k12.or.us/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://albany.k12.or.us/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://bellevue.legistar.com/MeetingDetail.aspx?LEGID=3022&GID=437&G=AFBA31DB-76DD-4BCE-BED0-FAC159781D66": {
+  "before": {
+   "status": 410,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/calendar.json",
+    "https://civicswa.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 410,
+   "final": "https://bellevue.legistar.com/MeetingDetail.aspx?LEGID=3022&GID=437&G=AFBA31DB-76DD-4BCE-BED0-FAC159781D66",
+   "server": "",
+   "cf": false
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://bellevue.legistar.com/MeetingDetail.aspx?LEGID=3022&GID=437&G=AFBA31DB-76DD-4BCE-BED0-FAC159781D66",
+   "title": "Access Denied"
+  }
+ },
+ "https://benewahcountyid.gov/mc-events/commissioners-meeting-2/?mc_id=246": {
+  "before": {
+   "status": 0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 202,
+   "final": "https://benewahcountyid.gov/mc-events/commissioners-meeting-2/?mc_id=246",
+   "server": "nginx",
+   "cf": false
+  },
+  "browser": {
+   "status": 202,
+   "final": "https://benewahcountyid.gov/.well-known/sgcaptcha/?r=%2Fmc-events%2Fcommissioners-meeting-2%2F%3Fmc_id%3D246&y=ipc:3.42.157.194:1797706828.213",
+   "title": "Robot Challenge Screen"
+  }
+ },
+ "https://buttecountyid.us/butte-county-public-meetings/": {
+  "before": {
+   "status": 0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/coverage.html",
+    "https://civicsid.org/data/events.json",
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 202,
+   "final": "https://buttecountyid.us/butte-county-public-meetings/",
+   "server": "nginx",
+   "cf": false
+  },
+  "browser": {
+   "status": 202,
+   "final": "chrome-error://chromewebdata/",
+   "title": ""
+  }
+ },
+ "https://ccfldatweippe.lili.org/about-us/board-of-trustees/board-agendas/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/coverage.html",
+    "https://civicsid.org/data/events.json",
+    "https://civicsid.org/data/status.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://ccfldatweippe.lili.org/about-us/board-of-trustees/board-agendas/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://ccfldatweippe.lili.org/about-us/board-of-trustees/board-agendas/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://cityofhoodriver.gov/": {
+  "before": {
+   "status": 0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 202,
+   "final": "https://cityofhoodriver.gov/",
+   "server": "nginx",
+   "cf": false
+  },
+  "browser": {
+   "status": 202,
+   "final": "https://cityofhoodriver.gov/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.194:1797706836.123",
+   "title": "Robot Challenge Screen"
+  }
+ },
+ "https://cityoforofino.org/meet-the-city-service-team/": {
+  "before": {
+   "status": 0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 202,
+   "final": "https://cityoforofino.org/meet-the-city-service-team/",
+   "server": "nginx",
+   "cf": false
+  },
+  "browser": {
+   "status": 202,
+   "final": "https://cityoforofino.org/.well-known/sgcaptcha/?r=%2Fmeet-the-city-service-team%2F&y=ipc:3.42.157.194:1797706838.773",
+   "title": "Robot Challenge Screen"
+  }
+ },
+ "https://co.chelan.wa.us/board-of-commissioners": {
+  "before": {
+   "status": 0,
+   "error": "ConnectionError: (host='co.chelan.wa.us', port=443) at 0x7f441e4dfad0>, 'Connection to co.chelan.wa.us timed out. (conne",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 200,
+   "final": "https://co.chelan.wa.us/board-of-commissioners",
+   "server": "Microsoft-IIS/10.0",
+   "cf": false
+  }
+ },
+ "https://district6.org": {
+  "before": {
+   "status": 0,
+   "error": "ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 200,
+   "final": "https://district6.org/",
+   "server": "openresty",
+   "cf": false
+  }
+ },
+ "https://docsadmin-clerk.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf": {
+  "before": {
+   "status": 0,
+   "error": "DNS",
+   "sites": [
+    "civicswa",
+    "civicsid",
+    "civicsor"
+   ],
+   "from": [
+    "https://civicswa.org/data/federal.json",
+    "https://civicswa.org/es/federal.html",
+    "https://civicswa.org/federal.html",
+    "https://civicsid.org/data/federal.json",
+    "https://civicsid.org/es/federal.html",
+    "https://civicsid.org/federal.html",
+    "https://civicsor.org/data/federal.json",
+    "https://civicsor.org/es/federal.html",
+    "https://civicsor.org/federal.html"
+   ]
+  },
+  "requests": {
+   "status": 0,
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'docsadmin-clerk.house.gov\\', port=443): Max retries exceeded with url: /billsthisweek/20261207/NDAA27_HR_xml.pdf (Caused by NameResolutionErro"
+  },
+  "browser": {
+   "status": 0,
+   "error": "Error('Page.goto: net::ERR_NAME_NOT_RESOLVED at https://docsadmin-clerk.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf\\nCall log:\\n  - navigating to \"https://docsadmin-clerk.house.gov/billsthiswee"
+  },
+  "diag": {
+   "dns": "NXDOMAIN/gaierror(-2, 'Name or service not known')"
+  }
+ },
+ "https://douglaspud.org/": {
+  "before": {
+   "status": 0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 202,
+   "final": "https://douglaspud.org/",
+   "server": "nginx",
+   "cf": false
+  },
+  "browser": {
+   "status": 202,
+   "final": "https://douglaspud.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.194:1797706841.552",
+   "title": "Robot Challenge Screen"
+  }
+ },
+ "https://fremont.lili.org/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://fremont.lili.org/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://fremont.lili.org/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://grantsd3.schoolinsites.com": {
+  "before": {
+   "status": 404,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 404,
+   "final": "https://grantsd3.schoolinsites.com/",
+   "server": "Microsoft-IIS/10.0",
+   "cf": false
+  },
+  "browser": {
+   "status": 404,
+   "final": "https://grantsd3.schoolinsites.com/",
+   "title": ""
+  }
+ },
+ "https://jcls.org/about/board-of-directors": {
+  "before": {
+   "status": 404,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/coverage.html",
+    "https://civicsor.org/data/status.json",
+    "https://civicsor.org/es/coverage.html"
+   ]
+  },
+  "requests": {
+   "status": 404,
+   "final": "https://jcls.org/about/board-of-directors",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 404,
+   "final": "https://jcls.org/about/board-of-directors",
+   "title": "Page not found - Jackson County Library District"
+  }
+ },
+ "https://keizerlibrary.org/": {
+  "before": {
+   "status": 0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 202,
+   "final": "https://keizerlibrary.org/",
+   "server": "nginx",
+   "cf": false
+  },
+  "browser": {
+   "status": 202,
+   "final": "chrome-error://chromewebdata/",
+   "title": ""
+  }
+ },
+ "https://lewisville.lili.org/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://lewisville.lili.org/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://lewisville.lili.org/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://mattawacommunitymedicalclinic.org/": {
+  "before": {
+   "status": 502,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 202,
+   "final": "https://mattawacommunitymedicalclinic.org/",
+   "server": "nginx",
+   "cf": false
+  },
+  "browser": {
+   "status": 202,
+   "final": "https://mattawacommunitymedicalclinic.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.194:1797706858.484",
+   "title": "Robot Challenge Screen"
+  }
+ },
+ "https://myrichlandlibrary.org": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.myrichlandlibrary.org/",
+   "server": "AkamaiGHost",
+   "cf": false
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.myrichlandlibrary.org/",
+   "title": "Access Denied"
+  }
+ },
+ "https://notus.lili.org/about-us/library-board/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/coverage.html",
+    "https://civicsid.org/data/events.json",
+    "https://civicsid.org/data/status.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://notus.lili.org/about-us/library-board/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://notus.lili.org/about-us/library-board/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://pendletonor.gov/meetings": {
+  "before": {
+   "status": 404,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/coverage.html",
+    "https://civicsor.org/data/events.json",
+    "https://civicsor.org/data/status.json"
+   ]
+  },
+  "requests": {
+   "status": 404,
+   "final": "https://www.pendletonor.gov/meetings",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 404,
+   "final": "https://www.pendletonor.gov/meetings",
+   "title": "Custom404 \u2022 Pendleton, OR \u2022 CivicEngage"
+  }
+ },
+ "https://portofwoodland.com/": {
+  "before": {
+   "status": 0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 202,
+   "final": "https://portofwoodland.com/",
+   "server": "nginx",
+   "cf": false
+  },
+  "browser": {
+   "status": 202,
+   "final": "https://portofwoodland.com/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.194:1797706869.826",
+   "title": "Robot Challenge Screen"
+  }
+ },
+ "https://rigby.lili.org/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://rigby.lili.org/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://rigby.lili.org/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://shoshone.lili.org": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://shoshone.lili.org/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://shoshone.lili.org/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://static.spokanecity.org/documents/wildfireinfo/fema-individual-assitance-overview.pdf": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/disasters.json",
+    "https://civicswa.org/disaster.html",
+    "https://civicswa.org/es/disaster.html"
+   ]
+  },
+  "requests": {
+   "status": 200,
+   "final": "https://static.spokanecity.org/documents/wildfireinfo/fema-individual-assitance-overview.pdf",
+   "server": "Microsoft-IIS/10.0",
+   "cf": false
+  }
+ },
+ "https://townofnaches.com/events/?ical=1": {
+  "before": {
+   "status": 0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/status.json"
+   ]
+  },
+  "requests": {
+   "status": 202,
+   "final": "https://townofnaches.com/events/?ical=1",
+   "server": "nginx",
+   "cf": false
+  },
+  "browser": {
+   "status": 202,
+   "final": "https://townofnaches.com/.well-known/sgcaptcha/?r=%2Fevents%2F%3Fical%3D1&y=ipc:3.42.157.194:1797706877.743",
+   "title": "Robot Challenge Screen"
+  }
+ },
+ "https://tricommunity.lili.org/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://tricommunity.lili.org/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://tricommunity.lili.org/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.achdidaho.org/about-achd/commission/commission-meetings": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/coverage.html",
+    "https://civicsid.org/data/events.json",
+    "https://civicsid.org/data/status.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.achdidaho.org/about-achd/commission/commission-meetings",
+   "server": "AkamaiGHost",
+   "cf": false
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.achdidaho.org/about-achd/commission/commission-meetings",
+   "title": "Access Denied"
+  }
+ },
+ "https://www.bakercountyor.gov/emergency/emergency-management.html": {
+  "before": {
+   "status": 0,
+   "error": "SSLError: HTTPSConnectionPool(host='www.bakercountyor.gov', port=443): Max retries exceeded with url: /emergency/emergen",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 0,
+   "error": "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.bakercountyor.gov', port=443): Max retries exceeded with url: /emergency/emergency-management.html (Caused by SSLError(SSLCertVerificationError(1,"
+  },
+  "browser": {
+   "status": 200,
+   "final": "https://www.bakercountyor.gov/emergency/emergency-management.html",
+   "title": "Baker County-Emergency Management"
+  }
+ },
+ "https://www.bethelsd.org/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/coverage.html",
+    "https://civicswa.org/data/status.json",
+    "https://civicswa.org/es/coverage.html"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.bethelsd.org/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.bethelsd.org/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.blaineschools.org/school-board/trustees/home": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/coverage.html",
+    "https://civicsid.org/data/status.json",
+    "https://civicsid.org/es/coverage.html"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.blaineschools.org/school-board/trustees/home",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.blaineschools.org/school-board/trustees/home",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.canyonhd4.org/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.canyonhd4.org/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.canyonhd4.org/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.ci.bay-city.or.us/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.ci.bay-city.or.us/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.ci.bay-city.or.us/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.ci.sisters.or.us/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.ci.sisters.or.us/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.ci.sisters.or.us/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.ci.tumwater.wa.us/government/commissions-advisory-boards": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.ci.tumwater.wa.us/government/commissions-advisory-boards",
+   "server": "AkamaiGHost",
+   "cf": false
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.ci.tumwater.wa.us/government/commissions-advisory-boards",
+   "title": "Access Denied"
+  }
+ },
+ "https://www.cityofculver.net/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.cityofculver.net/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.cityofculver.net/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.cityofhubbard.org/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.cityofhubbard.org/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.cityofhubbard.org/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.cityofnampa.us/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.cityofnampa.us/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.cityofnampa.us/",
+   "title": "Attention Required! | Cloudflare"
+  }
+ },
+ "https://www.cityofpilotrock.org/node/80611": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.cityofpilotrock.org/node/80611",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.cityofpilotrock.org/node/80611",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.cityoftenino.us/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.cityoftenino.us/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.cityoftenino.us/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.co.chelan.wa.us/board-of-commissioners/pages/weekly-commissioners-agenda": {
+  "before": {
+   "status": 0,
+   "error": "ConnectionError: ww.co.chelan.wa.us', port=443) at 0x7f441e383800>, 'Connection to www.co.chelan.wa.us timed out. (conne",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/coverage.html",
+    "https://civicswa.org/data/calendar.json",
+    "https://civicswa.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 200,
+   "final": "https://www.co.chelan.wa.us/board-of-commissioners/pages/weekly-commissioners-agenda",
+   "server": "Microsoft-IIS/10.0",
+   "cf": false
+  }
+ },
+ "https://www.congress.gov/bill/119th-congress/house-bill/11245": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa",
+    "civicsid",
+    "civicsor"
+   ],
+   "from": [
+    "https://civicswa.org/data/federal.json",
+    "https://civicswa.org/es/federal.html",
+    "https://civicswa.org/federal.html",
+    "https://civicsid.org/data/federal.json",
+    "https://civicsid.org/es/federal.html",
+    "https://civicsid.org/federal.html",
+    "https://civicsor.org/data/federal.json",
+    "https://civicsor.org/es/federal.html",
+    "https://civicsor.org/federal.html"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/house-bill/11245",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/house-bill/11245",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.congress.gov/bill/119th-congress/house-bill/1144": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa",
+    "civicsid",
+    "civicsor"
+   ],
+   "from": [
+    "https://civicswa.org/data/federal.json",
+    "https://civicswa.org/es/federal.html",
+    "https://civicswa.org/federal.html",
+    "https://civicsid.org/data/federal.json",
+    "https://civicsid.org/es/federal.html",
+    "https://civicsid.org/federal.html",
+    "https://civicsor.org/data/federal.json",
+    "https://civicsor.org/es/federal.html",
+    "https://civicsor.org/federal.html"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/house-bill/1144",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/house-bill/1144",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.congress.gov/bill/119th-congress/house-bill/3447": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa",
+    "civicsid",
+    "civicsor"
+   ],
+   "from": [
+    "https://civicswa.org/data/federal.json",
+    "https://civicsid.org/data/federal.json",
+    "https://civicsor.org/data/federal.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/house-bill/3447",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/house-bill/3447",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.congress.gov/bill/119th-congress/house-bill/8170": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa",
+    "civicsid",
+    "civicsor"
+   ],
+   "from": [
+    "https://civicswa.org/data/federal.json",
+    "https://civicsid.org/data/federal.json",
+    "https://civicsor.org/data/federal.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/house-bill/8170",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/house-bill/8170",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.congress.gov/bill/119th-congress/house-resolution/1700": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa",
+    "civicsid",
+    "civicsor"
+   ],
+   "from": [
+    "https://civicswa.org/data/federal.json",
+    "https://civicswa.org/es/federal.html",
+    "https://civicswa.org/federal.html",
+    "https://civicsid.org/data/federal.json",
+    "https://civicsid.org/es/federal.html",
+    "https://civicsid.org/federal.html",
+    "https://civicsor.org/data/federal.json",
+    "https://civicsor.org/es/federal.html",
+    "https://civicsor.org/federal.html"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/house-resolution/1700",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/house-resolution/1700",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.congress.gov/bill/119th-congress/senate-bill/1510": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa",
+    "civicsid",
+    "civicsor"
+   ],
+   "from": [
+    "https://civicswa.org/data/federal.json",
+    "https://civicswa.org/es/federal.html",
+    "https://civicswa.org/federal.html",
+    "https://civicsid.org/data/federal.json",
+    "https://civicsid.org/es/federal.html",
+    "https://civicsid.org/federal.html",
+    "https://civicsor.org/data/federal.json",
+    "https://civicsor.org/es/federal.html",
+    "https://civicsor.org/federal.html"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/senate-bill/1510",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/senate-bill/1510",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.congress.gov/bill/119th-congress/senate-bill/2437": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa",
+    "civicsid",
+    "civicsor"
+   ],
+   "from": [
+    "https://civicswa.org/data/federal.json",
+    "https://civicswa.org/es/federal.html",
+    "https://civicswa.org/federal.html",
+    "https://civicsid.org/data/federal.json",
+    "https://civicsid.org/es/federal.html",
+    "https://civicsid.org/federal.html",
+    "https://civicsor.org/data/federal.json",
+    "https://civicsor.org/es/federal.html",
+    "https://civicsor.org/federal.html"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/senate-bill/2437",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/senate-bill/2437",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.congress.gov/bill/119th-congress/senate-bill/2933": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa",
+    "civicsid",
+    "civicsor"
+   ],
+   "from": [
+    "https://civicswa.org/data/federal.json",
+    "https://civicswa.org/es/federal.html",
+    "https://civicswa.org/federal.html",
+    "https://civicsid.org/data/federal.json",
+    "https://civicsid.org/es/federal.html",
+    "https://civicsid.org/federal.html",
+    "https://civicsor.org/data/federal.json",
+    "https://civicsor.org/es/federal.html",
+    "https://civicsor.org/federal.html"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/senate-bill/2933",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/senate-bill/2933",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.congress.gov/bill/119th-congress/senate-bill/3798": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa",
+    "civicsid",
+    "civicsor"
+   ],
+   "from": [
+    "https://civicswa.org/data/federal.json",
+    "https://civicswa.org/es/federal.html",
+    "https://civicswa.org/federal.html",
+    "https://civicsid.org/data/federal.json",
+    "https://civicsid.org/es/federal.html",
+    "https://civicsid.org/federal.html",
+    "https://civicsor.org/data/federal.json",
+    "https://civicsor.org/es/federal.html",
+    "https://civicsor.org/federal.html"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/senate-bill/3798",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/senate-bill/3798",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.congress.gov/bill/119th-congress/senate-bill/5691": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa",
+    "civicsid",
+    "civicsor"
+   ],
+   "from": [
+    "https://civicswa.org/data/federal.json",
+    "https://civicsid.org/data/federal.json",
+    "https://civicsor.org/data/federal.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/senate-bill/5691",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.congress.gov/bill/119th-congress/senate-bill/5691",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.coosbayor.gov/government/city-council": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/coverage.html",
+    "https://civicsor.org/data/events.json",
+    "https://civicsor.org/data/status.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.coosbayor.gov/government/city-council",
+   "server": "AkamaiGHost",
+   "cf": false
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.coosbayor.gov/government/city-council",
+   "title": "Access Denied"
+  }
+ },
+ "https://www.cusick.wednet.edu/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/coverage.html",
+    "https://civicswa.org/data/calendar.json",
+    "https://civicswa.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.cusick.wednet.edu/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.cusick.wednet.edu/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.eaglepnt.k12.or.us": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.eaglepnt.k12.or.us/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.eaglepnt.k12.or.us/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.edmonds.wednet.edu/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/coverage.html",
+    "https://civicswa.org/data/calendar.json",
+    "https://civicswa.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.edmonds.wednet.edu/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.edmonds.wednet.edu/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.eugene-or.gov/4422/Eugene-Public-Library": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.eugene-or.gov/4422/Eugene-Public-Library",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.eugene-or.gov/4422/Eugene-Public-Library",
+   "title": "Attention Required! | Cloudflare"
+  }
+ },
+ "https://www.evergreenhealth.com/locations/locations-profile/evergreenhealth-monroe/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.evergreenhealth.com/locations/locations-profile/evergreenhealth-monroe/",
+   "server": "",
+   "cf": false
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.evergreenhealth.com/locations/locations-profile/evergreenhealth-monroe/",
+   "title": "Access Denied"
+  }
+ },
+ "https://www.fema.gov/disaster/4959": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/disasters.json",
+    "https://civicswa.org/disaster.html",
+    "https://civicswa.org/es/disaster.html"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.fema.gov/disaster/4959",
+   "server": "AkamaiGHost",
+   "cf": false
+  },
+  "browser": {
+   "status": 200,
+   "final": "https://www.fema.gov/disaster/4959",
+   "title": "4959 | FEMA.gov"
+  }
+ },
+ "https://www.forestgrove-or.gov/": {
+  "before": {
+   "status": 0,
+   "error": "ReadTimeout",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 200,
+   "final": "https://www.forestgrove-or.gov/",
+   "server": "",
+   "cf": false
+  }
+ },
+ "https://www.fremontcountyid.gov/calendar.aspx?CID=41": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/coverage.html",
+    "https://civicsid.org/data/events.json",
+    "https://civicsid.org/data/status.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.fremontcountyid.gov/calendar.aspx?CID=41",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.fremontcountyid.gov/calendar.aspx?CID=41",
+   "title": "Attention Required! | Cloudflare"
+  }
+ },
+ "https://www.garfieldcountywa.gov/em": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.garfieldcountywa.gov/em",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.garfieldcountywa.gov/em",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.goldendaleschools.org/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.goldendaleschools.org/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.goldendaleschools.org/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.hdesd.org/": {
+  "before": {
+   "status": 0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 202,
+   "final": "https://www.hdesd.org/",
+   "server": "nginx",
+   "cf": false
+  },
+  "browser": {
+   "status": 202,
+   "final": "https://www.hdesd.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.194:1797706971.924",
+   "title": "Robot Challenge Screen"
+  }
+ },
+ "https://www.hoodriver.k12.or.us/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.hoodriver.k12.or.us/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.hoodriver.k12.or.us/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.jeffersoncountyor.gov/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.jeffersoncountyor.gov/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.jeffersoncountyor.gov/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.kentwa.gov/Home/Components/Calendar/Event/7193/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/calendar.json",
+    "https://civicswa.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.kentwa.gov/Home/Components/Calendar/Event/7193/",
+   "server": "AkamaiGHost",
+   "cf": false
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.kentwa.gov/Home/Components/Calendar/Event/7193/",
+   "title": "Access Denied"
+  }
+ },
+ "https://www.kirklandwa.gov/Government/City-Council": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/coverage.html",
+    "https://civicswa.org/data/status.json",
+    "https://civicswa.org/es/coverage.html"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.kirklandwa.gov/Government/City-Council",
+   "server": "",
+   "cf": false
+  },
+  "browser": {
+   "status": 200,
+   "final": "https://www.kirklandwa.gov/Government/City-Council",
+   "title": "City Council \u2013 City of Kirkland"
+  }
+ },
+ "https://www.lincolncityor.gov/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.lincolncityor.gov/",
+   "server": "AkamaiGHost",
+   "cf": false
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.lincolncityor.gov/",
+   "title": "Access Denied"
+  }
+ },
+ "https://www.lkstevens.wednet.edu/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.lkstevens.wednet.edu/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.lkstevens.wednet.edu/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.maladidaho.org/": {
+  "before": {
+   "status": 0,
+   "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 202,
+   "final": "https://www.maladidaho.org/",
+   "server": "nginx",
+   "cf": false
+  },
+  "browser": {
+   "status": 202,
+   "final": "https://www.maladidaho.org/.well-known/sgcaptcha/?r=%2F&y=ipc:3.42.157.194:1797706991.996",
+   "title": "Robot Challenge Screen"
+  }
+ },
+ "https://www.medford.k12.or.us/our-district1/school-board/about-the-medford-school-board": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.medford.k12.or.us/our-district1/school-board/about-the-medford-school-board",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.medford.k12.or.us/our-district1/school-board/about-the-medford-school-board",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.mld.org/board": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/coverage.html",
+    "https://civicsid.org/data/events.json",
+    "https://civicsid.org/data/status.json"
+   ]
+  },
+  "requests": {
+   "status": 200,
+   "final": "https://www.mld.org/board",
+   "server": "nginx",
+   "cf": false
+  }
+ },
+ "https://www.nclack.k12.or.us/about-ncsd/school-board/school-board-meeting-dates-and-format": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.nclack.k12.or.us/about-ncsd/school-board/school-board-meeting-dates-and-format",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.nclack.k12.or.us/about-ncsd/school-board/school-board-meeting-dates-and-format",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.northbannockfire.gov/": {
+  "before": {
+   "status": 0,
+   "error": "DNS",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 0,
+   "error": "ConnectionError(MaxRetryError('HTTPSConnectionPool(host=\\'www.northbannockfire.gov\\', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host=\\'www.northbannoc"
+  },
+  "browser": {
+   "status": 0,
+   "error": "Error('Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.northbannockfire.gov/\\nCall log:\\n  - navigating to \"https://www.northbannockfire.gov/\", waiting until \"domcontentloaded\"\\n')"
+  },
+  "diag": {
+   "dns": "NXDOMAIN/gaierror(-5, 'No address associated with hostname')"
+  }
+ },
+ "https://www.nwresd.org/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.nwresd.org/",
+   "server": "AkamaiGHost",
+   "cf": false
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.nwresd.org/",
+   "title": "Access Denied"
+  }
+ },
+ "https://www.parmaschools.org/home": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.parmaschools.org/home",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.parmaschools.org/home",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.payettecounty.org/pcemo": {
+  "before": {
+   "status": 520,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 202,
+   "final": "https://www.payettecounty.org/pcemo",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 202,
+   "final": "https://www.payettecounty.org/.well-known/sgcaptcha/?r=%2Fpcemo&y=ipc:3.42.157.194:1797707005.268",
+   "title": "Robot Challenge Screen"
+  }
+ },
+ "https://www.pleasanthill.k12.or.us": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.pleasanthill.k12.or.us/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.pleasanthill.k12.or.us/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.pps.net/board/board-of-education/board-main-page": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.pps.net/board/board-of-education/board-main-page",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.pps.net/board/board-of-education/board-main-page",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.rainier.education/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/coverage.html",
+    "https://civicswa.org/data/calendar.json",
+    "https://civicswa.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.rainier.education/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.rainier.education/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.regulations.gov/commenton/EPA-HQ-OLEM-2026-2773-0001": {
+  "before": {
+   "status": 0,
+   "error": "ReadTimeout",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/es/federal.html",
+    "https://civicsid.org/federal.html"
+   ]
+  },
+  "requests": {
+   "status": 200,
+   "final": "https://www.regulations.gov/commenton/EPA-HQ-OLEM-2026-2773-0001",
+   "server": "nginx",
+   "cf": false
+  }
+ },
+ "https://www.rentonschools.us/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/coverage.html",
+    "https://civicswa.org/data/calendar.json",
+    "https://civicswa.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.rentonschools.us/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.rentonschools.us/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.rigginsidaho.org/library": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.rigginsidaho.org/library",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.rigginsidaho.org/library",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.sandpointidaho.gov/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsid"
+   ],
+   "from": [
+    "https://civicsid.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.sandpointidaho.gov/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.sandpointidaho.gov/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.scem.org/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/disasters.json",
+    "https://civicswa.org/disaster.html",
+    "https://civicswa.org/es/disaster.html"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.spokanecounty.gov/4579/Emergency-Management",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.spokanecounty.gov/4579/Emergency-Management",
+   "title": "Attention Required! | Cloudflare"
+  }
+ },
+ "https://www.seatacwa.gov/Council-and-departments/City-Council/Participating-in-Council-meetings": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/coverage.html",
+    "https://civicswa.org/data/status.json",
+    "https://civicswa.org/es/coverage.html"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.seatacwa.gov/Council-and-departments/City-Council/Participating-in-Council-meetings",
+   "server": "",
+   "cf": false
+  },
+  "browser": {
+   "status": 200,
+   "final": "https://www.seatacwa.gov/Council-and-departments/City-Council/Participating-in-Council-meetings",
+   "title": "Participating in Council meetings | City of SeaTac"
+  }
+ },
+ "https://www.sjisd.wednet.edu/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/coverage.html",
+    "https://civicswa.org/data/calendar.json",
+    "https://civicswa.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.sjisd.wednet.edu/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.sjisd.wednet.edu/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.skamaniacounty.org/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/coverage.html",
+    "https://civicswa.org/data/calendar.json",
+    "https://civicswa.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.skamaniacounty.gov/",
+   "server": "AkamaiGHost",
+   "cf": false
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.skamaniacounty.gov/",
+   "title": "Access Denied"
+  }
+ },
+ "https://www.spokanelibrary.org/leadership": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/coverage.html",
+    "https://civicswa.org/data/calendar.json",
+    "https://civicswa.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.spokanelibrary.org/leadership",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.spokanelibrary.org/leadership",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.sthelens.k12.or.us": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.sthelens.k12.or.us/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.sthelens.k12.or.us/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.tahomasd.us/about/school-board": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/coverage.html",
+    "https://civicswa.org/data/calendar.json",
+    "https://civicswa.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.tahomasd.us/about/school-board",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.tahomasd.us/about/school-board",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.toutlesd.org/apps/events/13580263/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/calendar.json",
+    "https://civicswa.org/data/events.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.toutlesd.org/apps/events/13580263/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.toutlesd.org/apps/events/13580263/",
+   "title": "Attention Required! | Cloudflare"
+  }
+ },
+ "https://www.tualatinoregon.gov/citycouncil/council-meetings": {
+  "before": {
+   "status": 404,
+   "error": "",
+   "sites": [
+    "civicsor"
+   ],
+   "from": [
+    "https://civicsor.org/coverage.html",
+    "https://civicsor.org/data/events.json",
+    "https://civicsor.org/data/status.json"
+   ]
+  },
+  "requests": {
+   "status": 404,
+   "final": "https://tualatinoregon.gov/citycouncil/council-meetings",
+   "server": "Apache",
+   "cf": false
+  },
+  "browser": {
+   "status": 404,
+   "final": "https://tualatinoregon.gov/citycouncil/council-meetings",
+   "title": "Page not found - The City of Tualatin Oregon"
+  }
+ },
+ "https://www.watervillewa.com/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.watervillewa.com/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.watervillewa.com/",
+   "title": "Just a moment..."
+  }
+ },
+ "https://www.whatcomcounty.us/1510/Councilmembers": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/county_officials.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.whatcomcounty.us/1510/Councilmembers",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.whatcomcounty.us/1510/Councilmembers",
+   "title": "Attention Required! | Cloudflare"
+  }
+ },
+ "https://www.woodinville.gov/": {
+  "before": {
+   "status": 403,
+   "error": "",
+   "sites": [
+    "civicswa"
+   ],
+   "from": [
+    "https://civicswa.org/data/local.json"
+   ]
+  },
+  "requests": {
+   "status": 403,
+   "final": "https://www.woodinville.gov/",
+   "server": "cloudflare",
+   "cf": true
+  },
+  "browser": {
+   "status": 403,
+   "final": "https://www.woodinville.gov/",
+   "title": "Attention Required! | Cloudflare"
+  }
+ }
+}
