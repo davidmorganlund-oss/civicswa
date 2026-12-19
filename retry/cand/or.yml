@@ -1,0 +1,6 @@
+- {id: hillsboro, name: City of Hillsboro, type: civicweb, tenant: hillsboro-oregon, county: Washington, area: Hillsboro}
+- {id: redmond, name: City of Redmond, type: civicclerk, tenant: redmondor, county: Deschutes, area: Redmond}
+- {id: depoe-bay, name: City of Depoe Bay, type: civicclerk, tenant: depoebayor, county: Lincoln, area: Depoe Bay}
+- {id: lincoln-city, name: City of Lincoln City, type: iqm2_calendar, url: 'https://lincolncityor.iqm2.com/Citizens/Calendar.aspx', county: Lincoln, area: Lincoln City}
+- {id: riverdale-sd, name: Riverdale School District 51J, type: civicweb, base: 'https://riverdaleschool.community.diligentoneplatform.com', county: Multnomah, area: Portland, category: school}
+- {id: glendale-diligent, name: Glendale, type: civicweb, base: 'https://glendale.community.diligentoneplatform.com', county: Douglas, area: Glendale}

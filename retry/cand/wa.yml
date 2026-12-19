@@ -1,0 +1,7 @@
+- {id: tenino, name: City of Tenino, type: civicclerk, tenant: teninowa, county: Thurston, area: Tenino}
+- {id: normandy-park, name: City of Normandy Park, type: civicclerk, tenant: normandyparkwa, county: King, area: Normandy Park}
+- {id: toppenish, name: City of Toppenish, type: civicclerk, tenant: toppenishwa, county: Yakima, area: Toppenish}
+- {id: longview-cc, name: City of Longview, type: civicclerk, tenant: longviewwa, county: Cowlitz, area: Longview}
+- {id: woodland, name: City of Woodland, type: civicweb, tenant: woodland, county: Cowlitz, area: Woodland}
+- {id: esd105, name: ESD 105, type: civicweb, base: 'https://esd105.community.diligentoneplatform.com', county: Yakima, area: countywide, category: school}
+- {id: esd113, name: Capital Region ESD 113, type: civicweb, base: 'https://esd113.community.diligentoneplatform.com', county: Thurston, area: countywide, category: school}

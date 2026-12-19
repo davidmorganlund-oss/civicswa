@@ -2,23 +2,34 @@ name: Retry unreachable links (one-off)
 on:
   push:
     branches: [audit/retry-unreachable]
-    paths: [retry/verify.txt, retry/verify.py, retry/tenants.py]
+    paths: [retry/cand/**, retry/trial.py]
 permissions:
   contents: write
 jobs:
-  retry:
+  trial:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: { repository: davidmorganlund-oss/civics-engine, path: sites/engine, persist-credentials: false }
+      - uses: actions/checkout@v4
+        with: { repository: davidmorganlund-oss/civicswa, path: sites/wa, persist-credentials: false }
+      - uses: actions/checkout@v4
+        with: { repository: davidmorganlund-oss/civicsid, path: sites/id, persist-credentials: false }
+      - uses: actions/checkout@v4
+        with: { repository: davidmorganlund-oss/civicsor, path: sites/or, persist-credentials: false }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install playwright==1.49.1 requests cryptography && python -m playwright install --with-deps chromium
-      - run: timeout 30m python retry/tenants.py
+      - run: pip install -r sites/engine/requirements.txt pyyaml
+      - run: |
+          for s in wa id or; do
+            SITE_DIR=$PWD/sites/$s CIVICS_ENGINE=$PWD/sites/engine CIVICS_SITE=$PWD/sites/$s python retry/trial.py retry/cand/$s.yml retry/cand/$s-result.json || echo "trial $s failed"
+          done
       - if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          git add retry/tenants.json
-          git commit -m "Verify results [skip ci]"
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep $((RANDOM % 10 + 5)); done
+          git add retry/cand/*-result.json
+          git commit -m "Trial results [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

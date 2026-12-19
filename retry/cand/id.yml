@@ -1,0 +1,6 @@
+- {id: blaine-schools, name: Blaine County School District 61, type: civicweb, base: 'https://blaineschools.community.diligentoneplatform.com', county: Blaine, area: Hailey, category: school}
+- {id: achd, name: Ada County Highway District, type: civicweb, tenant: achdidaho, county: Ada, area: countywide}
+- {id: nampa, name: City of Nampa, type: primegov, tenant: nampa, county: Canyon, area: Nampa}
+- {id: challis-schools, name: Challis Joint School District 181, type: civicweb, base: 'https://d181.community.diligentoneplatform.com', county: Custer, area: Challis, category: school}
+- {id: parma-schools, name: Parma School District 137, type: civicweb, base: 'https://parmaschools.community.diligentoneplatform.com', county: Canyon, area: Parma, category: school}
+- {id: butte-diligent, name: Butte, type: civicweb, base: 'https://butte.community.diligentoneplatform.com', county: Butte, area: countywide}
