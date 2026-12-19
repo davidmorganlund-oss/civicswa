@@ -23,6 +23,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 OUT = Path(__file__).resolve().parent.parent / "site" / "data" / "mayors.json"
+# Mayors checked by hand on city websites, for cities MRSC returns none for.
+EXTRA = Path(__file__).resolve().parent / "mayors_extra.json"
 UA = "CivicsWA-pilot/0.1 (BarNone nonprofit civic calendar; contact via barnoneinc.org)"
 PAGE = "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of={}"
 HOME = "https://mrsc.org/mrsctools/officials-directory/"
@@ -67,6 +69,20 @@ def fetch(letter: str):
         return letter, url, None
 
 
+def add_extra(mayors: dict) -> int:
+    """Add the hand-checked mayors for cities MRSC returned none for."""
+    try:
+        extra = json.loads(EXTRA.read_text())
+    except Exception:
+        return 0
+    added = 0
+    for city, m in extra.get("mayors", {}).items():
+        if city not in mayors and m.get("name"):
+            mayors[city] = {"name": m["name"], "source": m["source"], "checked": extra.get("checked", "")}
+            added += 1
+    return added
+
+
 def main() -> int:
     old = {}
     if OUT.exists():
@@ -93,6 +109,7 @@ def main() -> int:
     if len(mayors) < MIN_MAYORS:
         print(f"Only {len(mayors)} mayors found, fewer than {MIN_MAYORS}; keeping the last good file.")
         return 0
+    add_extra(mayors)
     data = {
         "source": "MRSC Officials Directory",
         "source_url": HOME,

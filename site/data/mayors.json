@@ -18,6 +18,11 @@
    "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=e",
    "letter": "e"
   },
+  "Algona": {
+   "name": "Troy Linnell",
+   "source": "https://www.algonawa.gov/government/mayor/index.php",
+   "checked": "2026-12-19"
+  },
   "Almira": {
    "name": "Jason Evers",
    "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=e",
@@ -42,6 +47,11 @@
    "name": "Nancy Backus",
    "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=b",
    "letter": "b"
+  },
+  "Bainbridge Island": {
+   "name": "Clarence Moriwaki",
+   "source": "https://www.bainbridgewa.gov/217/City-Council",
+   "checked": "2026-12-19"
   },
   "Battle Ground": {
    "name": "Eric Overholser",
@@ -453,6 +463,16 @@
    "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=l",
    "letter": "l"
   },
+  "Granger": {
+   "name": "Hilda González",
+   "source": "https://www.grangerwashington.org/m/directory/employee?eid=13",
+   "checked": "2026-12-19"
+  },
+  "Granite Falls": {
+   "name": "Matt Hartman",
+   "source": "https://www.ci.granite-falls.wa.us/government/city_council.php",
+   "checked": "2026-12-19"
+  },
   "Hamilton": {
    "name": "Mandy Bates",
    "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=b",
@@ -623,6 +643,11 @@
    "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=s",
    "letter": "s"
   },
+  "Longview": {
+   "name": "Erik Halvorson",
+   "source": "https://www.mylongview.com/497/City-Council",
+   "checked": "2026-12-19"
+  },
   "Lyman": {
    "name": "Edward Hills",
    "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=h",
@@ -688,6 +713,11 @@
    "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=r",
    "letter": "r"
   },
+  "Mercer Island": {
+   "name": "Dave Rosenbaum",
+   "source": "https://www.mercerisland.gov/221/City-Council",
+   "checked": "2026-12-19"
+  },
   "Mesa": {
    "name": "Wyatt Harrington",
    "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=h",
@@ -747,6 +777,11 @@
    "name": "Peter Donovan",
    "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=d",
    "letter": "d"
+  },
+  "Mountlake Terrace": {
+   "name": "Steve Woodard",
+   "source": "https://www.cityofmlt.com/587/City-Council",
+   "checked": "2026-12-19"
   },
   "Moxee": {
    "name": "Le Roy Lenseigne",

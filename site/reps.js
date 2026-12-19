@@ -95,7 +95,8 @@
     if (!m || !m.name) return;
     card.appendChild(el('h4', null, L('Mayor', 'Alcalde o alcaldesa')));
     people(card, [{ name: m.name }], '');
-    sourceLine(card, m.source || mayors.source_url, L('MRSC Officials Directory', 'directorio de funcionarios de MRSC'), mayors.as_of);
+    if (m.checked) sourceLine(card, m.source, L('City website', 'sitio web de la ciudad'), m.checked);
+    else sourceLine(card, m.source || mayors.source_url, L('MRSC Officials Directory', 'directorio de funcionarios de MRSC'), mayors.as_of);
     return true;
   }
 
