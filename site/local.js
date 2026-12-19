@@ -54,6 +54,12 @@
   }
   function item(list, href, text, note) {
     var li = el('li');
+    if (!href) {  // a place with no official website we can link: name it without a link
+      li.appendChild(el('strong', null, text));
+      if (note) li.appendChild(el('span', null, note));
+      list.appendChild(li);
+      return;
+    }
     var outside = /^https?:\/\//i.test(href);
     var a = el('a', null, ES && outside ? text + ' (en inglés)' : text);
     a.href = href;

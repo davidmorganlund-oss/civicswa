@@ -293,10 +293,14 @@
   function extraLinks(card, place) {
     if (!place) return;
     var p = el('p');
-    p.appendChild(outLink(place.site, L('Official website', 'Sitio web oficial')));
-    p.appendChild(document.createTextNode(' · '));
-    p.appendChild(outLink(place.boards, place.appoints ? L('Commissioners (they appoint board members)', 'Comisionados (ellos nombran a los miembros de las juntas)') : L('Boards and commissions', 'Juntas y comisiones')));
-    card.appendChild(p);
+    var links = [];
+    if (place.site) links.push(outLink(place.site, L('Official website', 'Sitio web oficial')));
+    if (place.boards) links.push(outLink(place.boards, place.appoints ? L('Commissioners (they appoint board members)', 'Comisionados (ellos nombran a los miembros de las juntas)') : L('Boards and commissions', 'Juntas y comisiones')));
+    links.forEach(function (a, i) {
+      if (i) p.appendChild(document.createTextNode(' · '));
+      p.appendChild(a);
+    });
+    if (links.length) card.appendChild(p);
     emergencyLinks(card, place.emergency);
   }
 
