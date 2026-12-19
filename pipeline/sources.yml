@@ -63,6 +63,51 @@ sources:
     default_location_marker: Olympics Room
     homepage: https://portolympia.com/commission/
 
+  # Yelm, Bucoda: no feed the calendar can read (Yelm's Revize calendar lists
+  # council meetings only as a repeating rule that ends Dec. 31, 2026), so these
+  # come from the schedules each city publishes and show as "Usually meets".
+  # Checked Dec. 19, 2026. Tenino's site and meeting portal didn't answer that
+  # day; it still needs a source.
+  - id: yelm
+    name: City of Yelm
+    type: schedule
+    county: Thurston
+    area: Yelm
+    default_category: council
+    homepage: https://yelmwa.gov/government/city_council/agendas_minutes.php
+    meetings:
+      # "2nd and 4th Tuesday of the Month 6:00 pm", Council Chambers at Yelm City
+      # Hall; "Study Session: 1st Tuesday of the Month 6:00 pm"
+      # (yelmwa.gov/government/city_council/index.php). Agendas post by the Friday before.
+      - title: City Council meeting
+        when: 2nd, 4th Tuesday
+        # The city's own calendar leaves out Dec. 22, 2026 (no meeting).
+        skip_dates: [2026-12-22]
+        time: "18:00"
+        location: Council Chambers, Yelm City Hall, 106 2nd St. SE, Yelm
+        url: https://yelmwa.gov/government/city_council/agendas_minutes.php
+      - title: City Council study session
+        when: 1st Tuesday
+        time: "18:00"
+        location: Yelm City Hall, 106 2nd St. SE, Yelm
+        url: https://yelmwa.gov/government/city_council/agendas_minutes.php
+
+  - id: bucoda
+    name: Town of Bucoda
+    type: schedule
+    county: Thurston
+    area: Bucoda
+    default_category: council
+    homepage: https://bucoda.us/
+    meetings:
+      # "The Bucoda Town Council meets the second Tuesday of every month at 7pm."
+      # "All meetings are held at 204 S. Main St., Bucoda" (bucoda.us)
+      - title: Town Council meeting
+        when: 2nd Tuesday
+        time: "19:00"
+        location: South Community Hall, 204 S. Main St., Bucoda
+        url: https://bucoda.us/
+
   # Library programs are filtered to civic ones (board meetings, hearings,
   # Friends of the Library meetings, and titles about voting, government and
   # the like). Storytimes and classes are left out.

@@ -534,8 +534,10 @@
     sel.value = state.county;
     state.connected = counties;
     var n = Object.keys(counties).length;
-    $('coverage').textContent = LANG === 'es' ? 'Reuniones de ' + n + ' de los 39 condados de Washington hasta ahora, y enlaces para el resto.'
-      : 'Meetings from ' + n + ' of Washington’s 39 counties so far, and links for the rest.';
+    $('coverage').textContent = n >= 39
+      ? (LANG === 'es' ? 'Reuniones de los 39 condados de Washington.' : 'Meetings from all 39 Washington counties.')
+      : (LANG === 'es' ? 'Reuniones de ' + n + ' de los 39 condados de Washington hasta ahora, y enlaces para el resto.'
+        : 'Meetings from ' + n + ' of Washington’s 39 counties so far, and links for the rest.');
   }
 
   // For a county whose calendar we can't read yet, point to its own page.
