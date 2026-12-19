@@ -1,90 +1,5 @@
 {
- "https://www.pcsd4.com/": {
-  "dns": [
-   "18.233.124.95",
-   "54.221.139.169"
-  ],
-  "requests": [
-   200,
-   "https://www.pcsd4.com/",
-   "text/html; charset=UTF-8",
-   "\n    <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <!-- needed for form submission -->\n<script\n    id=\"googleRecaptcha\"\n    src=\"https://www.google.com/recaptcha/api.js?render=6LcgqJAUAAAAAJhQs01VmAHQEf3SatmIFQjI7iNP\"\n    async\n    defer\n></script>\n\n<style>\n    :root {\n        --site-design-link-color"
-  ]
- },
- "https://pcsd4.com/": {
-  "dns": [
-   "18.233.124.95",
-   "54.221.139.169"
-  ],
-  "requests": [
-   200,
-   "https://www.pcsd4.com/",
-   "text/html; charset=UTF-8",
-   "\n    <!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <!-- needed for form submission -->\n<script\n    id=\"googleRecaptcha\"\n    src=\"https://www.google.com/recaptcha/api.js?render=6LcgqJAUAAAAAJhQs01VmAHQEf3SatmIFQjI7iNP\"\n    async\n    defer\n></script>\n\n<style>\n    :root {\n        --site-design-link-color"
-  ]
- },
- "https://couleecitywa.municipalimpact.com/": {
-  "dns": [
-   "104.26.2.208",
-   "104.26.3.208",
-   "172.67.73.62",
-   "2606:4700:20::681a:2d0",
-   "2606:4700:20::681a:3d0",
-   "2606:4700:20::ac43:493e"
-  ],
-  "requests": [
-   200,
-   "https://couleecitywa.com/",
-   "text/html; charset=UTF-8",
-   "<!DOCTYPE html>\n\n<html lang=\"en\" class=\" has-sitewide-notice  show-logo \">\n\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n\n\n    <meta name=\"robots\" content=\"all\">\n    \n<meta property=\""
-  ]
- },
- "https://couleecitywa.municipalimpact.com/meeting-agendas": {
-  "dns": [
-   "104.26.2.208",
-   "104.26.3.208",
-   "172.67.73.62",
-   "2606:4700:20::681a:2d0",
-   "2606:4700:20::681a:3d0",
-   "2606:4700:20::ac43:493e"
-  ],
-  "requests": [
-   200,
-   "https://couleecitywa.com/404.html",
-   "text/html; charset=UTF-8",
-   "<!DOCTYPE html>\n\n<html lang=\"en\" class=\" has-sitewide-notice  show-logo \">\n\n<head>\n<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\">\n\n\n    <meta name=\"robots\" content=\"all\">\n    \n<meta property=\""
-  ]
- },
- "https://www.couleecitywa.org/": {
-  "dns": [
-   "91.195.240.94"
-  ],
-  "requests": [
-   0,
-   "SSLError(MaxRetryError(\"HTTPSConnectionPool(host='www.couleecitywa.org', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized "
-  ],
-  "browser": [
-   0,
-   "Error('Page.goto: net::ERR_SSL_UNRECOGNIZED_NAME_ALERT at https://www.couleecitywa.org/\\nCall log:\\n  - navigating to \"https://www.couleecitywa.org/\", waiting until \"domcontentloaded\"\\n')"
-  ]
- },
- "http://twinfallspubliclibrary.org/libraryboard": {
-  "dns": [
-   "216.83.74.3"
-  ],
-  "requests": [
-   404,
-   "http://twinfallspubliclibrary.org/libraryboard",
-   "text/html; charset=UTF-8",
-   "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<title>Page not found &#8211; Twin Falls Public Library</title>\n<link rel='stylesheet' id='kadence-blocks-adv"
-  ],
-  "browser": [
-   404,
-   "http://twinfallspubliclibrary.org/libraryboard",
-   "Page not found \u2013 Twin Falls Public Library"
-  ]
- },
- "http://twinfallspubliclibrary.org/": {
+ "https://tfpl.org/": {
   "dns": [
    "216.83.74.3"
   ],
@@ -95,42 +10,112 @@
    "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<title>Twin Falls Public Library &#8211; Library Hours:  M-Th 10AM &#8211; 9PM, F-Sa 10AM-6PM</title>\n<link r"
   ]
  },
- "https://www.twinfallspubliclibrary.org/": {
+ "https://tfpl.org/libraryboard": {
   "dns": [
    "216.83.74.3"
   ],
   "requests": [
-   0,
-   "SSLError(MaxRetryError('HTTPSConnectionPool(host=\\'www.twinfallspubliclibrary.org\\', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERI"
+   404,
+   "https://tfpl.org/libraryboard",
+   "text/html; charset=UTF-8",
+   "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<title>Page not found &#8211; Twin Falls Public Library</title>\n<link rel='stylesheet' id='kadence-blocks-adv"
   ],
   "browser": [
-   0,
-   "Error('Page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.twinfallspubliclibrary.org/\\nCall log:\\n  - navigating to \"https://www.twinfallspubliclibrary.org/\", waiting until \"domcontentloaded\""
+   404,
+   "https://tfpl.org/libraryboard",
+   "Page not found \u2013 Twin Falls Public Library"
   ]
  },
- "https://lebanonor.api.civicclerk.com/v1/Events?$filter=startDateTime%20ge%202026-12-01T00:00:00Z&$orderby=startDateTime&$top=40": {
+ "https://tfpl.org/library-board": {
   "dns": [
-   "104.18.34.59",
-   "172.64.153.197",
-   "2a06:98c1:3102::6812:223b",
-   "2a06:98c1:3105::ac40:99c5"
+   "216.83.74.3"
   ],
   "requests": [
    200,
-   "https://lebanonor.api.civicclerk.com/v1/Events?$filter=startDateTime%20ge%202026-12-01T00:00:00Z&$orderby=startDateTime&$top=40",
-   "application/json; odata.metadata=minimal; odata.streaming=true; charset=utf-8",
-   "{\"@odata.context\":\"https://lebanonor.api.civicclerk.com/v1/$metadata#Events\",\"value\":[{\"id\":208,\"eventName\":\"Library Advisory Committee Meeting\",\"eventDescription\":\"\",\"eventTemplateId\":26,\"eventDate\":\"2026-12-08T16:30:00Z\",\"startDateTime\":\"2026-12-08T16:30:00Z\",\"secondaryIanaTimeZone\":\"\",\"secondaryA"
+   "https://tfpl.org/library-board/",
+   "text/html; charset=UTF-8",
+   "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<title>Library Board &#8211; Twin Falls Public Library</title>\n<link rel='stylesheet' id='kadence-blocks-adva"
   ]
  },
- "https://www.cityofhines.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar": {
+ "https://tfpl.org/board-of-trustees": {
   "dns": [
-   "207.38.79.218"
+   "216.83.74.3"
+  ],
+  "requests": [
+   404,
+   "https://tfpl.org/board-of-trustees",
+   "text/html; charset=UTF-8",
+   "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<title>Page not found &#8211; Twin Falls Public Library</title>\n<link rel='stylesheet' id='kadence-blocks-adv"
+  ],
+  "browser": [
+   404,
+   "https://tfpl.org/board-of-trustees",
+   "Page not found \u2013 Twin Falls Public Library"
+  ]
+ },
+ "https://sos.oregon.gov/blue-book/government/Pages/bonanza.aspx": {
+  "dns": [
+   "199.107.32.78",
+   "206.16.21.81"
   ],
   "requests": [
    200,
-   "https://www.cityofhines.gov/common/modules/iCalendar/iCalendar.aspx?feed=calendar",
+   "https://sos.oregon.gov/blue-book/government/Pages/bonanza.aspx",
+   "text/html; charset=utf-8",
+   "<!DOCTYPE html>\r\n<!-- SE2022  -->\r\n<!-- DO NOT ALTER OR DETACH FROM SITE DEFINITION WITHOUT CONSULTING NIC CREATIVE SERVICES -->\r\n\r\n\r\n<!-- Legacy Controls -->\r\n\r\n<!-- Necessary to use TemplateSettings -->\r\n\r\n<!-- HTML -->\r\n\r\n<html lang='en-us'>\r\n<!-- HEAD -->\r\n<head>\r\n                <script src=\"ht"
+  ]
+ },
+ "https://sos.oregon.gov/blue-book/government/Pages/hines.aspx": {
+  "dns": [
+   "199.107.32.78",
+   "206.16.21.81"
+  ],
+  "requests": [
+   200,
+   "https://sos.oregon.gov/blue-book/government/Pages/hines.aspx",
+   "text/html; charset=utf-8",
+   "<!DOCTYPE html>\r\n<!-- SE2022  -->\r\n<!-- DO NOT ALTER OR DETACH FROM SITE DEFINITION WITHOUT CONSULTING NIC CREATIVE SERVICES -->\r\n\r\n\r\n<!-- Legacy Controls -->\r\n\r\n<!-- Necessary to use TemplateSettings -->\r\n\r\n<!-- HTML -->\r\n\r\n<html lang='en-us'>\r\n<!-- HEAD -->\r\n<head>\r\n                <script src=\"ht"
+  ]
+ },
+ "https://couleecitywa.com/": {
+  "dns": [
+   "69.16.237.158"
+  ],
+  "requests": [
+   200,
+   "https://couleecitywa.com/",
+   "text/html; charset=utf-8",
+   "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"Ex4cUEYKlSfJfDnRQChDLQ==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }("
+  ]
+ },
+ "https://www.co.chelan.wa.us/emergency-management": {
+  "dns": [
+   "206.130.136.14"
+  ],
+  "requests": [
+   200,
+   "https://www.co.chelan.wa.us/emergency-management",
+   "text/html;charset=UTF-8",
+   "<!DOCTYPE html>\r\n\r\n<html lang=\"en\">\r\n\r\n\r\n<head>\r\n<!-- Title -->\r\n<title>County of Chelan, Washington</title>\r\n<!-- Required Meta Tags Always Come First -->\r\n<meta charset=\"utf-8\">\r\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n<meta http-equiv=\"x-ua-compatible\" content=\"ie=ed"
+  ]
+ },
+ "https://www.ccrld.org/": {
+  "dns": [
+   "34.120.190.48",
+   "34.160.17.71",
+   "35.190.31.54",
+   "35.244.153.44"
+  ],
+  "requests": [
+   202,
+   "https://www.ccrld.org/",
    "text/html",
-   ""
+   "<html><head><link rel=\"icon\" href=\"data:;\"><meta http-equiv=\"refresh\" content=\"0;/.well-known/sgcaptcha/?r=%2F&y=ipr:3.41.210.70:1797708311.645\"></meta></head></html>"
+  ],
+  "browser": [
+   202,
+   "https://www.ccrld.org/.well-known/sgcaptcha/?r=%2F&y=ipr:3.41.210.70:1797708311.690",
+   "Robot Challenge Screen"
   ]
  }
 }
