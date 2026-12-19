@@ -960,13 +960,15 @@ sources:
 
   - id: yakima-county
     name: Yakima County
-    type: civicplus
+    # Calendar category 54 is the Elections calendar; the board's agendas are in the
+    # Agenda Center, category 2 "Board of Commissioners" (checked 2026-12-19).
+    type: agendacenter
     site: https://www.yakimacounty.us
-    categories: [54]
+    category: 2               # Board of Commissioners
+    default_category: council
     county: Yakima
     area: countywide
-    drop_uncategorized: true
-    homepage: https://www.yakimacounty.us/Calendar.aspx
+    homepage: https://www.yakimacounty.us/AgendaCenter
 
   # ---------- Cities and towns statewide (found by tools/probe.py, tried by tools/trial.py) ----------
 
@@ -1599,6 +1601,19 @@ sources:
     county: Snohomish
     area: countywide
     homepage: https://www.sno-isle.org/leadership/
+    # The library's catalog events rarely list board meetings; the trustees publish
+    # their 2027 schedule on the leadership page (checked 2026-12-19).
+    regular_schedule:
+      - title: Board of Trustees special meeting
+        dates: [2027-01-06]
+        time: "12:30"
+        location: Sno-Isle Libraries Service Center, 7312 35th Avenue NE, Marysville
+        url: https://www.sno-isle.org/leadership/
+      - title: Board of Trustees regular meeting
+        dates: [2027-01-25, 2027-02-22, 2027-03-15, 2027-04-26, 2027-05-24, 2027-06-28, 2027-07-26, 2027-09-27, 2027-10-25, 2027-11-22]
+        time: "17:30"
+        location: Sno-Isle Libraries Service Center, 7312 35th Avenue NE, Marysville
+        url: https://www.sno-isle.org/leadership/
 
   # Library boards with a published standing schedule. Meeting places rotate
   # among branches, so the location points to the library's own schedule.
