@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:49:09-08:00",
+ "generated": "2026-12-19T11:29:27-08:00",
  "events": [
   {
    "id": "30ff49d0791b",
@@ -2888,7 +2888,7 @@
    "all_day": false,
    "location": "Council Chambers",
    "url": "https://cieversonwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=403",
-   "agenda_url": "",
+   "agenda_url": "https://cieversonwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=403",
    "note": "",
    "cancelled": false
   },
@@ -21107,7 +21107,7 @@
    "cancelled": false
   },
   {
-   "id": "a17c9dd118a7",
+   "id": "ffb66de137f3",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -21119,7 +21119,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10002",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -28612,7 +28612,7 @@
    "regular": true
   },
   {
-   "id": "b09a9a650198",
+   "id": "c01a2513538f",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28624,7 +28624,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10011",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10016",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -31176,7 +31176,7 @@
    "regular": true
   },
   {
-   "id": "335f9e4b222b",
+   "id": "886cb88deb9e",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -31188,7 +31188,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
    "agenda_url": "",
    "note": "",
    "cancelled": false
