@@ -1,0 +1,158 @@
+[
+ {
+  "id": "blaine-schools",
+  "n": 6,
+  "raw": 6,
+  "cats": {
+   "school": 6
+  },
+  "titles": [
+   "Regular Board Meeting",
+   "Special Board Meeting"
+  ],
+  "dropped": [],
+  "span": [
+   "2027-01-05",
+   "2027-01-21"
+  ],
+  "loc": "Community Campus / Minnie Moore Room 1050 Fox Acres Road, Hailey, Idaho",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://blaineschools.community.diligentoneplatform.com/Services/MeetingsService.svc/meetings?from=2026-12-19&to=2027-02-17&loadmore=false",
+    200,
+    2753
+   ]
+  ]
+ },
+ {
+  "id": "achd",
+  "n": 2,
+  "raw": 2,
+  "cats": {
+   "other": 2
+  },
+  "titles": [
+   "Special Notice"
+  ],
+  "dropped": [],
+  "span": [
+   "2026-12-23",
+   "2026-12-30"
+  ],
+  "loc": "",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://achdidaho.civicweb.net/Services/MeetingsService.svc/meetings?from=2026-12-19&to=2027-02-17&loadmore=false",
+    200,
+    445
+   ]
+  ]
+ },
+ {
+  "id": "nampa",
+  "n": 6,
+  "raw": 6,
+  "cats": {
+   "council": 6
+  },
+  "titles": [
+   "City Council - Regular Meeting",
+   "Council and Boards & Commissions Attendance Notice - Mayor's Monthly No Host Breakfast",
+   "Design Review Committee - Regular Meeting",
+   "Planning & Zoning Commission - Cancellation Notice"
+  ],
+  "dropped": [],
+  "span": [
+   "2026-12-21",
+   "2027-03-03"
+  ],
+  "loc": "",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://nampa.primegov.com/api/v2/PublicPortal/ListUpcomingMeetings",
+    200,
+    5835
+   ]
+  ]
+ },
+ {
+  "id": "challis-schools",
+  "n": 3,
+  "raw": 3,
+  "cats": {
+   "school": 3
+  },
+  "titles": [
+   "Board of Education Academic Success Committee Meeting",
+   "Board of Education Finance Committee Meeting",
+   "Regular Business Meeting"
+  ],
+  "dropped": [],
+  "span": [
+   "2027-01-14",
+   "2027-01-25"
+  ],
+  "loc": "Hinsdale Middle School",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://d181.community.diligentoneplatform.com/Services/MeetingsService.svc/meetings?from=2026-12-19&to=2027-02-17&loadmore=false",
+    200,
+    1442
+   ]
+  ]
+ },
+ {
+  "id": "parma-schools",
+  "n": 0,
+  "raw": 0,
+  "cats": {},
+  "titles": [],
+  "dropped": [],
+  "span": [
+   "",
+   ""
+  ],
+  "loc": "",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://parmaschools.community.diligentoneplatform.com/Services/MeetingsService.svc/meetings?from=2026-12-19&to=2027-02-17&loadmore=false",
+    200,
+    2
+   ]
+  ],
+  "peek": "[]"
+ },
+ {
+  "id": "butte-diligent",
+  "n": 0,
+  "raw": 0,
+  "cats": {},
+  "titles": [],
+  "dropped": [],
+  "span": [
+   "",
+   ""
+  ],
+  "loc": "",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://butte.community.diligentoneplatform.com/Services/MeetingsService.svc/meetings?from=2026-12-19&to=2027-02-17&loadmore=false",
+    200,
+    2
+   ]
+  ],
+  "peek": "[]"
+ }
+]

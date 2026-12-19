@@ -1,0 +1,158 @@
+[
+ {
+  "id": "hillsboro",
+  "n": 2,
+  "raw": 2,
+  "cats": {
+   "council": 2
+  },
+  "titles": [
+   "Barney Reservoir Joint Ownership Commission",
+   "Joint Water Commission"
+  ],
+  "dropped": [],
+  "span": [
+   "2027-01-15",
+   "2027-01-15"
+  ],
+  "loc": "Civic Center Room C113B&C/Zoom Teleconference",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://hillsboro-oregon.civicweb.net/Services/MeetingsService.svc/meetings?from=2026-12-19&to=2027-02-17&loadmore=false",
+    200,
+    592
+   ]
+  ]
+ },
+ {
+  "id": "redmond",
+  "n": 4,
+  "raw": 4,
+  "cats": {
+   "council": 3,
+   "other": 1
+  },
+  "titles": [
+   "City Council Workshop",
+   "UAPC 01 13 2027",
+   "Urban Renewal Agency Board Meeting"
+  ],
+  "dropped": [],
+  "span": [
+   "2026-12-21",
+   "2027-01-26"
+  ],
+  "loc": "411 SW 9th St, Redmond",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://redmondor.api.civicclerk.com/v1/Events?%24filter=startDateTime+ge+2026-12-19T00%3A00%3A00Z+and+startDateTime+le+2027-02-17T23%3A59%3A59Z&%24orderby=star",
+    200,
+    12531
+   ],
+   [
+    "https://redmondor.api.civicclerk.com/v1/Meetings/1601",
+    200,
+    562
+   ]
+  ]
+ },
+ {
+  "id": "depoe-bay",
+  "n": 0,
+  "raw": 0,
+  "cats": {},
+  "titles": [],
+  "dropped": [],
+  "span": [
+   "",
+   ""
+  ],
+  "loc": "",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://depoebayor.api.civicclerk.com/v1/Events?%24filter=startDateTime+ge+2026-12-19T00%3A00%3A00Z+and+startDateTime+le+2027-02-17T23%3A59%3A59Z&%24orderby=sta",
+    200,
+    89
+   ]
+  ],
+  "peek": "{\"@odata.context\":\"https://depoebayor.api.civicclerk.com/v1/$metadata#Events\",\"value\":[]}"
+ },
+ {
+  "id": "lincoln-city",
+  "n": 0,
+  "raw": 0,
+  "cats": {},
+  "titles": [],
+  "dropped": [],
+  "span": [
+   "",
+   ""
+  ],
+  "loc": "",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://lincolncityor.iqm2.com/Citizens/Calendar.aspx",
+    200,
+    32175
+   ]
+  ],
+  "peek": "<!DOCTYPE html> <html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\"> <head id=\"HeadMain\"><title> Meeting Calendar - City of Lincoln City, Oregon </title><meta http-equiv=\"X-UA-Compatible\" content=\"IE=9\" /> <!-- this fixes a minor rendering issue with tables on the ipad --> <meta content=\"width=device-width, initial-scale=1.0;\" name=\"viewport\" /> <!-- Agency specific meta tags --> <meta name='google-site-verification' content='v8iNp5ToI5384_S9_Exw0F10KJ__b35Fs7jqvTvb0TY' /> <meta name='msvalidate.01' content='8C654B10898A718CB62BCB19E52589CD' /> <!-- open search discovery --> <link rel=\"search\" type=\"application/opensearchdescr"
+ },
+ {
+  "id": "riverdale-sd",
+  "n": 3,
+  "raw": 3,
+  "cats": {
+   "school": 3
+  },
+  "titles": [
+   "RSD Board Meeting"
+  ],
+  "dropped": [],
+  "span": [
+   "2027-01-11",
+   "2027-02-08"
+  ],
+  "loc": "Riverdale Grade School Library",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://riverdaleschool.community.diligentoneplatform.com/Services/MeetingsService.svc/meetings?from=2026-12-19&to=2027-02-17&loadmore=false",
+    200,
+    1207
+   ]
+  ]
+ },
+ {
+  "id": "glendale-diligent",
+  "n": 0,
+  "raw": 0,
+  "cats": {},
+  "titles": [],
+  "dropped": [],
+  "span": [
+   "",
+   ""
+  ],
+  "loc": "",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://glendale.community.diligentoneplatform.com/Services/MeetingsService.svc/meetings?from=2026-12-19&to=2027-02-17&loadmore=false",
+    200,
+    2
+   ]
+  ],
+  "peek": "[]"
+ }
+]

@@ -1,0 +1,225 @@
+[
+ {
+  "id": "tenino",
+  "n": 0,
+  "raw": 0,
+  "cats": {},
+  "titles": [],
+  "dropped": [],
+  "span": [
+   "",
+   ""
+  ],
+  "loc": "",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://teninowa.api.civicclerk.com/v1/Events?%24filter=startDateTime+ge+2026-12-19T00%3A00%3A00Z+and+startDateTime+le+2027-02-17T23%3A59%3A59Z&%24orderby=start",
+    200,
+    87
+   ]
+  ],
+  "peek": "{\"@odata.context\":\"https://teninowa.api.civicclerk.com/v1/$metadata#Events\",\"value\":[]}"
+ },
+ {
+  "id": "normandy-park",
+  "n": 0,
+  "raw": 0,
+  "cats": {},
+  "titles": [],
+  "dropped": [],
+  "span": [
+   "",
+   ""
+  ],
+  "loc": "",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://normandyparkwa.api.civicclerk.com/v1/Events?%24filter=startDateTime+ge+2026-12-19T00%3A00%3A00Z+and+startDateTime+le+2027-02-17T23%3A59%3A59Z&%24orderby",
+    200,
+    93
+   ]
+  ],
+  "peek": "{\"@odata.context\":\"https://normandyparkwa.api.civicclerk.com/v1/$metadata#Events\",\"value\":[]}"
+ },
+ {
+  "id": "toppenish",
+  "n": 11,
+  "raw": 11,
+  "cats": {
+   "council": 11
+  },
+  "titles": [
+   "Budget and Finance Committee Meeting",
+   "City Council",
+   "City Council Regular Meeting",
+   "City Council Study Session",
+   "Civil Service Commission",
+   "Planning Commission Meeting"
+  ],
+  "dropped": [],
+  "span": [
+   "2026-12-28",
+   "2027-02-11"
+  ],
+  "loc": "21 West 1st Avenue, Toppenish",
+  "pdfs": 0,
+  "agendas": [
+   [
+    "City Council Study Session",
+    "2027-01-04",
+    [
+     "Planning Commission 2027 Topics",
+     "Digital Signatures Policy"
+    ],
+    0
+   ]
+  ],
+  "fetched": [
+   [
+    "https://toppenishwa.api.civicclerk.com/v1/Events?%24filter=startDateTime+ge+2026-12-19T00%3A00%3A00Z+and+startDateTime+le+2027-02-17T23%3A59%3A59Z&%24orderby=st",
+    200,
+    35504
+   ],
+   [
+    "https://toppenishwa.api.civicclerk.com/v1/Meetings/5084",
+    200,
+    35164
+   ],
+   [
+    "https://toppenishwa.api.civicclerk.com/v1/Meetings/5090",
+    200,
+    771
+   ]
+  ]
+ },
+ {
+  "id": "longview-cc",
+  "n": 31,
+  "raw": 31,
+  "cats": {
+   "council": 31
+  },
+  "titles": [
+   "Accessibility Advisory Committee",
+   "City Council Regular Meeting - Thursday",
+   "Complete Streets Advisory Committee",
+   "Cowlitz Transit Authority",
+   "Downtown Advisory Committee",
+   "Economic Development Committee",
+   "Golf Advisory Board",
+   "Historic Preservation Commission"
+  ],
+  "dropped": [],
+  "span": [
+   "2026-12-21",
+   "2027-02-16"
+  ],
+  "loc": "1525 Broadway Street, Longview",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://longviewwa.api.civicclerk.com/v1/Events?%24filter=startDateTime+ge+2026-12-19T00%3A00%3A00Z+and+startDateTime+le+2027-02-17T23%3A59%3A59Z&%24orderby=sta",
+    200,
+    48022
+   ],
+   [
+    "https://longviewwa.api.civicclerk.com/v1/Events?$filter=startDateTime%20ge%202026-12-19T00%3A00%3A00Z%20and%20startDateTime%20le%202027-02-17T23%3A59%3A59Z&$ord",
+    200,
+    48056
+   ],
+   [
+    "https://longviewwa.api.civicclerk.com/v1/Events?$filter=startDateTime%20ge%202026-12-19T00%3A00%3A00Z%20and%20startDateTime%20le%202027-02-17T23%3A59%3A59Z&$ord",
+    200,
+    3255
+   ],
+   [
+    "https://longviewwa.api.civicclerk.com/v1/Meetings/2607",
+    200,
+    562
+   ]
+  ]
+ },
+ {
+  "id": "woodland",
+  "n": 1,
+  "raw": 1,
+  "cats": {
+   "council": 1
+  },
+  "titles": [
+   "City Council Regular Meeting - 3rd Monday"
+  ],
+  "dropped": [],
+  "span": [
+   "2026-12-21",
+   "2026-12-21"
+  ],
+  "loc": "200 East Scott Avenue - Woodland, Washington",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://woodland.civicweb.net/Services/MeetingsService.svc/meetings?from=2026-12-19&to=2027-02-17&loadmore=false",
+    200,
+    498
+   ]
+  ]
+ },
+ {
+  "id": "esd105",
+  "n": 1,
+  "raw": 1,
+  "cats": {
+   "school": 1
+  },
+  "titles": [
+   "Regular Meeting"
+  ],
+  "dropped": [],
+  "span": [
+   "2027-01-26",
+   "2027-01-26"
+  ],
+  "loc": "Ahtanum Room - ESD 105 Maggie Perez Bldg.",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://esd105.community.diligentoneplatform.com/Services/MeetingsService.svc/meetings?from=2026-12-19&to=2027-02-17&loadmore=false",
+    200,
+    408
+   ]
+  ]
+ },
+ {
+  "id": "esd113",
+  "n": 1,
+  "raw": 1,
+  "cats": {
+   "school": 1
+  },
+  "titles": [
+   "Regular Meeting"
+  ],
+  "dropped": [],
+  "span": [
+   "2027-01-13",
+   "2027-01-13"
+  ],
+  "loc": "ESD 113 - 6005 Tyee Dr SW, Tumwater, WA 98512",
+  "pdfs": 0,
+  "agendas": [],
+  "fetched": [
+   [
+    "https://esd113.community.diligentoneplatform.com/Services/MeetingsService.svc/meetings?from=2026-12-19&to=2027-02-17&loadmore=false",
+    200,
+    411
+   ]
+  ]
+ }
+]
