@@ -99,7 +99,7 @@
     return true;
   }
 
-  var ROLES = { Chair: ['Chair', 'Presidencia'], 'Vice Chair': ['Vice Chair', 'Vicepresidencia'] };
+  var ROLES = { Chair: ['Chair', 'Presidencia'], 'Vice Chair': ['Vice Chair', 'Vicepresidencia'], 'Chair Pro-Tem': ['Chair Pro Tem', 'Presidencia pro tempore'] };
 
   // County commissioners or council members, as each county's own website
   // listed them (data/county_officials.json).
