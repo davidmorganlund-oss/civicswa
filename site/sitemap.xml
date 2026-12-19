@@ -121,6 +121,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/guides/media-literacy.html"/>
   </url>
   <url>
+    <loc>https://civicswa.org/es/guides/open-public-meetings.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/guides/open-public-meetings.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/guides/open-public-meetings.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/guides/open-public-meetings.html"/>
+  </url>
+  <url>
     <loc>https://civicswa.org/es/guides/problem-to-policy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/guides/problem-to-policy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/guides/problem-to-policy.html"/>
@@ -131,6 +137,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/guides/public-disclosure-commission.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/guides/public-disclosure-commission.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/guides/public-disclosure-commission.html"/>
+  </url>
+  <url>
+    <loc>https://civicswa.org/es/guides/public-records-requests.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/guides/public-records-requests.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/guides/public-records-requests.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/guides/public-records-requests.html"/>
   </url>
   <url>
     <loc>https://civicswa.org/es/guides/read-a-bill-or-agenda.html</loc>
@@ -295,6 +307,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/guides/media-literacy.html"/>
   </url>
   <url>
+    <loc>https://civicswa.org/guides/open-public-meetings.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/guides/open-public-meetings.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/guides/open-public-meetings.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/guides/open-public-meetings.html"/>
+  </url>
+  <url>
     <loc>https://civicswa.org/guides/problem-to-policy.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/guides/problem-to-policy.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/guides/problem-to-policy.html"/>
@@ -305,6 +323,12 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/guides/public-disclosure-commission.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/guides/public-disclosure-commission.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/guides/public-disclosure-commission.html"/>
+  </url>
+  <url>
+    <loc>https://civicswa.org/guides/public-records-requests.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://civicswa.org/guides/public-records-requests.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://civicswa.org/es/guides/public-records-requests.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://civicswa.org/guides/public-records-requests.html"/>
   </url>
   <url>
     <loc>https://civicswa.org/guides/read-a-bill-or-agenda.html</loc>

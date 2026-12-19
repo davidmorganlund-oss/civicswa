@@ -60,6 +60,16 @@ SECTIONS = [
                 "Your rights under Washington's open meetings law, and how to use two minutes well."
             ],
             [
+                "guides/open-public-meetings.html",
+                None,
+                "Notice, agendas, public comment, closed sessions, remote meetings, and what to do when a body breaks the rules."
+            ],
+            [
+                "guides/public-records-requests.html",
+                None,
+                "How to ask for emails, contracts and reports, how fast agencies must answer, what it costs, and what to do about a no."
+            ],
+            [
                 "guides/your-neighborhood.html",
                 None,
                 "Getting problems fixed, finding out what's planned and getting neighbors organized."
@@ -210,6 +220,16 @@ SECTIONS_ES = [
                 "guides/speak-at-a-public-meeting.html",
                 None,
                 "Sus derechos según la ley de reuniones públicas abiertas de Washington, y cómo aprovechar dos minutos."
+            ],
+            [
+                "guides/open-public-meetings.html",
+                None,
+                "Avisos, agendas, comentarios del público, sesiones a puerta cerrada, reuniones a distancia y qué hacer cuando un órgano no cumple la ley."
+            ],
+            [
+                "guides/public-records-requests.html",
+                None,
+                "Cómo pedir correos, contratos e informes, cuánto tardan en responder, cuánto cuesta y qué hacer si le dicen que no."
             ],
             [
                 "guides/your-neighborhood.html",
