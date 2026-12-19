@@ -35,7 +35,21 @@ DEPARTED = {
         ("senate", "34", "Joe Nguyen"),       # left January 2025; Emily Alvarado appointed
         ("house", "34", "Emily Alvarado"),    # moved to the Senate January 2025; Brianna Thomas appointed
         ("house", "41", "Tana Senn"),         # left January 2025; Janice Zahn appointed
+        ("house", "16", "Skyler Rude"),       # left in 2026; Colin Hastings holds Position 2
     },
+}
+
+# Members who hold a seat but may be missing from SponsorService (appointed
+# between sessions, before they sponsor anything). Added only when the feed
+# doesn't already list them. Contact details are copied from the member's
+# page on leg.wa.gov; the Legislature gives a contact form, not an address,
+# for members without a published email.
+ADDED = {
+    "2025-26": [
+        # https://leg.wa.gov/legislators/member/colin-hastings (read 2026-12-19)
+        ("house", "16", {"name": "Colin Hastings", "party": "Republican", "phone": "(360) 786-7828",
+                         "email": "", "contact_form": "https://app.leg.wa.gov/pbc/house/16/2"}),
+    ],
 }
 SEATS = {"senate": 1, "house": 2}
 
@@ -85,6 +99,16 @@ def parse_legislators(xml_text: str, departed=frozenset()) -> dict:
     for seats in districts.values():
         for chamber in seats.values():
             chamber.sort(key=lambda m: m["name"])
+    return districts
+
+
+def add_members(districts: dict, added=()) -> dict:
+    """Put in members the feed doesn't list yet (see ADDED)."""
+    for chamber, district, member in added:
+        seats = districts.setdefault(district, {"senate": [], "house": []})[chamber]
+        if not any(m["name"] == member["name"] for m in seats):
+            seats.append(dict(member))
+            seats.sort(key=lambda m: m["name"])
     return districts
 
 
@@ -146,6 +170,7 @@ def main() -> int:
             biennium = previous_biennium(biennium)
             found = parse_legislators(get(WSL, {"biennium": biennium}).text, DEPARTED.get(biennium, frozenset()))
         if found:
+            found = add_members(found, ADDED.get(biennium, ()))
             data["legislators"], data["biennium"] = found, biennium
         print(f"legislators: {sum(len(s['senate']) + len(s['house']) for s in found.values())} "
               f"in {len(found)} districts ({biennium})")
