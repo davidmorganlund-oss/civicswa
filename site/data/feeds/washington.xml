@@ -4,7 +4,7 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-19T11:54:14-08:00</updated>
+  <updated>2026-12-19T11:58:11-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
   <entry>
     <id>tag:civicswa.org,2026:426c56d857aa:new</id>
@@ -280,6 +280,97 @@
     <summary>City of Vancouver · 2027-02-17 08:00 (PT) · Vancouver City Hall, Birch Conference room, 415 West 6th Street, Vancouver</summary>
   </entry>
   <entry>
+    <id>tag:civicswa.org,2026:0c662e58ea53:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-11 17:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/2319/overview"/>
+    <summary>City of Toppenish · 2027-02-11 17:30 (PT) · Council Chambers, 21 West 1st Avenue, Toppenish</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:1ecfbd33d3a7:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-02-08 19:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/1224/overview"/>
+    <summary>City of Toppenish · 2027-02-08 19:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:00d2758ec0ad:new</id>
+    <title>New meeting: Budget and Finance Committee Meeting (2027-02-03 17:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/2283/overview"/>
+    <summary>City of Toppenish · 2027-02-03 17:30 (PT) · 21 West 1st Avenue, Toppenish</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:10325891c175:new</id>
+    <title>New meeting: City Council Study Session (2027-02-01 17:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/1195/overview"/>
+    <summary>City of Toppenish · 2027-02-01 17:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:8043f893033c:new</id>
+    <title>New meeting: Regular Meeting (2027-01-26 15:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://esd105.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=110"/>
+    <summary>ESD 105 · 2027-01-26 15:00 (PT) · Ahtanum Room - ESD 105 Maggie Perez Bldg.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:02785c532d89:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-01-25 19:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/1247/overview"/>
+    <summary>City of Toppenish · 2027-01-25 19:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ecc408de91de:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-01-14 17:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/2318/overview"/>
+    <summary>City of Toppenish · 2027-01-14 17:30 (PT) · Council Chambers, 21 West 1st Avenue, Toppenish</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:4721fc909a62:new</id>
+    <title>New meeting: Regular Meeting (2027-01-13 12:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://esd113.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=70"/>
+    <summary>Capital Region ESD 113 · 2027-01-13 12:00 (PT) · ESD 113 - 6005 Tyee Dr SW, Tumwater, WA 98512</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:094fc2090b72:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-01-11 19:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/1223/overview"/>
+    <summary>City of Toppenish · 2027-01-11 19:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:4c1df2ebae8d:new</id>
+    <title>New meeting: Civil Service Commission (2027-01-07 08:15)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/2332/overview"/>
+    <summary>City of Toppenish · 2027-01-07 08:15 (PT) · 21 West 1st Avenue, Toppenish</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:51250e312c43:new</id>
+    <title>New meeting: Budget and Finance Committee Meeting (2027-01-06 17:30)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/2282/overview"/>
+    <summary>City of Toppenish · 2027-01-06 17:30 (PT) · 21 West 1st Avenue, Toppenish</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ca713685de59:new</id>
+    <title>New meeting: City Council Study Session (2027-01-04 17:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/1206/overview"/>
+    <summary>City of Toppenish · 2027-01-04 17:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish · On the agenda: Planning Commission 2027 Topics; Digital Signatures Policy</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ca713685de59:agenda</id>
+    <title>Agenda posted: City Council Study Session (2027-01-04 17:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/1206/files/agenda/8363"/>
+    <summary>City of Toppenish · 2027-01-04 17:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish · On the agenda: Planning Commission 2027 Topics; Digital Signatures Policy</summary>
+  </entry>
+  <entry>
     <id>tag:civicswa.org,2026:5ff256d7d95b:new</id>
     <title>New meeting: Board of Yakima County Commissioners Work Session (2026-12-31)</title>
     <updated>2026-12-19T12:00:00Z</updated>
@@ -299,6 +390,20 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://www.yakimacounty.us/AgendaCenter"/>
     <summary>Yakima County · 2026-12-31 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:1a5b62f29366:new</id>
+    <title>New meeting: City Council (2026-12-28 19:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/2293/overview"/>
+    <summary>City of Toppenish · 2026-12-28 19:00 (PT) · 21 West 1st Avenue, Toppenish</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:1a5b62f29366:cancelled</id>
+    <title>Cancelled: City Council (2026-12-28 19:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/2293/overview"/>
+    <summary>City of Toppenish · 2026-12-28 19:00 (PT) · 21 West 1st Avenue, Toppenish</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:4c2a489e8293:new</id>
@@ -369,6 +474,20 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12222026-2017?html=true"/>
     <summary>Yakima County · 2026-12-22 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:544a2363a7dc:new</id>
+    <title>New meeting: City Council Regular Meeting - 3rd Monday (2026-12-21 19:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://woodland.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=5957"/>
+    <summary>City of Woodland · 2026-12-21 19:00 (PT) · 200 East Scott Avenue - Woodland, Washington</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:544a2363a7dc:agenda</id>
+    <title>Agenda posted: City Council Regular Meeting - 3rd Monday (2026-12-21 19:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://woodland.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=5957"/>
+    <summary>City of Woodland · 2026-12-21 19:00 (PT) · 200 East Scott Avenue - Woodland, Washington</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:566470bfcf34:new</id>
