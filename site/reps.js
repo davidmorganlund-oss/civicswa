@@ -115,18 +115,30 @@
     card.appendChild(el('p', 'muted', council
       ? L('Your county is governed by an elected county council.', 'Su condado está gobernado por un concejo del condado elegido.')
       : L('Your county is governed by an elected board of county commissioners.', 'Su condado está gobernado por una junta de comisionados del condado elegida.')));
+    var today = new Date().toISOString().slice(0, 10);
     var list = c.members.map(function (m) {
       var bits = [];
       if (m.district) bits.push(/^\d+$/.test(m.district) ? L('District ', 'Distrito ') + m.district
         : m.district.replace(/^At-Large Position/, L('At-large, Position', 'General, Posición')));
+      // A member elected in November replaces this one on the date given
+      // (from the Secretary of State's certified results).
+      if (m.incoming && m.incoming_from && today >= m.incoming_from) return { name: m.incoming, note: bits.join(' · ') };
+      // A member leaving office early (for example, elected to Congress).
+      if (m.leaves && today >= m.leaves) {
+        bits.push(L('Vacant until the county fills the seat', 'Vacante hasta que el condado ocupe el cargo'));
+        return { name: L('Vacant', 'Vacante'), note: bits.join(' · ') };
+      }
       if (m.role && ROLES[m.role]) bits.push(L(ROLES[m.role][0], ROLES[m.role][1]));
+      if (m.incoming && m.incoming_from) bits.push(L(m.incoming + ' was elected and takes office ' + longDate(m.incoming_from),
+        m.incoming + ' ganó la elección y asume el cargo el ' + longDate(m.incoming_from)));
+      if (m.leaves && m.leaves_note === 'congress') bits.push(L('Elected to Congress; leaves the board ' + longDate(m.leaves),
+        'Ganó la elección al Congreso; deja la junta el ' + longDate(m.leaves)));
       return { name: m.name, note: bits.join(' · ') };
     });
     (c.vacant || []).forEach(function (d) {
       list.push({ name: L('Vacant', 'Vacante'), note: L('District ', 'Distrito ') + d });
     });
     people(card, list, '');
-    var today = new Date().toISOString().slice(0, 10);
     if (today < COUNTY_NOTE_UNTIL) {
       card.appendChild(el('p', 'muted', today < COUNTY_TERM
         ? L('County officers elected in November take office on ' + longDate(COUNTY_TERM) + ', so this list may still show members whose terms are ending.',
@@ -135,6 +147,9 @@
           'Los funcionarios del condado elegidos en noviembre asumieron el cargo el ' + longDate(COUNTY_TERM) + '. Esta lista puede tardar unas semanas en ponerse al día.')));
     }
     sourceLine(card, c.source_url, L(county + ' County website', 'sitio web del Condado de ' + county), countyOfficials.as_of);
+    var inc = countyOfficials.incoming_source;
+    if (inc && c.members.some(function (m) { return m.incoming || m.leaves; }))
+      sourceLine(card, inc.url, L('Election results, Washington Secretary of State', 'resultados electorales, Secretaría de Estado de Washington'), inc.as_of);
     return true;
   }
   var $ = function (id) { return document.getElementById(id); };

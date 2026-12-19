@@ -1,7 +1,7 @@
 {
  "_note": "County commissioners and council members as each county's own website listed them on the as_of date. Counties whose page could not be read or listed only part of the board are left out, so the lookup shows the county's website instead. Check again after new members take office on January 1, 2027.",
  "as_of": "2026-11-26",
- "review_by": "2027-01-15",
+ "review_by": "2027-01-05",
  "counties": {
   "Adams": {
    "body": "Board of Commissioners",
@@ -140,7 +140,9 @@
     {
      "name": "Sue Marshall",
      "district": "5",
-     "role": "Chair"
+     "role": "Chair",
+     "incoming": "Troy McCoy",
+     "incoming_from": "2027-01-01"
     }
    ],
    "source_url": "https://clark.wa.gov/councilors"
@@ -162,7 +164,9 @@
     {
      "name": "Jack G. Miller",
      "district": "3",
-     "role": null
+     "role": null,
+     "incoming": "Bill Warren",
+     "incoming_from": "2027-01-01"
     }
    ],
    "source_url": "https://www.columbiaco.com/205/Board-of-County-Commissioners"
@@ -830,7 +834,9 @@
     {
      "name": "Amanda McKinney",
      "district": "1",
-     "role": null
+     "role": null,
+     "leaves": "2027-01-03",
+     "leaves_note": "congress"
     },
     {
      "name": "Kyle Curtis",
@@ -845,5 +851,10 @@
    ],
    "source_url": "https://yakimacounty.us/766/Commissioners"
   }
+ },
+ "incoming_source": {
+  "url": "https://results.votewa.gov/results/public/washington/elections/20261103",
+  "as_of": "2026-12-19",
+  "note": "Washington Secretary of State, 2026 General, final results (certified Nov 24, 2026)."
  }
 }
