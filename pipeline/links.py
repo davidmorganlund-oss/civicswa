@@ -5,14 +5,17 @@ council links and the county and city cards (site/data/local.json, including
 each county's emergency management links), and lists
 the ones that are clearly broken, so moved pages get fixed.
 
-Only clear failures count as broken: 404 or 410, or a site that doesn't
-answer at all. 401, 403, 429 and 5xx usually mean a bot block or a busy
-server, so they are not listed. robots.txt is not consulted: every Civics
+Only clear failures count as broken: 404 or 410, or a host name that no
+longer exists. Bot-check pages (Cloudflare, Akamai...) and hosts that drop
+connections from GitHub's servers work for people, so they are not listed;
+nor are 401, 403, 429 and 5xx, which usually mean a bot block or a busy
+server. The sorting is the shared engine's (engine/civics/linkcheck.py). robots.txt is not consulted: every Civics
 reader ignores robot exclusions (David Lund, 2026-12-19).
 """
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -20,6 +23,10 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
+_ENGINE = Path(os.environ.get("CIVICS_ENGINE") or ROOT / "engine") / "civics"
+if str(_ENGINE) not in sys.path:
+    sys.path.insert(0, str(_ENGINE))
+import linkcheck  # noqa: E402  (shared with the engine's nightly link check)
 SITE = ROOT / "site"
 UA = "CivicsWA/0.1 (BarNone nonprofit civic calendar; link check; contact admin@barnoneinc.org)"
 HREF = re.compile(r'href="(https?://[^"#]+)"')
@@ -49,20 +56,13 @@ def site_links() -> list[str]:
 
 
 def check(url: str) -> tuple[str, int, str]:
-    import requests
-    try:
-        r = requests.get(url, headers={"User-Agent": UA}, timeout=20, allow_redirects=True, stream=True)
-        r.close()
-        return url, r.status_code, ""
-    except requests.exceptions.ConnectionError:
-        return url, 0, "ConnectionError"
-    except Exception as exc:
-        return url, 0, type(exc).__name__
+    status, note, _final = linkcheck.fetch(url, UA)
+    return url, status, note
 
 
 def broken(results) -> list[str]:
-    bad = [(u, c, e) for u, c, e in results if c in (404, 410) or (c == 0 and e == "ConnectionError")]
-    return [f"- Broken ({c or e}): {u}" for u, c, e in bad]
+    bad = [(u, c, e) for u, c, e in results if linkcheck.broken(c, e)]
+    return [f"- Broken ({c or 'site no longer exists'}): {u}" for u, c, e in bad]
 
 
 def main() -> int:
