@@ -2178,7 +2178,17 @@ sources:
 
   - {id: republic-schools, name: Republic School District, county: Ferry, area: Republic, category: school, type: apptegy, org: 4492, include: \bboard\b|school board|directors, exclude: '\bpta\b|ptsa|appreciation|booster|foundation|board games?|boardwalk|on board|onboard|skateboard|snowboard|keyboard|athletic|staff meeting|conference', homepage: 'https://www.republic309.org/'}
 
-  - {id: north-franklin-schools, name: North Franklin School District, county: Franklin, area: Connell, category: school, type: apptegy, org: 327, include: \bboard\b|school board|directors, exclude: '\bpta\b|ptsa|appreciation|booster|foundation|board games?|boardwalk|on board|onboard|skateboard|snowboard|keyboard|athletic|staff meeting|conference', homepage: 'https://www.nfsd.org/'}
+  - {id: north-franklin-schools, name: North Franklin School District, county: Franklin, area: Connell, category: school, type: apptegy, org: 327, include: \bboard\b|school board|directors, exclude: '\bpta\b|ptsa|appreciation|booster|foundation|board games?|boardwalk|on board|onboard|skateboard|snowboard|keyboard|athletic|staff meeting|conference', homepage: 'https://www.nfsd.org/',
+     # School Board page (read Dec 19, 2026): "meets on the 2nd and 4th Monday of
+     # each month at the District Office, located at 1100 W. Clark St, Connell, WA.
+     # During the months of May to September, the meetings start at 7:00 pm, and
+     # during the months of October to April, the meetings start at 5:30 pm."
+     # Its events feed listed board meetings only through Nov. 23, 2026.
+     regular_schedule: [
+       {title: School Board Meeting, when: '2nd, 4th Monday', time: '17:30', skip_months: [5, 6, 7, 8, 9],
+        location: 'District Office, 1100 W. Clark St, Connell', url: 'https://www.nfsd.org/page/school-board'},
+       {title: School Board Meeting, when: '2nd, 4th Monday', time: '19:00', skip_months: [1, 2, 3, 4, 10, 11, 12],
+        location: 'District Office, 1100 W. Clark St, Connell', url: 'https://www.nfsd.org/page/school-board'}]}
 
   - {id: wahluke-schools, name: Wahluke School District, county: Grant, area: Mattawa, category: school, type: apptegy, org: 4912, include: \bboard\b|school board|directors, exclude: '\bpta\b|ptsa|appreciation|booster|foundation|board games?|boardwalk|on board|onboard|skateboard|snowboard|keyboard|athletic|staff meeting|conference', homepage: 'https://www.wsd73.wednet.edu/'}
 
