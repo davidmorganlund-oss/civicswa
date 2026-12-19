@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T00:21:11-08:00",
+ "generated": "2026-12-19T00:37:01-08:00",
  "events": [
   {
    "id": "e705d351baed",
@@ -12218,7 +12218,7 @@
    "cancelled": false
   },
   {
-   "id": "7cb98528c01f",
+   "id": "0bbabddf40b2",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -12230,7 +12230,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10014",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -13945,6 +13945,25 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
+  },
+  {
+   "id": "14fab5f804fd",
+   "title": "City Council meeting",
+   "host": "City of Tenino",
+   "source": "tenino",
+   "area": "Tenino",
+   "county": "Thurston",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-12T18:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://www.cityoftenino.us/meetings",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. From the city's meetings page; check it for the agenda and place.",
+   "cancelled": false,
+   "regular": true
   },
   {
    "id": "047754df7220",
@@ -21106,7 +21125,7 @@
    "cancelled": false
   },
   {
-   "id": "546cc9dfded7",
+   "id": "6108e0efd020",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -21118,7 +21137,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10015",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10016",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -23163,7 +23182,7 @@
    "cancelled": false
   },
   {
-   "id": "435412af9da2",
+   "id": "a8359abb5465",
    "title": "Board Regular Session Meeting",
    "host": "Naches Valley School District",
    "source": "naches-valley-schools",
@@ -24858,6 +24877,25 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
+  },
+  {
+   "id": "1c2713f96c92",
+   "title": "City Council meeting",
+   "host": "City of Tenino",
+   "source": "tenino",
+   "area": "Tenino",
+   "county": "Thurston",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-26T18:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://www.cityoftenino.us/meetings",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. From the city's meetings page; check it for the agenda and place.",
+   "cancelled": false,
+   "regular": true
   },
   {
    "id": "09956966d628",
@@ -28592,7 +28630,7 @@
    "regular": true
   },
   {
-   "id": "994bfb26b0f6",
+   "id": "ba7866d12518",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28604,7 +28642,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10003",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -31156,7 +31194,7 @@
    "regular": true
   },
   {
-   "id": "b3454c02521a",
+   "id": "886cb88deb9e",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -31168,7 +31206,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10016",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -34401,6 +34439,25 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
+  },
+  {
+   "id": "aead3e93fd63",
+   "title": "City Council meeting",
+   "host": "City of Tenino",
+   "source": "tenino",
+   "area": "Tenino",
+   "county": "Thurston",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-09T18:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://www.cityoftenino.us/meetings",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. From the city's meetings page; check it for the agenda and place.",
+   "cancelled": false,
+   "regular": true
   },
   {
    "id": "b93fc1fd6764",
