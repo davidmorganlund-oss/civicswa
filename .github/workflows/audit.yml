@@ -2,7 +2,7 @@ name: Full site audit (one-off)
 on:
   push:
     branches: [audit/full-site-audit]
-    paths: [.github/workflows/audit.yml]
+    paths: [.github/workflows/audit.yml, audit/reps.py]
 permissions:
   contents: read
 jobs:

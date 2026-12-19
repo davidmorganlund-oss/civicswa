@@ -21,8 +21,11 @@ with sync_playwright() as pw:
                 try:
                     pg.goto(f"https://{site}/{lang}reps.html", wait_until="networkidle", timeout=60000)
                     pg.fill("#address", a); pg.press("#address", "Enter")
-                    pg.wait_for_function("() => { const r = document.getElementById('results'); return r && r.innerText.trim().length > 40 }", timeout=40000)
-                    pg.wait_for_timeout(4000)
+                    for _ in range(40):
+                        pg.wait_for_timeout(1000)
+                        t = pg.inner_text("#results")
+                        if len(t.strip()) > 300 or ("could not" in t or "No pudimos" in t): break
+                    pg.wait_for_timeout(3000)
                     txt = pg.inner_text("#results")
                     links = pg.evaluate("() => [...document.querySelectorAll('#results a[href]')].map(a => a.href)")
                     res[f"{site}/{lang}{a}"] = {"text": txt[:2500], "links": links, "errors": errs, "bad": bad}
