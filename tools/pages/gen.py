@@ -352,6 +352,9 @@ site.engage(SECTIONS_ES, GE, lang="es", title="Participe | CivicsWA",
 # footer line, extra script hosts, scripts after the footer. The main part of
 # each page is in tools/pages/body/ (es_ in front for the Spanish ones).
 REPS_SCRIPTS = " https://webgis.dor.wa.gov https://services.arcgis.com"
+# The city count in the reps page text comes from the data, so it stays right.
+import json  # noqa: E402
+CITY_COUNT = len(json.loads((Path(__file__).resolve().parents[2] / "site" / "data" / "local.json").read_text())["cities"])
 CURRENT = {"./": "calendar", "reps.html": "reps", "federal.html": "federal", "coverage.html": ""}
 PAGES = [
     ('index.html', 'CivicsWA: Washington public meetings calendar and guides',
@@ -362,7 +365,7 @@ PAGES = [
     ('reps.html', 'Who represents me in Washington? | CivicsWA',
      'Enter a Washington street address to see every district you live in, from Congress to fire, library and port districts, and how to reach your representatives.',
      'Who represents me in Washington?', ('#results', 'Skip to results'), 'reps.html',
-     "State legislators come from the Washington State Legislature's public member list and members of Congress from a public roster, both refreshed nightly. County links cover all 39 counties, and city links cover 163 cities and towns.",
+     "State legislators come from the Washington State Legislature's public member list and members of Congress from a public roster, both refreshed nightly. County links cover all 39 counties, and city links cover " + str(CITY_COUNT) + " cities and towns.",
      REPS_SCRIPTS, '<script src="local.js"></script>\n<script src="districts.js"></script>\n<script src="reps.js"></script>'),
     ('about.html', 'About | CivicsWA',
      'Who runs CivicsWA, where its meeting listings come from, how current they are, and how to report a mistake.',
@@ -382,7 +385,7 @@ PAGES = [
     ('es/reps.html', 'CivicsWA: quién lo representa',
      'Escriba una dirección de Washington para ver todos los distritos donde usted vive, desde el Congreso hasta los distritos de bomberos, bibliotecas y puertos, y cómo comunicarse con quienes lo representan.',
      'CivicsWA: quién lo representa', ('#results', 'Ir a los resultados'), 'reps.html',
-     'Los legisladores estatales vienen de la lista pública de miembros de la Legislatura del Estado de Washington, y los miembros del Congreso vienen de una lista pública. Ambas se actualizan cada noche. Los enlaces de los condados cubren los 39 condados, y los enlaces de las ciudades cubren 163 ciudades y pueblos.',
+     'Los legisladores estatales vienen de la lista pública de miembros de la Legislatura del Estado de Washington, y los miembros del Congreso vienen de una lista pública. Ambas se actualizan cada noche. Los enlaces de los condados cubren los 39 condados, y los enlaces de las ciudades cubren ' + str(CITY_COUNT) + ' ciudades y pueblos.',
      REPS_SCRIPTS, '<script src="../local.js"></script>\n<script src="../districts.js"></script>\n<script src="../reps.js"></script>'),
     ('es/about.html', 'Acerca de CivicsWA',
      'Quién maneja CivicsWA, de dónde vienen los listados de reuniones, qué tan actualizados están y cómo reportar un error.',
