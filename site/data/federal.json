@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:26:56-08:00",
+ "generated": "2026-12-18T22:26:08-08:00",
  "house": [
   {
    "week": "2026-12-14",
@@ -448,6 +448,174 @@
     }
    ],
    "page": "https://docs.house.gov/floor/Default.aspx?date=20261214"
+  },
+  {
+   "week": "2026-12-21",
+   "congress": "119",
+   "updated": "2026-12-18T18:51:07",
+   "items": [
+    {
+     "bill": "S. 4035",
+     "title": "DEATH BETS Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4035",
+     "text_url": "https://www.congress.gov/119/bills/s4035/BILLS-119s4035es.pdf"
+    },
+    {
+     "bill": "S. 2440",
+     "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2440",
+     "text_url": "https://www.congress.gov/119/bills/s2440/BILLS-119s2440es.pdf"
+    },
+    {
+     "bill": "S. 1262",
+     "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1262",
+     "text_url": "https://www.congress.gov/119/bills/s1262/BILLS-119s1262es.pdf"
+    },
+    {
+     "bill": "S. 277",
+     "title": "A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes.",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/277",
+     "text_url": "https://www.congress.gov/119/bills/s277/BILLS-119s277es.pdf"
+    },
+    {
+     "bill": "Senate Amendment to H.R. 8770",
+     "title": "SAFEGUARDS Act of 2026",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "",
+     "text_url": "https://www.congress.gov/119/bills/hr8770/BILLS-119hr8770eas.pdf"
+    },
+    {
+     "bill": "S. 3923",
+     "title": "Weather Research and Forecasting Innovation Reauthorization Act of 2026",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3923",
+     "text_url": "https://www.congress.gov/119/bills/s3923/BILLS-119s3923es.pdf"
+    },
+    {
+     "bill": "S. 296",
+     "title": "Finish the Arkansas Valley Conduit Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/296",
+     "text_url": "https://www.congress.gov/119/bills/s296/BILLS-119s296es.pdf"
+    },
+    {
+     "bill": "S. 620",
+     "title": "Veterinary Services to Improve Public Health in Rural Communities Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/620",
+     "text_url": "https://www.congress.gov/119/bills/s620/BILLS-119s620es.pdf"
+    },
+    {
+     "bill": "S. 1514",
+     "title": "Quinault Indian Nation Land Transfer Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1514",
+     "text_url": "https://www.congress.gov/119/bills/s1514/BILLS-119s1514es.pdf"
+    },
+    {
+     "bill": "S. 282",
+     "title": "Katahdin Woods and Waters National Monument Access Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/282",
+     "text_url": "https://docs.house.gov/billsthisweek/20261221/s282_rh_xml.pdf"
+    },
+    {
+     "bill": "S. 3467",
+     "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3467",
+     "text_url": "https://www.congress.gov/119/bills/s3467/BILLS-119s3467es.pdf"
+    },
+    {
+     "bill": "H. Res. 1705",
+     "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian-American community, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1705",
+     "text_url": "https://docs.house.gov/billsthisweek/20261221/HRes1705_SUS_xml.pdf"
+    },
+    {
+     "bill": "S. 71",
+     "title": "Baby Changing on Board Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/71",
+     "text_url": "https://www.congress.gov/119/bills/s71/BILLS-119s71es.pdf"
+    },
+    {
+     "bill": "H.R. 6875",
+     "title": "AI OVERWATCH Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/6875",
+     "text_url": "https://docs.house.gov/billsthisweek/20261221/H6875_SUS2_xml.pdf"
+    },
+    {
+     "bill": "H.R. 3447",
+     "title": "Chip Security Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/3447",
+     "text_url": "https://docs.house.gov/billsthisweek/20261221/H3447_SUS_xml.pdf"
+    },
+    {
+     "bill": "H.R. 8170",
+     "title": "MATCH Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8170",
+     "text_url": "https://docs.house.gov/billsthisweek/20261221/H8170_SUS2_xml.pdf"
+    },
+    {
+     "bill": "H.R. 5853",
+     "title": "To amend the Export Control Reform Act of 2018 to increase civil penalties that may be imposed under such Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/5853",
+     "text_url": "https://docs.house.gov/billsthisweek/20261221/H5853_SUS_xml.pdf"
+    },
+    {
+     "bill": "H.R. 8283",
+     "title": "Deterring American AI Model Theft Act, as amended",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8283",
+     "text_url": "https://docs.house.gov/billsthisweek/20261221/H8283_SUS2_xml.pdf"
+    },
+    {
+     "bill": "S. 5691",
+     "title": "Memorializing Peace Corps Service Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5691",
+     "text_url": "https://www.congress.gov/119/bills/s5691/BILLS-119s5691es.pdf"
+    },
+    {
+     "bill": "Senate Amendment to H.R. 6504",
+     "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "",
+     "text_url": "https://www.congress.gov/119/bills/hr6504/BILLS-119hr6504eas.pdf"
+    }
+   ],
+   "page": "https://docs.house.gov/floor/Default.aspx?date=20261221"
   }
  ],
  "comments": [
@@ -461,7 +629,7 @@
    "abstract": "On October 29, 2026, the U.S. Environmental Protection Agency (EPA) proposed a rule titled \"Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review.\" The EPA announced a public hearing for November 16, 2026, and set December 16, 2026, as the deadline for submitting public comments. Due to significant public interest in the proposed rule, the EPA offered an additional day of public hearing on November 17, 2026. Accordingly, to provide interested parties with 30 days ",
    "closes": "2026-12-18",
    "published": "2026-12-07",
-   "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OAR-2025-0163-0274",
+   "comment_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24778/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and",
    "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24778/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and",
    "significant": true,
    "docket": "EPA-HQ-OAR-2025-0163"
@@ -477,7 +645,7 @@
    "abstract": "NMFS has received a request from the U.S. Department of the Navy (including the U.S. Navy and the U.S. Marine Corps; Navy) and on behalf of the U.S. Coast Guard (Coast Guard), U.S. Army (Army), and U.S. Air Force (Air Force) (hereafter, Navy, Coast Guard, Army, and Air Force are collectively referred to as the Action Proponents) for Incidental Take Regulations (ITR) and an associated Letter of Authorization (LOA) pursuant to the Marine Mammal Protection Act (MMPA). The requested regulations would govern the authorization of take of marine mammals incidental to training and testing activities a",
    "closes": "2026-12-18",
    "published": "2026-11-18",
-   "comment_url": "http://www.regulations.gov/commenton/NOAA-NMFS-2026-2014-0001",
+   "comment_url": "https://www.federalregister.gov/documents/2026/11/18/2026-23450/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to",
    "url": "https://www.federalregister.gov/documents/2026/11/18/2026-23450/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to",
    "significant": false,
    "docket": "261113-0006"

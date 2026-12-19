@@ -4,7 +4,34 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-18T12:25:55-08:00</updated>
+  <updated>2026-12-18T22:25:00-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicswa.org,2026:e2a4ecbfd85f:agenda</id>
+    <title>Agenda posted: Lodging Tax Advisory Committee Meeting (2027-01-14 14:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/4975/files/agenda/7745"/>
+    <summary>Clallam County · 2027-01-14 14:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:8a0258871ea6:new</id>
+    <title>New meeting: Parks, Arbor &amp; Recreation Board (2026-12-21 16:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://sequimwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=483"/>
+    <summary>City of Sequim · 2026-12-21 16:00 (PT) · Burkett Community Room, Civic Center, 152 W. Cedar St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:8a0258871ea6:agenda</id>
+    <title>Agenda posted: Parks, Arbor &amp; Recreation Board (2026-12-21 16:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://sequimwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=483"/>
+    <summary>City of Sequim · 2026-12-21 16:00 (PT) · Burkett Community Room, Civic Center, 152 W. Cedar St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:8a0258871ea6:cancelled</id>
+    <title>Cancelled: Parks, Arbor &amp; Recreation Board (2026-12-21 16:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://sequimwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=483"/>
+    <summary>City of Sequim · 2026-12-21 16:00 (PT) · Burkett Community Room, Civic Center, 152 W. Cedar St.</summary>
+  </entry>
 </feed>

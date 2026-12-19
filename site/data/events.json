@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:25:55-08:00",
+ "generated": "2026-12-18T22:25:00-08:00",
  "events": [
   {
    "id": "523abba6a91b",
@@ -77,42 +77,6 @@
    "location": "",
    "url": "https://edmondswa.primegov.com/public/portal",
    "agenda_url": "https://edmondswa.primegov.com/Portal/Meeting?meetingTemplateId=1604",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "833831f16dac",
-   "title": "Kent Senior Poetry Club",
-   "host": "City of Kent",
-   "source": "kent",
-   "area": "Kent",
-   "county": "King",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-18T10:00:00-08:00",
-   "end": "2026-12-18T11:15:00-08:00",
-   "all_day": false,
-   "location": "",
-   "url": "https://www.kentwa.gov/Home/Components/Calendar/Event/7576/",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
-  },
-  {
-   "id": "fe60a42a015b",
-   "title": "Surface Transportation Block Grant Program (STBG) Regional Selection Committee - Public Mtg",
-   "host": "Jefferson County",
-   "source": "jefferson-county",
-   "area": "countywide",
-   "county": "Jefferson",
-   "tz": "PT",
-   "category": "council",
-   "start": "2026-12-18T13:00:00-08:00",
-   "end": "2026-12-18T15:30:00-08:00",
-   "all_day": false,
-   "location": "Commissioners\u2019 Chambers, Jefferson County Courthouse, - 1820 Jefferson St Port Townsend WA 98368",
-   "url": "https://www.co.jefferson.wa.us/Calendar.aspx",
-   "agenda_url": "",
    "note": "",
    "cancelled": false
   },
@@ -484,6 +448,24 @@
    "regular": true
   },
   {
+   "id": "70d93c68ef7e",
+   "title": "Board of County Commissioners Meeting",
+   "host": "Pend Oreille County",
+   "source": "pend-oreille-county",
+   "area": "countywide",
+   "county": "Pend Oreille",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-21T09:00:00-08:00",
+   "end": "2026-12-21T10:00:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://www.pendoreille.gov/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "6eacc93dddae",
    "title": "There will be no BoCC Strategic Planning Meeting",
    "host": "Spokane County",
@@ -637,6 +619,24 @@
    "cancelled": true
   },
   {
+   "id": "2a1bd06fec98",
+   "title": "School Board Meeting",
+   "host": "White Pass School District",
+   "source": "white-pass-schools",
+   "area": "Randle",
+   "county": "Lewis",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-21T14:00:00-08:00",
+   "end": "2026-12-21T16:00:00-08:00",
+   "all_day": false,
+   "location": "White Pass School District, 516 Silverbrook Rd, Randle, WA 98377, USA",
+   "url": "http://www.whitepass.k12.wa.us/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "2dc53d35a365",
    "title": "Behavioral Health Advisory Board",
    "host": "Pierce County",
@@ -670,6 +670,24 @@
    "url": "https://richlandwa.portal.civicclerk.com/event/5915/overview",
    "agenda_url": "",
    "note": "3rd Monday of the Month",
+   "cancelled": true
+  },
+  {
+   "id": "8a0258871ea6",
+   "title": "Parks, Arbor & Recreation Board",
+   "host": "City of Sequim",
+   "source": "sequim",
+   "area": "Sequim",
+   "county": "Clallam",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-21T16:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Burkett Community Room, Civic Center, 152 W. Cedar St.",
+   "url": "https://sequimwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=483",
+   "agenda_url": "https://sequimwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=483",
+   "note": "",
    "cancelled": true
   },
   {
@@ -781,6 +799,24 @@
    "agenda_url": "",
    "note": "",
    "cancelled": true
+  },
+  {
+   "id": "7c36bf37f6a6",
+   "title": "Special City Council Meeting",
+   "host": "City of Ruston",
+   "source": "ruston",
+   "area": "Ruston",
+   "county": "Pierce",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-21T17:30:00-08:00",
+   "end": "2026-12-21T18:30:00-08:00",
+   "all_day": false,
+   "location": "",
+   "url": "https://www.rustonwa.org/event/special-city-council-meeting/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "13e79504a142",
@@ -1156,24 +1192,6 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
-  },
-  {
-   "id": "d07648c00e22",
-   "title": "School Board Meeting",
-   "host": "White Pass School District",
-   "source": "white-pass-schools",
-   "area": "Randle",
-   "county": "Lewis",
-   "tz": "PT",
-   "category": "school",
-   "start": "2026-12-21T18:00:00-08:00",
-   "end": "2026-12-21T19:00:00-08:00",
-   "all_day": false,
-   "location": "White Pass School District, 516 Silverbrook Rd, Randle, WA 98377, USA",
-   "url": "http://www.whitepass.k12.wa.us/",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "7f585c48661e",
@@ -1658,9 +1676,16 @@
    "all_day": false,
    "location": "Adams County Courthouse, 210 W. Broadway, Room 202, Ritzville",
    "url": "https://adamscowa.portal.civicclerk.com/event/930/overview",
-   "agenda_url": "",
+   "agenda_url": "https://adamscowa.portal.civicclerk.com/event/930/files/agenda/487",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Public Hearing : Amend 2026 Adams County Budget",
+    "Public Works",
+    "Veronica Rodriguez - Assessor's Office"
+   ],
+   "highlights_more": 4,
+   "agenda_text": "Public Hearing : Amend 2026 Adams County Budget \u00b7 Public Works \u00b7 Veronica Rodriguez - Assessor's Office \u00b7 \u200bCost of Living Allowance (COLA) \u00b7 Employee Insurance Cap \u00b7 Addendum to the 2026-2027 Adams County Indigent Defense Contract \u00b7 2027 Adams County Budget"
   },
   {
    "id": "da5a19fbf27f",
@@ -1793,9 +1818,15 @@
    "all_day": false,
    "location": "115 West Court, Room 201, Goldendale",
    "url": "https://klickitatcowa.portal.civicclerk.com/event/1118/overview",
-   "agenda_url": "",
+   "agenda_url": "https://klickitatcowa.portal.civicclerk.com/event/1118/files/agenda/1946",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Inlaid Plastic Pavement Markings, CRP 397",
+    "The Continuation of the Public Hearing for Short-Term Vacation Rentals",
+    "Approval to Authorize the Auditor to Release Accounts Payable Warrants/Payroll Certification for the week of December 28, 2026"
+   ],
+   "highlights_more": 0
   },
   {
    "id": "57147fce6bf3",
@@ -2078,7 +2109,7 @@
    "agenda_src": "https://spokanecowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2718,plainText=false)"
   },
   {
-   "id": "ad0dd55232eb",
+   "id": "c0d080d9dd7e",
    "title": "Tourism Commission Meeting",
    "host": "City of Bellingham",
    "source": "bellingham",
@@ -2090,10 +2121,10 @@
    "end": "2026-12-22T17:00:00-08:00",
    "all_day": false,
    "location": "",
-   "url": "https://cob.org/events/tourism-commission-meeting",
+   "url": "https://cob.org/events/canceled-tourism-commission-meeting-3",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "c38bccbbb76d",
@@ -2331,7 +2362,7 @@
    "cancelled": true
   },
   {
-   "id": "08066796f5a2",
+   "id": "bc1f466b3657",
    "title": "Historic Preservation Commission Meeting",
    "host": "City of Bellingham",
    "source": "bellingham",
@@ -2343,10 +2374,10 @@
    "end": "2026-12-22T21:00:00-08:00",
    "all_day": false,
    "location": "210 Lottie St",
-   "url": "https://cob.org/events/historic-preservation-commission-meeting-7",
+   "url": "https://cob.org/events/canceled-historic-preservation-commission-meeting-12",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "9a2b71f9a994",
@@ -2416,9 +2447,16 @@
    "all_day": false,
    "location": "119 West First Street , City Council Chambers, Cle Elum",
    "url": "https://cleelumwa.portal.civicclerk.com/event/1064/overview",
-   "agenda_url": "",
+   "agenda_url": "https://cleelumwa.portal.civicclerk.com/event/1064/files/agenda/4023",
    "note": "City Council Regular Meeting",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "2027 Council Committee Assignments",
+    "Pursuant to RCW 42.30.110(1)(g): To evaluate the qualifications of an applicant for public employment or to review the performance of a\u2026",
+    "Pursuant to RCW 42.30.110(i): To discuss with legal counsel representing the agency litigation to which the agency is, or is likely to\u2026"
+   ],
+   "highlights_more": 4,
+   "agenda_text": "2027 Council Committee Assignments \u00b7 Pursuant to RCW 42.30.110(1)(g): To evaluate the qualifications of an applicant for public employment or to review the performance of a\u2026 \u00b7 Pursuant to RCW 42.30.110(i): To discuss with legal counsel representing the agency litigation to which the agency is, or is likely to\u2026 \u00b7 Timesaver PC \u2014 Payables \u00b7 QUADCO Regional Transportation Planning Organization (QUADCO) Interlocal Agreement \u2014 Mathew Bailey \u2014 Public Works Director \u00b7 Professional Services Agreement with HLA Engineering and Land Surveying, Inc. for the Downtown Revitalization Project on Railroad Street \u2014\u2026 \u00b7 Debbie Lee Settlement Agreements \u2014 Erica Krum \u2014 Assistant City Administrator"
   },
   {
    "id": "511fae46aa3d",
@@ -2584,7 +2622,7 @@
   },
   {
    "id": "57130133bb21",
-   "title": "City Council Regular Meeting",
+   "title": "City Council Regular Meeting CANCELED",
    "host": "City of Prosser",
    "source": "prosser",
    "area": "Prosser",
@@ -2598,7 +2636,7 @@
    "url": "https://prosserwa.portal.civicclerk.com/event/230/overview",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "87256629e5e4",
@@ -2768,7 +2806,7 @@
    "cancelled": false
   },
   {
-   "id": "6c8d53b54637",
+   "id": "783e06431718",
    "title": "School Board Meeting",
    "host": "Nine Mile Falls School District",
    "source": "nine-mile-falls-schools",
@@ -2820,7 +2858,7 @@
    "url": "https://metalinefalls.gov/event/december-2026-public-workshop/",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "147683732e50",
@@ -3134,9 +3172,15 @@
    "all_day": false,
    "location": "Adams County Courthouse, 210 W. Broadway, Room 202, Ritzville",
    "url": "https://adamscowa.portal.civicclerk.com/event/870/overview",
-   "agenda_url": "",
+   "agenda_url": "https://adamscowa.portal.civicclerk.com/event/870/files/agenda/486",
    "note": "",
-   "cancelled": false
+   "cancelled": false,
+   "highlights": [
+    "Board Workshop \u2013 Morning Session \u2013 No Scheduled Appointments"
+   ],
+   "highlights_more": 0,
+   "agenda_read": 4,
+   "agenda_src": "https://adamscowa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=486,plainText=false)"
   },
   {
    "id": "6f2cee6474b2",
@@ -5315,7 +5359,7 @@
    "url": "https://castlerockwa.portal.civicclerk.com/event/409/overview",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "b8eb21f37e87",
@@ -7795,7 +7839,7 @@
    "cancelled": false
   },
   {
-   "id": "64df2a569323",
+   "id": "59ef2344a04c",
    "title": "Bellingham Arts Commission (BAC) Meeting",
    "host": "City of Bellingham",
    "source": "bellingham",
@@ -7807,7 +7851,7 @@
    "end": "2027-01-05T19:00:00-08:00",
    "all_day": false,
    "location": "210 Lottie St",
-   "url": "https://cob.org/events/bellingham-arts-commission-bac-meeting-5",
+   "url": "https://cob.org/events/bellingham-arts-commission-bac-meeting-7",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -8483,6 +8527,25 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
+  },
+  {
+   "id": "abf890dc9c84",
+   "title": "City Council study session",
+   "host": "City of Yelm",
+   "source": "yelm",
+   "area": "Yelm",
+   "county": "Thurston",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-05T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Yelm City Hall, 106 2nd St. SE, Yelm",
+   "url": "https://yelmwa.gov/government/city_council/agendas_minutes.php",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
   },
   {
    "id": "f3920cc4926f",
@@ -12216,7 +12279,7 @@
    "cancelled": false
   },
   {
-   "id": "c2913ed4ebef",
+   "id": "f61c62e4c4d0",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -12228,7 +12291,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10016",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -13653,6 +13716,25 @@
    "cancelled": false
   },
   {
+   "id": "085d21f6c639",
+   "title": "City Council meeting",
+   "host": "City of Yelm",
+   "source": "yelm",
+   "area": "Yelm",
+   "county": "Thurston",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-12T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, Yelm City Hall, 106 2nd St. SE, Yelm",
+   "url": "https://yelmwa.gov/government/city_council/agendas_minutes.php",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
    "id": "17bea7b7759c",
    "title": "School Board Meeting",
    "host": "Damman School District",
@@ -14090,6 +14172,25 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
+  },
+  {
+   "id": "e09d2d93c344",
+   "title": "Town Council meeting",
+   "host": "Town of Bucoda",
+   "source": "bucoda",
+   "area": "Bucoda",
+   "county": "Thurston",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-12T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "South Community Hall, 204 S. Main St., Bucoda",
+   "url": "https://bucoda.us/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
   },
   {
    "id": "c162f33d0ca2",
@@ -15761,7 +15862,7 @@
    "all_day": false,
    "location": "",
    "url": "https://clallamcowa.portal.civicclerk.com/event/4975/overview",
-   "agenda_url": "",
+   "agenda_url": "https://clallamcowa.portal.civicclerk.com/event/4975/files/agenda/7745",
    "note": "",
    "cancelled": false
   },
@@ -21084,7 +21185,7 @@
    "cancelled": false
   },
   {
-   "id": "d3d2af7f58c8",
+   "id": "bb3a9f02d70a",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -21096,7 +21197,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10009",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -24416,6 +24517,25 @@
    "cancelled": false
   },
   {
+   "id": "cce3d5665204",
+   "title": "City Council meeting",
+   "host": "City of Yelm",
+   "source": "yelm",
+   "area": "Yelm",
+   "county": "Thurston",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-26T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, Yelm City Hall, 106 2nd St. SE, Yelm",
+   "url": "https://yelmwa.gov/government/city_council/agendas_minutes.php",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
    "id": "ae9c37a878ee",
    "title": "School Board Meeting",
    "host": "College Place School District",
@@ -24528,7 +24648,7 @@
    "cancelled": false
   },
   {
-   "id": "8af5bce88778",
+   "id": "dc1b0bc2f3b6",
    "title": "School Board Meeting",
    "host": "Nine Mile Falls School District",
    "source": "nine-mile-falls-schools",
@@ -25558,6 +25678,24 @@
    "all_day": false,
    "location": "",
    "url": "https://www.kelso.wednet.edu/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "d8d7ec0d19ef",
+   "title": "KCLS Board of Trustees Meeting",
+   "host": "King County Library System",
+   "source": "kcls-board",
+   "area": "countywide",
+   "county": "King",
+   "tz": "PT",
+   "category": "library",
+   "start": "2027-01-27T17:00:00-08:00",
+   "end": "2027-01-27T18:30:00-08:00",
+   "all_day": false,
+   "location": "Administrative Office - Service Center, 960 Newport Way NW, Issaquah",
+   "url": "https://kcls.bibliocommons.com/events/6b25d26fabea5c5cd4504427",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -28514,7 +28652,7 @@
    "regular": true
   },
   {
-   "id": "ade3f0a54432",
+   "id": "230b5479de61",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28526,7 +28664,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10015",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -29063,7 +29201,7 @@
    "cancelled": false
   },
   {
-   "id": "af0cfb6bf3e6",
+   "id": "463d1da74ae1",
    "title": "Bellingham Arts Commission (BAC) Meeting",
    "host": "City of Bellingham",
    "source": "bellingham",
@@ -29075,7 +29213,7 @@
    "end": "2027-02-02T19:00:00-08:00",
    "all_day": false,
    "location": "210 Lottie St",
-   "url": "https://cob.org/events/bellingham-arts-commission-bac-meeting-5",
+   "url": "https://cob.org/events/bellingham-arts-commission-bac-meeting-8",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -29661,6 +29799,25 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
+  },
+  {
+   "id": "0df7a101d79e",
+   "title": "City Council study session",
+   "host": "City of Yelm",
+   "source": "yelm",
+   "area": "Yelm",
+   "county": "Thurston",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-02T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Yelm City Hall, 106 2nd St. SE, Yelm",
+   "url": "https://yelmwa.gov/government/city_council/agendas_minutes.php",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
   },
   {
    "id": "711fe3217461",
@@ -31059,7 +31216,7 @@
    "regular": true
   },
   {
-   "id": "e050efa58462",
+   "id": "61b70969fe49",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -31071,7 +31228,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10010",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -34014,6 +34171,25 @@
    "cancelled": false
   },
   {
+   "id": "ffcebbb26d45",
+   "title": "City Council meeting",
+   "host": "City of Yelm",
+   "source": "yelm",
+   "area": "Yelm",
+   "county": "Thurston",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-09T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, Yelm City Hall, 106 2nd St. SE, Yelm",
+   "url": "https://yelmwa.gov/government/city_council/agendas_minutes.php",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
+  },
+  {
    "id": "5e8687c6e19a",
    "title": "School Board Meeting",
    "host": "Damman School District",
@@ -34451,6 +34627,25 @@
    "agenda_url": "",
    "note": "",
    "cancelled": false
+  },
+  {
+   "id": "8a268bc0c5bd",
+   "title": "Town Council meeting",
+   "host": "Town of Bucoda",
+   "source": "bucoda",
+   "area": "Bucoda",
+   "county": "Thurston",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-09T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "South Community Hall, 204 S. Main St., Bucoda",
+   "url": "https://bucoda.us/",
+   "agenda_url": "",
+   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
+   "cancelled": false,
+   "regular": true
   },
   {
    "id": "452ce3eb15c0",

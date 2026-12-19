@@ -4,7 +4,20 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-18T12:25:55-08:00</updated>
+  <updated>2026-12-18T22:25:00-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicswa.org,2026:843602986ef0:cancelled</id>
+    <title>Cancelled: December 2026 Public Workshop (2026-12-22 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://metalinefalls.gov/event/december-2026-public-workshop/"/>
+    <summary>Town of Metaline Falls · 2026-12-22 18:00 (PT) · Metaline Falls Town Hall, 205 E 5th Ave, Metaine Falls, 99153, United States</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:70d93c68ef7e:new</id>
+    <title>New meeting: Board of County Commissioners Meeting (2026-12-21 09:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://www.pendoreille.gov/"/>
+    <summary>Pend Oreille County · 2026-12-21 09:00 (PT)</summary>
+  </entry>
 </feed>

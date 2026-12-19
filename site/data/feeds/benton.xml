@@ -4,7 +4,13 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-18T12:25:55-08:00</updated>
+  <updated>2026-12-18T22:25:00-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
-
+  <entry>
+    <id>tag:civicswa.org,2026:57130133bb21:cancelled</id>
+    <title>Cancelled: City Council Regular Meeting CANCELED (2026-12-22 18:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://prosserwa.portal.civicclerk.com/event/230/overview"/>
+    <summary>City of Prosser · 2026-12-22 18:00 (PT) · Council Chambers, 620 Market Street, 1st Floor, Prosser</summary>
+  </entry>
 </feed>
