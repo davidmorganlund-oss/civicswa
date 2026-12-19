@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T01:31:40-08:00",
+ "generated": "2026-12-19T01:33:33-08:00",
  "events": [
   {
    "id": "e705d351baed",
@@ -8498,7 +8498,7 @@
    "end": "2027-01-05T20:00:00-08:00",
    "all_day": false,
    "location": "Cusick Town Hall and Community Center, 111 First Ave., Cusick",
-   "url": "https://www.townofcusick.com/meetings/recent",
+   "url": "https://www.townofcusick.com/",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
@@ -12218,7 +12218,7 @@
    "cancelled": false
   },
   {
-   "id": "43ad207c60d0",
+   "id": "f61c62e4c4d0",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -12230,7 +12230,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10002",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -13430,7 +13430,7 @@
    "end": null,
    "all_day": false,
    "location": "Dayton City Hall, 111 S. 1st St., Dayton",
-   "url": "https://daytonwa.com/inside-city-hall/departments/city-clerk/public-notices",
+   "url": "https://www.daytonwa.com/agendacenter",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
@@ -21125,7 +21125,7 @@
    "cancelled": false
   },
   {
-   "id": "0013c213e390",
+   "id": "63ec28b31021",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -21137,7 +21137,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10004",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -28630,7 +28630,7 @@
    "regular": true
   },
   {
-   "id": "ba7866d12518",
+   "id": "22bf9042fdce",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28642,7 +28642,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10003",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10008",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -29864,7 +29864,7 @@
    "end": "2027-02-02T20:00:00-08:00",
    "all_day": false,
    "location": "Cusick Town Hall and Community Center, 111 First Ave., Cusick",
-   "url": "https://www.townofcusick.com/meetings/recent",
+   "url": "https://www.townofcusick.com/",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
@@ -31194,7 +31194,7 @@
    "regular": true
   },
   {
-   "id": "8547df4dc0f7",
+   "id": "335f9e4b222b",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -31206,7 +31206,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10005",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -33977,7 +33977,7 @@
    "end": null,
    "all_day": false,
    "location": "Dayton City Hall, 111 S. 1st St., Dayton",
-   "url": "https://daytonwa.com/inside-city-hall/departments/city-clerk/public-notices",
+   "url": "https://www.daytonwa.com/agendacenter",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
