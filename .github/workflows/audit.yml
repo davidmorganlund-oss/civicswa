@@ -2,7 +2,7 @@ name: Full site audit (one-off)
 on:
   push:
     branches: [audit/full-site-audit]
-    paths: [audit/crawl.py, .github/workflows/audit.yml]
+    paths: [audit/*.py, .github/workflows/audit.yml]
 permissions:
   contents: read
 jobs:
@@ -19,6 +19,8 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install playwright==1.49.1 requests && python -m playwright install --with-deps chromium
       - run: npm install --no-save axe-core@4.10.2
+      - run: python audit/functional.py ${{ matrix.site }}
+        continue-on-error: true
       - run: python audit/crawl.py ${{ matrix.site }}
       - uses: actions/upload-artifact@v4
         if: always()
