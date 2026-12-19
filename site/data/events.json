@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T11:46:44-08:00",
+ "generated": "2026-12-19T11:54:14-08:00",
  "events": [
   {
    "id": "30ff49d0791b",
@@ -5055,7 +5055,7 @@
    "end": null,
    "all_day": false,
    "location": "See the district's board page",
-   "url": "https://www.ritzville.wednet.edu/",
+   "url": "https://www.lrschools.org/",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. Lind and Ritzville boards meet together; the location alternates between the districts.",
    "cancelled": false,
@@ -12238,7 +12238,7 @@
    "cancelled": false
   },
   {
-   "id": "46a31fe01b7b",
+   "id": "f662f54303e9",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -12250,7 +12250,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10008",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -21145,7 +21145,7 @@
    "cancelled": false
   },
   {
-   "id": "63ec28b31021",
+   "id": "d3d2af7f58c8",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -21157,7 +21157,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -22994,7 +22994,7 @@
    "end": null,
    "all_day": false,
    "location": "See the district's board page",
-   "url": "https://www.ritzville.wednet.edu/",
+   "url": "https://www.lrschools.org/",
    "agenda_url": "",
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go. Lind and Ritzville boards meet together; the location alternates between the districts.",
    "cancelled": false,
@@ -23221,7 +23221,7 @@
    "cancelled": false
   },
   {
-   "id": "435412af9da2",
+   "id": "a8359abb5465",
    "title": "Board Regular Session Meeting",
    "host": "Naches Valley School District",
    "source": "naches-valley-schools",
@@ -28669,7 +28669,7 @@
    "regular": true
   },
   {
-   "id": "fd8ad79a7b8b",
+   "id": "c01a2513538f",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28681,7 +28681,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10007",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10016",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -31233,7 +31233,7 @@
    "regular": true
   },
   {
-   "id": "886cb88deb9e",
+   "id": "e050efa58462",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -31245,7 +31245,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false
