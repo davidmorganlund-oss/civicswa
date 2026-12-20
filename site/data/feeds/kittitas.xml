@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-19T12:10:31-08:00</updated>
+  <updated>2026-12-20T08:07:24-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:63e20a2a05a6:new</id>
+    <title>New meeting: Utility Advisory Committee Meeting (2027-02-18 15:30)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://ellensburgwa.portal.civicclerk.com/event/1747/overview"/>
+    <summary>City of Ellensburg · 2027-02-18 15:30 (PT) · 501 N Anderson Street, Council Conference Room, Ellensburg</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:689d8a99d10d:new</id>
+    <title>New meeting: Lodging Tax &amp; Events Committee (2027-02-18 08:30)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://cleelumwa.portal.civicclerk.com/event/1229/overview"/>
+    <summary>City of Cle Elum · 2027-02-18 08:30 (PT) · 119 West First Street, Cle Elum</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:18a2ca1c38d5:agenda</id>
     <title>Agenda posted: City Council (2026-12-22 18:00)</title>

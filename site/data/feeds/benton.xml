@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-19T12:10:31-08:00</updated>
+  <updated>2026-12-20T08:07:24-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:2f978f997d22:new</id>
+    <title>New meeting: Board of Adjustment Meeting (2027-02-18 18:00)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://richlandwa.portal.civicclerk.com/event/6261/overview"/>
+    <summary>City of Richland · 2027-02-18 18:00 (PT) · Richland City Hall - Council Chambers, 625 Swift Boulevard</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:57130133bb21:cancelled</id>
     <title>Cancelled: City Council Regular Meeting CANCELED (2026-12-22 18:00)</title>

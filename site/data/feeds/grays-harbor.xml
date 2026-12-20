@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-19T12:10:31-08:00</updated>
+  <updated>2026-12-20T08:07:24-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:c946480ccb43:new</id>
+    <title>New meeting: Hoquiam School Board Meeting (2027-02-18 17:30)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://www.hoquiam.net/"/>
+    <summary>Hoquiam School District · 2027-02-18 17:30 (PT) · https://us02web.zoom.us/j/82969148442?pwd=UHpyVEpqamlZTFNSamNlQnZnM0JvUT09</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:426c56d857aa:new</id>
     <title>New meeting: District School Board Meeting (2027-02-17 19:00)</title>
