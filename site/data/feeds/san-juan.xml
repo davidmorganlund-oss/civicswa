@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-20T08:07:24-08:00</updated>
+  <updated>2026-12-21T12:13:56-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:e2ba89e45cf8:new</id>
+    <title>New meeting: Land Bank Commission (2027-02-19 08:45)</title>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <link href="https://sanjuancowa.portal.civicclerk.com/event/4343/overview"/>
+    <summary>San Juan County · 2027-02-19 08:45 (PT) · 589 Nash St, Friday Harbor</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ccf8c055da80:new</id>
+    <title>New meeting: Planning Commission (2027-02-19 08:30)</title>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <link href="https://sanjuancowa.portal.civicclerk.com/event/4433/overview"/>
+    <summary>San Juan County · 2027-02-19 08:30 (PT) · 55 Second Street, Legislative Hearing Room, Friday Harbor</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:f021430b6d5b:new</id>
     <title>New meeting: Parks &amp; Recreation Commission Meeting (2027-02-18 16:00)</title>
@@ -14,18 +28,18 @@
     <summary>San Juan County · 2027-02-18 16:00 (PT) · 849 Argyle Avenue, Friday Harbor</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:a090ae5453ce:new</id>
-    <title>New meeting: Building Advisory Council (2027-02-18 12:00)</title>
-    <updated>2026-12-20T12:00:00Z</updated>
-    <link href="https://sanjuancowa.portal.civicclerk.com/event/4404/overview"/>
-    <summary>San Juan County · 2027-02-18 12:00 (PT)</summary>
-  </entry>
-  <entry>
     <id>tag:civicswa.org,2026:8e29ba311e88:new</id>
     <title>New meeting: Town Council Meeting (2027-02-18 12:00)</title>
     <updated>2026-12-20T12:00:00Z</updated>
     <link href="https://fridayharborwa.portal.civicclerk.com/event/2197/overview"/>
     <summary>Town of Friday Harbor · 2027-02-18 12:00 (PT) · Town Hall Council Chambers , 60 Second Street, Friday Harbor</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:a090ae5453ce:new</id>
+    <title>New meeting: Building Advisory Council (2027-02-18 12:00)</title>
+    <updated>2026-12-20T12:00:00Z</updated>
+    <link href="https://sanjuancowa.portal.civicclerk.com/event/4404/overview"/>
+    <summary>San Juan County · 2027-02-18 12:00 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:9893b652c93f:new</id>

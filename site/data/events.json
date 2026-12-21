@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T08:07:24-08:00",
+ "generated": "2026-12-21T12:13:56-08:00",
  "events": [
   {
    "id": "30ff49d0791b",
@@ -1922,7 +1922,7 @@
   },
   {
    "id": "8ce190f13949",
-   "title": "Civil Service Commission Meeting",
+   "title": "12/22/2026 Civil Service Commission Meeting",
    "host": "Jefferson County",
    "source": "jefferson-county",
    "area": "countywide",
@@ -1936,7 +1936,7 @@
    "url": "https://www.co.jefferson.wa.us/Calendar.aspx",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "8d7d3fd4b820",
@@ -2175,7 +2175,7 @@
   },
   {
    "id": "8d1acbd0f827",
-   "title": "Regular School Board Meeting",
+   "title": "Regular School Board Meeting - RESCHEDULED TO",
    "host": "Quillayute Valley School District",
    "source": "quillayute-valley-schools",
    "area": "Forks",
@@ -2189,7 +2189,7 @@
    "url": "https://www.qvschools.org/",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "a3b3eb9ace6a",
@@ -2261,7 +2261,7 @@
    "url": "https://www.cityofbuckley.com/Calendar.aspx",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "c3725ec02b8f",
@@ -2356,6 +2356,24 @@
    "all_day": false,
    "location": "City Hall - DuPont WA 98327",
    "url": "https://www.dupontwa.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": true
+  },
+  {
+   "id": "e3a3bdafe91d",
+   "title": "[CANCELLED] City Council - Regular Meeting",
+   "host": "City of Edmonds",
+   "source": "edmonds",
+   "area": "Edmonds",
+   "county": "Snohomish",
+   "tz": "PT",
+   "category": "council",
+   "start": "2026-12-22T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "",
+   "url": "https://edmondswa.primegov.com/public/portal",
    "agenda_url": "",
    "note": "",
    "cancelled": true
@@ -4713,6 +4731,24 @@
    "regular": true
   },
   {
+   "id": "5de9aad3f361",
+   "title": "Regular School Board Meeting",
+   "host": "Quillayute Valley School District",
+   "source": "quillayute-valley-schools",
+   "area": "Forks",
+   "county": "Clallam",
+   "tz": "PT",
+   "category": "school",
+   "start": "2026-12-28T17:30:00-08:00",
+   "end": "2026-12-28T19:30:00-08:00",
+   "all_day": false,
+   "location": "Forks High School, 261 Spartan Ave, Forks, WA 98331, USA",
+   "url": "https://www.qvschools.org/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "2440096dc2cd",
    "title": "Board Meeting",
    "host": "Bridgeport School District",
@@ -5425,7 +5461,7 @@
    "all_day": false,
    "location": "Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane",
    "url": "https://spokanecowa.portal.civicclerk.com/event/2237/overview",
-   "agenda_url": "",
+   "agenda_url": "https://spokanecowa.portal.civicclerk.com/event/2237/files/agenda/2719",
    "note": "Meets weekly on Tuesday at 9:00 AM",
    "cancelled": true
   },
@@ -5592,7 +5628,7 @@
    "all_day": false,
    "location": "Public Works Building - 1026 West Broadway Avenue, Lower Level, Commissioners' Hearing Room, Spokane",
    "url": "https://spokanecowa.portal.civicclerk.com/event/2184/overview",
-   "agenda_url": "",
+   "agenda_url": "https://spokanecowa.portal.civicclerk.com/event/2184/files/agenda/2720",
    "note": "Meets weekly on Tuesday at 2:00 PM",
    "cancelled": true
   },
@@ -7472,24 +7508,6 @@
    "regular": true
   },
   {
-   "id": "c35b85496692",
-   "title": "Risk Management Committee",
-   "host": "Jefferson County",
-   "source": "jefferson-county",
-   "area": "countywide",
-   "county": "Jefferson",
-   "tz": "PT",
-   "category": "council",
-   "start": "2027-01-05T10:30:00-08:00",
-   "end": "2027-01-05T11:30:00-08:00",
-   "all_day": false,
-   "location": "Port Townsend WA 98368",
-   "url": "https://www.co.jefferson.wa.us/Calendar.aspx",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": true
-  },
-  {
    "id": "31a5caabf27a",
    "title": "Fire Pension Board",
    "host": "City of Kennewick",
@@ -8291,7 +8309,7 @@
   },
   {
    "id": "ee06fbe6439f",
-   "title": "City Council Workshop Meeting",
+   "title": "City Council Special Meeting",
    "host": "City of Lake Stevens",
    "source": "lake-stevens",
    "area": "Lake Stevens",
@@ -8489,6 +8507,24 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "94d42d35e551",
+   "title": "Library Advisory Board",
+   "host": "City of Tukwila",
+   "source": "tukwila",
+   "area": "Tukwila",
+   "county": "King",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-05T18:00:00-08:00",
+   "end": "2027-01-05T19:00:00-08:00",
+   "all_day": false,
+   "location": "Tukwila Community Center, 12424 42nd Avenue South , Tukwila, WA, 98168, United States",
+   "url": "https://www.tukwilawa.gov/event/library-advisory-board-18/2027-01-05/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "9c1417a3d11d",
@@ -8895,8 +8931,8 @@
    "cancelled": true
   },
   {
-   "id": "d4baf99fe21c",
-   "title": "Board of Trustees special meeting",
+   "id": "513226034091",
+   "title": "Sno-Isle Libraries Board of Trustees Special Meeting",
    "host": "Sno-Isle Libraries",
    "source": "sno-isle-board",
    "area": "countywide",
@@ -8904,14 +8940,13 @@
    "tz": "PT",
    "category": "library",
    "start": "2027-01-06T12:30:00-08:00",
-   "end": null,
+   "end": "2027-01-06T13:30:00-08:00",
    "all_day": false,
-   "location": "Sno-Isle Libraries Service Center, 7312 35th Avenue NE, Marysville",
-   "url": "https://www.sno-isle.org/leadership/",
+   "location": "Sno-Isle Libraries Service Center, 7312 35th Avenue Northeast, Marysville",
+   "url": "https://sno-isle.bibliocommons.com/events/6b2965c7d26dea5bb5128175",
    "agenda_url": "",
-   "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
-   "cancelled": false,
-   "regular": true
+   "note": "",
+   "cancelled": false
   },
   {
    "id": "5f932ccfa774",
@@ -9290,6 +9325,24 @@
    "all_day": false,
    "location": "21 West 1st Avenue, Toppenish",
    "url": "https://toppenishwa.portal.civicclerk.com/event/2282/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "c1dc9a6e3893",
+   "title": "Planning Commission Hearing",
+   "host": "Douglas County",
+   "source": "douglas-county",
+   "area": "countywide",
+   "county": "Douglas",
+   "tz": "PT",
+   "category": "hearing",
+   "start": "2027-01-06T17:30:00-08:00",
+   "end": "2027-01-06T23:59:00-08:00",
+   "all_day": false,
+   "location": "140 19th Street NW suite A East Wrnatchee WA 98802",
+   "url": "https://www.douglascountywa.gov/Calendar.aspx",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -10308,6 +10361,24 @@
    "cancelled": false
   },
   {
+   "id": "05f999ba6a13",
+   "title": "Community Human Services Advisory Board",
+   "host": "City of Monroe",
+   "source": "monroe",
+   "area": "Monroe",
+   "county": "Snohomish",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-07T18:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Hybrid Meeting: Zoom Online Meeting Platform and Monroe City Hall at 806 West Main Street",
+   "url": "https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=8288",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "5a985d90d3bd",
    "title": "Planning Commission",
    "host": "City of Sumner",
@@ -10799,6 +10870,11 @@
    "agenda_url": "",
    "note": "Meeting is scheduled to end at 11:00 am. To view committee meetings or access the committee meeting documents, visit the Legislature's committee schedules, agendas, and documents website: https://app.leg.wa.gov/committeeschedules See https://app.leg.wa.gov/CSI/Joint for how to register for remote public testimony.",
    "cancelled": false,
+   "highlights": [
+    "Overview of the 2027-29 Master Collective Bargaining Agreements and Awards",
+    "Joint Committee on Employment Relations Structure and Objectives"
+   ],
+   "highlights_more": 0,
    "topics": [
     "labor"
    ]
@@ -11362,6 +11438,24 @@
    "location": "",
    "url": "https://gigharborwa.portal.civicclerk.com/event/910/overview",
    "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "310ca4ff801f",
+   "title": "Police Advisory Committee",
+   "host": "City of Pullman",
+   "source": "pullman",
+   "area": "Pullman",
+   "county": "Whitman",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-11T17:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chambers, 190 SE Crestview Street",
+   "url": "https://pullman-wa.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=2090",
+   "agenda_url": "https://pullman-wa.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=2090",
    "note": "",
    "cancelled": false
   },
@@ -12351,7 +12445,7 @@
    "cancelled": false
   },
   {
-   "id": "f61c62e4c4d0",
+   "id": "b6f3cb11c1e0",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -12363,7 +12457,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10003",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -12677,6 +12771,24 @@
    "all_day": false,
    "location": "1234 S 2nd Ave Okanogan, WA 98840 Okanogan WA 988",
    "url": "https://www.okanogancounty.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "d7cbd9f8cca1",
+   "title": "City Council",
+   "host": "City of Seattle",
+   "source": "seattle",
+   "area": "Seattle",
+   "county": "King",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-12T14:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104",
+   "url": "https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6968&GID=393&G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -21294,7 +21406,7 @@
    "cancelled": false
   },
   {
-   "id": "50b5553e2385",
+   "id": "d3d2af7f58c8",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -21306,7 +21418,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10007",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -26155,7 +26267,7 @@
    "url": "https://mercerislandwa.portal.civicclerk.com/event/436/overview",
    "agenda_url": "",
    "note": "",
-   "cancelled": false
+   "cancelled": true
   },
   {
    "id": "b3b739fd6a58",
@@ -28872,7 +28984,7 @@
    "regular": true
   },
   {
-   "id": "e199c944e510",
+   "id": "c01a2513538f",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -28884,7 +28996,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10006",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10016",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -30693,6 +30805,24 @@
    "cancelled": false
   },
   {
+   "id": "8242bf83d256",
+   "title": "Planning Commission",
+   "host": "Douglas County",
+   "source": "douglas-county",
+   "area": "countywide",
+   "county": "Douglas",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-03T17:30:00-08:00",
+   "end": "2027-02-03T23:59:00-08:00",
+   "all_day": false,
+   "location": "140 19th St NW East Wenatchee WA 98802",
+   "url": "https://www.douglascountywa.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "56bd89386404",
    "title": "Board Advance",
    "host": "Granger School District",
@@ -31454,7 +31584,7 @@
    "regular": true
   },
   {
-   "id": "369dc72added",
+   "id": "1c643b9192ad",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -31466,7 +31596,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10014",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10002",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -41234,6 +41364,60 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
+  },
+  {
+   "id": "ccf8c055da80",
+   "title": "Planning Commission",
+   "host": "San Juan County",
+   "source": "san-juan-county",
+   "area": "countywide",
+   "county": "San Juan",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-19T08:30:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "55 Second Street, Legislative Hearing Room, Friday Harbor",
+   "url": "https://sanjuancowa.portal.civicclerk.com/event/4433/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "e2ba89e45cf8",
+   "title": "Land Bank Commission",
+   "host": "San Juan County",
+   "source": "san-juan-county",
+   "area": "countywide",
+   "county": "San Juan",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-19T08:45:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "589 Nash St, Friday Harbor",
+   "url": "https://sanjuancowa.portal.civicclerk.com/event/4343/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "b7d94ddab311",
+   "title": "Fire Advisory Committee",
+   "host": "City of Cle Elum",
+   "source": "cle-elum",
+   "area": "Cle Elum",
+   "county": "Kittitas",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-19T13:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "119 West First Street, Cle Elum",
+   "url": "https://cleelumwa.portal.civicclerk.com/event/1252/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
   }
  ]
 }

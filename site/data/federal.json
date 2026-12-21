@@ -1,458 +1,10 @@
 {
- "generated": "2026-12-20T08:08:33-08:00",
+ "generated": "2026-12-21T12:15:10-08:00",
  "house": [
-  {
-   "week": "2026-12-14",
-   "congress": "119",
-   "updated": "2026-12-16T20:52:38",
-   "items": [
-    {
-     "bill": "S. 4009",
-     "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4009",
-     "text_url": "https://www.congress.gov/119/bills/s4009/BILLS-119s4009es.pdf"
-    },
-    {
-     "bill": "H.R. 3307",
-     "title": "Eastern Mediterranean Gateway Act, as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/3307",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/H3307_SUS_xml[96].pdf"
-    },
-    {
-     "bill": "S. 1744",
-     "title": "PORCUPINE Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1744",
-     "text_url": "https://www.congress.gov/119/bills/s1744/BILLS-119s1744es.pdf"
-    },
-    {
-     "bill": "H.R. 1144",
-     "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025, as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/1144",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/August%2030,%202025%20HR%201144.Submit%20for%20July%202026%20Floor%20(2).pdf"
-    },
-    {
-     "bill": "H.R. 11158",
-     "title": "Unaccompanied Children Protection and Accountability Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11158",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119hr11158ih.pdf"
-    },
-    {
-     "bill": "H.R. 255",
-     "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\"., as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/255",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/H255_SUS_xml.pdf"
-    },
-    {
-     "bill": "H.J. Res. 152",
-     "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/152",
-     "text_url": "https://www.congress.gov/119/bills/hjres152/BILLS-119hjres152ih.pdf"
-    },
-    {
-     "bill": "Senate Amendment to H.R. 4931",
-     "title": "National Park System Long-Term Lease Investment Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "",
-     "text_url": "https://www.congress.gov/119/bills/hr4931/BILLS-119hr4931eas.pdf"
-    },
-    {
-     "bill": "House Amendment to Senate Amendment to H.R. 2317",
-     "title": "Northern Nevada Economic Development and Conservation Act of 2026",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/AMODEI_033_xml.pdf"
-    },
-    {
-     "bill": "S. 3219",
-     "title": "Albuquerque Indian School Act of 2026",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3219",
-     "text_url": "https://www.congress.gov/119/bills/s3219/BILLS-119s3219es.pdf"
-    },
-    {
-     "bill": "S. 2273",
-     "title": "Wyoming Education Trust Modernization Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2273",
-     "text_url": "https://www.congress.gov/119/bills/s2273/BILLS-119s2273es.pdf"
-    },
-    {
-     "bill": "H.R. 2805",
-     "title": "PLAN for Broadband Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/2805",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/h2805_rh_xml.pdf"
-    },
-    {
-     "bill": "S. 2666",
-     "title": "Foreign Robocall Elimination Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2666",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119s2666es.pdf"
-    },
-    {
-     "bill": "S. 1092",
-     "title": "WIPPES Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1092",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119s1092es.pdf"
-    },
-    {
-     "bill": "H.R. 6207",
-     "title": "Chip EQUIP Act, as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/6207",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/HR6207_SUS_xml%20(1).pdf"
-    },
-    {
-     "bill": "H.R. 5584",
-     "title": "LIFT AI Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/5584",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/H5584_RH_xml.pdf"
-    },
-    {
-     "bill": "S. 2437",
-     "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2437",
-     "text_url": "https://www.congress.gov/119/bills/s2437/BILLS-119s2437es.pdf"
-    },
-    {
-     "bill": "S. 2933",
-     "title": "A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer.\"",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2933",
-     "text_url": "https://www.congress.gov/119/bills/s2933/BILLS-119s2933es.pdf"
-    },
-    {
-     "bill": "S. 1939",
-     "title": "BARK Act of 2025",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1939",
-     "text_url": "https://www.congress.gov/119/bills/s1939/BILLS-119s1939es.pdf"
-    },
-    {
-     "bill": "H.R. 11321",
-     "title": "Health Care Extenders and Improvement Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11321",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/HEALTH-PKGE-EOY_01_xml.pdf"
-    },
-    {
-     "bill": "S. 1759",
-     "title": "Supersonic Aviation Modernization Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1759",
-     "text_url": "https://www.congress.gov/119/bills/s1759/BILLS-119s1759rs.pdf"
-    },
-    {
-     "bill": "H. Res. 1696",
-     "title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes., as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1696",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/HRes1696_SUS_xml.pdf"
-    },
-    {
-     "bill": "H.R. 3334",
-     "title": "USCP Empowerment Act of 2025, as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/3334",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/H3334_SUS_xml%20(3).pdf"
-    },
-    {
-     "bill": "S. 380",
-     "title": "Rural Obstetrics Readiness Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/380",
-     "text_url": "https://www.congress.gov/119/bills/s380/BILLS-119s380es.pdf"
-    },
-    {
-     "bill": "H.R. 11115",
-     "title": "Corn Ethanol Mandate Elimination Act of 2026, as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11115",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/ROYTX_303_xml.pdf"
-    },
-    {
-     "bill": "S. ____",
-     "title": "To amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/RYA26C89.pdf"
-    },
-    {
-     "bill": "S. 3798",
-     "title": "Safe Access to Cash Act of 2026",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3798",
-     "text_url": "https://www.congress.gov/119/bills/s3798/BILLS-119s3798es.pdf"
-    },
-    {
-     "bill": "Senate Amendment to H.R. 2306",
-     "title": "Adams Memorial-Great American Heroes Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "",
-     "text_url": "https://www.congress.gov/119/bills/hr2306/BILLS-119hr2306eas.pdf"
-    },
-    {
-     "bill": "S. 1135",
-     "title": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1135",
-     "text_url": "https://www.congress.gov/119/bills/s1135/BILLS-119s1135es.pdf"
-    },
-    {
-     "bill": "S. 252",
-     "title": "GOOD Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/252",
-     "text_url": "https://www.congress.gov/119/bills/s252/BILLS-119s252es.pdf"
-    },
-    {
-     "bill": "S. 3175",
-     "title": "CIPZIP Act of 2025",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3175",
-     "text_url": "https://www.congress.gov/119/bills/s3175/BILLS-119s3175es.pdf"
-    },
-    {
-     "bill": "S. 1510",
-     "title": "Civil Rights Cold Case Records Collection Reauthorization Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1510",
-     "text_url": "https://www.congress.gov/119/bills/s1510/BILLS-119s1510es.pdf"
-    },
-    {
-     "bill": "H.R. 11373",
-     "title": "SECURE 2.0 Technical Corrections Act of 2026, as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11373",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/H11373_SUS_xml.pdf"
-    },
-    {
-     "bill": "S. 3321",
-     "title": "FAIR Leave Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3321",
-     "text_url": "https://www.congress.gov/119/bills/s3321/BILLS-119s3321es.pdf"
-    },
-    {
-     "bill": "H.R. 11333",
-     "title": "Registration Review of Glyphosate Act of 2026",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11333",
-     "text_url": "https://www.congress.gov/119/bills/hr11333/BILLS-119hr11333ih.pdf"
-    },
-    {
-     "bill": "H.R. 2385",
-     "title": "CREATE AI Act of 2025, as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/H2385_RH_xml.pdf"
-    },
-    {
-     "bill": "Senate Amendment to H.R. 2290",
-     "title": "World War II Women's Memorial Location Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "",
-     "text_url": "https://www.congress.gov/119/bills/hr2290/BILLS-119hr2290eas.pdf"
-    },
-    {
-     "bill": "H. Res. ___",
-     "title": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments. (Health Care Extenders and Improvement Act)",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/H2290_HAMD_04_xml.pdf"
-    },
-    {
-     "bill": "H.R. 11346",
-     "title": "D.C. Violent Crime Accountability Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11346",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/PIH-D.C.%20Violent%20Crime%20Accountability%20Act.pdf"
-    },
-    {
-     "bill": "H. Res. ___",
-     "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments. (America the Beautiful Act)",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/WESTER_113_xml.pdf"
-    },
-    {
-     "bill": "Senate Amendment to H.R. 9237",
-     "title": "Major Richard Star Take Care of America\u2019s Veterans Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "",
-     "text_url": "https://www.congress.gov/119/bills/hr9237/BILLS-119hr9237eas.pdf"
-    },
-    {
-     "bill": "H.R. 7273",
-     "title": "NASA Reauthorization Act of 2026, as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/H7273_SUS2_xml.pdf"
-    },
-    {
-     "bill": "Senate Amendment to H.R. 7613",
-     "title": "ROTOR Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/S%20amdt%20to%20HR%207613.pdf"
-    },
-    {
-     "bill": "H.R. 11424",
-     "title": "Water Resources Development Act of 2026, as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11424",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/H11424_SUS_xml.pdf"
-    },
-    {
-     "bill": "H.R. 11244",
-     "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11244",
-     "text_url": "https://www.congress.gov/119/bills/hr11244/BILLS-119hr11244ih.pdf"
-    },
-    {
-     "bill": "S. 1353",
-     "title": "Foreign Intelligence Accountability Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1353",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/S1353_SUS_xml.pdf"
-    },
-    {
-     "bill": "S. 5985",
-     "title": "Export Import Bank Reauthorization of 2027",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5985",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/ROS26J45.pdf"
-    },
-    {
-     "bill": "S. 6019",
-     "title": "James T. Woods Community Safety Act",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6019",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/SIL26D24.pdf"
-    },
-    {
-     "bill": "Senate Amendment to H.R. 8730",
-     "title": "Connected Vehicle Security Act of 2026",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/h8730_eas.pdf"
-    },
-    {
-     "bill": "S. 4668",
-     "title": "Protect College Sports Act of 2026",
-     "category": "Items that may be considered pursuant to a rule",
-     "kind": "rule",
-     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668",
-     "text_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668es/pdf/BILLS-119s4668es.pdf"
-    },
-    {
-     "bill": "H.R. 11244",
-     "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
-     "category": "Items that may be considered pursuant to a rule",
-     "kind": "rule",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11244",
-     "text_url": "https://docs.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf"
-    },
-    {
-     "bill": "H.R. 11245",
-     "title": "Foreign Intelligence Accountability Act",
-     "category": "Items that may be considered pursuant to a rule",
-     "kind": "rule",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/11245",
-     "text_url": "https://docs.house.gov/billsthisweek/20261207/PIH-FIAA-4_xml%20-%20702.pdf"
-    },
-    {
-     "bill": "H. Res. 1698",
-     "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
-     "category": "Items that may be considered",
-     "kind": "other",
-     "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1698",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119hres_S4668__xml.pdf"
-    },
-    {
-     "bill": "H. Res. 1699",
-     "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
-     "category": "Items that may be considered",
-     "kind": "other",
-     "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1699",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119hres_HR11244_xml.pdf"
-    },
-    {
-     "bill": "H. Res. 1700",
-     "title": "Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
-     "category": "Items that may be considered",
-     "kind": "other",
-     "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1700",
-     "text_url": "https://docs.house.gov/billsthisweek/20261214/BILLS-119hres_HR11245_xml.pdf"
-    }
-   ],
-   "page": "https://docs.house.gov/floor/Default.aspx?date=20261214"
-  },
   {
    "week": "2026-12-21",
    "congress": "119",
-   "updated": "2026-12-18T18:51:07",
+   "updated": "2026-12-20T15:46:57",
    "items": [
     {
      "bill": "S. 4035",
@@ -559,46 +111,6 @@
      "text_url": "https://www.congress.gov/119/bills/s71/BILLS-119s71es.pdf"
     },
     {
-     "bill": "H.R. 6875",
-     "title": "AI OVERWATCH Act, as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/6875",
-     "text_url": "https://docs.house.gov/billsthisweek/20261221/H6875_SUS2_xml.pdf"
-    },
-    {
-     "bill": "H.R. 3447",
-     "title": "Chip Security Act, as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/3447",
-     "text_url": "https://docs.house.gov/billsthisweek/20261221/H3447_SUS_xml.pdf"
-    },
-    {
-     "bill": "H.R. 8170",
-     "title": "MATCH Act, as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8170",
-     "text_url": "https://docs.house.gov/billsthisweek/20261221/H8170_SUS2_xml.pdf"
-    },
-    {
-     "bill": "H.R. 5853",
-     "title": "To amend the Export Control Reform Act of 2018 to increase civil penalties that may be imposed under such Act, as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/5853",
-     "text_url": "https://docs.house.gov/billsthisweek/20261221/H5853_SUS_xml.pdf"
-    },
-    {
-     "bill": "H.R. 8283",
-     "title": "Deterring American AI Model Theft Act, as amended",
-     "category": "Items that may be considered under suspension of the rules",
-     "kind": "suspension",
-     "url": "https://www.congress.gov/bill/119th-congress/house-bill/8283",
-     "text_url": "https://docs.house.gov/billsthisweek/20261221/H8283_SUS2_xml.pdf"
-    },
-    {
      "bill": "S. 5691",
      "title": "Memorializing Peace Corps Service Act",
      "category": "Items that may be considered under suspension of the rules",
@@ -613,6 +125,14 @@
      "kind": "suspension",
      "url": "",
      "text_url": "https://www.congress.gov/119/bills/hr6504/BILLS-119hr6504eas.pdf"
+    },
+    {
+     "bill": "S. 6088",
+     "title": "Export Controls Modernization Act",
+     "category": "Items that may be considered under suspension of the rules",
+     "kind": "suspension",
+     "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+     "text_url": "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf"
     }
    ],
    "page": "https://docs.house.gov/floor/Default.aspx?date=20261221"
@@ -1134,7 +654,7 @@
    "abstract": "The Department of Energy (\"DOE\" or in context, \"the Department\") proposes to update its regulations for occupational radiation protection to enable risk-informed, mission-driven radiation protection. The revisions would ensure that DOE's occupational radiation protection program continues to protect workers and members of the public in a controlled area where a DOE activity is conducted while aligning the program with current scientific understanding and DOE's mission to foster nuclear innovation and technologies. The proposal would eliminate reference to the \"as low as reasonably achievable\" ",
    "closes": "2027-01-20",
    "published": "2026-12-21",
-   "comment_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+   "comment_url": "http://www.regulations.gov/commenton/DOE_FRDOC_0001-5496",
    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
    "significant": false,
    "docket": "DOE-HQ-2025-0244"
@@ -1260,7 +780,7 @@
    "abstract": "The USDA Food and Nutrition Administration is extending the public comment period for the proposed rule, \"Child Nutrition Programs: Aligning Program Requirements With the 2025-2030 Dietary Guidelines for Americans,\" which was published in the Federal Register on December 4, 2026, at 91 FR 79788. This action extends the public comment period by 30 days from January 4, 2027, to February 2, 2027, after considering requests to allow additional time for interested parties to submit comments on the proposed rule.",
    "closes": "2027-02-02",
    "published": "2026-12-21",
-   "comment_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25892/child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for",
+   "comment_url": "http://www.regulations.gov/commenton/FNA-2026-0892-0001",
    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25892/child-nutrition-programs-aligning-program-requirements-with-the-2025-2030-dietary-guidelines-for",
    "significant": true,
    "docket": ""
@@ -1291,7 +811,7 @@
    "abstract": "We propose to revise our Supplemental Security Income (SSI) regulations to remove needs-based payments under the Refugee Act of 1980 (Refugee Act) from the list of public income-maintenance (PIM) payments under our definition of a Public Assistance (PA) household. We are proposing this change to our regulations due to: significant changes in Refugee Cash Assistance (RCA), which have created operational challenges for us when applying our PA household policy and increased the risk of improper SSI payments; the fact that very few PA households are based on one household member's receipt of RCA; ",
    "closes": "2027-02-19",
    "published": "2026-12-21",
-   "comment_url": "https://www.federalregister.gov/documents/2026/12/21/2026-26064/removal-of-needs-based-refugee-act-assistance-from-the-list-of-public-income-maintenance-payments-in",
+   "comment_url": "http://www.regulations.gov/commenton/SSA-2026-1123-0001",
    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-26064/removal-of-needs-based-refugee-act-assistance-from-the-list-of-public-income-maintenance-payments-in",
    "significant": false,
    "docket": "SSA-2026-1123"
@@ -1323,7 +843,7 @@
    "abstract": "The Food and Drug Administration (FDA, Agency, or we) is proposing to amend the regulations governing the conduct of clinical investigations of drugs and biological products. If finalized, the proposed rule will revise the responsibilities of sponsors and clinical investigators to reflect the modern clinical research ecosystem with a focus on the quality of clinical investigations. The proposed rule is intended to help ensure the rights, safety, and welfare of participants and the reliability of clinical investigation results while facilitating innovation and efficiency in the conduct of those",
    "closes": "2027-03-22",
    "published": "2026-12-21",
-   "comment_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
+   "comment_url": "http://www.regulations.gov/commenton/FDA-2026-N-14105-0001",
    "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
    "significant": false,
    "docket": "FDA-2026-N-14105"

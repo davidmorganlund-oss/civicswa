@@ -1,7 +1,7 @@
 {
  "source": "MRSC Officials Directory",
  "source_url": "https://mrsc.org/mrsctools/officials-directory/",
- "as_of": "2026-12-13",
+ "as_of": "2026-12-21",
  "mayors": {
   "Aberdeen": {
    "name": "Douglass Orr",
@@ -343,11 +343,6 @@
    "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=k",
    "letter": "k"
   },
-  "Ellensburg": {
-   "name": "Rich Elliott",
-   "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=e",
-   "letter": "e"
-  },
   "Elma": {
    "name": "Josh Collette",
    "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=c",
@@ -429,9 +424,9 @@
    "letter": "p"
   },
   "Garfield": {
-   "name": "Cody Lord",
-   "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=l",
-   "letter": "l"
+   "name": "Andrea Mills",
+   "source": "https://mrsc.org/mrsctools/officials-directory/officials.aspx?of=m",
+   "letter": "m"
   },
   "George": {
    "name": "Juan Villalpando",
