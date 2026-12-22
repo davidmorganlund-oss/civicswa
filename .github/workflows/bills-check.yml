@@ -26,8 +26,9 @@ jobs:
         id: engine
         env:
           HEAD: ${{ github.head_ref }}
+          EVENT: ${{ github.event_name }}
         run: |
-          if [ -n "$HEAD" ] && git ls-remote --exit-code --heads https://github.com/davidmorganlund-oss/civics-engine "refs/heads/$HEAD" >/dev/null; then
+          if [ "$EVENT" = "pull_request" ] && [ -n "$HEAD" ] && git ls-remote --exit-code --heads https://github.com/davidmorganlund-oss/civics-engine "refs/heads/$HEAD" >/dev/null; then
             echo "ref=$HEAD" >> "$GITHUB_OUTPUT"
           else
             echo "ref=main" >> "$GITHUB_OUTPUT"
@@ -39,9 +40,8 @@ jobs:
           path: engine
           persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
-        with:
+        with:   # no pip cache: this job runs code from a branch, so it writes no cache main could pick up
           python-version: "3.12"
-          cache: pip
       - run: pip install -r requirements.txt
       - name: Read the bills
         run: python pipeline/bills.py | tee -a "$GITHUB_STEP_SUMMARY"
