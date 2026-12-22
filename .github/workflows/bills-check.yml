@@ -2,12 +2,12 @@ name: Check the bill list
 
 # Reads every bill in pipeline/bills.yml from the Legislature, the way the
 # nightly run does, without saving anything, opening issues or publishing.
-# Runs on a pull request that changes the list, or by hand.
+# Runs on a pull request that changes the list. (Not by hand: a manual run
+# counts as main, and a job that runs code from another branch shouldn't.)
 
 on:
   pull_request:
     paths: ["pipeline/bills.yml", "pipeline/bills.py", ".github/workflows/bills-check.yml"]
-  workflow_dispatch:
 
 permissions:
   contents: read
@@ -26,9 +26,8 @@ jobs:
         id: engine
         env:
           HEAD: ${{ github.head_ref }}
-          EVENT: ${{ github.event_name }}
         run: |
-          if [ "$EVENT" = "pull_request" ] && [ -n "$HEAD" ] && git ls-remote --exit-code --heads https://github.com/davidmorganlund-oss/civics-engine "refs/heads/$HEAD" >/dev/null; then
+          if [ -n "$HEAD" ] && git ls-remote --exit-code --heads https://github.com/davidmorganlund-oss/civics-engine "refs/heads/$HEAD" >/dev/null; then
             echo "ref=$HEAD" >> "$GITHUB_OUTPUT"
           else
             echo "ref=main" >> "$GITHUB_OUTPUT"
