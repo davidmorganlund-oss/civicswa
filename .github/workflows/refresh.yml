@@ -55,6 +55,12 @@ jobs:
         run: git fetch -q --depth=1 origin boarddocs-data && git show FETCH_HEAD:boarddocs.json > pipeline/boarddocs.json || echo "No BoardDocs snapshot yet"
       - name: Build the calendar data
         run: python pipeline/build.py | tee "$GITHUB_STEP_SUMMARY"
+      - name: Follow the watched bills
+        # pipeline/bills.yml, checked with the Legislature (site/data/bills.json,
+        # the "Bills we're following" section). Runs after the calendar so it can
+        # find each bill's upcoming hearings. A failure keeps last night's file.
+        continue-on-error: true
+        run: python pipeline/bills.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Build the representatives roster
         run: python pipeline/officials.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Refresh local officials
@@ -81,6 +87,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python pipeline/alerts.py
+      - name: Report bills that moved
+        # One issue a week ("Bills we're following: week of ..."), opened on
+        # Monday with the whole list, and a comment each night a bill moves.
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python pipeline/bills.py alert
       - name: Save the refreshed data
         if: always()
         run: |

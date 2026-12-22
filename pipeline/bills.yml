@@ -1,0 +1,39 @@
+# Bills we're following. The shared engine's civics/bills.py reads this file
+# every night, checks each bill with the Legislature, and writes
+# site/data/bills.json for the "Bills we're following" section of the
+# Legislature page. When a bill moves, a comment goes on this week's
+# "Bills we're following" issue, and GitHub emails it.
+#
+# Following a bill takes no side on it. The page shows only the Legislature's
+# own description and actions.
+#
+# To follow a bill, add its number (HB 1234, SB 5678). Substitutes and
+# engrossed versions (SHB, 2SSB, ESHB) are the same bill: list it once.
+
+session: 2027
+
+bills:
+  # Corrections and custody
+  - id: HB 1117   # DOC discipline and administrative segregation (Peterson)
+  - id: SB 5017   # DOC recommendations on AI in prisons (Christian)
+  - id: SB 5058   # Death penalty for murder committed while incarcerated (Wagoner)
+  # Juvenile rehabilitation
+  - id: HB 1033   # Secure communication devices in juvenile rehabilitation (Peterson)
+  - id: SB 5136   # Same subject as HB 1033 (Frame)
+  - id: SB 5018   # Repealing "JR to 25" (Christian)
+  # Public defense
+  - id: HB 1050   # Public defense services (Peterson)
+  # Voting and elections
+  - id: HB 1022   # Verification of voter eligibility (Marshall)
+  - id: HB 1062   # Ballots must arrive by election day (Walsh)
+  - id: SB 5013   # Mobile voter registration for high school seniors (Cortes)
+
+# Bills that don't have a number yet. Each night, newly filed bills are read,
+# and one whose description has one of "words" (and, if given, one of "also")
+# goes on this week's issue for a look. Nothing is added here by itself.
+watch_for:
+  - label: Civic engagement and voting in custody
+    words: [civic engagement, voting, voter]
+    also: [custody, incarcerat, correction, confine, detention, jail]
+  - label: Sentence review
+    words: [resentenc, second look, sentence review, sentencing review, review of sentence]
