@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T09:19:33-08:00",
+ "generated": "2026-12-22T09:57:42-08:00",
  "events": [
   {
    "id": "023c47b56c83",
@@ -5133,6 +5133,24 @@
    "cancelled": false
   },
   {
+   "id": "f7852a7866da",
+   "title": "Parks and Arts Commission meeting",
+   "host": "City of Liberty Lake",
+   "source": "liberty-lake",
+   "area": "Liberty Lake",
+   "county": "Spokane",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-04T16:00:00-08:00",
+   "end": "2027-01-04T23:59:00-08:00",
+   "all_day": false,
+   "location": "At Liberty Lake City Hall. Live Zoom viewing information: https://us02web.zoom.us/j/84613288173 Meeting ID: 846 1328 8173 One tap mobile +12532158782,,84613288173# US (Tacoma) +12532050468,,84613288173# US - Liberty Lake WA 99019",
+   "url": "https://www.libertylakewa.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "8cde69540c6e",
    "title": "City Council Meeting - 1st Monday",
    "host": "City of Vancouver",
@@ -7037,6 +7055,24 @@
    "cancelled": false
   },
   {
+   "id": "8c6e4572011c",
+   "title": "City Council meeting",
+   "host": "City of Liberty Lake",
+   "source": "liberty-lake",
+   "area": "Liberty Lake",
+   "county": "Spokane",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-05T18:00:00-08:00",
+   "end": "2027-01-05T23:59:00-08:00",
+   "all_day": false,
+   "location": "At City Hall. Also available live online over Zoom: 1 st meeting of the month: To view the meeting live via Zoom Meeting, join the Zoom web meeting: &nbsp; Meeting Instructions: &nbsp; Join from a PC, Mac, iPad, iPhone or Android device: https://us02web.zoom.us/j/86578556158 &nbsp; Or One tap mobile: &nbsp;+12532050468,,86578556158# US &nbsp;+12532158782,,86578556158# US (Tacoma) &nbsp;Or join by phone: &nbsp;Dial: +1 253 205 0468 or +1 253 215 8782&nbsp; &nbsp; Webinar ID: 865 7855 6158 - Liberty Lake WA 99019",
+   "url": "https://www.libertylakewa.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "0e69a0e86bef",
    "title": "City Council Regular Meeting",
    "host": "City of Mill Creek",
@@ -7218,24 +7254,6 @@
    "note": "From the regular meeting schedule the host publishes. Meetings can be cancelled or moved, so check the host's page before you go.",
    "cancelled": false,
    "regular": true
-  },
-  {
-   "id": "94d42d35e551",
-   "title": "Library Advisory Board",
-   "host": "City of Tukwila",
-   "source": "tukwila",
-   "area": "Tukwila",
-   "county": "King",
-   "tz": "PT",
-   "category": "council",
-   "start": "2027-01-05T18:00:00-08:00",
-   "end": "2027-01-05T19:00:00-08:00",
-   "all_day": false,
-   "location": "Tukwila Community Center, 12424 42nd Avenue South , Tukwila, WA, 98168, United States",
-   "url": "https://www.tukwilawa.gov/event/library-advisory-board-18/2027-01-05/",
-   "agenda_url": "",
-   "note": "",
-   "cancelled": false
   },
   {
    "id": "9c1417a3d11d",
@@ -8460,7 +8478,7 @@
    "all_day": false,
    "location": "City Hall Council Chambers/Hybrid",
    "url": "https://sammamishwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=4891",
-   "agenda_url": "",
+   "agenda_url": "https://sammamishwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&Id=4891",
    "note": "",
    "cancelled": false
   },
@@ -11217,7 +11235,7 @@
    "cancelled": false
   },
   {
-   "id": "46a31fe01b7b",
+   "id": "f662f54303e9",
    "title": "School Connections - Kingston Middle School",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -11229,7 +11247,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10008",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10001",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -17660,6 +17678,24 @@
    "cancelled": false
   },
   {
+   "id": "2cd18ef44e71",
+   "title": "City Council meeting",
+   "host": "City of Liberty Lake",
+   "source": "liberty-lake",
+   "area": "Liberty Lake",
+   "county": "Spokane",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-01-19T18:00:00-08:00",
+   "end": "2027-01-19T23:59:00-08:00",
+   "all_day": false,
+   "location": "At Liberty Lake City Hall. Live meetings are also available online via Zoom: 2 nd meeting of the month: To view the meeting live via Zoom Meeting, join the Zoom web meeting:&nbsp; &nbsp;Meeting Instructions: &nbsp; Join from a PC, Mac, iPad, iPhone or Android device: https://us02web.zoom.us/j/83557862246 Or One tap mobile: &nbsp;+12532050468,,86578556158# US +12532158782,,86578556158# US (Tacoma) Or join by phone: Dial: +1 253 205 0468 or +1 253 215 8782 Webinar ID: 835 5786 2246 - Liberty Lake WA 99019",
+   "url": "https://www.libertylakewa.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "690559eb8900",
    "title": "City Council Meeting",
    "host": "City of Newport",
@@ -20293,7 +20329,7 @@
    "cancelled": false
   },
   {
-   "id": "932d02b28c97",
+   "id": "d3d2af7f58c8",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -20305,7 +20341,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10006",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -27158,6 +27194,24 @@
    "cancelled": false
   },
   {
+   "id": "9fd8de1d9b4f",
+   "title": "Parks and Arts Commission meeting",
+   "host": "City of Liberty Lake",
+   "source": "liberty-lake",
+   "area": "Liberty Lake",
+   "county": "Spokane",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-01T16:00:00-08:00",
+   "end": "2027-02-01T23:59:00-08:00",
+   "all_day": false,
+   "location": "At Liberty Lake City Hall. Live Zoom viewing information: https://us02web.zoom.us/j/84613288173 Meeting ID: 846 1328 8173 One tap mobile +12532158782,,84613288173# US (Tacoma) +12532050468,,84613288173# US - Liberty Lake WA 99019",
+   "url": "https://www.libertylakewa.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "245236fbe14d",
    "title": "City Council Meeting - 1st Monday",
    "host": "City of Vancouver",
@@ -27907,7 +27961,7 @@
    "regular": true
   },
   {
-   "id": "fd8ad79a7b8b",
+   "id": "6da067bc61ff",
    "title": "School Connections - Gordon Elementary",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -27919,7 +27973,7 @@
    "end": null,
    "all_day": false,
    "location": "",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10007",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10010",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -28892,6 +28946,24 @@
    "cancelled": false
   },
   {
+   "id": "b491abc7cb17",
+   "title": "City Council meeting",
+   "host": "City of Liberty Lake",
+   "source": "liberty-lake",
+   "area": "Liberty Lake",
+   "county": "Spokane",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-02T18:00:00-08:00",
+   "end": "2027-02-02T23:59:00-08:00",
+   "all_day": false,
+   "location": "At City Hall. Also available live online over Zoom: 1 st meeting of the month: To view the meeting live via Zoom Meeting, join the Zoom web meeting: &nbsp; Meeting Instructions: &nbsp; Join from a PC, Mac, iPad, iPhone or Android device: https://us02web.zoom.us/j/86578556158 &nbsp; Or One tap mobile: &nbsp;+12532050468,,86578556158# US &nbsp;+12532158782,,86578556158# US (Tacoma) &nbsp;Or join by phone: &nbsp;Dial: +1 253 205 0468 or +1 253 215 8782&nbsp; &nbsp; Webinar ID: 865 7855 6158 - Liberty Lake WA 99019",
+   "url": "https://www.libertylakewa.gov/Calendar.aspx",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
    "id": "bcb38c954d2a",
    "title": "Planning Commission Meeting",
    "host": "City of Port Orchard",
@@ -29306,6 +29378,24 @@
    "all_day": false,
    "location": "North Bend City Hall Council Chambers, 920 SE Cedar Falls Way, North Bend",
    "url": "https://northbendwa.portal.civicclerk.com/event/212/overview",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "02d7e6f0415c",
+   "title": "Planning Board",
+   "host": "City of Sultan",
+   "source": "sultan",
+   "area": "Sultan",
+   "county": "Snohomish",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-02T19:00:00-08:00",
+   "end": null,
+   "all_day": false,
+   "location": "319 MAIN STREET, SULTAN, WA 98294",
+   "url": "https://sultan.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=222",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -30507,7 +30597,7 @@
    "regular": true
   },
   {
-   "id": "886cb88deb9e",
+   "id": "e050efa58462",
    "title": "Regular Board Meeting",
    "host": "North Kitsap School District",
    "source": "north-kitsap-schools",
@@ -30519,7 +30609,7 @@
    "end": null,
    "all_day": false,
    "location": "18360 Caldart Ave NE, Poulsbo, WA 98370, USA",
-   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10017",
+   "url": "https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&Id=10000",
    "agenda_url": "",
    "note": "",
    "cancelled": false
@@ -37917,6 +38007,24 @@
    "all_day": false,
    "location": "Lakewood City Hall, 6000 Main St SW, Lakewood, WA 98499, USA",
    "url": "https://cityoflakewood.us/city-council/city-council-agendas/",
+   "agenda_url": "",
+   "note": "",
+   "cancelled": false
+  },
+  {
+   "id": "a39d23a3d122",
+   "title": "City Council meeting",
+   "host": "City of Liberty Lake",
+   "source": "liberty-lake",
+   "area": "Liberty Lake",
+   "county": "Spokane",
+   "tz": "PT",
+   "category": "council",
+   "start": "2027-02-16T18:00:00-08:00",
+   "end": "2027-02-16T23:59:00-08:00",
+   "all_day": false,
+   "location": "At Liberty Lake City Hall. Live meetings are also available online via Zoom: 2 nd meeting of the month: To view the meeting live via Zoom Meeting, join the Zoom web meeting:&nbsp; &nbsp;Meeting Instructions: &nbsp; Join from a PC, Mac, iPad, iPhone or Android device: https://us02web.zoom.us/j/83557862246 Or One tap mobile: &nbsp;+12532050468,,86578556158# US +12532158782,,86578556158# US (Tacoma) Or join by phone: Dial: +1 253 205 0468 or +1 253 215 8782 Webinar ID: 835 5786 2246 - Liberty Lake WA 99019",
+   "url": "https://www.libertylakewa.gov/Calendar.aspx",
    "agenda_url": "",
    "note": "",
    "cancelled": false

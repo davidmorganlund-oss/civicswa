@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-22T09:19:33-08:00</updated>
+  <updated>2026-12-22T09:57:42-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:17b784d9d59e:agenda</id>
+    <title>Agenda posted: Parks &amp; Recreation Commission (2027-01-06 18:30)</title>
+    <updated>2026-12-22T12:00:00Z</updated>
+    <link href="https://sammamishwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=4891"/>
+    <summary>City of Sammamish · 2027-01-06 18:30 (PT) · City Hall Council Chambers/Hybrid</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:8b933e23491b:new</id>
     <title>New meeting: Equity Board (2027-01-06 18:00)</title>
@@ -75,13 +82,6 @@
     <updated>2026-12-21T12:00:00Z</updated>
     <link href="https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6968&amp;GID=393&amp;G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C"/>
     <summary>City of Seattle · 2027-01-12 14:00 (PT) · Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104 · On the agenda: Reappointment of Joel C. Ing as member, Housing Levy Oversight Committee, for a term to December 31, 2029; Reappointment of James W. Lovell as member, Housing Levy Oversight Committee, for a term to December 31, 2029; Reappointment of Patience M. Malaba as member, Housing Levy Oversight Committee, for a term to December 31, 2029</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:94d42d35e551:new</id>
-    <title>New meeting: Library Advisory Board (2027-01-05 18:00)</title>
-    <updated>2026-12-21T12:00:00Z</updated>
-    <link href="https://www.tukwilawa.gov/event/library-advisory-board-18/2027-01-05/"/>
-    <summary>City of Tukwila · 2027-01-05 18:00 (PT) · Tukwila Community Center, 12424 42nd Avenue South , Tukwila, WA, 98168, United States</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:3723c7b6fa0f:new</id>
