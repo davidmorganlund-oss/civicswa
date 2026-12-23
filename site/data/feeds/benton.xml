@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-22T09:57:42-08:00</updated>
+  <updated>2026-12-23T09:53:37-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:9cdf03f3d078:new</id>
+    <title>New meeting: Parks and Recreation Commission Meeting (2027-01-28 18:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://kennewickwa.portal.civicclerk.com/event/2428/overview"/>
+    <summary>City of Kennewick · 2027-01-28 18:00 (PT) · City Hall - Council Chambers - 210 W 6th Ave, Kennewick</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:19465529d916:new</id>
+    <title>New meeting: City Council Special Meeting (2027-01-26 17:30)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://kennewickwa.portal.civicclerk.com/event/2415/overview"/>
+    <summary>City of Kennewick · 2027-01-26 17:30 (PT) · 210 W 6th Avenue, Kennewick</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b8495db6c9e7:agenda</id>
+    <title>Agenda posted: Board of Benton County Commissioners Meeting (2026-12-29 09:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://bentoncowa.portal.civicclerk.com/event/1323/files/agenda/2095"/>
+    <summary>Benton County · 2026-12-29 09:00 (PT) · Prosser · On the agenda: Budget Adjustment to the 2025-2026 Accumulated Leave Fund - R. Miller; First Amendment to the Master Services and Purchasing Agreement with Axon Enterprise, Inc and Purchase of 2 Skydio F10 Fixed Wing Drones -…; Public Safety and Sales Tax Grant Contract with Boys &amp; Girls Clubs of Benton &amp; Franklin Counties for Kennewick Clubhouse - K. DoValle</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:f78f1bbf3dbe:new</id>
     <title>New meeting: BOE Hearings (2027-01-28 09:00)</title>
@@ -40,12 +61,5 @@
     <updated>2026-12-20T12:00:00Z</updated>
     <link href="https://richlandwa.portal.civicclerk.com/event/6261/overview"/>
     <summary>City of Richland · 2027-02-18 18:00 (PT) · Richland City Hall - Council Chambers, 625 Swift Boulevard</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:57130133bb21:cancelled</id>
-    <title>Cancelled: City Council Regular Meeting CANCELED (2026-12-22 18:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://prosserwa.portal.civicclerk.com/event/230/overview"/>
-    <summary>City of Prosser · 2026-12-22 18:00 (PT) · Council Chambers, 620 Market Street, 1st Floor, Prosser</summary>
   </entry>
 </feed>

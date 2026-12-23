@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-22T09:57:42-08:00</updated>
+  <updated>2026-12-23T09:53:37-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:2762f3975ac5:new</id>
+    <title>New meeting: Public Safety and Parks Committee Meeting (2027-01-05 13:30)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://www.bremertonwa.gov/Calendar.aspx"/>
+    <summary>City of Bremerton · 2027-01-05 13:30 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:2c10b489d413:new</id>
     <title>New meeting: Utility Advisory Committee (2027-02-18 17:30)</title>
@@ -75,19 +82,5 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.bremertonwa.gov/Calendar.aspx"/>
     <summary>City of Bremerton · 2026-12-23 17:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:023c47b56c83:new</id>
-    <title>New meeting: Parks &amp; Recreation Commission (2026-12-22)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://cityofpoulsbo.granicus.com/AgendaViewer.php?view_id=1&amp;event_id=1834"/>
-    <summary>City of Poulsbo · 2026-12-22 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:023c47b56c83:cancelled</id>
-    <title>Cancelled: Parks &amp; Recreation Commission (2026-12-22)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://cityofpoulsbo.granicus.com/AgendaViewer.php?view_id=1&amp;event_id=1834"/>
-    <summary>City of Poulsbo · 2026-12-22 (PT)</summary>
   </entry>
 </feed>

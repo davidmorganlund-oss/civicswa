@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-22T09:57:42-08:00</updated>
+  <updated>2026-12-23T09:53:37-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:fc1d6dc28cba:new</id>
+    <title>New meeting: City Planning Commission meeting (2027-02-10 16:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://www.libertylakewa.gov/Calendar.aspx"/>
+    <summary>City of Liberty Lake · 2027-02-10 16:00 (PT) · At City Hall. Meetings may also be viewed live online via Zoom: Join from a PC, Mac, iPad, iPhone or Android device: Please click this URL to join. https://us02web.zoom.us/s/86818958997 &amp;nbsp; - Liberty Lake WA 99019</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:c53a008cb667:new</id>
+    <title>New meeting: City Planning Commission meeting (2027-01-13 16:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://www.libertylakewa.gov/Calendar.aspx"/>
+    <summary>City of Liberty Lake · 2027-01-13 16:00 (PT) · At City Hall. Meetings may also be viewed live online via Zoom: Join from a PC, Mac, iPad, iPhone or Android device: Please click this URL to join. https://us02web.zoom.us/s/86818958997 &amp;nbsp; - Liberty Lake WA 99019</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3cdbe3d42b24:new</id>
+    <title>New meeting: City Council Legislative Meeting (2026-12-30 18:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://my.spokanecity.org/citycouncil/meetings/2026/12/30/legislative-meeting/"/>
+    <summary>City of Spokane · 2026-12-30 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3cdbe3d42b24:cancelled</id>
+    <title>Cancelled: City Council Legislative Meeting (2026-12-30 18:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://my.spokanecity.org/citycouncil/meetings/2026/12/30/legislative-meeting/"/>
+    <summary>City of Spokane · 2026-12-30 18:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:a39d23a3d122:new</id>
     <title>New meeting: City Council meeting (2027-02-16 18:00)</title>
@@ -18,7 +46,7 @@
     <title>New meeting: Library Board of Trustees meeting (2027-02-08 16:00)</title>
     <updated>2026-12-22T12:00:00Z</updated>
     <link href="https://www.libertylakewa.gov/Calendar.aspx"/>
-    <summary>City of Liberty Lake · 2027-02-08 16:00 (PT) · At Liberty Lake City Hall - Liberty Lake WA 99019</summary>
+    <summary>City of Liberty Lake · 2027-02-08 16:00 (PT) · At Liberty Lake City Hall Live meetings can be viewed on Zoom at: https://us02web.zoom.us/j/86298898333?pwd=h7heq8SVKmh8iwJqoulCQMLKhjaugP.1 - Liberty Lake WA 99019</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:b491abc7cb17:new</id>
@@ -46,7 +74,7 @@
     <title>New meeting: Library Board of Trustees meeting (2027-01-11 16:00)</title>
     <updated>2026-12-22T12:00:00Z</updated>
     <link href="https://www.libertylakewa.gov/Calendar.aspx"/>
-    <summary>City of Liberty Lake · 2027-01-11 16:00 (PT) · At Liberty Lake City Hall - Liberty Lake WA 99019</summary>
+    <summary>City of Liberty Lake · 2027-01-11 16:00 (PT) · At Liberty Lake City Hall Live meetings can be viewed on Zoom at: https://us02web.zoom.us/j/86298898333?pwd=h7heq8SVKmh8iwJqoulCQMLKhjaugP.1 - Liberty Lake WA 99019</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:8c6e4572011c:new</id>
@@ -75,13 +103,6 @@
     <updated>2026-12-22T12:00:00Z</updated>
     <link href="https://my.spokanecity.org/citycouncil/meetings/2026/12/29/agenda-review-meeting/"/>
     <summary>City of Spokane · 2026-12-29 11:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:09d0e8b47fab:new</id>
-    <title>New meeting: FSD Board Meeting (2026-12-22 16:00)</title>
-    <updated>2026-12-22T12:00:00Z</updated>
-    <link href="https://www.freemansd.org/"/>
-    <summary>Freeman School District · 2026-12-22 16:00 (PT) · PRTC Conference Room</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:5b65627a4507:agenda</id>
@@ -117,13 +138,6 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://my.spokanecity.org/citycouncil/meetings/2026/12/23/legislative-meeting/"/>
     <summary>City of Spokane · 2026-12-23 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:a0ea0df05196:cancelled</id>
-    <title>Cancelled: City Council Agenda Review Meeting (2026-12-22 11:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://my.spokanecity.org/citycouncil/meetings/2026/12/22/agenda-review-meeting/"/>
-    <summary>City of Spokane · 2026-12-22 11:00 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:21fc93250e29:cancelled</id>
@@ -166,33 +180,5 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://spokanecowa.portal.civicclerk.com/event/2237/overview"/>
     <summary>Spokane County · 2026-12-29 09:00 (PT) · Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:8d7d3fd4b820:agenda</id>
-    <title>Agenda posted: There will be no BoCC Regular Legislative Session Meeting (2026-12-22 14:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://spokanecowa.portal.civicclerk.com/event/2290/files/agenda/2718"/>
-    <summary>Spokane County · 2026-12-22 14:00 (PT) · Public Works Building - 1026 West Broadway Avenue, Lower Level, Commissioners' Hearing Room, Spokane</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:8d7d3fd4b820:cancelled</id>
-    <title>Cancelled: There will be no BoCC Regular Legislative Session Meeting (2026-12-22 14:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://spokanecowa.portal.civicclerk.com/event/2290/overview"/>
-    <summary>Spokane County · 2026-12-22 14:00 (PT) · Public Works Building - 1026 West Broadway Avenue, Lower Level, Commissioners' Hearing Room, Spokane</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:09a4396de006:agenda</id>
-    <title>Agenda posted: There will be no BoCC Board Briefing Meeting (2026-12-22 09:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://spokanecowa.portal.civicclerk.com/event/2337/files/agenda/2717"/>
-    <summary>Spokane County · 2026-12-22 09:00 (PT) · Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:09a4396de006:cancelled</id>
-    <title>Cancelled: There will be no BoCC Board Briefing Meeting (2026-12-22 09:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://spokanecowa.portal.civicclerk.com/event/2337/overview"/>
-    <summary>Spokane County · 2026-12-22 09:00 (PT) · Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane</summary>
   </entry>
 </feed>

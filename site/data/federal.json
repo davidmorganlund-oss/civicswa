@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T09:58:47-08:00",
+ "generated": "2026-12-23T09:54:32-08:00",
  "house": [
   {
    "week": "2026-12-21",
@@ -139,38 +139,6 @@
   }
  ],
  "comments": [
-  {
-   "id": "2026-21670",
-   "title": "Action Levels for Cadmium in Processed Food Intended for Babies and Young Children; Draft Guidance for Industry; Availability",
-   "topic": "health",
-   "agencies": [
-    "Health and Human Services Department",
-    "Food and Drug Administration"
-   ],
-   "abstract": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a draft guidance for industry entitled \"Action Levels for Cadmium in Processed Food Intended for Babies and Young Children.\" The draft guidance, when finalized, will establish action levels for cadmium in certain processed foods intended for babies and young children less than 2 years old. The draft guidance is intended to set achievable action levels that will help further reduce cadmium in the food supply.",
-   "closes": "2026-12-22",
-   "published": "2026-10-23",
-   "comment_url": "http://www.regulations.gov/commenton/FDA-2025-D-4023-0001",
-   "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21670/action-levels-for-cadmium-in-processed-food-intended-for-babies-and-young-children-draft-guidance",
-   "significant": false,
-   "docket": "FDA-2025-D-4023"
-  },
-  {
-   "id": "2026-21658",
-   "title": "Supplemental Nutrition Assistance Program: Electronic Benefits Transfer Card Security Measures",
-   "topic": "food",
-   "agencies": [
-    "Agriculture Department",
-    "Food and Nutrition Administration"
-   ],
-   "abstract": "The Food and Nutrition Administration (FNA or the Agency), an agency of the U.S. Department of Agriculture (USDA or the Department), is issuing a rule proposing changes to Supplemental Nutrition Assistance Program (SNAP, the Program) regulations to modernize Electronic Benefit Transfer (EBT) technology and align EBT with consumer payment processing industry standards, improving both Program integrity and convenience for SNAP clients. These proposed changes will protect SNAP benefits from thieves and ensure benefits are accessible by approved households.",
-   "closes": "2026-12-22",
-   "published": "2026-10-23",
-   "comment_url": "http://www.regulations.gov/commenton/FNA-2026-0496-0001",
-   "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21658/supplemental-nutrition-assistance-program-electronic-benefits-transfer-card-security-measures",
-   "significant": true,
-   "docket": "FNS-2025-0137"
-  },
   {
    "id": "2026-23859",
    "title": "Oil and Gas and Sulfur Operations in the Outer Continental Shelf-Documents Incorporated by Reference",
@@ -638,7 +606,7 @@
    "abstract": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of one additional draft chapter of a multichapter draft guidance for industry titled \"Hazard Analysis and Risk-Based Preventive Controls for Human Food.\" This multichapter draft guidance, when finalized, will explain FDA's current thinking on how to comply with the requirements for hazard analysis and risk-based preventive controls under FDA's regulation titled \"Current Good Manufacturing Practice, Hazard Analysis, and Risk-Based Preventive Controls for Human Food.\" The newly available draft chapter is tit",
    "closes": "2027-01-21",
    "published": "2026-10-23",
-   "comment_url": "http://www.regulations.gov/commenton/FDA-2016-D-2343-3655",
+   "comment_url": "https://www.federalregister.gov/documents/2026/10/23/2026-21669/hazard-analysis-and-risk-based-preventive-controls-for-human-food-draft-guidance-for-industry",
    "url": "https://www.federalregister.gov/documents/2026/10/23/2026-21669/hazard-analysis-and-risk-based-preventive-controls-for-human-food-draft-guidance-for-industry",
    "significant": false,
    "docket": "FDA-2016-D-2343"
@@ -754,6 +722,37 @@
    "docket": ""
   },
   {
+   "id": "2026-26181",
+   "title": "Dairy Products Mandatory Cost of Manufacturing Survey",
+   "topic": "farms",
+   "agencies": [
+    "Agriculture Department",
+    "Agricultural Marketing Service"
+   ],
+   "abstract": "The Secretary of Agriculture is authorized by section 1614(c)(5) of the Agricultural Act of 2014 as amended (Act) to conduct mandatory surveys of dairy product manufacturing costs and dairy product yield information and publish the results biennially. This proposed rule offers procedures for the U.S. Department of Agriculture (USDA) Agricultural Marketing Service (AMS) to implement a Mandatory Cost of Manufacturing and Product Yield Survey (COMPYS) and publish a biennial Manufacturing Cost and Product Yield Report (Biennial Report). This proposed rule also requests public comments. AMS intends",
+   "closes": "2027-02-08",
+   "published": "2026-12-23",
+   "comment_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26181/dairy-products-mandatory-cost-of-manufacturing-survey",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26181/dairy-products-mandatory-cost-of-manufacturing-survey",
+   "significant": false,
+   "docket": "AMS-DA-25-0585"
+  },
+  {
+   "id": "2026-26200",
+   "title": "Rescinding the 2024 Rule Regarding Tribal Reserved Rights Under the Clean Water Act",
+   "topic": "environment",
+   "agencies": [
+    "Environmental Protection Agency"
+   ],
+   "abstract": "The U.S. Environmental Protection Agency (EPA) is proposing to rescind the May 2, 2024, regulation entitled Water Quality Standards Regulatory Revisions to Protect Tribal Reserved Rights (2024 Final Rule). The 2024 Final Rule revised the EPA's Clean Water Act (CWA) water quality standards (WQS) regulations to add requirements for States establishing WQS in waters where Tribes hold and assert rights to CWA-protected aquatic and aquatic-dependent resources reserved through treaties, statutes, or Executive orders. In this action, the EPA proposes to rescind the 2024 Final Rule as exceeding the Ag",
+   "closes": "2027-02-08",
+   "published": "2026-12-23",
+   "comment_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26200/rescinding-the-2024-rule-regarding-tribal-reserved-rights-under-the-clean-water-act",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26200/rescinding-the-2024-rule-regarding-tribal-reserved-rights-under-the-clean-water-act",
+   "significant": false,
+   "docket": "EPA-HQ-OW-2021-0791"
+  },
+  {
    "id": "2026-25439",
    "title": "Amendments to the Final Rule Regarding the List of Bulk Drug Substances That Can Be Used To Compound Drug Products in Accordance With Section 503A of the Federal Food, Drug, and Cosmetic Act",
    "topic": "health",
@@ -801,6 +800,22 @@
    "docket": ""
   },
   {
+   "id": "2026-26192",
+   "title": "Proposed Exemption for Relationship Banking and Brokerage",
+   "topic": "work",
+   "agencies": [
+    "Labor Department",
+    "Employee Benefits Security Administration"
+   ],
+   "abstract": "This document gives notice of a proposed prohibited transaction class exemption. The exemption would allow an individual (and certain family members) to receive benefits from a bank or broker- dealer through a program that takes into account the individual's IRA or similar account to determine the amount or type of such benefits. These transactions otherwise would violate the prohibited transaction restrictions of ERISA and/or the Code, absent an exemption. Three financial institutions currently rely on such individual exemptions, and this proposed class exemption would expand on existing de- ",
+   "closes": "2027-02-22",
+   "published": "2026-12-23",
+   "comment_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26192/proposed-exemption-for-relationship-banking-and-brokerage",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26192/proposed-exemption-for-relationship-banking-and-brokerage",
+   "significant": false,
+   "docket": "Application No. D-12128"
+  },
+  {
    "id": "2026-26074",
    "title": "Reducing Bureaucracy and Burden in the Child Care and Development Fund (CCDF)",
    "topic": "health",
@@ -826,7 +841,7 @@
    "abstract": "The Department of the Interior (DOI), through the Marine Minerals Administration (MMA), is proposing to update the Safety and Environmental Management Systems (SEMS) regulations. This includes updating four documents previously incorporated by reference (IBR) and adding two new IBR documents, along with modifications to the regulatory text to reinforce risk awareness and controls, which are emphasized in the updated documents. Additionally, this rule addresses recommendations from the Government Accountability Office (GAO) report \"Offshore Oil and Gas: Strategy Urgently Needed to Address Cyber",
    "closes": "2027-02-22",
    "published": "2026-12-22",
-   "comment_url": "http://www.regulations.gov/commenton/BSEE_FRDOC_0001-0332",
+   "comment_url": "http://www.regulations.gov/commenton/MMA-2026-0174-0001",
    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26076/revisions-to-the-safety-and-environmental-management-systems-regulations",
    "significant": false,
    "docket": "MMA-2026-0174"
@@ -842,7 +857,7 @@
    "abstract": "In accordance with section 205 of the Health Insurance Portability and Accountability Act of 1996 (HIPAA), this annual notification solicits proposals and recommendations for developing new, or modifying existing, safe harbor provisions under section 1128B(b) of the Social Security Act (the Act), the Federal anti-kickback statute, as well as developing new OIG Special Fraud Alerts.",
    "closes": "2027-02-22",
    "published": "2026-12-22",
-   "comment_url": "http://www.regulations.gov/commenton/HHSIG_FRDOC_0001-0467",
+   "comment_url": "http://www.regulations.gov/commenton/HHSIG-2026-0067-0001",
    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26079/solicitation-of-proposals-for-new-and-modified-safe-harbors-and-special-fraud-alerts",
    "significant": false,
    "docket": ""

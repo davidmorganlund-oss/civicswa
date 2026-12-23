@@ -4,8 +4,43 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-22T09:57:42-08:00</updated>
+  <updated>2026-12-23T09:53:37-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:e42416cc5c61:new</id>
+    <title>New meeting: City Council Business Meeting (2027-02-09 19:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=8291"/>
+    <summary>City of Monroe · 2027-02-09 19:00 (PT) · Monroe City Hall at 806 West Main Street and Zoom Online Meeting Platform</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:5fd72c22ae8a:new</id>
+    <title>New meeting: City Council Business Meeting (2027-01-26 19:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=8289"/>
+    <summary>City of Monroe · 2027-01-26 19:00 (PT) · Monroe City Hall at 806 West Main Street and Zoom Online Meeting Platform</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:064e91e59eaa:new</id>
+    <title>New meeting: City Council Business Meeting (2027-01-12 19:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=8290"/>
+    <summary>City of Monroe · 2027-01-12 19:00 (PT) · Monroe City Hall at 806 West Main Street and Zoom Online Meeting Platform</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ec1b361962fb:new</id>
+    <title>New meeting: City Council Meeting (2026-12-24 19:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://mountlaketerracewa.portal.civicclerk.com/event/538/overview"/>
+    <summary>City of Mountlake Terrace · 2026-12-24 19:00 (PT) · City Hall</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ec1b361962fb:cancelled</id>
+    <title>Cancelled: City Council Meeting (2026-12-24 19:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://mountlaketerracewa.portal.civicclerk.com/event/538/overview"/>
+    <summary>City of Mountlake Terrace · 2026-12-24 19:00 (PT) · City Hall</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:02d7e6f0415c:new</id>
     <title>New meeting: Planning Board (2027-02-02 19:00)</title>
@@ -26,20 +61,6 @@
     <updated>2026-12-21T12:00:00Z</updated>
     <link href="https://sno-isle.bibliocommons.com/events/6b2965c7d26dea5bb5128175"/>
     <summary>Sno-Isle Libraries · 2027-01-06 12:30 (PT) · Sno-Isle Libraries Service Center, 7312 35th Avenue Northeast, Marysville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:e3a3bdafe91d:new</id>
-    <title>New meeting: [CANCELLED] City Council - Regular Meeting (2026-12-22 18:00)</title>
-    <updated>2026-12-21T12:00:00Z</updated>
-    <link href="https://edmondswa.primegov.com/public/portal"/>
-    <summary>City of Edmonds · 2026-12-22 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:e3a3bdafe91d:cancelled</id>
-    <title>Cancelled: [CANCELLED] City Council - Regular Meeting (2026-12-22 18:00)</title>
-    <updated>2026-12-21T12:00:00Z</updated>
-    <link href="https://edmondswa.primegov.com/public/portal"/>
-    <summary>City of Edmonds · 2026-12-22 18:00 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:8de76f67bbf7:new</id>

@@ -4,14 +4,21 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-22T09:57:42-08:00</updated>
+  <updated>2026-12-23T09:53:37-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
   <entry>
-    <id>tag:civicswa.org,2026:09af5f43f758:cancelled</id>
-    <title>Cancelled: City Council Meeting (2026-12-22 18:00)</title>
-    <updated>2026-12-21T12:00:00Z</updated>
-    <link href="https://www.cityofbuckley.com/Calendar.aspx"/>
-    <summary>City of Buckley · 2026-12-22 18:00 (PT) · 811 Main Street Buckley WA 98321</summary>
+    <id>tag:civicswa.org,2026:069ee765b84e:new</id>
+    <title>New meeting: Planning Commission (2027-02-10 18:30)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
+    <summary>City of Puyallup · 2027-02-10 18:30 (PT) · Puyallup WA 98371</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:9efeb9d17a05:new</id>
+    <title>New meeting: Planning Commission (2027-01-13 18:30)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
+    <summary>City of Puyallup · 2027-01-13 18:30 (PT) · Puyallup WA 98371</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:52d39600bc0d:new</id>

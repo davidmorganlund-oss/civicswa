@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-22T09:57:42-08:00</updated>
+  <updated>2026-12-23T09:53:37-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:4c4a95aef3e4:agenda</id>
+    <title>Agenda posted: Planning Commission (2027-01-05 18:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://cleelumwa.portal.civicclerk.com/event/1280/files/agenda/4033"/>
+    <summary>City of Cle Elum · 2027-01-05 18:00 (PT) · City Council Chambers, 119 West First Street, Cle Elum · On the agenda: Staff Update — Shannon Johnson — Planning Director; Election of Chair and Vice-Chair; Affordable Housing Action Plan Discussion — 2027 Workplan Item</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:14dbe0b37f02:new</id>
+    <title>New meeting: Local Board of Trustees (2027-01-04 09:00)</title>
+    <updated>2026-12-23T12:00:00Z</updated>
+    <link href="https://cleelumwa.portal.civicclerk.com/event/1350/overview"/>
+    <summary>City of Cle Elum · 2027-01-04 09:00 (PT) · 119 West First Street, Cle Elum</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:b7d94ddab311:new</id>
     <title>New meeting: Fire Advisory Committee (2027-02-19 13:00)</title>
@@ -26,12 +40,5 @@
     <updated>2026-12-20T12:00:00Z</updated>
     <link href="https://cleelumwa.portal.civicclerk.com/event/1229/overview"/>
     <summary>City of Cle Elum · 2027-02-18 08:30 (PT) · 119 West First Street, Cle Elum</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:18a2ca1c38d5:agenda</id>
-    <title>Agenda posted: City Council (2026-12-22 18:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://cleelumwa.portal.civicclerk.com/event/1064/files/agenda/4029"/>
-    <summary>City of Cle Elum · 2026-12-22 18:00 (PT) · 119 West First Street , City Council Chambers, Cle Elum · On the agenda: 2027 Council Committee Assignments; Pursuant to RCW 42.30.110(1)(g): To evaluate the qualifications of an applicant for public employment or to review the performance of a…; Pursuant to RCW 42.30.110(i): To discuss with legal counsel representing the agency litigation to which the agency is, or is likely to…</summary>
   </entry>
 </feed>
