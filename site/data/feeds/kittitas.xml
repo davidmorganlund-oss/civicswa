@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-23T09:53:37-08:00</updated>
+  <updated>2026-12-24T09:42:28-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:b33e15c76c3e:agenda</id>
+    <title>Agenda posted: Civil Service Commission Meeting (2027-01-05 16:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://ellensburgwa.portal.civicclerk.com/event/1734/files/agenda/5202"/>
+    <summary>City of Ellensburg · 2027-01-05 16:00 (PT) · 501 N Anderson Street, Council Conference Room, Ellensburg</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b33e15c76c3e:cancelled</id>
+    <title>Cancelled: Civil Service Commission Meeting (2027-01-05 16:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://ellensburgwa.portal.civicclerk.com/event/1734/overview"/>
+    <summary>City of Ellensburg · 2027-01-05 16:00 (PT) · 501 N Anderson Street, Council Conference Room, Ellensburg</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:e214af6dd5c1:agenda</id>
+    <title>Agenda posted: Public Works &amp; Community Development (2027-01-05 13:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://cleelumwa.portal.civicclerk.com/event/1005/files/agenda/4039"/>
+    <summary>City of Cle Elum · 2027-01-05 13:00 (PT) · 119 West First Street, City Council Chambers, Cle Elum · On the agenda: Review of past work of the Committee</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:8130d83b8c81:agenda</id>
+    <title>Agenda posted: Fire Advisory Committee Special Meeting (2026-12-30 09:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://cleelumwa.portal.civicclerk.com/event/1336/files/agenda/4037"/>
+    <summary>City of Cle Elum · 2026-12-30 09:00 (PT) · 119 West First Street, Cle Elum · On the agenda: Post-roundtable discussion and recap; 5-year budget comparison; Anticipated Housing Unit Overview</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:4c4a95aef3e4:agenda</id>
     <title>Agenda posted: Planning Commission (2027-01-05 18:00)</title>

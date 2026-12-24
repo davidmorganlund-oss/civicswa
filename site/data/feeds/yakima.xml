@@ -4,8 +4,43 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-23T09:53:37-08:00</updated>
+  <updated>2026-12-24T09:42:28-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:11ad542a8777:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-02-22 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/1248/overview"/>
+    <summary>City of Toppenish · 2027-02-22 19:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3164e2f9774c:new</id>
+    <title>New meeting: Board Regular Session Meeting (2027-02-22 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://nachesvalley.org"/>
+    <summary>Naches Valley School District · 2027-02-22 19:00 (PT) · Naches Valley High School, 101 W. 5th St, Naches, WA 98937, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:db5141488ea9:new</id>
+    <title>New meeting: Regular Board Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.gsd.wednet.edu/"/>
+    <summary>Granger School District · 2027-02-22 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:59b9a91f7610:new</id>
+    <title>New meeting: Board of Yakima County Commissioners Regular Agenda Meeting (2026-12-29)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter"/>
+    <summary>Yakima County · 2026-12-29 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:59b9a91f7610:agenda</id>
+    <title>Agenda posted: Board of Yakima County Commissioners Regular Agenda Meeting (2026-12-29)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12292026-2018?html=true"/>
+    <summary>Yakima County · 2026-12-29 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:fb1d358038bc:new</id>
     <title>New meeting: Board Study Session (2027-02-17 18:00)</title>

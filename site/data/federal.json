@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T09:54:32-08:00",
+ "generated": "2026-12-24T09:43:29-08:00",
  "house": [
   {
    "week": "2026-12-21",
@@ -732,7 +732,7 @@
    "abstract": "The Secretary of Agriculture is authorized by section 1614(c)(5) of the Agricultural Act of 2014 as amended (Act) to conduct mandatory surveys of dairy product manufacturing costs and dairy product yield information and publish the results biennially. This proposed rule offers procedures for the U.S. Department of Agriculture (USDA) Agricultural Marketing Service (AMS) to implement a Mandatory Cost of Manufacturing and Product Yield Survey (COMPYS) and publish a biennial Manufacturing Cost and Product Yield Report (Biennial Report). This proposed rule also requests public comments. AMS intends",
    "closes": "2027-02-08",
    "published": "2026-12-23",
-   "comment_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26181/dairy-products-mandatory-cost-of-manufacturing-survey",
+   "comment_url": "http://www.regulations.gov/commenton/AMS_FRDOC_0001-2791",
    "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26181/dairy-products-mandatory-cost-of-manufacturing-survey",
    "significant": false,
    "docket": "AMS-DA-25-0585"
@@ -747,7 +747,7 @@
    "abstract": "The U.S. Environmental Protection Agency (EPA) is proposing to rescind the May 2, 2024, regulation entitled Water Quality Standards Regulatory Revisions to Protect Tribal Reserved Rights (2024 Final Rule). The 2024 Final Rule revised the EPA's Clean Water Act (CWA) water quality standards (WQS) regulations to add requirements for States establishing WQS in waters where Tribes hold and assert rights to CWA-protected aquatic and aquatic-dependent resources reserved through treaties, statutes, or Executive orders. In this action, the EPA proposes to rescind the 2024 Final Rule as exceeding the Ag",
    "closes": "2027-02-08",
    "published": "2026-12-23",
-   "comment_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26200/rescinding-the-2024-rule-regarding-tribal-reserved-rights-under-the-clean-water-act",
+   "comment_url": "http://www.regulations.gov/commenton/EPA-HQ-OW-2021-0791-0368",
    "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26200/rescinding-the-2024-rule-regarding-tribal-reserved-rights-under-the-clean-water-act",
    "significant": false,
    "docket": "EPA-HQ-OW-2021-0791"
@@ -798,22 +798,6 @@
    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26032/association-health-plans-under-erisa",
    "significant": false,
    "docket": ""
-  },
-  {
-   "id": "2026-26192",
-   "title": "Proposed Exemption for Relationship Banking and Brokerage",
-   "topic": "work",
-   "agencies": [
-    "Labor Department",
-    "Employee Benefits Security Administration"
-   ],
-   "abstract": "This document gives notice of a proposed prohibited transaction class exemption. The exemption would allow an individual (and certain family members) to receive benefits from a bank or broker- dealer through a program that takes into account the individual's IRA or similar account to determine the amount or type of such benefits. These transactions otherwise would violate the prohibited transaction restrictions of ERISA and/or the Code, absent an exemption. Three financial institutions currently rely on such individual exemptions, and this proposed class exemption would expand on existing de- ",
-   "closes": "2027-02-22",
-   "published": "2026-12-23",
-   "comment_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26192/proposed-exemption-for-relationship-banking-and-brokerage",
-   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26192/proposed-exemption-for-relationship-banking-and-brokerage",
-   "significant": false,
-   "docket": "Application No. D-12128"
   },
   {
    "id": "2026-26074",
@@ -877,6 +861,53 @@
    "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26010/strengthening-integrity-and-reducing-retailer-fraud-in-the-supplemental-nutrition-assistance-program",
    "significant": true,
    "docket": "FNA-2026-0727"
+  },
+  {
+   "id": "2026-26294",
+   "title": "Additional Controlled Negative Pressure REDON Fit Testing Protocol: Respiratory Protection Standard",
+   "topic": "work",
+   "agencies": [
+    "Labor Department",
+    "Occupational Safety and Health Administration"
+   ],
+   "abstract": "OSHA is proposing to add an additional controlled negative pressure (CNP) REDON quantitative fit testing protocol to its Respiratory Protection standard (29 CFR 1910.134). Employers in the general industry, maritime industry, and construction industry would be able to use this new protocol. The proposed protocol is a variation of the existing OSHA-accepted CNP REDON protocol. The proposed protocol modifies the existing CNP REDON protocol by eliminating the 30 second wait periods before the first two test exercises (facing forward and bending over), reducing the test duration by one minute. The",
+   "closes": "2027-02-26",
+   "published": "2026-12-28",
+   "comment_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26294/additional-controlled-negative-pressure-redon-fit-testing-protocol-respiratory-protection-standard",
+   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26294/additional-controlled-negative-pressure-redon-fit-testing-protocol-respiratory-protection-standard",
+   "significant": false,
+   "docket": "OSHA-2026-0199"
+  },
+  {
+   "id": "2026-26242",
+   "title": "Off-Highway Vehicles",
+   "topic": "lands",
+   "agencies": [
+    "Interior Department",
+    "Land Management Bureau"
+   ],
+   "abstract": "The Bureau of Land Management (BLM) proposes to revise and rename its Off-Road Vehicle regulations and make conforming updates to align with an Executive order entitled--Removing Unnecessary and Counterproductive Restrictions on Access to Federal Lands. The BLM invites public comment on all aspects of this proposed rule.",
+   "closes": "2027-02-26",
+   "published": "2026-12-28",
+   "comment_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26242/off-highway-vehicles",
+   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26242/off-highway-vehicles",
+   "significant": false,
+   "docket": "A2407-014-004-065516"
+  },
+  {
+   "id": "2026-26365",
+   "title": "Standardizing Requesting and Scheduling Hearings Before an Administrative Law Judge",
+   "topic": "retirement",
+   "agencies": [
+    "Social Security Administration"
+   ],
+   "abstract": "We propose two changes to help standardize and streamline the process for requesting and scheduling a hearing before an administrative law judge (ALJ): requiring claimants to use our prescribed form or our designated online service portal to request a hearing, and requiring claimants to indicate any objection(s) or agreement to a manner of appearance when they request a hearing. We anticipate that these actions would not only standardize and streamline the hearings process but would also improve efficiency and expedite case processing for claimants at the hearings level.",
+   "closes": "2027-02-26",
+   "published": "2026-12-28",
+   "comment_url": "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge",
+   "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26365/standardizing-requesting-and-scheduling-hearings-before-an-administrative-law-judge",
+   "significant": true,
+   "docket": "SSA-2025-0816"
   },
   {
    "id": "2026-22273",

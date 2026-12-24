@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-23T09:53:37-08:00</updated>
+  <updated>2026-12-24T09:42:28-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:9cc8f2c5115c:new</id>
+    <title>New meeting: Jefferson County Board of County Commissioners Meeting (2027-02-22 09:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.co.jefferson.wa.us/Calendar.aspx"/>
+    <summary>Jefferson County · 2027-02-22 09:00 (PT) · HYBRID 1820 Jefferson St, BoCC Port Townsend WA 98368</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:d9b1dac948d6:new</id>
     <title>New meeting: Jefferson County Board of Health Monthly Meeting (2027-02-18 14:30)</title>

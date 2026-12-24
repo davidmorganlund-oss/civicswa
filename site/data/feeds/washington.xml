@@ -4,14 +4,749 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-23T09:53:37-08:00</updated>
+  <updated>2026-12-24T09:42:28-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:5bf4df2434c6:new</id>
+    <title>New meeting: City Council (2027-02-22 19:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://castlerockwa.portal.civicclerk.com/event/411/overview"/>
+    <summary>City of Castle Rock · 2027-02-22 19:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:718433042318:new</id>
+    <title>New meeting: School Board Meeting (2027-02-22 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.auburn.wednet.edu/"/>
+    <summary>Auburn School District · 2027-02-22 19:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:1d8c814fa8a4:new</id>
+    <title>New meeting: School Board Meeting (2027-02-22 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.cascadesd.org/"/>
+    <summary>Cascade School District · 2027-02-22 19:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:4065f8cb8aea:new</id>
+    <title>New meeting: City Council Meeting (2027-02-22 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://cityofenumclaw.net/Calendar.aspx"/>
+    <summary>City of Enumclaw · 2027-02-22 19:00 (PT) · City Hall - 1339 Griffin Ave. Enumclaw WA 98022</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:90fc88ac8068:new</id>
+    <title>New meeting: Park Board (2027-02-22 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://issaquah.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=21798"/>
+    <summary>City of Issaquah · 2027-02-22 19:00 (PT) · Tibbetts Manor, 750 17th Ave NW, Issaquah</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:eb9c2b0b9fa4:new</id>
+    <title>New meeting: City Council Meeting (2027-02-22 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://marysvillewa.portal.civicclerk.com/event/177/overview"/>
+    <summary>City of Marysville · 2027-02-22 19:00 (PT) · 501 Delta Avenue, Council Chambers 2nd Floor, Marysville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:11ad542a8777:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-02-22 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/1248/overview"/>
+    <summary>City of Toppenish · 2027-02-22 19:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3de5cca2ef12:new</id>
+    <title>New meeting: SJE COOP. BOARD MEETING @ ST. JOHN (2027-02-22 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.sje.wednet.edu/"/>
+    <summary>Endicott School District · 2027-02-22 19:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:199c2434ddaa:new</id>
+    <title>New meeting: Board Meeting (2027-02-22 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://lwsd.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=1013"/>
+    <summary>Lake Washington School District · 2027-02-22 19:00 (PT) · L. E. Scarr Resource Center; Board Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3164e2f9774c:new</id>
+    <title>New meeting: Board Regular Session Meeting (2027-02-22 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://nachesvalley.org"/>
+    <summary>Naches Valley School District · 2027-02-22 19:00 (PT) · Naches Valley High School, 101 W. 5th St, Naches, WA 98937, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:5df73f141fe0:new</id>
+    <title>New meeting: School Board Meeting (2027-02-22 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.steptoe304.org/"/>
+    <summary>Steptoe School District · 2027-02-22 19:00 (PT) · Steptoe School</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3ab979223485:new</id>
+    <title>New meeting: City Council Mobility &amp; Infrastructure Committee (2027-02-22 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://issaquah.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=21706"/>
+    <summary>City of Issaquah · 2027-02-22 18:30 (PT) · Council Chambers, 135 E. Sunset Way, Issaquah WA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:f2874b7d8cb7:new</id>
+    <title>New meeting: Board Meeting (2027-02-22 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.enumclaw.wednet.edu/"/>
+    <summary>Enumclaw School District · 2027-02-22 18:30 (PT) · 2929 McDougall Ave, Enumclaw, WA 98022, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:6a2e74c5b189:new</id>
+    <title>New meeting: School Board Meeting (2027-02-22 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.nmsd.wednet.edu/"/>
+    <summary>North Mason School District · 2027-02-22 18:30 (PT) · 250 E Campus Dr, Belfair, WA 98528, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:dcdc5244f0e7:new</id>
+    <title>New meeting: 2026-27 Board Meetings (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.asd.wednet.edu/"/>
+    <summary>Arlington School District · 2027-02-22 18:00 (PT) · DO &gt; 203 - Board Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:7b407e3c864a:new</id>
+    <title>New meeting: School Board Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.battlegroundps.org/"/>
+    <summary>Battle Ground School District · 2027-02-22 18:00 (PT) · Lewisville Campus, Room C-26, 406 NW Fifth Ave., Battle Ground, WA and Live Video Feed</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:a8af456b460c:new</id>
+    <title>New meeting: Board Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.brewsterbears.org/"/>
+    <summary>Brewster School District · 2027-02-22 18:00 (PT) · Transportation Building</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ff821821fea0:new</id>
+    <title>New meeting: Board of Commissioners Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.centralpiercefire.org/event/board-of-commissioners-meeting-19/2027-02-22/"/>
+    <summary>Central Pierce Fire &amp; Rescue · 2027-02-22 18:00 (PT) · Central Pierce Fire &amp; Rescue Headquarters, 1015 39th Ave. SE, Suite 120, Puyallup, WA, 98374</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b96aab6908b3:new</id>
+    <title>New meeting: City Council Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://anacorteswa.portal.civicclerk.com/event/1644/overview"/>
+    <summary>City of Anacortes · 2027-02-22 18:00 (PT) · 904 6th Street, Anacortes</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:efe136724a0b:new</id>
+    <title>New meeting: City Council Workshop (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.arlingtonwa.gov/Calendar.aspx"/>
+    <summary>City of Arlington · 2027-02-22 18:00 (PT) · Arlington WA 98223</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:47300f158f08:new</id>
+    <title>New meeting: City Council Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.ci.blaine.wa.us/Calendar.aspx"/>
+    <summary>City of Blaine · 2027-02-22 18:00 (PT) · Blaine WA 98230</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:1d9feab56060:new</id>
+    <title>New meeting: City Council Committee of the Whole Meeting (hybrid meeting) (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
+    <summary>City of Lake Forest Park · 2027-02-22 18:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:f82b8ad4b2fa:new</id>
+    <title>New meeting: Regular City Council Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://othellowa.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=769"/>
+    <summary>City of Othello · 2027-02-22 18:00 (PT) · Council Chambers</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:cffffbb783e5:new</id>
+    <title>New meeting: Economic Development Committee Special Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://richlandwa.portal.civicclerk.com/event/6385/overview"/>
+    <summary>City of Richland · 2027-02-22 18:00 (PT) · Richland City Hall - Council Chambers, 625 Swift Boulevard</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:aa9f3f01a248:new</id>
+    <title>New meeting: City Council Roundtable &amp; Regular Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://snoqualmiewa.portal.civicclerk.com/event/1102/overview"/>
+    <summary>City of Snoqualmie · 2027-02-22 18:00 (PT) · 38624 Southeast River Street, Snoqualmie</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:1f43759f6fbf:new</id>
+    <title>New meeting: Regular School Board Meeting at the Educator Support Center (ESC) (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.csdk12.org/"/>
+    <summary>Clarkston School District · 2027-02-22 18:00 (PT) · 1294 Chestnut St, Clarkston, WA 99403, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:59d80bcd179e:new</id>
+    <title>New meeting: Board of Directors Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://dixiesd.org/event/board-of-directors-meeting-11/"/>
+    <summary>Dixie School District · 2027-02-22 18:00 (PT) · Elementary School, 10520 East Highway 12, Dixie, WA, 99329</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:f185b8ccd8f9:new</id>
+    <title>New meeting: FSD Board Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.freemansd.org/"/>
+    <summary>Freeman School District · 2027-02-22 18:00 (PT) · PRTC Conference Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:db5141488ea9:new</id>
+    <title>New meeting: Regular Board Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.gsd.wednet.edu/"/>
+    <summary>Granger School District · 2027-02-22 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:8aa4da83c8db:new</id>
+    <title>New meeting: School Board Regular Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.hocksd.org/"/>
+    <summary>Hockinson School District · 2027-02-22 18:00 (PT) · 15916 NE 182nd Ave, Brush Prairie, WA 98606, USA &amp; via Zoom</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b9be0e2e8ce6:new</id>
+    <title>New meeting: Regular Board Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.morton.k12.wa.us/"/>
+    <summary>Morton School District · 2027-02-22 18:00 (PT) · https://zoom.us/j/98931516603?jst=3</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:4be3327f43ff:new</id>
+    <title>New meeting: School Board Meeting 6pm (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.napavineschools.org/"/>
+    <summary>Napavine School District · 2027-02-22 18:00 (PT) · District Office Boardroom , 413 E Park Street, 98565, District Office-1-Board Room (40)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b81c6a7956c1:new</id>
+    <title>New meeting: School Board Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.onysd.wednet.edu/page/board-of-directors/"/>
+    <summary>Onalaska School District · 2027-02-22 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:7f15c67f21a7:new</id>
+    <title>New meeting: Board of Education Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.ridgefieldsd.org/"/>
+    <summary>Ridgefield School District · 2027-02-22 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:0832f5ff906c:new</id>
+    <title>New meeting: School Board Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.swsd.k12.wa.us/"/>
+    <summary>Sedro-Woolley School District · 2027-02-22 18:00 (PT) · Support Services Building, 317 Yellow Ln, Sedro-Woolley, WA 98284, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b627f3603390:new</id>
+    <title>New meeting: Regular Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://slschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=89"/>
+    <summary>Soap Lake School District · 2027-02-22 18:00 (PT) · Soap Lake Middle/High School Library, 527 2nd Ave SW, Soap Lake, WA 98851</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:4bc7c7b68312:new</id>
+    <title>New meeting: School Board Meeting - Business Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="http://www.sultan.k12.wa.us/"/>
+    <summary>Sultan School District · 2027-02-22 18:00 (PT) · 32900 Cascade View Dr, Sultan, WA 98294, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:75c34ad133d9:new</id>
+    <title>New meeting: Town Council Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.townofconcrete.com/"/>
+    <summary>Town of Concrete · 2027-02-22 18:00 (PT) · 45672 Main St, Concrete, WA 98237, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:6645450ec850:new</id>
+    <title>New meeting: School Board meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.willapavalley.org/"/>
+    <summary>Willapa Valley School District · 2027-02-22 18:00 (PT) · Room 171</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:04f902c80e38:new</id>
+    <title>New meeting: School Board Meeting (2027-02-22 17:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://camas-wednet.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=233"/>
+    <summary>Camas School District · 2027-02-22 17:30 (PT) · 841 NE 22nd Ave, Camas WA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:4d3955a31788:new</id>
+    <title>New meeting: Climate Change Advisory Committee Meeting (2027-02-22 17:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://bainbridgeislandwa.portal.civicclerk.com/event/7984/overview"/>
+    <summary>City of Bainbridge Island · 2027-02-22 17:30 (PT) · 280 Madison Ave N, Council Chambers, BAINBRIDGE ISLAND</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ea0bd38d1e0e:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-02-22 17:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://burienwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=4619"/>
+    <summary>City of Burien · 2027-02-22 17:30 (PT) · Zoom and City Hall, 400 SW 152nd St, Burien, WA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:fa24558459a5:new</id>
+    <title>New meeting: Commission on Equity Meeting (2027-02-22 17:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://laceywa.portal.civicclerk.com/event/1646/overview"/>
+    <summary>City of Lacey · 2027-02-22 17:30 (PT) · Lacey City Hall Council Chambers</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:0c8f422b1d0e:new</id>
+    <title>New meeting: Marine Resources Committee Meeting (2027-02-22 17:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/4932/overview"/>
+    <summary>Clallam County · 2027-02-22 17:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:34a3b1d242da:new</id>
+    <title>New meeting: February 2027 Board Meeting (2027-02-22 17:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.cusick.wednet.edu/"/>
+    <summary>Cusick School District · 2027-02-22 17:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:f764a8da6a99:new</id>
+    <title>New meeting: School Board Regular Meeting (2027-02-22 17:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.lcsd.wednet.edu/"/>
+    <summary>La Conner School District · 2027-02-22 17:00 (PT) · 305 N 6th St, La Conner, WA 98257, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:340c49bf8ecd:new</id>
+    <title>New meeting: Board Study Session (2027-02-22 17:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://lwsd.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=1014"/>
+    <summary>Lake Washington School District · 2027-02-22 17:00 (PT) · L. E. Scarr Resource Center; Hughes Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:09062897a273:new</id>
+    <title>New meeting: 2026-27 Board Study Sessions (2027-02-22 16:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.asd.wednet.edu/"/>
+    <summary>Arlington School District · 2027-02-22 16:00 (PT) · DO &gt; 302 - Lincoln Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:d31fc55d1eb3:new</id>
+    <title>New meeting: Arts &amp; Culture Commission (2027-02-22 16:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
+    <summary>City of Puyallup · 2027-02-22 16:00 (PT) · The Arts &amp;amp; Culture Commission meeting will be held in person at the Council Chambers on the 5th floor of City Hall, 333 S. Meridian. The meeting can be watched on Zoom at: https://bit.ly/4676uCs. To listen by phone, call 253-215-8782 and enter webinar ID 810 5728 6091 and passcode 052314. - Puyallup WA 98371</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:9553235bb3cd:new</id>
+    <title>New meeting: City Council Meeting - 4th Monday (2027-02-22 16:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://vancouverwa.portal.civicclerk.com/event/1809/overview"/>
+    <summary>City of Vancouver · 2027-02-22 16:00 (PT) · Vancouver City Hall, Council Chambers, 415 West 6th Street, Vancouver</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:bc1c6508a480:new</id>
+    <title>New meeting: Personnel &amp; Finance Committee (2027-02-22 16:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.whitesalmonwa.gov/Calendar.aspx"/>
+    <summary>City of White Salmon · 2027-02-22 16:00 (PT) · Virtual - White Salmon WA 98672</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b4b425d75568:new</id>
+    <title>New meeting: Revenue Advisory Committee Meeting (2027-02-22 14:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/5004/overview"/>
+    <summary>Clallam County · 2027-02-22 14:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:987c9a3fa52c:new</id>
+    <title>New meeting: Civil Service Commission Meeting (2027-02-22 13:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.ci.blaine.wa.us/Calendar.aspx"/>
+    <summary>City of Blaine · 2027-02-22 13:30 (PT) · Blaine WA 98230</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:636dcde0887c:new</id>
+    <title>New meeting: Regular Meeting of PUD No. 1 of Clallam County (2027-02-22 13:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://clallampud.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=151"/>
+    <summary>Clallam County PUD · 2027-02-22 13:30 (PT) · https://clallampud-net.zoom.us/j/84721624204?pwd==Q0pCaVRLWXFqeWpONVFYaFM0UFB2UT09</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2eaa405abd68:new</id>
+    <title>New meeting: City Council Meetings (2027-02-22 10:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://cob.org/events/city-council-meetings-5-4-4"/>
+    <summary>City of Bellingham · 2027-02-22 10:00 (PT) · 210 Lottie Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b02e7ba13529:new</id>
+    <title>New meeting: Commissioner's Work Session (2027-02-22 09:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/4832/overview"/>
+    <summary>Clallam County · 2027-02-22 09:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:59f69b65458f:new</id>
+    <title>New meeting: Board of Commissioners - Work Session (2027-02-22 09:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://columbiacowa.portal.civicclerk.com/event/679/overview"/>
+    <summary>Columbia County · 2027-02-22 09:00 (PT) · 115 E Main St, Dayton</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:9cc8f2c5115c:new</id>
+    <title>New meeting: Jefferson County Board of County Commissioners Meeting (2027-02-22 09:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.co.jefferson.wa.us/Calendar.aspx"/>
+    <summary>Jefferson County · 2027-02-22 09:00 (PT) · HYBRID 1820 Jefferson St, BoCC Port Townsend WA 98368</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:661c32c95afa:new</id>
+    <title>New meeting: BoCC Strategic Planning Meeting (2027-02-22 09:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://spokanecowa.portal.civicclerk.com/event/2392/overview"/>
+    <summary>Spokane County · 2027-02-22 09:00 (PT) · Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:fe8d536cd138:new</id>
+    <title>New meeting: Board Meeting (2027-02-22 08:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.bridgeport.wednet.edu/"/>
+    <summary>Bridgeport School District · 2027-02-22 08:00 (PT) · Bridgeport Elementary School Library</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:a3b459a12fdc:new</id>
+    <title>New meeting: City Council Study Session (2027-02-16 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=8315"/>
+    <summary>City of Monroe · 2027-02-16 19:00 (PT) · Monroe City Hall at 806 West Main Street and Zoom Online Meeting Platform</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:8b8b8aea7314:new</id>
+    <title>New meeting: Finance and Human Resources (F/HR) Committee (2027-02-16 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=8333"/>
+    <summary>City of Monroe · 2027-02-16 18:00 (PT) · Monroe City Hall at 806 West Main Street and Zoom Online Meeting Platform</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ac565486ad54:new</id>
+    <title>New meeting: Civil Service Commission (2027-02-15 09:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
+    <summary>City of Puyallup · 2027-02-15 09:00 (PT) · The Civil Service Commission meeting will be held either virtually or in-person at the Council Chambers on the 5th floor of City Hall, 333 S. Meridian. The meeting can be watched on Zoom at: https://bit.ly/49p12h8. To listen by phone, call 253-215-8782 and enter webinar ID 891 4532 4013 and passcode 489760. - 333 S Meridian Puyallup WA 98371</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2e1d39a9d049:new</id>
+    <title>New meeting: City Council Meeting (2027-02-09 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
+    <summary>City of Puyallup · 2027-02-09 18:30 (PT) · This City Council meeting will be held in person at the Council Chambers on the 5th floor of City Hall, 333 S. Meridian. &amp;nbsp;The meeting can be viewed online via the city website (https://bit.ly/3UDpXHe) on YouTube (https://bit.ly/45iUPQM) and on Zoom (https://bit.ly/PuyallupZoom). To listen by phone, call 253-215-8782 and enter webinar ID 859 7094 8273 and passcode 884215. - 333 S Meridian Puyallup WA 98371</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:a44b49565cff:new</id>
+    <title>New meeting: Senior Advisory Board (2027-02-08 15:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
+    <summary>City of Puyallup · 2027-02-08 15:00 (PT) · The Senior Advisory Board meeting will be held in person at the Council Chambers on the 5th floor of City Hall, 333 S. Meridian. &amp;nbsp;The meeting can be watched on Zoom at: https://bit.ly/47hlXk7. To listen by phone, call 253-215-8782 and enter webinar ID 851 7347 3361 and passcode 313261. - 333 S Meridian Puyallup WA 98371</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:0943e211cd2d:new</id>
+    <title>New meeting: Planning Commission (2027-01-27 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
+    <summary>City of Puyallup · 2027-01-27 18:30 (PT) · The Planning Commission meeting will be held in person at the Council Chambers on the 5th floor of City Hall, 333 S. Meridian. &amp;nbsp;The meeting can be viewed online via Zoom at https://bit.ly/3F0WiDl. To listen by phone, call 253-215-8782 and enter webinar ID 880 7107 6968 and passcode 667666. - 333 S Meridian Puyallup WA 98371</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:e450a6f85e8f:new</id>
+    <title>New meeting: Lake Whatcom Policy Group Meeting (2027-01-27 15:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://cob.org/events/lake-whatcom-policy-group-1-27"/>
+    <summary>City of Bellingham · 2027-01-27 15:00 (PT) · 2221 Pacific Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:c24ffb6f5087:new</id>
+    <title>New meeting: City Council Meeting (2027-01-26 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
+    <summary>City of Puyallup · 2027-01-26 18:30 (PT) · This City Council meeting will be held in person at the Council Chambers on the 5th floor of City Hall, 333 S. Meridian. &amp;nbsp;The meeting can be viewed online via the city website (https://bit.ly/3UDpXHe) on YouTube (https://bit.ly/45iUPQM) and on Zoom (https://bit.ly/PuyallupZoom). To listen by phone, call 253-215-8782 and enter webinar ID 859 7094 8273 and passcode 884215. - 333 S Meridian Puyallup WA 98371</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:4efce114d572:new</id>
+    <title>New meeting: Transportation/Planning, Parks &amp; Recreation, and Public Works (P3) Committee (2027-01-26 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=8344"/>
+    <summary>City of Monroe · 2027-01-26 18:00 (PT) · Monroe City Hall at 806 West Main Street and Zoom Online Meeting Platform</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:64585ef66bf6:new</id>
+    <title>New meeting: Board of Trustees - Regular Board Meeting (2027-01-26 17:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://krl.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=516"/>
+    <summary>Kitsap Regional Library · 2027-01-26 17:30 (PT) · Norm Dicks Government Center, 345 6th Street, Bremerton, WA 98337</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:850806f5b1ad:new</id>
+    <title>New meeting: Library Advisory Board (2027-01-25 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
+    <summary>City of Puyallup · 2027-01-25 18:00 (PT) · The Library Advisory Board meeting will be held in person in the Puyallup Library Board Room at 324 S Meridian, Puyallup 98371. The meeting can be watched via livestream on Zoom using this link: http://bit.ly/4gqEpfU. To listen by phone, call 253-215-8782 and enter webinar ID 836 1692 5070 and passcode 249485. - 324 S. Meridian Puyallup WA 98371</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:8278f6932958:new</id>
+    <title>New meeting: Civil Service Commission (2027-01-25 09:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
+    <summary>City of Puyallup · 2027-01-25 09:00 (PT) · The Civil Service Commission meeting will be held either virtually or in-person at the Council Chambers on the 5th floor of City Hall, 333 S. Meridian. The meeting can be watched on Zoom at: https://bit.ly/49p12h8. To listen by phone, call 253-215-8782 and enter webinar ID 891 4532 4013 and passcode 489760. - 333 S Meridian Puyallup WA 98371</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:87094a2c7ad6:new</id>
+    <title>New meeting: City Council Study Session (2027-01-19 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=8324"/>
+    <summary>City of Monroe · 2027-01-19 19:00 (PT) · Monroe City Hall at 806 West Main Street and Zoom Online Meeting Platform</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:46cac288e82c:new</id>
+    <title>New meeting: Finance and Human Resources (F/HR) Committee (2027-01-19 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=8332"/>
+    <summary>City of Monroe · 2027-01-19 18:00 (PT) · Monroe City Hall at 806 West Main Street and Zoom Online Meeting Platform</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:81905d8e6a9e:agenda</id>
+    <title>Agenda posted: Board Special Meeting: Public Hearing (2027-01-14 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=96"/>
+    <summary>Seattle Public Schools · 2027-01-14 18:30 (PT) · Sand Point Elementary School</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:5646b4e302b2:agenda</id>
+    <title>Agenda posted: Board Special Meeting: Public Hearing (2027-01-13 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=95"/>
+    <summary>Seattle Public Schools · 2027-01-13 18:30 (PT) · Sanislo Elementary School</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:0b1e86e408f1:new</id>
+    <title>New meeting: Legislative Affairs Committee (2027-01-12 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=8325"/>
+    <summary>City of Monroe · 2027-01-12 18:00 (PT) · Monroe City Hall at 806 West Main Street and Zoom Online Meeting Platform</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:543ef630d67b:new</id>
+    <title>New meeting: Parks and Recreation Board (2027-01-11 17:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
+    <summary>City of Puyallup · 2027-01-11 17:00 (PT) · The Parks and Recreation Board meeting will be held in person at the Council Chambers on the 5th floor of City Hall, 333 S. Meridian. The meeting can be watched Zoom at: https://bit.ly/40pkWnZ. To listen by phone, call 253-215-8782 and enter webinar ID 885 1458 8611 and passcode 406079. - 333 S Meridian Puyallup WA 98371</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:613fee9b0dab:agenda</id>
+    <title>Agenda posted: Board Special Meeting: Public Hearing (2027-01-09 16:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=94"/>
+    <summary>Seattle Public Schools · 2027-01-09 16:00 (PT) · Queen Anne Elementary School</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:4e737f271e53:agenda</id>
+    <title>Agenda posted: Board Special Meeting: Public Hearing (2027-01-09 10:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=93"/>
+    <summary>Seattle Public Schools · 2027-01-09 10:30 (PT) · Licton Springs K-8 School</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:18e1aad30465:agenda</id>
+    <title>Agenda posted: Board Special Meeting: Public Hearing (2027-01-08 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=92"/>
+    <summary>Seattle Public Schools · 2027-01-08 18:30 (PT) · Orca K-8 School</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:74f3a80bed35:agenda</id>
+    <title>Agenda posted: Board Special Meeting: Public Hearing (2027-01-07 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=91"/>
+    <summary>Seattle Public Schools · 2027-01-07 18:30 (PT) · Cedar Park Elementary School</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:666a52ca1681:agenda</id>
+    <title>Agenda posted: Board Special Meeting: Public Hearing (2027-01-06 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=90"/>
+    <summary>Seattle Public Schools · 2027-01-06 18:30 (PT) · Rainier View Elementary</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:af6d0fdc9bff:new</id>
+    <title>New meeting: Senior Citizen Advisory Commission (City Hall) (2027-01-06 10:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.cityofbuckley.com/Calendar.aspx"/>
+    <summary>City of Buckley · 2027-01-06 10:00 (PT) · Buckley WA 98321</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:a8a974b8042e:agenda</id>
+    <title>Agenda posted: Board Special Meeting: Public Hearing (2027-01-05 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=89"/>
+    <summary>Seattle Public Schools · 2027-01-05 18:30 (PT) · Stevens Elementary School</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:c8525a4c703b:new</id>
+    <title>New meeting: City Council Meeting (2027-01-05 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
+    <summary>City of Puyallup · 2027-01-05 18:30 (PT) · This City Council meeting will be held in person at the Council Chambers on the 5th floor of City Hall, 333 S. Meridian. &amp;nbsp;The meeting can be viewed online via the city website (https://bit.ly/3UDpXHe) on YouTube (https://bit.ly/45iUPQM) and on Zoom (https://bit.ly/PuyallupZoom). To listen by phone, call 253-215-8782 and enter webinar ID 859 7094 8273 and passcode 884215. - 333 S Meridian Puyallup WA 98371</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b33e15c76c3e:agenda</id>
+    <title>Agenda posted: Civil Service Commission Meeting (2027-01-05 16:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://ellensburgwa.portal.civicclerk.com/event/1734/files/agenda/5202"/>
+    <summary>City of Ellensburg · 2027-01-05 16:00 (PT) · 501 N Anderson Street, Council Conference Room, Ellensburg</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b33e15c76c3e:cancelled</id>
+    <title>Cancelled: Civil Service Commission Meeting (2027-01-05 16:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://ellensburgwa.portal.civicclerk.com/event/1734/overview"/>
+    <summary>City of Ellensburg · 2027-01-05 16:00 (PT) · 501 N Anderson Street, Council Conference Room, Ellensburg</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:e214af6dd5c1:agenda</id>
+    <title>Agenda posted: Public Works &amp; Community Development (2027-01-05 13:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://cleelumwa.portal.civicclerk.com/event/1005/files/agenda/4039"/>
+    <summary>City of Cle Elum · 2027-01-05 13:00 (PT) · 119 West First Street, City Council Chambers, Cle Elum · On the agenda: Review of past work of the Committee</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:31a5caabf27a:agenda</id>
+    <title>Agenda posted: Fire Pension Board (2027-01-05 11:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://kennewickwa.portal.civicclerk.com/event/2363/files/agenda/3880"/>
+    <summary>City of Kennewick · 2027-01-05 11:00 (PT) · Kennewick City Hall - Cascade Conference Room - 210 W 6th Ave, Kennewick WA 99336 · On the agenda: Discussion: 2027 Elections &amp; Meeting Schedule</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2635659dcc4c:agenda</id>
+    <title>Agenda posted: Board Special Meeting: Public Hearing (2027-01-04 18:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=88"/>
+    <summary>Seattle Public Schools · 2027-01-04 18:30 (PT) · Sacajawea Elementary School</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:8130d83b8c81:agenda</id>
+    <title>Agenda posted: Fire Advisory Committee Special Meeting (2026-12-30 09:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://cleelumwa.portal.civicclerk.com/event/1336/files/agenda/4037"/>
+    <summary>City of Cle Elum · 2026-12-30 09:00 (PT) · 119 West First Street, Cle Elum · On the agenda: Post-roundtable discussion and recap; 5-year budget comparison; Anticipated Housing Unit Overview</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:87822abefda1:agenda</id>
+    <title>Agenda posted: Commissioner's Board Meeting (2026-12-29 10:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/4878/files/agenda/7752"/>
+    <summary>Clallam County · 2026-12-29 10:00 (PT) · On the agenda: Contract amendment 1 with Clallam Public Defender for indigent public defense services; Agreement amendment 1 with Security Services Northwest for courthouse security services; Agreement with Just Appraised Inc., doing business as Alltus for programs to assist with senior exemption and deed processing</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:59b9a91f7610:new</id>
+    <title>New meeting: Board of Yakima County Commissioners Regular Agenda Meeting (2026-12-29)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter"/>
+    <summary>Yakima County · 2026-12-29 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:59b9a91f7610:agenda</id>
+    <title>Agenda posted: Board of Yakima County Commissioners Regular Agenda Meeting (2026-12-29)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12292026-2018?html=true"/>
+    <summary>Yakima County · 2026-12-29 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:d5a950663610:agenda</id>
+    <title>Agenda posted: Planning Commission (2026-12-28 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=8282"/>
+    <summary>City of Monroe · 2026-12-28 19:00 (PT) · 806 W Main St - Council Chambers and Zoom Online Meeting Platform</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:d5a950663610:cancelled</id>
+    <title>Cancelled: Planning Commission (2026-12-28 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=8282"/>
+    <summary>City of Monroe · 2026-12-28 19:00 (PT) · 806 W Main St - Council Chambers and Zoom Online Meeting Platform</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:f82f85cc4376:new</id>
+    <title>New meeting: Planning Commission Meeting (2026-12-28 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://mountlaketerracewa.portal.civicclerk.com/event/644/overview"/>
+    <summary>City of Mountlake Terrace · 2026-12-28 19:00 (PT) · City Hall</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:f82f85cc4376:cancelled</id>
+    <title>Cancelled: Planning Commission Meeting (2026-12-28 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://mountlaketerracewa.portal.civicclerk.com/event/644/overview"/>
+    <summary>City of Mountlake Terrace · 2026-12-28 19:00 (PT) · City Hall</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:04390ac31ee8:agenda</id>
+    <title>Agenda posted: City Council Meeting (2026-12-28 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://anacorteswa.portal.civicclerk.com/event/1468/files/agenda/4396"/>
+    <summary>City of Anacortes · 2026-12-28 18:00 (PT) · 904 6th Street, Anacortes · On the agenda: ​ Participation Rules and Procedures ​​​</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:642cebd82500:new</id>
+    <title>New meeting: FREEMAN SCHOOL DISTRICT SPECIAL BOARD MEETING (2026-12-28 17:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.freemansd.org/"/>
+    <summary>Freeman School District · 2026-12-28 17:00 (PT) · PRTC Building 14815 S Jackson Rd Rockford, WA 99030</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:f66e3460036c:agenda</id>
+    <title>Agenda posted: Lodging Tax Committee Meeting (2026-12-28 15:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://desmoineswa.portal.civicclerk.com/event/6343/files/agenda/9339"/>
+    <summary>City of Des Moines · 2026-12-28 15:00 (PT) · Zoom · On the agenda: DISCUSS REVISIONS TO LODGING TAX APPLICATION AND PROCESS; NEXT MEETING DATE Set date for next meeting</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b8fa3a6c35c5:cancelled</id>
+    <title>Cancelled: Civil Service Commission Meeting *CANCELLED* (2026-12-28 13:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.ci.blaine.wa.us/Calendar.aspx"/>
+    <summary>City of Blaine · 2026-12-28 13:30 (PT) · Blaine WA 98230</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:d3233fd75e60:agenda</id>
+    <title>Agenda posted: Commissioner's Work Session (2026-12-28 09:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/4824/files/agenda/7750"/>
+    <summary>Clallam County · 2026-12-28 09:00 (PT) · On the agenda: Contract renewal with Thomson Reuters for on-line research product Westlaw; Lease agreement with Olympic View Properties, Inc. for the Family Support Division Office; Agreement amendment 1 with Security Services Northwest for courthouse security services</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:68370654d011:new</id>
+    <title>New meeting: Board of County Commissioners Meeting (2026-12-28 09:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.pendoreille.gov/"/>
+    <summary>Pend Oreille County · 2026-12-28 09:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:069ee765b84e:new</id>
     <title>New meeting: Planning Commission (2027-02-10 18:30)</title>
     <updated>2026-12-23T12:00:00Z</updated>
     <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
-    <summary>City of Puyallup · 2027-02-10 18:30 (PT) · Puyallup WA 98371</summary>
+    <summary>City of Puyallup · 2027-02-10 18:30 (PT) · The Planning Commission meeting will be held in person at the Council Chambers on the 5th floor of City Hall, 333 S. Meridian. &amp;nbsp;The meeting can be viewed online via Zoom at https://bit.ly/3F0WiDl. To listen by phone, call 253-215-8782 and enter webinar ID 880 7107 6968 and passcode 667666. - 333 S Meridian Puyallup WA 98371</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:fc1d6dc28cba:new</id>
@@ -88,7 +823,7 @@
     <title>New meeting: Planning Commission (2027-01-13 18:30)</title>
     <updated>2026-12-23T12:00:00Z</updated>
     <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
-    <summary>City of Puyallup · 2027-01-13 18:30 (PT) · Puyallup WA 98371</summary>
+    <summary>City of Puyallup · 2027-01-13 18:30 (PT) · The Planning Commission meeting will be held in person at the Council Chambers on the 5th floor of City Hall, 333 S. Meridian. &amp;nbsp;The meeting can be viewed online via Zoom at https://bit.ly/3F0WiDl. To listen by phone, call 253-215-8782 and enter webinar ID 880 7107 6968 and passcode 667666. - 333 S Meridian Puyallup WA 98371</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:c53a008cb667:new</id>
@@ -178,8 +913,8 @@
     <id>tag:civicswa.org,2026:b8495db6c9e7:agenda</id>
     <title>Agenda posted: Board of Benton County Commissioners Meeting (2026-12-29 09:00)</title>
     <updated>2026-12-23T12:00:00Z</updated>
-    <link href="https://bentoncowa.portal.civicclerk.com/event/1323/files/agenda/2095"/>
-    <summary>Benton County · 2026-12-29 09:00 (PT) · Prosser · On the agenda: Budget Adjustment to the 2025-2026 Accumulated Leave Fund - R. Miller; First Amendment to the Master Services and Purchasing Agreement with Axon Enterprise, Inc and Purchase of 2 Skydio F10 Fixed Wing Drones -…; Public Safety and Sales Tax Grant Contract with Boys &amp; Girls Clubs of Benton &amp; Franklin Counties for Kennewick Clubhouse - K. DoValle</summary>
+    <link href="https://bentoncowa.portal.civicclerk.com/event/1323/files/agenda/2105"/>
+    <summary>Benton County · 2026-12-29 09:00 (PT) · Prosser · On the agenda: Budget Adjustment to the 2025-2026 Accumulated Leave Fund - R. Miller; First Amendment to the Master Services and Purchasing Agreement with Axon Enterprise, Inc and Purchase of 2 Skydio F10 Fixed Wing Drones -…; Public Safety and Sales Tax Grant Contract with Boys and Girls Club of Benton &amp; Franklin Counties for Kennewick Clubhouse - K. DoValle</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:b9c31e2addda:agenda</id>
@@ -193,7 +928,7 @@
     <title>New meeting: Lodging Tax Committee Meeting (2026-12-28 15:00)</title>
     <updated>2026-12-23T12:00:00Z</updated>
     <link href="https://desmoineswa.portal.civicclerk.com/event/6343/overview"/>
-    <summary>City of Des Moines · 2026-12-28 15:00 (PT) · Zoom</summary>
+    <summary>City of Des Moines · 2026-12-28 15:00 (PT) · Zoom · On the agenda: DISCUSS REVISIONS TO LODGING TAX APPLICATION AND PROCESS; NEXT MEETING DATE Set date for next meeting</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:ec1b361962fb:new</id>
@@ -208,27 +943,6 @@
     <updated>2026-12-23T12:00:00Z</updated>
     <link href="https://mountlaketerracewa.portal.civicclerk.com/event/538/overview"/>
     <summary>City of Mountlake Terrace · 2026-12-24 19:00 (PT) · City Hall</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:e8688c1bd62a:new</id>
-    <title>New meeting: 12-23-26 Junior City Council Meeting (2026-12-23 18:00)</title>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <link href="https://auburnwa.portal.civicclerk.com/event/2429/overview"/>
-    <summary>City of Auburn · 2026-12-23 18:00 (PT) · 25 West Main St, Auburn · On the agenda: Staff to report on proposed change of format of council meetings; Permanent &quot;round table&quot; style seating Less formal usage of Robert's Rules and Procedures Chair and Vice Chair to help craft agendas…; Love Run (Saturday, Feb. 6)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:e8688c1bd62a:agenda</id>
-    <title>Agenda posted: 12-23-26 Junior City Council Meeting (2026-12-23 18:00)</title>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <link href="https://auburnwa.portal.civicclerk.com/event/2429/files/agenda/7339"/>
-    <summary>City of Auburn · 2026-12-23 18:00 (PT) · 25 West Main St, Auburn · On the agenda: Staff to report on proposed change of format of council meetings; Permanent &quot;round table&quot; style seating Less formal usage of Robert's Rules and Procedures Chair and Vice Chair to help craft agendas…; Love Run (Saturday, Feb. 6)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:53c4db5a0be1:new</id>
-    <title>New meeting: Comfort Dental Care Day (2026-12-23 07:31)</title>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <link href="https://www.kentwa.gov/Home/Components/Calendar/Event/7708/"/>
-    <summary>City of Kent · 2026-12-23 07:31 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:a39d23a3d122:new</id>
@@ -504,6 +1218,13 @@
     <summary>Sno-Isle Libraries · 2027-01-06 12:30 (PT) · Sno-Isle Libraries Service Center, 7312 35th Avenue Northeast, Marysville</summary>
   </entry>
   <entry>
+    <id>tag:civicswa.org,2026:94d42d35e551:new</id>
+    <title>New meeting: Library Advisory Board (2027-01-05 18:00)</title>
+    <updated>2026-12-21T12:00:00Z</updated>
+    <link href="https://www.tukwilawa.gov/event/library-advisory-board-18/2027-01-05/"/>
+    <summary>City of Tukwila · 2027-01-05 18:00 (PT) · Tukwila Community Center, 12424 42nd Avenue South , Tukwila, WA, 98168, United States</summary>
+  </entry>
+  <entry>
     <id>tag:civicswa.org,2026:5b65627a4507:agenda</id>
     <title>Agenda posted: There will be no BoCC Regular Legislative Session Meeting (2026-12-29 14:00)</title>
     <updated>2026-12-21T12:00:00Z</updated>
@@ -684,726 +1405,5 @@
     <updated>2026-12-20T12:00:00Z</updated>
     <link href="https://sanjuancowa.portal.civicclerk.com/event/4404/overview"/>
     <summary>San Juan County · 2027-02-18 12:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:e67456206fe3:new</id>
-    <title>New meeting: Tourism Promotion Area (TPA) Commission Meeting (2027-02-18 10:00)</title>
-    <updated>2026-12-20T12:00:00Z</updated>
-    <link href="https://www.spokanevalleywa.gov/Calendar.aspx"/>
-    <summary>City of Spokane Valley · 2027-02-18 10:00 (PT) · Spokane Valley City Hall - 10210 E. Sprague Ave Spokane Valley WA 99206</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:689d8a99d10d:new</id>
-    <title>New meeting: Lodging Tax &amp; Events Committee (2027-02-18 08:30)</title>
-    <updated>2026-12-20T12:00:00Z</updated>
-    <link href="https://cleelumwa.portal.civicclerk.com/event/1229/overview"/>
-    <summary>City of Cle Elum · 2027-02-18 08:30 (PT) · 119 West First Street, Cle Elum</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:95c560a140a6:new</id>
-    <title>New meeting: Special Board Meeting: Board Workshop (2027-02-18 08:30)</title>
-    <updated>2026-12-20T12:00:00Z</updated>
-    <link href="https://www.vansd.org/"/>
-    <summary>Vancouver School District · 2027-02-18 08:30 (PT) · 2921 Falk Rd, Vancouver, WA 98661, USA</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:17ec2b5d4091:new</id>
-    <title>New meeting: School Board meeting (2026-12-28 18:00)</title>
-    <updated>2026-12-20T12:00:00Z</updated>
-    <link href="https://www.willapavalley.org/"/>
-    <summary>Willapa Valley School District · 2026-12-28 18:00 (PT) · Room 171</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:426c56d857aa:new</id>
-    <title>New meeting: District School Board Meeting (2027-02-17 19:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.lakequinaultschools.org/"/>
-    <summary>Lake Quinault School District · 2027-02-17 19:00 (PT) · District Board Room</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:557394b6cd67:new</id>
-    <title>New meeting: City Council (Third Wednesday) (2027-02-17 19:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://granitefallswa.portal.civicclerk.com/event/2155/overview"/>
-    <summary>City of Granite Falls · 2027-02-17 19:00 (PT) · 215 S Granite Ave., PO Box 1440, Granite Falls</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:2faf88f89a06:new</id>
-    <title>New meeting: School Board Meeting (2027-02-17 18:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.daytonsd.org/"/>
-    <summary>Dayton School District · 2027-02-17 18:30 (PT) · 614 S 3rd St, Dayton, WA 99328, USA</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:4ac98d58c8c2:new</id>
-    <title>New meeting: Ethics Board Meeting (2027-02-17 18:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://bainbridgeislandwa.portal.civicclerk.com/event/8168/overview"/>
-    <summary>City of Bainbridge Island · 2027-02-17 18:30 (PT) · Council Conference Room, 280 Madison Avenue N, Bainbridge Island</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:db08012316dd:new</id>
-    <title>New meeting: Mayor's Neighborhood Advisory Commission Meeting (2027-02-17 18:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://cob.org/events/mayors-neighborhood-advisory-commission-meeting-11"/>
-    <summary>City of Bellingham · 2027-02-17 18:30 (PT) · 210 Lottie St</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:eb6a5552abc8:new</id>
-    <title>New meeting: Planning Commission meeting (2027-02-17 18:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://cityoflakewood.us/city-council/city-council-agendas/"/>
-    <summary>City of Lakewood · 2027-02-17 18:30 (PT) · Lakewood City Hall, 6000 Main St SW, Lakewood, WA 98499, USA</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:00bc16b66043:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.toledowa.us/Calendar.aspx"/>
-    <summary>City of Toledo · 2027-02-17 18:00 (PT) · City Hall - 130 N Second Street Toledo WA 98591</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:01186c32ff79:new</id>
-    <title>New meeting: Hybrid Planning Commission Meeting (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.bothellwa.gov/Calendar.aspx"/>
-    <summary>City of Bothell · 2027-02-17 18:00 (PT) · City Hall &gt; Council Chambers - 18415 101st Avenue NE Bothell WA 98011</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:356554ff5028:new</id>
-    <title>New meeting: Board Meeting (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.mountvernonschools.org/node/108"/>
-    <summary>Mount Vernon School District · 2027-02-17 18:00 (PT) · Mt Baker Middle School, 2310 E Section St, Mount Vernon, WA 98274, USA</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:4d5552357272:new</id>
-    <title>New meeting: RSD Board Meeting (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.rainier.education/"/>
-    <summary>Rainier School District · 2027-02-17 18:00 (PT) · Rainier School District Administration, 207 Centre St S, Rainier, WA 98576, USA</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:59d8f30f2f8e:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://clallamcowa.portal.civicclerk.com/event/731/overview"/>
-    <summary>Clallam County · 2027-02-17 18:00 (PT) · 223 East 4th Street, Room 160, Port Angeles</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:609ebd88b802:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://lakestevenswa.portal.civicclerk.com/event/927/overview"/>
-    <summary>City of Lake Stevens · 2027-02-17 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:6dd778d5f7d4:new</id>
-    <title>New meeting: Historical Commission Meeting (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://laceywa.portal.civicclerk.com/event/1659/overview"/>
-    <summary>City of Lacey · 2027-02-17 18:00 (PT) · Lacey City Hall Council Chambers</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:82d82042eab6:new</id>
-    <title>New meeting: City Council Regular Meeting (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.whitesalmonwa.gov/Calendar.aspx"/>
-    <summary>City of White Salmon · 2027-02-17 18:00 (PT) · White Salmon Council Chambers - 119 NE Church Street White Salmon WA 98672</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:835beb4517a9:new</id>
-    <title>New meeting: Island County Planning Commission (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.islandcountywa.gov/Calendar.aspx"/>
-    <summary>Island County · 2027-02-17 18:00 (PT) · Island County Commissioners Hearing Room, B-102 - Island County Annex. Blg., Basement Level Room B-1 1 NE 6th Street Coupeville WA 98239</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:856b3aeb310d:new</id>
-    <title>New meeting: Regular Business Meeting (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://chewelahsd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=140"/>
-    <summary>Chewelah School District · 2027-02-17 18:00 (PT) · Jenkins Jr/Sr High School, 702 E. Lincoln Ave., and virtually via Zoom</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:aa3ccfd200d3:new</id>
-    <title>New meeting: STEILACOOM HISTORICAL SCHOOL DISTRICT REGULAR BOARD MEETING (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://steilacoom.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=72"/>
-    <summary>Steilacoom Hist. School District · 2027-02-17 18:00 (PT) · Steilacoom Historical School District Professional Development Center</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:c04d5a5d95d9:new</id>
-    <title>New meeting: Park Board Meeting (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.miltonwa.gov/Calendar.aspx"/>
-    <summary>City of Milton · 2027-02-17 18:00 (PT) · City Hall-Council Chambers - 1000 Laurel Street Building E Milton WA 98354</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:c5ca12bd31fa:new</id>
-    <title>New meeting: Urban Forestry Commission (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://vancouverwa.portal.civicclerk.com/event/1713/overview"/>
-    <summary>City of Vancouver · 2027-02-17 18:00 (PT) · 4500 Columbia Way, Vancouver</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:f522b9b1bba2:new</id>
-    <title>New meeting: Board Meeting Report: DPMS (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.dpsd.org/"/>
-    <summary>Deer Park School District · 2027-02-17 18:00 (PT) · https://dpsd-org.zoom.us/j/99019114867</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:fb1d358038bc:new</id>
-    <title>New meeting: Board Study Session (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.gsd.wednet.edu/"/>
-    <summary>Granger School District · 2027-02-17 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:99c071e1cb62:new</id>
-    <title>New meeting: City Council Meeting (2027-02-17 17:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.bremertonwa.gov/Calendar.aspx"/>
-    <summary>City of Bremerton · 2027-02-17 17:30 (PT) · Norm Dicks Government Center - Meeting Chambers 345 6th Street, 1st Floor Bremerton WA 98337</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:aebe844c52d7:new</id>
-    <title>New meeting: Commission Work Session (2027-02-17 17:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://portolympia.com/events/https-portolympia-com-wp-content-uploads-2026-11-11-16-2026-commission-work-session-meeting-packet-pdf-937-347/"/>
-    <summary>Port of Olympia · 2027-02-17 17:30 (PT) · Percival Plaza, Olympics Room, 626 Columbia St NW, Suite 1-B, Olympia</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:d926f954efca:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-17 17:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.co.cowlitz.wa.us/Calendar.aspx"/>
-    <summary>Cowlitz County · 2027-02-17 17:30 (PT) · Commissioners Hearing Room (3rd Floor) &amp;amp; via Zoom - 207 N. 4th Ave Kelso WA 98626</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:f893c068e002:new</id>
-    <title>New meeting: Library Board of Trustees Meeting (2027-02-17 17:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://tacoma.bibliocommons.com/events/6b19b24e16790829eb8b4535"/>
-    <summary>Tacoma Public Library · 2027-02-17 17:30 (PT) · Wheelock Branch, 3722 North 26th Street, Tacoma</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:9be356674184:new</id>
-    <title>New meeting: Land Use Committee Meeting (2027-02-17 16:45)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://portorchardwa.portal.civicclerk.com/event/2575/overview"/>
-    <summary>City of Port Orchard · 2027-02-17 16:45 (PT) · Meeting is being held via Zoom; link to meeting is on the Agenda</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:35a08d808356:new</id>
-    <title>New meeting: Pierce County Developmental Disabilities Advisory Board Meeting (2027-02-17 16:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.piercecountywa.gov/Calendar.aspx"/>
-    <summary>Pierce County · 2027-02-17 16:30 (PT) · 1501 Market - 1501 MARKET ST STE 100 Tacoma WA 98402</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:703be49ad4ef:new</id>
-    <title>New meeting: School Board Workshop (2027-02-17 16:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.onysd.wednet.edu/page/board-of-directors/"/>
-    <summary>Onalaska School District · 2027-02-17 16:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:9893b652c93f:new</id>
-    <title>New meeting: Agricultural Resources Committee (2027-02-17 16:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://sanjuancowa.portal.civicclerk.com/event/4108/overview"/>
-    <summary>San Juan County · 2027-02-17 16:00 (PT) · 55 Second Street, Small Legislative Conference Room, Friday Harbor</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:1281108179be:new</id>
-    <title>New meeting: Board of Health Study Session (2027-02-17 15:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://tpchd.org/event/board-of-health-study-session-33/2027-02-17/"/>
-    <summary>Tacoma-Pierce County Health Department · 2027-02-17 15:00 (PT) · Tacoma-Pierce County Health Department, Hybrid Meeting, 3629 South D Street, Tacoma, Washington, 98418, United States</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:fa588e196149:new</id>
-    <title>New meeting: Development Services Committee (2027-02-17 15:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://mountvernonwa.gov/Calendar.aspx"/>
-    <summary>City of Mount Vernon · 2027-02-17 15:00 (PT) · Mount Vernon WA 98273</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:f749457ceae5:new</id>
-    <title>New meeting: Peninsula Housing Authority Meeting (2027-02-17 12:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://clallamcowa.portal.civicclerk.com/event/5310/overview"/>
-    <summary>Clallam County · 2027-02-17 12:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:58bfc8b74780:new</id>
-    <title>New meeting: Board of Health (2027-02-17 11:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://sanjuancowa.portal.civicclerk.com/event/3971/overview"/>
-    <summary>San Juan County · 2027-02-17 11:30 (PT) · Legislative Hearing Room, Friday Harbor</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:f61947021eb3:new</id>
-    <title>New meeting: Public Safety Committee (2027-02-17 11:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://sumnerwa.portal.civicclerk.com/event/2121/overview"/>
-    <summary>City of Sumner · 2027-02-17 11:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:f928f94cc127:new</id>
-    <title>New meeting: Youth Advisory Commission (2027-02-17 11:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://collegeplacewa.portal.civicclerk.com/event/1402/overview"/>
-    <summary>City of College Place · 2027-02-17 11:00 (PT) · 625 S College Avenue, College Place</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:fa5d55f42ad9:new</id>
-    <title>New meeting: Civil Service - Third Wednesday (2027-02-17 09:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://marysvillewa.portal.civicclerk.com/event/208/overview"/>
-    <summary>City of Marysville · 2027-02-17 09:30 (PT) · 501 Delta Avenue, Council Chambers 2nd Floor, Marysville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:1de3f58b21ee:new</id>
-    <title>New meeting: Adams County Commissioners Workshop (2027-02-17 09:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://adamscowa.portal.civicclerk.com/event/878/overview"/>
-    <summary>Adams County · 2027-02-17 09:00 (PT) · Adams County Courthouse, 210 W. Broadway, Room 202, Ritzville</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:475519ec605c:new</id>
-    <title>New meeting: Economic Development Commission (2027-02-17 08:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://snoqualmiewa.portal.civicclerk.com/event/984/overview"/>
-    <summary>City of Snoqualmie · 2027-02-17 08:00 (PT) · 38624 Southeast River Street, Snoqualmie</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:9ca319944d31:new</id>
-    <title>New meeting: Civil Service Commission Special meeting (2027-02-17 08:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://vancouverwa.portal.civicclerk.com/event/1754/overview"/>
-    <summary>City of Vancouver · 2027-02-17 08:00 (PT) · Vancouver City Hall, Birch Conference room, 415 West 6th Street, Vancouver</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:0c662e58ea53:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-11 17:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/2319/overview"/>
-    <summary>City of Toppenish · 2027-02-11 17:30 (PT) · Council Chambers, 21 West 1st Avenue, Toppenish</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:1ecfbd33d3a7:new</id>
-    <title>New meeting: City Council Regular Meeting (2027-02-08 19:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/1224/overview"/>
-    <summary>City of Toppenish · 2027-02-08 19:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:00d2758ec0ad:new</id>
-    <title>New meeting: Budget and Finance Committee Meeting (2027-02-03 17:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/2283/overview"/>
-    <summary>City of Toppenish · 2027-02-03 17:30 (PT) · 21 West 1st Avenue, Toppenish</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:10325891c175:new</id>
-    <title>New meeting: City Council Study Session (2027-02-01 17:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/1195/overview"/>
-    <summary>City of Toppenish · 2027-02-01 17:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:8043f893033c:new</id>
-    <title>New meeting: Regular Meeting (2027-01-26 15:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://esd105.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=110"/>
-    <summary>ESD 105 · 2027-01-26 15:00 (PT) · Ahtanum Room - ESD 105 Maggie Perez Bldg.</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:02785c532d89:new</id>
-    <title>New meeting: City Council Regular Meeting (2027-01-25 19:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/1247/overview"/>
-    <summary>City of Toppenish · 2027-01-25 19:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:ecc408de91de:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-01-14 17:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/2318/overview"/>
-    <summary>City of Toppenish · 2027-01-14 17:30 (PT) · Council Chambers, 21 West 1st Avenue, Toppenish</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:4721fc909a62:new</id>
-    <title>New meeting: Regular Meeting (2027-01-13 12:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://esd113.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=70"/>
-    <summary>Capital Region ESD 113 · 2027-01-13 12:00 (PT) · ESD 113 - 6005 Tyee Dr SW, Tumwater, WA 98512</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:094fc2090b72:new</id>
-    <title>New meeting: City Council Regular Meeting (2027-01-11 19:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/1223/overview"/>
-    <summary>City of Toppenish · 2027-01-11 19:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:4c1df2ebae8d:new</id>
-    <title>New meeting: Civil Service Commission (2027-01-07 08:15)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/2332/overview"/>
-    <summary>City of Toppenish · 2027-01-07 08:15 (PT) · 21 West 1st Avenue, Toppenish</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:51250e312c43:new</id>
-    <title>New meeting: Budget and Finance Committee Meeting (2027-01-06 17:30)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/2282/overview"/>
-    <summary>City of Toppenish · 2027-01-06 17:30 (PT) · 21 West 1st Avenue, Toppenish</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:ca713685de59:new</id>
-    <title>New meeting: City Council Study Session (2027-01-04 17:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/1206/overview"/>
-    <summary>City of Toppenish · 2027-01-04 17:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish · On the agenda: Planning Commission 2027 Topics; Digital Signatures Policy</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:ca713685de59:agenda</id>
-    <title>Agenda posted: City Council Study Session (2027-01-04 17:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/1206/files/agenda/8363"/>
-    <summary>City of Toppenish · 2027-01-04 17:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish · On the agenda: Planning Commission 2027 Topics; Digital Signatures Policy</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:5ff256d7d95b:new</id>
-    <title>New meeting: Board of Yakima County Commissioners Work Session (2026-12-31)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.yakimacounty.us/AgendaCenter"/>
-    <summary>Yakima County · 2026-12-31 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:5ff256d7d95b:agenda</id>
-    <title>Agenda posted: Board of Yakima County Commissioners Work Session (2026-12-31)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12312026-2014?html=true"/>
-    <summary>Yakima County · 2026-12-31 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:5ff256d7d95b:cancelled</id>
-    <title>Cancelled: Board of Yakima County Commissioners Work Session (2026-12-31)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.yakimacounty.us/AgendaCenter"/>
-    <summary>Yakima County · 2026-12-31 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:1a5b62f29366:new</id>
-    <title>New meeting: City Council (2026-12-28 19:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/2293/overview"/>
-    <summary>City of Toppenish · 2026-12-28 19:00 (PT) · 21 West 1st Avenue, Toppenish</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:1a5b62f29366:cancelled</id>
-    <title>Cancelled: City Council (2026-12-28 19:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/2293/overview"/>
-    <summary>City of Toppenish · 2026-12-28 19:00 (PT) · 21 West 1st Avenue, Toppenish</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:4c2a489e8293:new</id>
-    <title>New meeting: Board of Yakima County Commissioners Work Session (2026-12-28)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.yakimacounty.us/AgendaCenter"/>
-    <summary>Yakima County · 2026-12-28 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:4c2a489e8293:agenda</id>
-    <title>Agenda posted: Board of Yakima County Commissioners Work Session (2026-12-28)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12282026-2013?html=true"/>
-    <summary>Yakima County · 2026-12-28 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:b14105a19e6d:new</id>
-    <title>New meeting: Board of Yakima County Commissioners Work Session (2026-12-24)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.yakimacounty.us/AgendaCenter"/>
-    <summary>Yakima County · 2026-12-24 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:b14105a19e6d:agenda</id>
-    <title>Agenda posted: Board of Yakima County Commissioners Work Session (2026-12-24)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12242026-2012?html=true"/>
-    <summary>Yakima County · 2026-12-24 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:b14105a19e6d:cancelled</id>
-    <title>Cancelled: Board of Yakima County Commissioners Work Session (2026-12-24)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.yakimacounty.us/AgendaCenter"/>
-    <summary>Yakima County · 2026-12-24 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:52b41b6c87d9:cancelled</id>
-    <title>Cancelled: City Council Legislative Meeting (2026-12-23 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://my.spokanecity.org/citycouncil/meetings/2026/12/23/legislative-meeting/"/>
-    <summary>City of Spokane · 2026-12-23 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:21fc93250e29:cancelled</id>
-    <title>Cancelled: There will be no BoCC Strategic Planning Meeting - President's Day Holiday (2027-02-15 09:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://spokanecowa.portal.civicclerk.com/event/2391/overview"/>
-    <summary>Spokane County · 2027-02-15 09:00 (PT) · Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:8a88d26a5fa5:new</id>
-    <title>New meeting: City Council Regular Meeting (hybrid meeting) (2027-02-11 19:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
-    <summary>City of Lake Forest Park · 2027-02-11 19:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:de6a24c5c0fc:new</id>
-    <title>New meeting: City Council Work Session (hybrid meeting) (2027-02-11 18:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
-    <summary>City of Lake Forest Park · 2027-02-11 18:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:099556442980:new</id>
-    <title>New meeting: Planning Commission Meeting (hybrid meeting) (2027-02-09 19:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
-    <summary>City of Lake Forest Park · 2027-02-09 19:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:fc7aa74b29fd:new</id>
-    <title>New meeting: Board of Commissioners Meeting (2027-02-08 16:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://piercetransit.org/event/board-of-commissioners/2027-02-08/"/>
-    <summary>Pierce Transit · 2027-02-08 16:00 (PT) · Pierce Transit Training Center, 3720 96th St. SW, Lakewood</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:7ffa001eff99:new</id>
-    <title>New meeting: Work Session (2027-02-03 18:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://chewelahsd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=139"/>
-    <summary>Chewelah School District · 2027-02-03 18:00 (PT) · District Office, 210 N Park Street</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:811cc1d1204a:new</id>
-    <title>New meeting: Tree Board Meeting (hybrid meeting) (2027-02-03 18:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
-    <summary>City of Lake Forest Park · 2027-02-03 18:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:3b491e84f915:new</id>
-    <title>New meeting: Parks and Recreation Advisory Board Meeting (hybrid meeting) (2027-02-02 16:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
-    <summary>City of Lake Forest Park · 2027-02-02 16:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:6ff232e9f388:new</id>
-    <title>New meeting: City Council Regular Meeting (hybrid meeting) (2027-01-28 19:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
-    <summary>City of Lake Forest Park · 2027-01-28 19:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:3d5642b14bb4:new</id>
-    <title>New meeting: Community Transportation Advisory Group Meeting (2027-01-28 17:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://piercetransit.org/event/ctag/2027-01-28/"/>
-    <summary>Pierce Transit · 2027-01-28 17:30 (PT) · Pierce Transit Training Center, 3720 96th St. SW, Lakewood</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:d8d7ec0d19ef:new</id>
-    <title>New meeting: KCLS Board of Trustees Meeting (2027-01-27 17:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://kcls.bibliocommons.com/events/6b25d26fabea5c5cd4504427"/>
-    <summary>King County Library System · 2027-01-27 17:00 (PT) · Administrative Office - Service Center, 960 Newport Way NW, Issaquah</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:3fbfcec05f26:new</id>
-    <title>New meeting: School Board Meeting (2027-01-26 17:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.reardan.net/"/>
-    <summary>Reardan-Edwall School District · 2027-01-26 17:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:0d536761471a:new</id>
-    <title>New meeting: City Council Committee of the Whole Meeting (hybrid meeting) (2027-01-25 18:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
-    <summary>City of Lake Forest Park · 2027-01-25 18:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:bd538ed43271:new</id>
-    <title>New meeting: City Council Budget &amp; Finance Committee Meeting (hybrid meeting) (2027-01-21 19:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
-    <summary>City of Lake Forest Park · 2027-01-21 19:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:ad4a4ae0eb72:new</id>
-    <title>New meeting: Regular Business Meeting (2027-01-20 18:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://chewelahsd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=138"/>
-    <summary>Chewelah School District · 2027-01-20 18:00 (PT) · Gess Elementary School, 405 E Lincoln Ave., and virtually via Zoom</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:235bd3c5e360:new</id>
-    <title>New meeting: City Council Regular Meeting (hybrid meeting) (2027-01-14 19:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
-    <summary>City of Lake Forest Park · 2027-01-14 19:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:81905d8e6a9e:new</id>
-    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-14 18:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=96"/>
-    <summary>Seattle Public Schools · 2027-01-14 18:30 (PT) · Sand Point Elementary School</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:8e4476a5ccd3:new</id>
-    <title>New meeting: City Council Work Session (hybrid meeting) (2027-01-14 18:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
-    <summary>City of Lake Forest Park · 2027-01-14 18:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:e2a4ecbfd85f:agenda</id>
-    <title>Agenda posted: Lodging Tax Advisory Committee Meeting (2027-01-14 14:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://clallamcowa.portal.civicclerk.com/event/4975/files/agenda/7745"/>
-    <summary>Clallam County · 2027-01-14 14:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:5646b4e302b2:new</id>
-    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-13 18:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=95"/>
-    <summary>Seattle Public Schools · 2027-01-13 18:30 (PT) · Sanislo Elementary School</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:8685e0856a94:new</id>
-    <title>New meeting: Planning Commission Meeting (hybrid meeting) (2027-01-12 19:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
-    <summary>City of Lake Forest Park · 2027-01-12 19:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:7f0673b51b67:new</id>
-    <title>New meeting: Board of Commissioners Meeting (2027-01-11 16:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://piercetransit.org/event/board-of-commissioners/2027-01-11/"/>
-    <summary>Pierce Transit · 2027-01-11 16:00 (PT) · Pierce Transit Training Center, 3720 96th St. SW, Lakewood</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:613fee9b0dab:new</id>
-    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-09 16:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=94"/>
-    <summary>Seattle Public Schools · 2027-01-09 16:00 (PT) · Queen Anne Elementary School</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:4e737f271e53:new</id>
-    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-09 10:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=93"/>
-    <summary>Seattle Public Schools · 2027-01-09 10:30 (PT) · Licton Springs K-8 School</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:18e1aad30465:new</id>
-    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-08 18:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=92"/>
-    <summary>Seattle Public Schools · 2027-01-08 18:30 (PT) · Orca K-8 School</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:74f3a80bed35:new</id>
-    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-07 18:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=91"/>
-    <summary>Seattle Public Schools · 2027-01-07 18:30 (PT) · Cedar Park Elementary School</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:666a52ca1681:new</id>
-    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-06 18:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=90"/>
-    <summary>Seattle Public Schools · 2027-01-06 18:30 (PT) · Rainier View Elementary</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:80f9292bc34c:new</id>
-    <title>New meeting: Tree Board Meeting (hybrid meeting) (2027-01-06 18:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
-    <summary>City of Lake Forest Park · 2027-01-06 18:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:a8a974b8042e:new</id>
-    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-05 18:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=89"/>
-    <summary>Seattle Public Schools · 2027-01-05 18:30 (PT) · Stevens Elementary School</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:9c650071c15b:new</id>
-    <title>New meeting: Parks and Recreation Advisory Board Meeting (hybrid meeting) (2027-01-05 16:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
-    <summary>City of Lake Forest Park · 2027-01-05 16:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:8ab013ab69ca:cancelled</id>
-    <title>Cancelled: There will be no BoCC Regular Legislative Session Meeting (2027-01-05 14:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://spokanecowa.portal.civicclerk.com/event/2292/overview"/>
-    <summary>Spokane County · 2027-01-05 14:00 (PT) · Public Works Building - 1026 West Broadway Avenue, Lower Level, Commissioners' Hearing Room, Spokane</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:80877862dd0f:cancelled</id>
-    <title>Cancelled: There will be no BoCC Board Briefing Meeting (2027-01-05 09:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://spokanecowa.portal.civicclerk.com/event/2238/overview"/>
-    <summary>Spokane County · 2027-01-05 09:00 (PT) · Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:b00dd566e841:new</id>
-    <title>New meeting: Special City Council Meeting - Council Retreat (2027-01-05 09:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://bainbridgeislandwa.portal.civicclerk.com/event/8181/overview"/>
-    <summary>City of Bainbridge Island · 2027-01-05 09:00 (PT) · Bainbridge BARN, 8890 Three Tree Ln NE, Bainbridge Island</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:2635659dcc4c:new</id>
-    <title>New meeting: Board Special Meeting: Public Hearing (2027-01-04 18:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://seattlepublicschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=88"/>
-    <summary>Seattle Public Schools · 2027-01-04 18:30 (PT) · Sacajawea Elementary School</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:2f0413507794:new</id>
-    <title>New meeting: Council Briefing (2027-01-04 14:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://seattle.legistar.com/MeetingDetail.aspx?LEGID=6967&amp;GID=393&amp;G=FFE3B678-CEF6-4197-84AC-5204EA4CFC0C"/>
-    <summary>City of Seattle · 2027-01-04 14:00 (PT) · Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:2f0413507794:agenda</id>
-    <title>Agenda posted: Council Briefing (2027-01-04 14:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://legistar2.granicus.com/seattle/meetings/2027/1/6967_A_Council_Briefing_27-01-04_Council_Briefing.pdf"/>
-    <summary>City of Seattle · 2027-01-04 14:00 (PT) · Council Chamber, City Hall 600 4th Avenue Seattle, WA 98104</summary>
   </entry>
 </feed>

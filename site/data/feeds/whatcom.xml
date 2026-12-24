@@ -4,8 +4,43 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-23T09:53:37-08:00</updated>
+  <updated>2026-12-24T09:42:28-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:47300f158f08:new</id>
+    <title>New meeting: City Council Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.ci.blaine.wa.us/Calendar.aspx"/>
+    <summary>City of Blaine · 2027-02-22 18:00 (PT) · Blaine WA 98230</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:987c9a3fa52c:new</id>
+    <title>New meeting: Civil Service Commission Meeting (2027-02-22 13:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.ci.blaine.wa.us/Calendar.aspx"/>
+    <summary>City of Blaine · 2027-02-22 13:30 (PT) · Blaine WA 98230</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2eaa405abd68:new</id>
+    <title>New meeting: City Council Meetings (2027-02-22 10:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://cob.org/events/city-council-meetings-5-4-4"/>
+    <summary>City of Bellingham · 2027-02-22 10:00 (PT) · 210 Lottie Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:e450a6f85e8f:new</id>
+    <title>New meeting: Lake Whatcom Policy Group Meeting (2027-01-27 15:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://cob.org/events/lake-whatcom-policy-group-1-27"/>
+    <summary>City of Bellingham · 2027-01-27 15:00 (PT) · 2221 Pacific Street</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b8fa3a6c35c5:cancelled</id>
+    <title>Cancelled: Civil Service Commission Meeting *CANCELLED* (2026-12-28 13:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.ci.blaine.wa.us/Calendar.aspx"/>
+    <summary>City of Blaine · 2026-12-28 13:30 (PT) · Blaine WA 98230</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:9afbab46beb8:new</id>
     <title>New meeting: Transportation Commission (2027-02-09 18:00)</title>

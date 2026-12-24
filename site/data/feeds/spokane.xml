@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-23T09:53:37-08:00</updated>
+  <updated>2026-12-24T09:42:28-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:f185b8ccd8f9:new</id>
+    <title>New meeting: FSD Board Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.freemansd.org/"/>
+    <summary>Freeman School District · 2027-02-22 18:00 (PT) · PRTC Conference Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:661c32c95afa:new</id>
+    <title>New meeting: BoCC Strategic Planning Meeting (2027-02-22 09:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://spokanecowa.portal.civicclerk.com/event/2392/overview"/>
+    <summary>Spokane County · 2027-02-22 09:00 (PT) · Board of County Commissioners' Conference Room - 1116 W. Broadway Avenue, First Floor, Room 101, Spokane County Courthouse, Spokane</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:642cebd82500:new</id>
+    <title>New meeting: FREEMAN SCHOOL DISTRICT SPECIAL BOARD MEETING (2026-12-28 17:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.freemansd.org/"/>
+    <summary>Freeman School District · 2026-12-28 17:00 (PT) · PRTC Building 14815 S Jackson Rd Rockford, WA 99030</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:fc1d6dc28cba:new</id>
     <title>New meeting: City Planning Commission meeting (2027-02-10 16:00)</title>
@@ -131,13 +152,6 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://www.dpsd.org/"/>
     <summary>Deer Park School District · 2027-02-17 18:00 (PT) · https://dpsd-org.zoom.us/j/99019114867</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:52b41b6c87d9:cancelled</id>
-    <title>Cancelled: City Council Legislative Meeting (2026-12-23 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://my.spokanecity.org/citycouncil/meetings/2026/12/23/legislative-meeting/"/>
-    <summary>City of Spokane · 2026-12-23 18:00 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:21fc93250e29:cancelled</id>

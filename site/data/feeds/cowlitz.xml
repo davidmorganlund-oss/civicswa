@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-23T09:53:37-08:00</updated>
+  <updated>2026-12-24T09:42:28-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:5bf4df2434c6:new</id>
+    <title>New meeting: City Council (2027-02-22 19:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://castlerockwa.portal.civicclerk.com/event/411/overview"/>
+    <summary>City of Castle Rock · 2027-02-22 19:30 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:0ecf5a894659:new</id>
     <title>New meeting: Economic Development Committee (2027-02-18 16:00)</title>

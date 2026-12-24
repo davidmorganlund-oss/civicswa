@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-23T09:53:37-08:00</updated>
+  <updated>2026-12-24T09:42:28-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:4d3955a31788:new</id>
+    <title>New meeting: Climate Change Advisory Committee Meeting (2027-02-22 17:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://bainbridgeislandwa.portal.civicclerk.com/event/7984/overview"/>
+    <summary>City of Bainbridge Island · 2027-02-22 17:30 (PT) · 280 Madison Ave N, Council Chambers, BAINBRIDGE ISLAND</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:64585ef66bf6:new</id>
+    <title>New meeting: Board of Trustees - Regular Board Meeting (2027-01-26 17:30)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://krl.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=516"/>
+    <summary>Kitsap Regional Library · 2027-01-26 17:30 (PT) · Norm Dicks Government Center, 345 6th Street, Bremerton, WA 98337</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:2762f3975ac5:new</id>
     <title>New meeting: Public Safety and Parks Committee Meeting (2027-01-05 13:30)</title>
@@ -68,19 +82,5 @@
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://www.bremertonwa.gov/Calendar.aspx"/>
     <summary>City of Bremerton · 2026-12-30 17:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:e16c818e368e:new</id>
-    <title>New meeting: City Council Study Session (2026-12-23 17:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.bremertonwa.gov/Calendar.aspx"/>
-    <summary>City of Bremerton · 2026-12-23 17:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:e16c818e368e:cancelled</id>
-    <title>Cancelled: City Council Study Session (2026-12-23 17:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.bremertonwa.gov/Calendar.aspx"/>
-    <summary>City of Bremerton · 2026-12-23 17:00 (PT)</summary>
   </entry>
 </feed>

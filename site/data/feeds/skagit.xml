@@ -4,8 +4,43 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-23T09:53:37-08:00</updated>
+  <updated>2026-12-24T09:42:28-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:b96aab6908b3:new</id>
+    <title>New meeting: City Council Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://anacorteswa.portal.civicclerk.com/event/1644/overview"/>
+    <summary>City of Anacortes · 2027-02-22 18:00 (PT) · 904 6th Street, Anacortes</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:0832f5ff906c:new</id>
+    <title>New meeting: School Board Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.swsd.k12.wa.us/"/>
+    <summary>Sedro-Woolley School District · 2027-02-22 18:00 (PT) · Support Services Building, 317 Yellow Ln, Sedro-Woolley, WA 98284, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:75c34ad133d9:new</id>
+    <title>New meeting: Town Council Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.townofconcrete.com/"/>
+    <summary>Town of Concrete · 2027-02-22 18:00 (PT) · 45672 Main St, Concrete, WA 98237, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:f764a8da6a99:new</id>
+    <title>New meeting: School Board Regular Meeting (2027-02-22 17:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.lcsd.wednet.edu/"/>
+    <summary>La Conner School District · 2027-02-22 17:00 (PT) · 305 N 6th St, La Conner, WA 98257, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:04390ac31ee8:agenda</id>
+    <title>Agenda posted: City Council Meeting (2026-12-28 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://anacorteswa.portal.civicclerk.com/event/1468/files/agenda/4396"/>
+    <summary>City of Anacortes · 2026-12-28 18:00 (PT) · 904 6th Street, Anacortes · On the agenda: ​ Participation Rules and Procedures ​​​</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:356554ff5028:new</id>
     <title>New meeting: Board Meeting (2027-02-17 18:00)</title>
