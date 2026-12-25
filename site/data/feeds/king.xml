@@ -4,14 +4,84 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-24T09:42:28-08:00</updated>
+  <updated>2026-12-25T09:42:57-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
   <entry>
-    <id>tag:civicswa.org,2026:718433042318:new</id>
-    <title>New meeting: School Board Meeting (2027-02-22 19:00)</title>
+    <id>tag:civicswa.org,2026:876989315209:new</id>
+    <title>New meeting: City Council Workstudy (2027-02-23 19:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://northbendwa.portal.civicclerk.com/event/238/overview"/>
+    <summary>City of North Bend · 2027-02-23 19:00 (PT) · North Bend City Hall Council Chambers, 920 SE Cedar Falls Way, North Bend</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:e39c4343cb77:new</id>
+    <title>New meeting: City Council Services, Safety &amp; Parks Committee (2027-02-23 18:30)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://issaquah.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=21716"/>
+    <summary>City of Issaquah · 2027-02-23 18:30 (PT) · Council Chambers, 135 E. Sunset Way, Issaquah WA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:9a7416c8869e:new</id>
+    <title>New meeting: Council Study Session (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://clydehill.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=4457"/>
+    <summary>City of Clyde Hill · 2027-02-23 18:00 (PT) · Clyde Hill City Hall</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:5b0765c8a425:new</id>
+    <title>New meeting: Board of Directors (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://rsd407.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=163"/>
+    <summary>Riverview School District · 2027-02-23 18:00 (PT) · Educational Service Center - Board Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:bef25f9a9a16:new</id>
+    <title>New meeting: Board of Directors Regular Board Meeting (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.tukwilaschools.org/"/>
+    <summary>Tukwila School District · 2027-02-23 18:00 (PT) · In Person and Virtually</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:968df152aa9d:new</id>
+    <title>New meeting: Board Work Study (2027-02-23 16:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://rsd407.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=183"/>
+    <summary>Riverview School District · 2027-02-23 16:00 (PT) · Educational Service Center - PL Room 1</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:c8a58c825895:new</id>
+    <title>New meeting: Special Meeting - School Board Visit to Spiritridge Elementary (2027-02-23 08:30)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://bsd405.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=699"/>
+    <summary>Bellevue School District · 2027-02-23 08:30 (PT) · Bellevue WA 98007</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:8b34b25a313c:new</id>
+    <title>New meeting: BESS Subcommittee (2027-02-03 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://cityofenumclaw.net/Calendar.aspx"/>
+    <summary>City of Enumclaw · 2027-02-03 18:00 (PT) · Stevenson-Yerxa - 1309 Myrtle Avenue Enumclaw WA 98022</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:1844dca2b88c:new</id>
+    <title>New meeting: BESS Subcommittee (2027-01-20 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://cityofenumclaw.net/Calendar.aspx"/>
+    <summary>City of Enumclaw · 2027-01-20 18:00 (PT) · Stevenson-Yerxa - 1309 Myrtle Avenue Enumclaw WA 98022</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ed9a3ffeecaa:new</id>
+    <title>New meeting: BESS Subcommittee (2027-01-06 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://cityofenumclaw.net/Calendar.aspx"/>
+    <summary>City of Enumclaw · 2027-01-06 18:00 (PT) · Stevenson-Yerxa - 1309 Myrtle Avenue Enumclaw WA 98022</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:199c2434ddaa:new</id>
+    <title>New meeting: Board Meeting (2027-02-22 19:00)</title>
     <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://www.auburn.wednet.edu/"/>
-    <summary>Auburn School District · 2027-02-22 19:00 (PT)</summary>
+    <link href="https://lwsd.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=1013"/>
+    <summary>Lake Washington School District · 2027-02-22 19:00 (PT) · L. E. Scarr Resource Center; Board Room</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:4065f8cb8aea:new</id>
@@ -21,18 +91,18 @@
     <summary>City of Enumclaw · 2027-02-22 19:00 (PT) · City Hall - 1339 Griffin Ave. Enumclaw WA 98022</summary>
   </entry>
   <entry>
+    <id>tag:civicswa.org,2026:718433042318:new</id>
+    <title>New meeting: School Board Meeting (2027-02-22 19:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.auburn.wednet.edu/"/>
+    <summary>Auburn School District · 2027-02-22 19:00 (PT)</summary>
+  </entry>
+  <entry>
     <id>tag:civicswa.org,2026:90fc88ac8068:new</id>
     <title>New meeting: Park Board (2027-02-22 19:00)</title>
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://issaquah.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=21798"/>
     <summary>City of Issaquah · 2027-02-22 19:00 (PT) · Tibbetts Manor, 750 17th Ave NW, Issaquah</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:199c2434ddaa:new</id>
-    <title>New meeting: Board Meeting (2027-02-22 19:00)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://lwsd.community.highbond.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=1013"/>
-    <summary>Lake Washington School District · 2027-02-22 19:00 (PT) · L. E. Scarr Resource Center; Board Room</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:3ab979223485:new</id>

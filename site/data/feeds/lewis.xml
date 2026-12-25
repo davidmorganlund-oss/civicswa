@@ -4,14 +4,14 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-24T09:42:28-08:00</updated>
+  <updated>2026-12-25T09:42:57-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
   <entry>
-    <id>tag:civicswa.org,2026:b9be0e2e8ce6:new</id>
-    <title>New meeting: Regular Board Meeting (2027-02-22 18:00)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://www.morton.k12.wa.us/"/>
-    <summary>Morton School District · 2027-02-22 18:00 (PT) · https://zoom.us/j/98931516603?jst=3</summary>
+    <id>tag:civicswa.org,2026:f00112f9da3c:new</id>
+    <title>New meeting: City Council (2027-02-23 19:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.cityofcentralia.com/Calendar.aspx"/>
+    <summary>City of Centralia · 2027-02-23 19:00 (PT) · 118 W Maple St Centralia WA 98531</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:4be3327f43ff:new</id>
@@ -26,6 +26,13 @@
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://www.onysd.wednet.edu/page/board-of-directors/"/>
     <summary>Onalaska School District · 2027-02-22 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b9be0e2e8ce6:new</id>
+    <title>New meeting: Regular Board Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.morton.k12.wa.us/"/>
+    <summary>Morton School District · 2027-02-22 18:00 (PT) · https://zoom.us/j/98931516603?jst=3</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:00bc16b66043:new</id>

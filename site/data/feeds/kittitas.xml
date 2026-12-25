@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-24T09:42:28-08:00</updated>
+  <updated>2026-12-25T09:42:57-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:bb348c95b5c5:new</id>
+    <title>New meeting: SCHOOL BOARD MEETING (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.thorpschools.org/"/>
+    <summary>Thorp School District · 2027-02-23 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ee06d4e45855:new</id>
+    <title>New meeting: Kittitas PUD Commissioner Regular Meeting (2027-02-23 13:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.kittitaspud.com/Calendar.aspx"/>
+    <summary>Kittitas County PUD · 2027-02-23 13:00 (PT) · Ellensburg WA 98926</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:b33e15c76c3e:agenda</id>
     <title>Agenda posted: Civil Service Commission Meeting (2027-01-05 16:00)</title>

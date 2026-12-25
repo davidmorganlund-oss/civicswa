@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-24T09:42:28-08:00</updated>
+  <updated>2026-12-25T09:42:57-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:a11f1e18d3fd:new</id>
+    <title>New meeting: Historic Preservation Commission Meeting (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://cob.org/events/historic-preservation-commission-meeting-7"/>
+    <summary>City of Bellingham · 2027-02-23 18:00 (PT) · 210 Lottie St</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:30ec03b1da6c:new</id>
+    <title>New meeting: Water Resources Advisory Board (WRAB) Meeting (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://cob.org/events/water-resources-advisory-board-wrab-meeting"/>
+    <summary>City of Bellingham · 2027-02-23 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:1d1fcbe8f7c9:new</id>
+    <title>New meeting: Tourism Commission Meeting (2027-02-23 15:30)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://cob.org/events/tourism-commission-meeting"/>
+    <summary>City of Bellingham · 2027-02-23 15:30 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:47300f158f08:new</id>
     <title>New meeting: City Council Meeting (2027-02-22 18:00)</title>

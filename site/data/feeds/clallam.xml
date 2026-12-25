@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-24T09:42:28-08:00</updated>
+  <updated>2026-12-25T09:42:57-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:500fdd9803c8:new</id>
+    <title>New meeting: Regular School Board Meeting (2027-02-23 17:30)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.qvschools.org/"/>
+    <summary>Quillayute Valley School District · 2027-02-23 17:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:35bfb1695c19:new</id>
+    <title>New meeting: Commissioner's Board Meeting (2027-02-23 10:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/4886/overview"/>
+    <summary>Clallam County · 2027-02-23 10:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:0c8f422b1d0e:new</id>
     <title>New meeting: Marine Resources Committee Meeting (2027-02-22 17:30)</title>
@@ -49,11 +63,11 @@
     <summary>Clallam County · 2026-12-28 09:00 (PT) · On the agenda: Contract renewal with Thomson Reuters for on-line research product Westlaw; Lease agreement with Olympic View Properties, Inc. for the Family Support Division Office; Agreement amendment 1 with Security Services Northwest for courthouse security services</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:946914435271:new</id>
+    <id>tag:civicswa.org,2026:5de9aad3f361:new</id>
     <title>New meeting: Regular School Board Meeting (2026-12-28 17:30)</title>
     <updated>2026-12-21T12:00:00Z</updated>
     <link href="https://www.qvschools.org/"/>
-    <summary>Quillayute Valley School District · 2026-12-28 17:30 (PT) · 261 Spartan Ave, Forks, WA 98331, USA</summary>
+    <summary>Quillayute Valley School District · 2026-12-28 17:30 (PT) · Forks High School, 261 Spartan Ave, Forks, WA 98331, USA</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:59d8f30f2f8e:new</id>

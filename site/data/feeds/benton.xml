@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-24T09:42:28-08:00</updated>
+  <updated>2026-12-25T09:42:57-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:3c7507d28079:new</id>
+    <title>New meeting: City Council Workshop Meeting (2027-02-23 18:30)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://kennewickwa.portal.civicclerk.com/event/2311/overview"/>
+    <summary>City of Kennewick · 2027-02-23 18:30 (PT) · Kennewick City Hall - Council Chambers &amp; Broadcast Live at www.Go2Kennewick.com , 210 W 6th Ave, Kennewick</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:9e58a34940b1:new</id>
+    <title>New meeting: City Council Workshop Meeting (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://richlandwa.portal.civicclerk.com/event/6228/overview"/>
+    <summary>City of Richland · 2027-02-23 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:9b17ea2f1936:new</id>
+    <title>New meeting: Board of Benton County Commissioners Meeting (2027-02-23 09:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://bentoncowa.portal.civicclerk.com/event/1331/overview"/>
+    <summary>Benton County · 2027-02-23 09:00 (PT) · Prosser</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:411c915e868f:new</id>
+    <title>New meeting: City Council Possible Quorum Ribbon Cutting Ceremony (2027-01-08 11:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://kennewickwa.portal.civicclerk.com/event/2440/overview"/>
+    <summary>City of Kennewick · 2027-01-08 11:00 (PT) · 7016 W Grandridge Blvd, Kennewick</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:cffffbb783e5:new</id>
     <title>New meeting: Economic Development Committee Special Meeting (2027-02-22 18:00)</title>

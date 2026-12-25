@@ -4,14 +4,56 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-24T09:42:28-08:00</updated>
+  <updated>2026-12-25T09:42:57-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:76bbe16eaea3:new</id>
+    <title>New meeting: City Council Business Meeting (2027-02-23 19:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=8292"/>
+    <summary>City of Monroe · 2027-02-23 19:00 (PT) · Monroe City Hall at 806 West Main Street and Zoom Online Meeting Platform</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:53efe47f34b1:new</id>
+    <title>New meeting: Planning Commission (2027-02-23 18:30)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://marysvillewa.portal.civicclerk.com/event/395/overview"/>
+    <summary>City of Marysville · 2027-02-23 18:30 (PT) · 501 Delta Avenue, Council Chambers 2nd Floor, Marysville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:959b80814bab:new</id>
+    <title>New meeting: School Board Meeting (2027-02-23 18:30)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="http://www.dsd.k12.wa.us/"/>
+    <summary>Darrington School District · 2027-02-23 18:30 (PT) · Darrington High School, 1085 Fir St, Darrington, WA 98241, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:934f7d911191:new</id>
+    <title>New meeting: Transportation/Planning, Parks &amp; Recreation, and Public Works (P3) Committee (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=8345"/>
+    <summary>City of Monroe · 2027-02-23 18:00 (PT) · Monroe City Hall at 806 West Main Street and Zoom Online Meeting Platform</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:77a2bb0bbf9a:new</id>
+    <title>New meeting: Regular Meeting (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://mukilteoschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=205"/>
+    <summary>Mukilteo School District · 2027-02-23 18:00 (PT) · District Office</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:eb9c2b0b9fa4:new</id>
     <title>New meeting: City Council Meeting (2027-02-22 19:00)</title>
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://marysvillewa.portal.civicclerk.com/event/177/overview"/>
     <summary>City of Marysville · 2027-02-22 19:00 (PT) · 501 Delta Avenue, Council Chambers 2nd Floor, Marysville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:4bc7c7b68312:new</id>
+    <title>New meeting: School Board Meeting - Business Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="http://www.sultan.k12.wa.us/"/>
+    <summary>Sultan School District · 2027-02-22 18:00 (PT) · 32900 Cascade View Dr, Sultan, WA 98294, USA</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:dcdc5244f0e7:new</id>
@@ -26,13 +68,6 @@
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://www.arlingtonwa.gov/Calendar.aspx"/>
     <summary>City of Arlington · 2027-02-22 18:00 (PT) · Arlington WA 98223</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:4bc7c7b68312:new</id>
-    <title>New meeting: School Board Meeting - Business Meeting (2027-02-22 18:00)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="http://www.sultan.k12.wa.us/"/>
-    <summary>Sultan School District · 2027-02-22 18:00 (PT) · 32900 Cascade View Dr, Sultan, WA 98294, USA</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:09062897a273:new</id>
@@ -131,20 +166,6 @@
     <updated>2026-12-23T12:00:00Z</updated>
     <link href="https://monroewa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=8290"/>
     <summary>City of Monroe · 2027-01-12 19:00 (PT) · Monroe City Hall at 806 West Main Street and Zoom Online Meeting Platform</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:ec1b361962fb:new</id>
-    <title>New meeting: City Council Meeting (2026-12-24 19:00)</title>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <link href="https://mountlaketerracewa.portal.civicclerk.com/event/538/overview"/>
-    <summary>City of Mountlake Terrace · 2026-12-24 19:00 (PT) · City Hall</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:ec1b361962fb:cancelled</id>
-    <title>Cancelled: City Council Meeting (2026-12-24 19:00)</title>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <link href="https://mountlaketerracewa.portal.civicclerk.com/event/538/overview"/>
-    <summary>City of Mountlake Terrace · 2026-12-24 19:00 (PT) · City Hall</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:02d7e6f0415c:new</id>

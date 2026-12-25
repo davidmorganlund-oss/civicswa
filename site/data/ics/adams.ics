@@ -3,17 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsWA//Public meetings//EN
 X-WR-CALNAME:CivicsWA Adams County
 BEGIN:VEVENT
-UID:39a3ebbe9cba@civicswa
-DTSTAMP:20261224T174228Z
-DTSTART:20261225T010000Z
-DTEND:20261225T020000Z
-SUMMARY:Library Board of Trustees (Ritzville Library District)
-LOCATION:Library basement\, Ritzville
-URL:https://www.ritzvillelibrary.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:0bd84563246a@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20261229T011500Z
 DTEND:20261229T021500Z
 SUMMARY:School Board Meeting (Benge School District)
@@ -22,7 +13,7 @@ URL:https://www.benge.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:7dae5334b31f@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20261229T020000Z
 DTEND:20261229T030000Z
 SUMMARY:Regular City Council Meeting (City of Othello)
@@ -32,7 +23,7 @@ URL:https://othellowa.community.diligentoneplatform.com/Portal/MeetingInfor
 END:VEVENT
 BEGIN:VEVENT
 UID:a0d952ed3b5d@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20261229T023000Z
 DTEND:20261229T033000Z
 SUMMARY:School Board Meeting (Lind School District)
@@ -41,7 +32,7 @@ URL:https://www.lrschools.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:d94ff39d228d@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20261229T023000Z
 DTEND:20261229T033000Z
 SUMMARY:School Board Meeting (Ritzville School District)
@@ -50,7 +41,7 @@ URL:https://www.lrschools.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:7a2e8fbf34ee@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270105T170000Z
 DTEND:20270105T180000Z
 SUMMARY:Adams County Commissioners Meeting (Adams County)
@@ -59,7 +50,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/932/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:666b5c29bbae@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270106T170000Z
 DTEND:20270106T180000Z
 SUMMARY:Adams County Commissioners Workshop (Adams County)
@@ -68,7 +59,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/872/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:6c83206beeb2@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270112T020000Z
 DTEND:20270112T030000Z
 SUMMARY:Regular City Council Meeting (City of Othello)
@@ -78,7 +69,7 @@ URL:https://othellowa.community.diligentoneplatform.com/Portal/MeetingInfor
 END:VEVENT
 BEGIN:VEVENT
 UID:2fd90c6f4b1b@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270112T170000Z
 DTEND:20270112T180000Z
 SUMMARY:Adams County Commissioners Meeting (Adams County)
@@ -87,7 +78,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/933/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:0514cb3a4a80@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270113T170000Z
 DTEND:20270113T180000Z
 SUMMARY:Adams County Board of Health (Adams County)
@@ -96,7 +87,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/902/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:3ca167205dab@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270113T170000Z
 DTEND:20270113T180000Z
 SUMMARY:Adams County Commissioners Workshop (Adams County)
@@ -105,7 +96,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/873/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a42b23be9767@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270119T170000Z
 DTEND:20270119T180000Z
 SUMMARY:Adams County Commissioners Meeting (Adams County)
@@ -114,7 +105,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/934/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:0b3a438b0de9@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270120T170000Z
 DTEND:20270120T180000Z
 SUMMARY:Adams County Commissioners Workshop (Adams County)
@@ -123,7 +114,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/874/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:bc3391d99dfa@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270126T011500Z
 DTEND:20270126T021500Z
 SUMMARY:School Board Meeting (Benge School District)
@@ -132,7 +123,7 @@ URL:https://www.benge.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:f791a1b2bd07@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270126T020000Z
 DTEND:20270126T030000Z
 SUMMARY:Regular City Council Meeting (City of Othello)
@@ -142,7 +133,7 @@ URL:https://othellowa.community.diligentoneplatform.com/Portal/MeetingInfor
 END:VEVENT
 BEGIN:VEVENT
 UID:0af8b1e52c00@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270126T023000Z
 DTEND:20270126T033000Z
 SUMMARY:School Board Meeting (Lind School District)
@@ -151,7 +142,7 @@ URL:https://www.lrschools.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ab70d807ab68@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270126T023000Z
 DTEND:20270126T033000Z
 SUMMARY:School Board Meeting (Ritzville School District)
@@ -160,7 +151,7 @@ URL:https://www.lrschools.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:aa272e4b260e@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270126T170000Z
 DTEND:20270126T180000Z
 SUMMARY:Adams County Commissioners Meeting (Adams County)
@@ -169,7 +160,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/935/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ee8beb461b74@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270127T030000Z
 DTEND:20270127T040000Z
 SUMMARY:School Board Meeting (Washtucna School District)
@@ -178,7 +169,7 @@ URL:https://www.tucna.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:4a61713c4db7@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270127T170000Z
 DTEND:20270127T180000Z
 SUMMARY:Adams County Commissioners Workshop (Adams County)
@@ -187,7 +178,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/875/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:7b845eef9645@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270129T010000Z
 DTEND:20270129T020000Z
 SUMMARY:Library Board of Trustees (Ritzville Library District)
@@ -196,7 +187,7 @@ URL:https://www.ritzvillelibrary.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:f19002478758@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270202T170000Z
 DTEND:20270202T180000Z
 SUMMARY:Adams County Commissioners Meeting (Adams County)
@@ -205,7 +196,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/936/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ea47366fdbf8@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270203T170000Z
 DTEND:20270203T180000Z
 SUMMARY:Adams County Commissioners Workshop (Adams County)
@@ -214,7 +205,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/876/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:d071d3d2da95@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270209T020000Z
 DTEND:20270209T030000Z
 SUMMARY:Regular City Council Meeting (City of Othello)
@@ -224,7 +215,7 @@ URL:https://othellowa.community.diligentoneplatform.com/Portal/MeetingInfor
 END:VEVENT
 BEGIN:VEVENT
 UID:d5f8f22e1128@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270209T170000Z
 DTEND:20270209T180000Z
 SUMMARY:Adams County Commissioners Meeting (Adams County)
@@ -233,7 +224,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/937/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a1c5a9df0504@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270210T170000Z
 DTEND:20270210T180000Z
 SUMMARY:Adams County Board of Health (Adams County)
@@ -242,7 +233,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/903/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:e99f79e0f577@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270210T170000Z
 DTEND:20270210T180000Z
 SUMMARY:Adams County Commissioners Workshop (Adams County)
@@ -251,7 +242,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/877/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:f1992368bde9@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270216T170000Z
 DTEND:20270216T180000Z
 SUMMARY:Adams County Commissioners Meeting (Adams County)
@@ -260,7 +251,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/938/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:1de3f58b21ee@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270217T170000Z
 DTEND:20270217T180000Z
 SUMMARY:Adams County Commissioners Workshop (Adams County)
@@ -269,7 +260,7 @@ URL:https://adamscowa.portal.civicclerk.com/event/878/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:5a9641e784da@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270223T011500Z
 DTEND:20270223T021500Z
 SUMMARY:School Board Meeting (Benge School District)
@@ -278,7 +269,7 @@ URL:https://www.benge.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:f82b8ad4b2fa@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270223T020000Z
 DTEND:20270223T030000Z
 SUMMARY:Regular City Council Meeting (City of Othello)
@@ -288,7 +279,7 @@ URL:https://othellowa.community.diligentoneplatform.com/Portal/MeetingInfor
 END:VEVENT
 BEGIN:VEVENT
 UID:aeb6480eb9d8@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270223T023000Z
 DTEND:20270223T033000Z
 SUMMARY:School Board Meeting (Lind School District)
@@ -297,11 +288,29 @@ URL:https://www.lrschools.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:0cf1b209bef5@civicswa
-DTSTAMP:20261224T174228Z
+DTSTAMP:20261225T174257Z
 DTSTART:20270223T023000Z
 DTEND:20270223T033000Z
 SUMMARY:School Board Meeting (Ritzville School District)
 LOCATION:See the district's board page
 URL:https://www.lrschools.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:9e4c7bda372d@civicswa
+DTSTAMP:20261225T174257Z
+DTSTART:20270223T170000Z
+DTEND:20270223T180000Z
+SUMMARY:Adams County Commissioners Meeting (Adams County)
+LOCATION:Adams County Courthouse\, 210 W. Broadway\, Room 202\, Ritzville
+URL:https://adamscowa.portal.civicclerk.com/event/939/overview
+END:VEVENT
+BEGIN:VEVENT
+UID:d9807a6d33fc@civicswa
+DTSTAMP:20261225T174257Z
+DTSTART:20270224T030000Z
+DTEND:20270224T040000Z
+SUMMARY:School Board Meeting (Washtucna School District)
+LOCATION:Boardroom\, Washtucna School\, 730 E. Booth Ave.\, Washtucna
+URL:https://www.tucna.wednet.edu/
 END:VEVENT
 END:VCALENDAR

@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-24T09:42:28-08:00</updated>
+  <updated>2026-12-25T09:42:57-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:45aeafaf0618:new</id>
+    <title>New meeting: Regular Board of Directors' Meeting (2027-02-23 17:30)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://evergreenps.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=646"/>
+    <summary>Evergreen Public Schools · 2027-02-23 17:30 (PT) · Evergreen Room - Administrative Service Center 13413 NE LeRoy Haagen Memorial Drive</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:7b407e3c864a:new</id>
     <title>New meeting: School Board Meeting (2027-02-22 18:00)</title>
@@ -14,18 +21,18 @@
     <summary>Battle Ground School District · 2027-02-22 18:00 (PT) · Lewisville Campus, Room C-26, 406 NW Fifth Ave., Battle Ground, WA and Live Video Feed</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:8aa4da83c8db:new</id>
-    <title>New meeting: School Board Regular Meeting (2027-02-22 18:00)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://www.hocksd.org/"/>
-    <summary>Hockinson School District · 2027-02-22 18:00 (PT) · 15916 NE 182nd Ave, Brush Prairie, WA 98606, USA &amp; via Zoom</summary>
-  </entry>
-  <entry>
     <id>tag:civicswa.org,2026:7f15c67f21a7:new</id>
     <title>New meeting: Board of Education Meeting (2027-02-22 18:00)</title>
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://www.ridgefieldsd.org/"/>
     <summary>Ridgefield School District · 2027-02-22 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:8aa4da83c8db:new</id>
+    <title>New meeting: School Board Regular Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="https://www.hocksd.org/"/>
+    <summary>Hockinson School District · 2027-02-22 18:00 (PT) · 15916 NE 182nd Ave, Brush Prairie, WA 98606, USA &amp; via Zoom</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:04f902c80e38:new</id>

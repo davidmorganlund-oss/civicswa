@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-24T09:42:28-08:00</updated>
+  <updated>2026-12-25T09:42:57-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:b63efb79bd59:new</id>
+    <title>New meeting: City Council Meeting (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://collegeplacewa.portal.civicclerk.com/event/131/overview"/>
+    <summary>City of College Place · 2027-02-23 18:00 (PT) · 625 South College Avenue, College Place</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:59d80bcd179e:new</id>
     <title>New meeting: Board of Directors Meeting (2027-02-22 18:00)</title>

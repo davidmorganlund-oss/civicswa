@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-24T09:42:28-08:00</updated>
+  <updated>2026-12-25T09:42:57-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:f61e0e45abd5:new</id>
+    <title>New meeting: City Council Meeting (2027-02-23 17:30)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://selahwa.gov/Calendar.aspx"/>
+    <summary>City of Selah · 2027-02-23 17:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ce094971485c:new</id>
+    <title>New meeting: Regular Meeting (2027-02-23 15:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://esd105.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=111"/>
+    <summary>ESD 105 · 2027-02-23 15:00 (PT) · Ahtanum Room - ESD 105 Maggie Perez Bldg.</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:11ad542a8777:new</id>
     <title>New meeting: City Council Regular Meeting (2027-02-22 19:00)</title>
@@ -14,7 +28,7 @@
     <summary>City of Toppenish · 2027-02-22 19:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:3164e2f9774c:new</id>
+    <id>tag:civicswa.org,2026:81ea7ac15ce9:new</id>
     <title>New meeting: Board Regular Session Meeting (2027-02-22 19:00)</title>
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://nachesvalley.org"/>
@@ -180,26 +194,5 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12282026-2013?html=true"/>
     <summary>Yakima County · 2026-12-28 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:b14105a19e6d:new</id>
-    <title>New meeting: Board of Yakima County Commissioners Work Session (2026-12-24)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.yakimacounty.us/AgendaCenter"/>
-    <summary>Yakima County · 2026-12-24 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:b14105a19e6d:agenda</id>
-    <title>Agenda posted: Board of Yakima County Commissioners Work Session (2026-12-24)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_12242026-2012?html=true"/>
-    <summary>Yakima County · 2026-12-24 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:b14105a19e6d:cancelled</id>
-    <title>Cancelled: Board of Yakima County Commissioners Work Session (2026-12-24)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.yakimacounty.us/AgendaCenter"/>
-    <summary>Yakima County · 2026-12-24 (PT)</summary>
   </entry>
 </feed>

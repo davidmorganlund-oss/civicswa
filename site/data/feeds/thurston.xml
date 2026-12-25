@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-24T09:42:28-08:00</updated>
+  <updated>2026-12-25T09:42:57-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:5ade425493cc:new</id>
+    <title>New meeting: City Council Worksession (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://laceywa.portal.civicclerk.com/event/1616/overview"/>
+    <summary>City of Lacey · 2027-02-23 18:00 (PT) · Lacey City Hall Council Chambers</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ed12fc4bd8cc:new</id>
+    <title>New meeting: Board Meeting @ Woodland Elementary (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.ntps.org/about/school-board/calendar"/>
+    <summary>North Thurston Public Schools · 2027-02-23 18:00 (PT) · Woodland Elementary, 4630 Carpenter Rd SE</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:fb903f0ee313:agenda</id>
+    <title>Agenda posted: Commission on Equity Meeting (2026-12-28 17:30)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://laceywa.portal.civicclerk.com/event/1421/files/agenda/4407"/>
+    <summary>City of Lacey · 2026-12-28 17:30 (PT) · Lacey City Hall Council Chambers · On the agenda: Annie Clay, Commissioner; 2027 Election of Officers; Potential Discussion Topics for the City Council and North Thurston Public School Board of Directors Joint Meeting</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:fa24558459a5:new</id>
     <title>New meeting: Commission on Equity Meeting (2027-02-22 17:30)</title>
