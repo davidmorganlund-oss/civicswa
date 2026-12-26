@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-25T09:42:57-08:00</updated>
+  <updated>2026-12-26T08:51:01-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:5887e521a749:new</id>
+    <title>New meeting: School Board Meeting (2027-02-24 18:30)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://www.harringtonsd.org/"/>
+    <summary>Harrington School District · 2027-02-24 18:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:5fdff18fcf2d:new</id>
+    <title>New meeting: School Board Work Session (2027-02-24 18:00)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://www.harringtonsd.org/"/>
+    <summary>Harrington School District · 2027-02-24 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:7e5229598df5:new</id>
+    <title>New meeting: School Board Meeting (2027-02-24 17:00)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://www.reardan.net/"/>
+    <summary>Reardan-Edwall School District · 2027-02-24 17:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:3fbfcec05f26:new</id>
     <title>New meeting: School Board Meeting (2027-01-26 17:00)</title>

@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-25T09:42:57-08:00</updated>
+  <updated>2026-12-26T08:51:01-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:64fdcf22f4b9:new</id>
+    <title>New meeting: School Board Business Meeting (2027-02-24 18:30)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://www.rochester.wednet.edu/"/>
+    <summary>Rochester School District · 2027-02-24 18:30 (PT) · Rochester School District 401, 10140 US-12, Rochester, WA 98579, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:bd8d9ffd2afa:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-24 18:00)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://laceywa.portal.civicclerk.com/event/1685/overview"/>
+    <summary>City of Lacey · 2027-02-24 18:00 (PT) · Lacey City Hall Council Chambers</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ba63a2ab169d:new</id>
+    <title>New meeting: School Board Meeting (2027-02-24 18:00)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://www.griffinschool.us/"/>
+    <summary>Griffin School District · 2027-02-24 18:00 (PT) · Griffin Cafeteria</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:04c29a51517f:new</id>
+    <title>New meeting: TRL Board of Trustees Meeting (2027-02-24 17:30)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://timberland.bibliocommons.com/events/6b243ec0821b6e002c13225b"/>
+    <summary>Timberland Regional Library · 2027-02-24 17:30 (PT) · TRL Headquarters, 415 Tumwater Boulevard SW, Tumwater</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:5ade425493cc:new</id>
     <title>New meeting: City Council Worksession (2027-02-23 18:00)</title>
@@ -96,19 +124,5 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://esd113.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=70"/>
     <summary>Capital Region ESD 113 · 2027-01-13 12:00 (PT) · ESD 113 - 6005 Tyee Dr SW, Tumwater, WA 98512</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:6b78516beb64:new</id>
-    <title>New meeting: Budget &amp; Finance Committee (2026-12-25 12:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.ci.tumwater.wa.us/Home/Components/Calendar/Event/9783/"/>
-    <summary>City of Tumwater · 2026-12-25 12:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:6b78516beb64:cancelled</id>
-    <title>Cancelled: Budget &amp; Finance Committee (2026-12-25 12:00)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.ci.tumwater.wa.us/Home/Components/Calendar/Event/9783/"/>
-    <summary>City of Tumwater · 2026-12-25 12:00 (PT)</summary>
   </entry>
 </feed>

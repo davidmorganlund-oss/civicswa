@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-25T09:42:57-08:00</updated>
+  <updated>2026-12-26T08:51:01-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:c802280b0785:new</id>
+    <title>New meeting: Planning Commission (2027-02-24 18:30)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://www.puyallupwa.gov/Calendar.aspx"/>
+    <summary>City of Puyallup · 2027-02-24 18:30 (PT) · The Planning Commission meeting will be held in person at the Council Chambers on the 5th floor of City Hall, 333 S. Meridian. &amp;nbsp;The meeting can be viewed online via Zoom at https://bit.ly/3F0WiDl. To listen by phone, call 253-215-8782 and enter webinar ID 880 7107 6968 and passcode 667666. - 333 S Meridian Puyallup WA 98371</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:e8de0ce81e8c:new</id>
+    <title>New meeting: Community Development Committee (2027-02-24 16:00)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://sumnerwa.portal.civicclerk.com/event/2090/overview"/>
+    <summary>City of Sumner · 2027-02-24 16:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:ab105f4f36bc:new</id>
     <title>New meeting: 2nd - Regular Council Meeting (2027-02-23 19:00)</title>
@@ -21,13 +35,6 @@
     <summary>City of Puyallup · 2027-02-23 18:30 (PT) · This City Council meeting will be held in person at the Council Chambers on the 5th floor of City Hall, 333 S. Meridian. &amp;nbsp;The meeting can be viewed online via the city website (https://bit.ly/3UDpXHe) on YouTube (https://bit.ly/45iUPQM) and on Zoom (https://bit.ly/PuyallupZoom). To listen by phone, call 253-215-8782 and enter webinar ID 859 7094 8273 and passcode 884215. - 333 S Meridian Puyallup WA 98371</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:96bb0b164b99:new</id>
-    <title>New meeting: City Council Meeting (2027-02-23 18:00)</title>
-    <updated>2026-12-25T12:00:00Z</updated>
-    <link href="https://www.cityofbuckley.com/Calendar.aspx"/>
-    <summary>City of Buckley · 2027-02-23 18:00 (PT) · 811 Main Street Buckley WA 98321</summary>
-  </entry>
-  <entry>
     <id>tag:civicswa.org,2026:1053101af51b:new</id>
     <title>New meeting: City Council Meeting (2027-02-23 18:00)</title>
     <updated>2026-12-25T12:00:00Z</updated>
@@ -40,6 +47,13 @@
     <updated>2026-12-25T12:00:00Z</updated>
     <link href="https://www.fifewa.gov/Calendar.aspx"/>
     <summary>City of Fife · 2027-02-23 18:00 (PT) · Fife City Hall - 5411 23rd Street E FIFE WA 98424</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:96bb0b164b99:new</id>
+    <title>New meeting: City Council Meeting (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.cityofbuckley.com/Calendar.aspx"/>
+    <summary>City of Buckley · 2027-02-23 18:00 (PT) · 811 Main Street Buckley WA 98321</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:c06d42a39bc4:new</id>

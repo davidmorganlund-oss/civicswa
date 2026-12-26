@@ -4,14 +4,28 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-25T09:42:57-08:00</updated>
+  <updated>2026-12-26T08:51:01-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
   <entry>
-    <id>tag:civicswa.org,2026:3cec3252af5f:new</id>
-    <title>New meeting: City Council Meeting (2027-02-23 18:00)</title>
+    <id>tag:civicswa.org,2026:51aaa6e7104d:new</id>
+    <title>New meeting: Regular Meeting (2027-02-24 18:00)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://cheneysd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=172"/>
+    <summary>Cheney School District · 2027-02-24 18:00 (PT) · Sunset Elementary</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:a7dce074b487:new</id>
+    <title>New meeting: School Improvement Plan (2027-02-24 17:00)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://cheneysd.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=171"/>
+    <summary>Cheney School District · 2027-02-24 17:00 (PT) · Sunset Elementary</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:257920664c9f:new</id>
+    <title>New meeting: School Board Meeting (2027-02-23 18:00)</title>
     <updated>2026-12-25T12:00:00Z</updated>
-    <link href="https://www.cityofcheney.org/Calendar.aspx"/>
-    <summary>City of Cheney · 2027-02-23 18:00 (PT) · Council Chambers, City Hall - 609 2nd Street Cheney WA 99004</summary>
+    <link href="https://www.9mile.org/"/>
+    <summary>Nine Mile Falls School District · 2027-02-23 18:00 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:395e19eda896:new</id>
@@ -21,18 +35,18 @@
     <summary>City of Spokane Valley · 2027-02-23 18:00 (PT) · City Hall 10210 E Sprague Ave Spokane Valley WA 99206</summary>
   </entry>
   <entry>
+    <id>tag:civicswa.org,2026:3cec3252af5f:new</id>
+    <title>New meeting: City Council Meeting (2027-02-23 18:00)</title>
+    <updated>2026-12-25T12:00:00Z</updated>
+    <link href="https://www.cityofcheney.org/Calendar.aspx"/>
+    <summary>City of Cheney · 2027-02-23 18:00 (PT) · Council Chambers, City Hall - 609 2nd Street Cheney WA 99004</summary>
+  </entry>
+  <entry>
     <id>tag:civicswa.org,2026:befd66849696:new</id>
     <title>New meeting: Board Meeting (2027-02-23 18:00)</title>
     <updated>2026-12-25T12:00:00Z</updated>
     <link href="https://www.evsd.org/"/>
     <summary>East Valley (Spokane) School District · 2027-02-23 18:00 (PT) · 3830 N Sullivan Rd, Spokane Valley, WA 99216, USA</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:257920664c9f:new</id>
-    <title>New meeting: School Board Meeting (2027-02-23 18:00)</title>
-    <updated>2026-12-25T12:00:00Z</updated>
-    <link href="https://www.9mile.org/"/>
-    <summary>Nine Mile Falls School District · 2027-02-23 18:00 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:e709fa731343:new</id>
