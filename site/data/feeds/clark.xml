@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-26T08:51:01-08:00</updated>
+  <updated>2026-12-27T09:22:29-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:a4c41aa657cd:new</id>
+    <title>New meeting: City Council Meeting (2027-02-25 18:30)</title>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <link href="https://ridgefieldwa.portal.civicclerk.com/event/1049/overview"/>
+    <summary>City of Ridgefield · 2027-02-25 18:30 (PT) · RACC - Columbia Assembly Room - 510 Pioneer Street, Ridgefield, WA 98642</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:45aeafaf0618:new</id>
     <title>New meeting: Regular Board of Directors' Meeting (2027-02-23 17:30)</title>

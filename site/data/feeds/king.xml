@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-26T08:51:01-08:00</updated>
+  <updated>2026-12-27T09:22:29-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:0a9cb47ae84e:new</id>
+    <title>New meeting: City Council Regular Meeting (hybrid meeting) (2027-02-25 19:00)</title>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
+    <summary>City of Lake Forest Park · 2027-02-25 19:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3171e10dc85d:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-25 18:00)</title>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <link href="https://clydehill.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=4458"/>
+    <summary>City of Clyde Hill · 2027-02-25 18:00 (PT) · Hybrid</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:f61f306ed432:new</id>
+    <title>New meeting: Finance Committee Meeting (2027-02-25 16:00)</title>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <link href="https://newcastlewa.gov/event/finance-committee-meeting-3/2027-02-25/"/>
+    <summary>City of Newcastle · 2027-02-25 16:00 (PT) · Newcastle City Hall, 12835 Newcastle Way, Newcastle, WA, 98056, United States</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b01a1b88079c:new</id>
+    <title>New meeting: Economic Development Commission Meeting (2027-02-25 12:00)</title>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <link href="https://northbendwa.portal.civicclerk.com/event/264/overview"/>
+    <summary>City of North Bend · 2027-02-25 12:00 (PT) · Mt. Si Adjournment Room @ City Hall, 920 SE Cedar Falls Way, North Bend</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:01903fc01d50:new</id>
     <title>New meeting: Parks, Recreation, and Cultural Arts Advisory Board (2027-02-24 18:30)</title>
@@ -14,11 +42,11 @@
     <summary>City of Burien · 2027-02-24 18:30 (PT) · Zoom and Burien Community Center at 14700 6th Ave SW</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:eba1b1660c7b:new</id>
-    <title>New meeting: Citizens Advisory Board Meeting (2027-02-24 18:00)</title>
+    <id>tag:civicswa.org,2026:622ec10861b2:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-24 18:00)</title>
     <updated>2026-12-26T12:00:00Z</updated>
-    <link href="https://desmoineswa.portal.civicclerk.com/event/5307/overview"/>
-    <summary>City of Des Moines · 2027-02-24 18:00 (PT) · 21630 11th Ave S, Suite A, Des Moines</summary>
+    <link href="https://newcastlewa.gov/event/planning-commission-meeting-2/2027-02-24/"/>
+    <summary>City of Newcastle · 2027-02-24 18:00 (PT) · Newcastle City Hall, 12835 Newcastle Way, Newcastle, WA, 98056, United States</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:683ac88c7b6d:new</id>
@@ -35,11 +63,11 @@
     <summary>City of Mercer Island · 2027-02-24 18:00 (PT) · 8236 SE 24th St, 8236 SE 24th St, Mercer Island</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:622ec10861b2:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-24 18:00)</title>
+    <id>tag:civicswa.org,2026:eba1b1660c7b:new</id>
+    <title>New meeting: Citizens Advisory Board Meeting (2027-02-24 18:00)</title>
     <updated>2026-12-26T12:00:00Z</updated>
-    <link href="https://newcastlewa.gov/event/planning-commission-meeting-2/2027-02-24/"/>
-    <summary>City of Newcastle · 2027-02-24 18:00 (PT) · Newcastle City Hall, 12835 Newcastle Way, Newcastle, WA, 98056, United States</summary>
+    <link href="https://desmoineswa.portal.civicclerk.com/event/5307/overview"/>
+    <summary>City of Des Moines · 2027-02-24 18:00 (PT) · 21630 11th Ave S, Suite A, Des Moines</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:58239f9e1527:new</id>

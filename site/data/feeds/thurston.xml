@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-26T08:51:01-08:00</updated>
+  <updated>2026-12-27T09:22:29-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:7ab399815b91:new</id>
+    <title>New meeting: School Board Meeting (2027-02-25 18:00)</title>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <link href="https://www.ycs.wednet.edu/"/>
+    <summary>Yelm Community Schools · 2027-02-25 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:0e414d3800d4:new</id>
+    <title>New meeting: Regular Meeting (2027-02-10 12:00)</title>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <link href="https://esd113.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=71"/>
+    <summary>Capital Region ESD 113 · 2027-02-10 12:00 (PT) · ESD 113 - 6005 Tyee Dr SW, Tumwater, WA 98512</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:64fdcf22f4b9:new</id>
     <title>New meeting: School Board Business Meeting (2027-02-24 18:30)</title>
@@ -14,18 +28,18 @@
     <summary>Rochester School District · 2027-02-24 18:30 (PT) · Rochester School District 401, 10140 US-12, Rochester, WA 98579, USA</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:bd8d9ffd2afa:new</id>
-    <title>New meeting: Planning Commission Meeting (2027-02-24 18:00)</title>
-    <updated>2026-12-26T12:00:00Z</updated>
-    <link href="https://laceywa.portal.civicclerk.com/event/1685/overview"/>
-    <summary>City of Lacey · 2027-02-24 18:00 (PT) · Lacey City Hall Council Chambers</summary>
-  </entry>
-  <entry>
     <id>tag:civicswa.org,2026:ba63a2ab169d:new</id>
     <title>New meeting: School Board Meeting (2027-02-24 18:00)</title>
     <updated>2026-12-26T12:00:00Z</updated>
     <link href="https://www.griffinschool.us/"/>
     <summary>Griffin School District · 2027-02-24 18:00 (PT) · Griffin Cafeteria</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:bd8d9ffd2afa:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-24 18:00)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://laceywa.portal.civicclerk.com/event/1685/overview"/>
+    <summary>City of Lacey · 2027-02-24 18:00 (PT) · Lacey City Hall Council Chambers</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:04c29a51517f:new</id>

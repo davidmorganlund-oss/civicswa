@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-26T08:51:01-08:00</updated>
+  <updated>2026-12-27T09:22:29-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:ee2fa9ae63d7:new</id>
+    <title>New meeting: Board Meeting (2027-02-25 18:30)</title>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <link href="https://www.sunnysideschools.org/"/>
+    <summary>Sunnyside School District · 2027-02-25 18:30 (PT) · 810 Custer Ave. Sunnyside, WA 98944</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:f61e0e45abd5:new</id>
     <title>New meeting: City Council Meeting (2027-02-23 17:30)</title>
@@ -28,7 +35,7 @@
     <summary>City of Toppenish · 2027-02-22 19:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:60298ad5c601:new</id>
+    <id>tag:civicswa.org,2026:3164e2f9774c:new</id>
     <title>New meeting: Board Regular Session Meeting (2027-02-22 19:00)</title>
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://nachesvalley.org"/>
