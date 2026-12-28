@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-27T09:22:29-08:00</updated>
+  <updated>2026-12-28T13:29:26-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:9d70da8d54b9:cancelled</id>
+    <title>Cancelled: Civil Service Commission (2027-01-05 08:30)</title>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <link href="https://sequimwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=444"/>
+    <summary>City of Sequim · 2027-01-05 08:30 (PT) · Burkett Conference Room</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:15726fe6ce04:new</id>
     <title>New meeting: Fair Advisory Board Meeting (2027-02-24 18:00)</title>

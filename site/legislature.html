@@ -29,7 +29,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/source-serif-4-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=8e074529">
+<link rel="stylesheet" href="styles.css?v=0d76afc9">
 <script src="app-install.js" defer></script>
 <!-- seo -->
 <link rel="canonical" href="https://civicswa.org/legislature.html">
@@ -62,6 +62,14 @@
 
 <div class="wrap layout">
   <main class="main" id="hearings">
+    <section class="following" id="following" aria-labelledby="following-heading" hidden>
+      <div class="heading">
+        <h2 id="following-heading">Bills we’re following</h2>
+        <span id="following-count"></span>
+      </div>
+      <p class="muted following-note">Following a bill doesn’t mean we support or oppose it. Each description and action comes from the Legislature.</p>
+      <div class="list" id="following-list"></div>
+    </section>
     <div class="heading">
       <h2 id="day-heading">Committee meetings</h2>
       <span id="day-count"></span>

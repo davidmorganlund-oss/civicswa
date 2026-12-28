@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-27T09:22:29-08:00</updated>
+  <updated>2026-12-28T13:29:26-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:0d902b5e6820:cancelled</id>
+    <title>Cancelled: Community Development Advisory Board (CDAB) Meeting (2027-02-11 18:00)</title>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <link href="https://cob.org/events/canceled-community-development-advisory-board-cdab-meeting"/>
+    <summary>City of Bellingham · 2027-02-11 18:00 (PT) · 210 Lottie St</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:f0339651e268:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-01-14 18:00)</title>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <link href="https://cob.org/events/planning-commission-meeting-5"/>
+    <summary>City of Bellingham · 2027-01-14 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:0f9bbc60abb6:cancelled</id>
+    <title>Cancelled: Planning Commission Meeting (2027-01-07 18:00)</title>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <link href="https://cob.org/events/canceled-planning-commission-meeting-7"/>
+    <summary>City of Bellingham · 2027-01-07 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:4716ffbc57e8:cancelled</id>
+    <title>Cancelled: Design Review Board (DRB) Meeting (2027-01-05 15:00)</title>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <link href="https://cob.org/events/canceled-design-review-board-drb-meeting-11"/>
+    <summary>City of Bellingham · 2027-01-05 15:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:bc5500653432:new</id>
     <title>New meeting: School Board Meeting (2027-02-25 18:00)</title>
@@ -91,10 +119,10 @@
     <summary>City of Bellingham · 2027-01-12 18:00 (PT) · 2221 Pacific Street</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:8cb7820ab820:new</id>
+    <id>tag:civicswa.org,2026:803273f129d5:new</id>
     <title>New meeting: Planning Commission Meeting (2027-02-18 18:00)</title>
     <updated>2026-12-20T12:00:00Z</updated>
-    <link href="https://cob.org/events/planning-commission-meeting-31"/>
+    <link href="https://cob.org/events/planning-commission-meeting-4"/>
     <summary>City of Bellingham · 2027-02-18 18:00 (PT)</summary>
   </entry>
   <entry>

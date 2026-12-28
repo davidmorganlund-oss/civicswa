@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-27T09:22:29-08:00</updated>
+  <updated>2026-12-28T13:29:26-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:fa5c4637ad02:new</id>
+    <title>New meeting: Record of the Proceedings - Tuesday Session (2026-12-29)</title>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <link href="https://skagit.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1079"/>
+    <summary>Skagit County · 2026-12-29 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:6b7427c6446e:new</id>
+    <title>New meeting: Record of the Proceedings - Monday Session (2026-12-28 08:45)</title>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <link href="https://skagit.granicus.com/AgendaViewer.php?view_id=2&amp;clip_id=5201"/>
+    <summary>Skagit County · 2026-12-28 08:45 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:6dba381fbb03:new</id>
     <title>New meeting: City Council Meeting (2027-02-25 19:00)</title>

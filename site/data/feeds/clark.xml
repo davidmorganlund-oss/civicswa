@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-27T09:22:29-08:00</updated>
+  <updated>2026-12-28T13:29:26-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:79cbf848a3e1:cancelled</id>
+    <title>Cancelled: Lodging Tax Advisory Committee (2027-01-13 12:00)</title>
+    <updated>2026-12-28T12:00:00Z</updated>
+    <link href="https://vancouverwa.portal.civicclerk.com/event/1604/overview"/>
+    <summary>City of Vancouver · 2027-01-13 12:00 (PT) · 415 W 6th Street, Vancouver</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:a4c41aa657cd:new</id>
     <title>New meeting: City Council Meeting (2027-02-25 18:30)</title>
