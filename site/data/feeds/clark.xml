@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-28T13:29:26-08:00</updated>
+  <updated>2026-12-29T10:48:31-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:f8918e826b97:new</id>
+    <title>New meeting: Planning Commission - COPY (2027-02-09 18:30)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://lacenter.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=1648"/>
+    <summary>City of La Center · 2027-02-09 18:30 (PT) · City Hall, 210 E. 4th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:7649c45cb3fd:new</id>
+    <title>New meeting: Planning Commission - COPY (2027-01-12 17:30)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://lacenter.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=1647"/>
+    <summary>City of La Center · 2027-01-12 17:30 (PT) · City Hall, 210 E. 4th St.</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:7649c45cb3fd:agenda</id>
+    <title>Agenda posted: Planning Commission - COPY (2027-01-12 17:30)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://lacenter.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=1647"/>
+    <summary>City of La Center · 2027-01-12 17:30 (PT) · City Hall, 210 E. 4th St.</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:79cbf848a3e1:cancelled</id>
     <title>Cancelled: Lodging Tax Advisory Committee (2027-01-13 12:00)</title>

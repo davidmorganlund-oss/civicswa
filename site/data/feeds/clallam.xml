@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-28T13:29:26-08:00</updated>
+  <updated>2026-12-29T10:48:31-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:9439ef9a23f1:agenda</id>
+    <title>Agenda posted: Parks and Recreation Advisory Board Meeting (2027-01-05 17:30)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/5218/files/agenda/7755"/>
+    <summary>Clallam County · 2027-01-05 17:30 (PT) · On the agenda: Lindsey Sehmel – Matrix Presentation; Anna and Troye – CIP projects for BOCC; Countywide Capital Five-Year Plan</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:9d70da8d54b9:cancelled</id>
     <title>Cancelled: Civil Service Commission (2027-01-05 08:30)</title>
@@ -82,20 +89,6 @@
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://clallamcowa.portal.civicclerk.com/event/4878/files/agenda/7752"/>
     <summary>Clallam County · 2026-12-29 10:00 (PT) · On the agenda: Contract amendment 1 with Clallam Public Defender for indigent public defense services; Agreement amendment 1 with Security Services Northwest for courthouse security services; Agreement with Just Appraised Inc., doing business as Alltus for programs to assist with senior exemption and deed processing</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:d3233fd75e60:agenda</id>
-    <title>Agenda posted: Commissioner's Work Session (2026-12-28 09:00)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://clallamcowa.portal.civicclerk.com/event/4824/files/agenda/7750"/>
-    <summary>Clallam County · 2026-12-28 09:00 (PT) · On the agenda: Contract renewal with Thomson Reuters for on-line research product Westlaw; Lease agreement with Olympic View Properties, Inc. for the Family Support Division Office; Agreement amendment 1 with Security Services Northwest for courthouse security services</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:5de9aad3f361:new</id>
-    <title>New meeting: Regular School Board Meeting (2026-12-28 17:30)</title>
-    <updated>2026-12-21T12:00:00Z</updated>
-    <link href="https://www.qvschools.org/"/>
-    <summary>Quillayute Valley School District · 2026-12-28 17:30 (PT) · Forks High School, 261 Spartan Ave, Forks, WA 98331, USA</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:59d8f30f2f8e:new</id>

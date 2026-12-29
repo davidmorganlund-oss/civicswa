@@ -4,8 +4,57 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-28T13:29:26-08:00</updated>
+  <updated>2026-12-29T10:48:31-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:8fdf5e78142f:new</id>
+    <title>New meeting: Finance Committee Meeting (2027-02-25 15:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://newcastlewa.gov/event/finance-committee-meeting-3/2027-02-25/"/>
+    <summary>City of Newcastle · 2027-02-25 15:00 (PT) · Newcastle City Hall, 12835 Newcastle Way, Newcastle, WA, 98056, United States</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3e6bebb72630:new</id>
+    <title>New meeting: Sister Cities Commission (2027-02-10 18:30)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://issaquah.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=21809"/>
+    <summary>City of Issaquah · 2027-02-10 18:30 (PT) · Steelhead Room, 235 1st Ave. SE, Issaquah</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:f9f643de9852:new</id>
+    <title>New meeting: Sister Cities Commission (2027-01-13 18:30)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://issaquah.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=21808"/>
+    <summary>City of Issaquah · 2027-01-13 18:30 (PT) · Steelhead Room, 235 1st Ave. SE, Issaquah</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ab9ba4b1e2ae:new</id>
+    <title>New meeting: 01/05/27 Planning Commission Meeting (2027-01-05 19:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://auburnwa.portal.civicclerk.com/event/2427/overview"/>
+    <summary>City of Auburn · 2027-01-05 19:00 (PT) · City Hall Council Chambers, 25 West Main Street, Auburn · On the agenda: Planning Commission Chair and Vice Chair Selection; Rules of Procedure Overview; Code Corrections &amp; Updates</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ab9ba4b1e2ae:agenda</id>
+    <title>Agenda posted: 01/05/27 Planning Commission Meeting (2027-01-05 19:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://auburnwa.portal.civicclerk.com/event/2427/files/agenda/7346"/>
+    <summary>City of Auburn · 2027-01-05 19:00 (PT) · City Hall Council Chambers, 25 West Main Street, Auburn · On the agenda: Planning Commission Chair and Vice Chair Selection; Rules of Procedure Overview; Code Corrections &amp; Updates</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:a23681ec66dc:new</id>
+    <title>New meeting: Transportation Benefit District Board Meeting (2027-01-05 18:30)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://newcastlewa.gov/event/transportation-benefit-district-board-meeting/"/>
+    <summary>City of Newcastle · 2027-01-05 18:30 (PT) · Newcastle City Hall, 12835 Newcastle Way, Newcastle, WA, 98056, United States</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:9c650071c15b:cancelled</id>
+    <title>Cancelled: Parks and Recreation Advisory Board Meeting (hybrid meeting) (2027-01-05 16:00)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.cityoflfp.gov/Calendar.aspx"/>
+    <summary>City of Lake Forest Park · 2027-01-05 16:00 (PT) · City Hall and via Zoom - 17425 Ballinger Way NE Lake Forest Park WA 98155</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:107389873d5d:new</id>
     <title>New meeting: Business &amp; Economic Development Partnership (2027-02-26 07:30)</title>
@@ -215,13 +264,6 @@
     <updated>2026-12-27T12:00:00Z</updated>
     <link href="https://clydehill.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=4458"/>
     <summary>City of Clyde Hill · 2027-02-25 18:00 (PT) · Hybrid</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:f61f306ed432:new</id>
-    <title>New meeting: Finance Committee Meeting (2027-02-25 16:00)</title>
-    <updated>2026-12-27T12:00:00Z</updated>
-    <link href="https://newcastlewa.gov/event/finance-committee-meeting-3/2027-02-25/"/>
-    <summary>City of Newcastle · 2027-02-25 16:00 (PT) · Newcastle City Hall, 12835 Newcastle Way, Newcastle, WA, 98056, United States</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:b01a1b88079c:new</id>
@@ -490,13 +532,6 @@
     <summary>Seattle Public Schools · 2027-01-04 18:30 (PT) · Sacajawea Elementary School</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:f66e3460036c:agenda</id>
-    <title>Agenda posted: Lodging Tax Committee Meeting (2026-12-28 15:00)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://desmoineswa.portal.civicclerk.com/event/6343/files/agenda/9339"/>
-    <summary>City of Des Moines · 2026-12-28 15:00 (PT) · Zoom · On the agenda: DISCUSS REVISIONS TO LODGING TAX APPLICATION AND PROCESS; NEXT MEETING DATE Set date for next meeting</summary>
-  </entry>
-  <entry>
     <id>tag:civicswa.org,2026:151d9807cef8:new</id>
     <title>New meeting: Cultural Commission Meeting (2027-02-08 17:30)</title>
     <updated>2026-12-23T12:00:00Z</updated>
@@ -546,13 +581,6 @@
     <summary>Seattle Public Schools · 2027-01-11 13:00 (PT) · Board Conference Room, John Stanford Center</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:f66e3460036c:new</id>
-    <title>New meeting: Lodging Tax Committee Meeting (2026-12-28 15:00)</title>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <link href="https://desmoineswa.portal.civicclerk.com/event/6343/overview"/>
-    <summary>City of Des Moines · 2026-12-28 15:00 (PT) · Zoom · On the agenda: DISCUSS REVISIONS TO LODGING TAX APPLICATION AND PROCESS; NEXT MEETING DATE Set date for next meeting</summary>
-  </entry>
-  <entry>
     <id>tag:civicswa.org,2026:17b784d9d59e:agenda</id>
     <title>Agenda posted: Parks &amp; Recreation Commission (2027-01-06 18:30)</title>
     <updated>2026-12-22T12:00:00Z</updated>
@@ -579,27 +607,6 @@
     <updated>2026-12-22T12:00:00Z</updated>
     <link href="https://kenmorewa.portal.civicclerk.com/event/1806/files/agenda/3271"/>
     <summary>City of Kenmore · 2027-01-05 19:00 (PT) · On the agenda: VIRTUAL PUBLIC COMMENT PRE-REGISTRATION PROCESS : To provide public comments virtually, please fill out the Virtual Public Comment Request…; Welcome new Planning Commissioners, Planning Commissioner Introductions, Orientation, Expectations and Norms; Election of Officers</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:4761b066e91c:new</id>
-    <title>New meeting: Land Use &amp; Planning Board (2026-12-28 18:00)</title>
-    <updated>2026-12-22T12:00:00Z</updated>
-    <link href="https://www.kentwa.gov/Home/Components/Calendar/Event/7267/"/>
-    <summary>City of Kent · 2026-12-28 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:4761b066e91c:cancelled</id>
-    <title>Cancelled: Land Use &amp; Planning Board (2026-12-28 18:00)</title>
-    <updated>2026-12-22T12:00:00Z</updated>
-    <link href="https://www.kentwa.gov/Home/Components/Calendar/Event/7267/"/>
-    <summary>City of Kent · 2026-12-28 18:00 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:3c368a29b81f:new</id>
-    <title>New meeting: Bicycle Advisory Board (2026-12-28 17:45)</title>
-    <updated>2026-12-22T12:00:00Z</updated>
-    <link href="https://www.kentwa.gov/Home/Components/Calendar/Event/7173/"/>
-    <summary>City of Kent · 2026-12-28 17:45 (PT)</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:ddbc01bba103:cancelled</id>

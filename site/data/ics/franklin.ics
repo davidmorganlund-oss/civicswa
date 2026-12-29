@@ -3,36 +3,8 @@ VERSION:2.0
 PRODID:-//CivicsWA//Public meetings//EN
 X-WR-CALNAME:CivicsWA Franklin County
 BEGIN:VEVENT
-UID:ae1b1f90761f@civicswa
-DTSTAMP:20261228T212926Z
-DTSTART:20261228T150000Z
-DTEND:20261228T160000Z
-SUMMARY:School Board Meeting (Star School District)
-LOCATION:See the district's board page
-URL:https://www.starbuck.k12.wa.us/
-END:VEVENT
-BEGIN:VEVENT
-UID:12c6e474789b@civicswa
-DTSTAMP:20261228T212926Z
-DTSTART:20261229T013000Z
-DTEND:20261229T023000Z
-SUMMARY:School Board Meeting (North Franklin School District)
-LOCATION:District Office\, 1100 W. Clark St\, Connell
-URL:https://www.nfsd.org/page/school-board
-END:VEVENT
-BEGIN:VEVENT
-UID:b337d2b62e82@civicswa
-DTSTAMP:20261228T212926Z
-DTSTART:20261229T030000Z
-DTEND:20261229T075900Z
-SUMMARY:City Council Regular Workshop (City of Pasco)
-LOCATION:Council Chambers is located in Pasco City Hall - 525 N. Third Ave.
-  Pasco WA 99301
-URL:https://www.pasco-wa.gov/Calendar.aspx
-END:VEVENT
-BEGIN:VEVENT
 UID:de06b6a9295a@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20261230T170000Z
 DTEND:20261230T210000Z
 SUMMARY:Board of County Commissioners Meeting (BoCC) (Franklin County)
@@ -40,8 +12,18 @@ LOCATION:Pasco WA 99301
 URL:https://www.franklincountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
+UID:71800d985bbf@civicswa
+DTSTAMP:20261229T184831Z
+DTSTART:20270105T030000Z
+DTEND:20270105T075900Z
+SUMMARY:City Council Regular Meeting (City of Pasco)
+LOCATION:Council Chambers is located in Pasco City Hall - 525 N. Third Ave.
+  Pasco WA 99301
+URL:https://www.pasco-wa.gov/Calendar.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:eb735009d88f@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270106T170000Z
 DTEND:20270106T210000Z
 SUMMARY:Board of County Commissioners Meeting (BoCC) (Franklin County)
@@ -50,7 +32,7 @@ URL:https://www.franklincountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:f261c01295ae@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270112T013000Z
 DTEND:20270112T023000Z
 SUMMARY:School Board Meeting (North Franklin School District)
@@ -58,8 +40,27 @@ LOCATION:District Office\, 1100 W. Clark St\, Connell
 URL:https://www.nfsd.org/page/school-board
 END:VEVENT
 BEGIN:VEVENT
+UID:6ef078f5de9f@civicswa
+DTSTAMP:20261229T184831Z
+DTSTART:20270112T020000Z
+DTEND:20270112T075900Z
+SUMMARY:Fireman's Pension Board (City of Pasco)
+LOCATION:525 N. Third Ave. Pasco WA 99301
+URL:https://www.pasco-wa.gov/Calendar.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:1cd139dd1491@civicswa
+DTSTAMP:20261229T184831Z
+DTSTART:20270112T030000Z
+DTEND:20270112T075900Z
+SUMMARY:City Council Regular Workshop (City of Pasco)
+LOCATION:Council Chambers is located in Pasco City Hall - 525 N. Third Ave.
+  Pasco WA 99301
+URL:https://www.pasco-wa.gov/Calendar.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:fb1651704a77@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270113T023000Z
 DTEND:20270113T033000Z
 SUMMARY:School Board Meeting (Pasco School District)
@@ -68,7 +69,7 @@ URL:https://www.psd1.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:d49ae6db24ae@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270113T170000Z
 DTEND:20270113T210000Z
 SUMMARY:Board of County Commissioners Meeting (BoCC) (Franklin County)
@@ -76,8 +77,28 @@ LOCATION:Pasco WA 99301
 URL:https://www.franklincountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
+UID:1b376d5d74fc@civicswa
+DTSTAMP:20261229T184831Z
+DTSTART:20270120T000000Z
+DTEND:20270120T075900Z
+SUMMARY:Pasco Public Facilities District Board Meeting (City of Pasco)
+LOCATION:Pasco City Hall in the Council Chambers - 5204 Rd 108 Pasco WA 993
+ 01
+URL:https://www.pasco-wa.gov/Calendar.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:0277d64ac39f@civicswa
+DTSTAMP:20261229T184831Z
+DTSTART:20270120T030000Z
+DTEND:20270120T075900Z
+SUMMARY:City Council Regular Meeting (City of Pasco)
+LOCATION:Council Chambers is located in Pasco City Hall - 525 N. Third Ave.
+  Pasco WA 99301
+URL:https://www.pasco-wa.gov/Calendar.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:f6149fa858d1@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270120T170000Z
 DTEND:20270120T210000Z
 SUMMARY:Board of County Commissioners Meeting (BoCC) (Franklin County)
@@ -86,7 +107,7 @@ URL:https://www.franklincountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:ae1a67507a68@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270125T150000Z
 DTEND:20270125T160000Z
 SUMMARY:School Board Meeting (Star School District)
@@ -95,7 +116,7 @@ URL:https://www.starbuck.k12.wa.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:894480436573@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270126T013000Z
 DTEND:20270126T023000Z
 SUMMARY:School Board Meeting (North Franklin School District)
@@ -103,8 +124,18 @@ LOCATION:District Office\, 1100 W. Clark St\, Connell
 URL:https://www.nfsd.org/page/school-board
 END:VEVENT
 BEGIN:VEVENT
+UID:a15f048669ea@civicswa
+DTSTAMP:20261229T184831Z
+DTSTART:20270126T030000Z
+DTEND:20270126T075900Z
+SUMMARY:City Council Regular Workshop (City of Pasco)
+LOCATION:Council Chambers is located in Pasco City Hall - 525 N. Third Ave.
+  Pasco WA 99301
+URL:https://www.pasco-wa.gov/Calendar.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:2c5ae78bb16e@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270127T023000Z
 DTEND:20270127T033000Z
 SUMMARY:School Board Meeting (Pasco School District)
@@ -113,7 +144,7 @@ URL:https://www.psd1.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:abc67aa82aff@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270127T170000Z
 DTEND:20270127T210000Z
 SUMMARY:Board of County Commissioners Meeting (BoCC) (Franklin County)
@@ -121,8 +152,18 @@ LOCATION:Pasco WA 99301
 URL:https://www.franklincountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
+UID:40890d529a2a@civicswa
+DTSTAMP:20261229T184831Z
+DTSTART:20270202T030000Z
+DTEND:20270202T075900Z
+SUMMARY:City Council Regular Meeting (City of Pasco)
+LOCATION:Council Chambers is located in Pasco City Hall - 525 N. Third Ave.
+  Pasco WA 99301
+URL:https://www.pasco-wa.gov/Calendar.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:30db297f14fe@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270203T170000Z
 DTEND:20270203T210000Z
 SUMMARY:Board of County Commissioners Meeting (BoCC) (Franklin County)
@@ -131,7 +172,7 @@ URL:https://www.franklincountywa.gov/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:aa3a7c1a7a28@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270209T013000Z
 DTEND:20270209T023000Z
 SUMMARY:School Board Meeting (North Franklin School District)
@@ -139,8 +180,18 @@ LOCATION:District Office\, 1100 W. Clark St\, Connell
 URL:https://www.nfsd.org/page/school-board
 END:VEVENT
 BEGIN:VEVENT
+UID:99f697bd36c4@civicswa
+DTSTAMP:20261229T184831Z
+DTSTART:20270209T030000Z
+DTEND:20270209T075900Z
+SUMMARY:City Council Regular Workshop (City of Pasco)
+LOCATION:Council Chambers is located in Pasco City Hall - 525 N. Third Ave.
+  Pasco WA 99301
+URL:https://www.pasco-wa.gov/Calendar.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:e3f7cfc7ad85@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270210T023000Z
 DTEND:20270210T033000Z
 SUMMARY:School Board Meeting (Pasco School District)
@@ -148,8 +199,28 @@ LOCATION:See the district's board page
 URL:https://www.psd1.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:59807764207e@civicswa
+DTSTAMP:20261229T184831Z
+DTSTART:20270217T000000Z
+DTEND:20270217T075900Z
+SUMMARY:Pasco Public Facilities District Board Meeting (City of Pasco)
+LOCATION:Pasco City Hall in the Council Chambers - 5204 Rd 108 Pasco WA 993
+ 01
+URL:https://www.pasco-wa.gov/Calendar.aspx
+END:VEVENT
+BEGIN:VEVENT
+UID:445ac1a596f4@civicswa
+DTSTAMP:20261229T184831Z
+DTSTART:20270217T030000Z
+DTEND:20270217T075900Z
+SUMMARY:City Council Regular Meeting (City of Pasco)
+LOCATION:Council Chambers is located in Pasco City Hall - 525 N. Third Ave.
+  Pasco WA 99301
+URL:https://www.pasco-wa.gov/Calendar.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:329b1974b648@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270222T150000Z
 DTEND:20270222T160000Z
 SUMMARY:School Board Meeting (Star School District)
@@ -158,7 +229,7 @@ URL:https://www.starbuck.k12.wa.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:004cee65287a@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270223T013000Z
 DTEND:20270223T023000Z
 SUMMARY:School Board Meeting (North Franklin School District)
@@ -166,8 +237,18 @@ LOCATION:District Office\, 1100 W. Clark St\, Connell
 URL:https://www.nfsd.org/page/school-board
 END:VEVENT
 BEGIN:VEVENT
+UID:e53d13c00ddb@civicswa
+DTSTAMP:20261229T184831Z
+DTSTART:20270223T030000Z
+DTEND:20270223T075900Z
+SUMMARY:City Council Regular Workshop (City of Pasco)
+LOCATION:Council Chambers is located in Pasco City Hall - 525 N. Third Ave.
+  Pasco WA 99301
+URL:https://www.pasco-wa.gov/Calendar.aspx
+END:VEVENT
+BEGIN:VEVENT
 UID:ba72ea02fe12@civicswa
-DTSTAMP:20261228T212926Z
+DTSTAMP:20261229T184831Z
 DTSTART:20270224T023000Z
 DTEND:20270224T033000Z
 SUMMARY:School Board Meeting (Pasco School District)

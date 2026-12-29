@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-28T13:29:26-08:00</updated>
+  <updated>2026-12-29T10:48:31-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:fdb70bad7223:new</id>
+    <title>New meeting: Special Meeting - Joint-County Commissioner Meeting (Yakima &amp; Benton) (2027-01-07)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter"/>
+    <summary>Yakima County · 2027-01-07 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:fdb70bad7223:agenda</id>
+    <title>Agenda posted: Special Meeting - Joint-County Commissioner Meeting (Yakima &amp; Benton) (2027-01-07)</title>
+    <updated>2026-12-29T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_01072027-2020"/>
+    <summary>Yakima County · 2027-01-07 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:506af841f0d7:new</id>
     <title>New meeting: Board of Yakima County Commissioners Work Session (2027-01-04)</title>
@@ -152,19 +166,5 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://toppenishwa.portal.civicclerk.com/event/1206/files/agenda/8363"/>
     <summary>City of Toppenish · 2027-01-04 17:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish · On the agenda: Planning Commission 2027 Topics; Digital Signatures Policy</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:1a5b62f29366:new</id>
-    <title>New meeting: City Council (2026-12-28 19:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/2293/overview"/>
-    <summary>City of Toppenish · 2026-12-28 19:00 (PT) · 21 West 1st Avenue, Toppenish</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:1a5b62f29366:cancelled</id>
-    <title>Cancelled: City Council (2026-12-28 19:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://toppenishwa.portal.civicclerk.com/event/2293/overview"/>
-    <summary>City of Toppenish · 2026-12-28 19:00 (PT) · 21 West 1st Avenue, Toppenish</summary>
   </entry>
 </feed>
