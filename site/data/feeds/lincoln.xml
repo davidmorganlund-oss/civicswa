@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-29T10:48:31-08:00</updated>
+  <updated>2026-12-30T10:26:11-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:f8804b896efa:new</id>
+    <title>New meeting: 6:30 School Board Meeting (2027-01-27 18:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.harringtonsd.org/"/>
+    <summary>Harrington School District · 2027-01-27 18:30 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:3919679910f0:new</id>
     <title>New meeting: School Board Meeting - Creston Library (2027-02-25 19:00)</title>

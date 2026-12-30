@@ -4,8 +4,57 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-29T10:48:31-08:00</updated>
+  <updated>2026-12-30T10:26:11-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:55222d4e192c:new</id>
+    <title>New meeting: City Council - Regular Meeting (2027-01-26 18:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://edmondswa.primegov.com/public/portal"/>
+    <summary>City of Edmonds · 2027-01-26 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3918665543fd:new</id>
+    <title>New meeting: City Council - Public Safety, Planning, Human Services, and Personnel (PSPHSP) Committee (2027-01-19 16:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://edmondswa.primegov.com/public/portal"/>
+    <summary>City of Edmonds · 2027-01-19 16:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:51634c3f3053:new</id>
+    <title>New meeting: City Council - Parks and Public Works (PPW) Committee (2027-01-19 15:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://edmondswa.primegov.com/public/portal"/>
+    <summary>City of Edmonds · 2027-01-19 15:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2d36193981f8:new</id>
+    <title>New meeting: City Council - Finance Committee (2027-01-19 13:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://edmondswa.primegov.com/public/portal"/>
+    <summary>City of Edmonds · 2027-01-19 13:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3f073ad64aab:new</id>
+    <title>New meeting: City Council - Study Session (2027-01-13 15:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://edmondswa.primegov.com/public/portal"/>
+    <summary>City of Edmonds · 2027-01-13 15:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:652db0d05a59:new</id>
+    <title>New meeting: City Council - Regular Meeting (2027-01-12 18:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://edmondswa.primegov.com/public/portal"/>
+    <summary>City of Edmonds · 2027-01-12 18:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:74956ad19202:agenda</id>
+    <title>Agenda posted: Public Works and Parks Committee Meeting (2027-01-04 17:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://stanwoodwa.portal.civicclerk.com/event/1006/files/agenda/10930"/>
+    <summary>City of Stanwood · 2027-01-04 17:30 (PT) · Wastewater Treatment Plant, 26729 98th Dr. NW, Stanwood · On the agenda: Twin City Mile Project Design: 102nd Avenue Final Design; Camano Street Vacation &amp; Property Acquisition; Parking and Loading Code Amendment</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:e9b37add488e:new</id>
     <title>New meeting: City Council Work Session (2027-02-22 18:00)</title>
@@ -147,13 +196,6 @@
     <summary>City of Marysville · 2027-02-22 19:00 (PT) · 501 Delta Avenue, Council Chambers 2nd Floor, Marysville</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:4bc7c7b68312:new</id>
-    <title>New meeting: School Board Meeting - Business Meeting (2027-02-22 18:00)</title>
-    <updated>2026-12-24T12:00:00Z</updated>
-    <link href="http://www.sultan.k12.wa.us/"/>
-    <summary>Sultan School District · 2027-02-22 18:00 (PT) · 32900 Cascade View Dr, Sultan, WA 98294, USA</summary>
-  </entry>
-  <entry>
     <id>tag:civicswa.org,2026:dcdc5244f0e7:new</id>
     <title>New meeting: 2026-27 Board Meetings (2027-02-22 18:00)</title>
     <updated>2026-12-24T12:00:00Z</updated>
@@ -166,6 +208,13 @@
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://www.arlingtonwa.gov/Calendar.aspx"/>
     <summary>City of Arlington · 2027-02-22 18:00 (PT) · Arlington WA 98223</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:6d8dadfb3c97:new</id>
+    <title>New meeting: School Board Meeting - Business Meeting (2027-02-22 18:00)</title>
+    <updated>2026-12-24T12:00:00Z</updated>
+    <link href="http://www.sultan.k12.wa.us/"/>
+    <summary>Sultan School District · 2027-02-22 18:00 (PT) · 32900 Cascade View Dr, Sultan, WA 98294, USA</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:09062897a273:new</id>

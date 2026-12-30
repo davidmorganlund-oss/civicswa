@@ -4,8 +4,71 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-29T10:48:31-08:00</updated>
+  <updated>2026-12-30T10:26:11-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:e3e91e30213d:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-15 18:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://kennewickwa.portal.civicclerk.com/event/2442/overview"/>
+    <summary>City of Kennewick · 2027-02-15 18:30 (PT) · Kennewick City Hall - Council Chambers - 210 W 6th Ave, Kennewick WA 99336</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:073fa3d4daa0:new</id>
+    <title>New meeting: Board Meeting (2027-02-11 18:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.bft.org/event/board-meeting-36/"/>
+    <summary>Ben Franklin Transit · 2027-02-11 18:00 (PT) · BFT Boardroom, 1000 Columbia Park Trail, Richland, WA, 99352, United States</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:845469b7254e:new</id>
+    <title>New meeting: Hearing Examiner Meeting (2027-02-08 18:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://kennewickwa.portal.civicclerk.com/event/2454/overview"/>
+    <summary>City of Kennewick · 2027-02-08 18:00 (PT) · Kennewick City Hall - Council Chambers - 210 W 6th Ave, Kennewick WA 99336</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:cc420ccdb90b:new</id>
+    <title>New meeting: Parks, Recreation and Open Space Advisory Committee (PROS) Meeting (2027-02-01 17:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://prosserwa.portal.civicclerk.com/event/416/overview"/>
+    <summary>City of Prosser · 2027-02-01 17:00 (PT) · Council Chambers, 620 Market Street, 1st Floor, Prosser</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:68fe1734955d:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-01-18 18:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://kennewickwa.portal.civicclerk.com/event/2441/overview"/>
+    <summary>City of Kennewick · 2027-01-18 18:30 (PT) · Kennewick City Hall - Council Chambers - 210 W 6th Ave, Kennewick WA 99336</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:08ab58104b04:new</id>
+    <title>New meeting: Hearing Examiner Meeting (2027-01-11 18:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://kennewickwa.portal.civicclerk.com/event/2453/overview"/>
+    <summary>City of Kennewick · 2027-01-11 18:00 (PT) · Kennewick City Hall - Council Chambers - 210 W 6th Ave, Kennewick WA 99336</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:7af385faf733:agenda</id>
+    <title>Agenda posted: Disability Board Meeting (2027-01-05 11:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://kennewickwa.portal.civicclerk.com/event/2389/files/agenda/3885"/>
+    <summary>City of Kennewick · 2027-01-05 11:30 (PT) · Kennewick City Hall 210 W 6th Avenue Cascade Conference Room Kennewick, WA 99336 · On the agenda: Travel Reimbursement Policy Updates</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:1ba4c8b591c5:agenda</id>
+    <title>Agenda posted: Planning Commission Meeting (2027-01-04 18:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://kennewickwa.portal.civicclerk.com/event/2373/files/agenda/3891"/>
+    <summary>City of Kennewick · 2027-01-04 18:30 (PT) · Kennewick City Hall - Council Chambers - 210 W 6th Ave, Kennewick WA 99336 · On the agenda: DCA-2026-0006 Code Amendments KMC 18.12</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b5808238b4b2:new</id>
+    <title>New meeting: Parks, Recreation and Open Space Advisory Committee (PROS) Meeting (2027-01-04 17:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://prosserwa.portal.civicclerk.com/event/415/overview"/>
+    <summary>City of Prosser · 2027-01-04 17:00 (PT) · Council Chambers, 620 Market Street, 1st Floor, Prosser</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:40285171ac26:new</id>
     <title>New meeting: City Council Regular Meeting (2027-02-23 18:00)</title>
@@ -173,13 +236,6 @@
     <updated>2026-12-23T12:00:00Z</updated>
     <link href="https://kennewickwa.portal.civicclerk.com/event/2415/overview"/>
     <summary>City of Kennewick · 2027-01-26 17:30 (PT) · 210 W 6th Avenue, Kennewick</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:b8495db6c9e7:agenda</id>
-    <title>Agenda posted: Board of Benton County Commissioners Meeting (2026-12-29 09:00)</title>
-    <updated>2026-12-23T12:00:00Z</updated>
-    <link href="https://bentoncowa.portal.civicclerk.com/event/1323/files/agenda/2106"/>
-    <summary>Benton County · 2026-12-29 09:00 (PT) · Prosser · On the agenda: Budget Adjustment to the 2025-2026 Accumulated Leave Fund - R. Miller; First Amendment to the Master Services and Purchasing Agreement with Axon Enterprise, Inc and Purchase of 2 Skydio F10 Fixed Wing Drones -…; Public Safety and Sales Tax Grant Contract with Boys and Girls Club of Benton &amp; Franklin Counties for Kennewick Clubhouse - K. DoValle</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:f78f1bbf3dbe:new</id>

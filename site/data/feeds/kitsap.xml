@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-29T10:48:31-08:00</updated>
+  <updated>2026-12-30T10:26:11-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:4bea10906482:new</id>
+    <title>New meeting: School Connections (2027-02-28 13:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=10012"/>
+    <summary>North Kitsap School District · 2027-02-28 13:30 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:750b6041d5d1:new</id>
     <title>New meeting: City Council Study Session (2027-02-24 17:00)</title>
@@ -21,13 +28,6 @@
     <summary>City of Bainbridge Island · 2027-02-25 18:00 (PT) · City Hall Council Chambers, 280 Madison Ave N, Bainbridge Island</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:b4fa44027ce7:new</id>
-    <title>New meeting: Regular Commission Meeting (2027-02-24 18:30)</title>
-    <updated>2026-12-26T12:00:00Z</updated>
-    <link href="https://portofkingston.org/event/regular-commission-meeting-7/"/>
-    <summary>Port of Kingston · 2027-02-24 18:30 (PT) · Village Green Community Center, 26159 Dulay Road NE, Kingston</summary>
-  </entry>
-  <entry>
     <id>tag:civicswa.org,2026:cfd7cdd840ea:new</id>
     <title>New meeting: Regular Session of the School Board (2027-02-24 17:00)</title>
     <updated>2026-12-26T12:00:00Z</updated>
@@ -40,13 +40,6 @@
     <updated>2026-12-26T12:00:00Z</updated>
     <link href="https://bainbridgeislandwa.portal.civicclerk.com/event/7760/overview"/>
     <summary>City of Bainbridge Island · 2027-02-24 16:00 (PT) · 280 Madison Ave N, Bainbridge Island</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:b8795b9856ac:new</id>
-    <title>New meeting: Regular Commission Meeting (2027-01-27 18:30)</title>
-    <updated>2026-12-26T12:00:00Z</updated>
-    <link href="https://portofkingston.org/event/regular-commission-meeting-6/"/>
-    <summary>Port of Kingston · 2027-01-27 18:30 (PT) · Village Green Community Center, 26159 Dulay Road NE, Kingston</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:4af3855810c2:new</id>

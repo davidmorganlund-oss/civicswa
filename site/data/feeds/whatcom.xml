@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-29T10:48:31-08:00</updated>
+  <updated>2026-12-30T10:26:11-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:df7f317d8ddb:agenda</id>
+    <title>Agenda posted: Public Works Committee (2027-01-06 16:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://lyndenwa.portal.civicclerk.com/event/810/files/agenda/1838"/>
+    <summary>City of Lynden · 2027-01-06 16:00 (PT) · City Hall, 300 4th Street, Lynden · On the agenda: Review Bids and Recommend Award for 10th and Judson Project Construction; Review Amendment for Managed Aquifer Recharge Project #2020-09; Surface Transportation Block Grant 2027 Application</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:0d902b5e6820:cancelled</id>
     <title>Cancelled: Community Development Advisory Board (CDAB) Meeting (2027-02-11 18:00)</title>

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T10:50:18-08:00",
+ "generated": "2026-12-30T10:27:30-08:00",
  "house": [],
  "comments": [
   {
@@ -681,6 +681,21 @@
    "docket": "SSA-2025-0816"
   },
   {
+   "id": "2026-26453",
+   "title": "Securing the United States Bulk-Power System",
+   "topic": "energy",
+   "agencies": [
+    "Energy Department"
+   ],
+   "abstract": "Pursuant to the Executive order of August 26, 2026, Declaring a National Emergency to Secure the United States Bulk-Power System, the U.S. Department of Energy (DOE or the Department) proposes procedures to identify and review certain transactions involving foreign-produced bulk-power system electric equipment, including foreign-produced associated articles that directly perform or materially govern the protection, control, configuration, remote access, updating, safety, availability, restoration, or recovery functions of identifiable bulk- power system electric equipment, and, where warranted",
+   "closes": "2027-03-01",
+   "published": "2026-12-29",
+   "comment_url": "http://www.regulations.gov/commenton/DOE-HQ-2026-1123-0195",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system",
+   "significant": false,
+   "docket": "DOE-HQ-2026-1123"
+  },
+  {
    "id": "2026-22273",
    "title": "Infant Formula Nutrient Requirements",
    "topic": "health",
@@ -695,6 +710,21 @@
    "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22273/infant-formula-nutrient-requirements",
    "significant": false,
    "docket": "FDA-2026-N-10832"
+  },
+  {
+   "id": "2026-26490",
+   "title": "Assistance to States for the Education of Children With Disabilities",
+   "topic": "education",
+   "agencies": [
+    "Education Department"
+   ],
+   "abstract": "The Secretary of Education proposes to rescind the significant disproportionality regulations in a portion of title 34 of the Code of Federal Regulations (CFR). The Department proposes to rescind these regulations to remove the federal methodological mandate and related requirements adopted in 2016, reduce administrative and fiscal burdens on States and LEAs, and restore State flexibility to select reasonable, data-based methodologies for making meaningful significant disproportionality determinations under IDEA section 618(d), while leaving the statute's data-collection, examination, remedial",
+   "closes": "2027-03-15",
+   "published": "2026-12-29",
+   "comment_url": "http://www.regulations.gov/commenton/ED-2026-OSERS-3763-0001",
+   "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26490/assistance-to-states-for-the-education-of-children-with-disabilities",
+   "significant": false,
+   "docket": "ED-2026-OSERS-3763"
   },
   {
    "id": "2026-25972",

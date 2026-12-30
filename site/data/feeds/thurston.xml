@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-29T10:48:31-08:00</updated>
+  <updated>2026-12-30T10:26:11-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:e701021c05a2:new</id>
+    <title>New meeting: City Council (2027-01-05 19:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.ci.tumwater.wa.us/Home/Components/Calendar/Event/9920/"/>
+    <summary>City of Tumwater · 2027-01-05 19:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:9cef3e57afde:new</id>
     <title>New meeting: State Civic Engagement Drop-In (2027-02-26 16:00)</title>

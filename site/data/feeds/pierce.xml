@@ -4,14 +4,63 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-29T10:48:31-08:00</updated>
+  <updated>2026-12-30T10:26:11-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:cdc7c9b59e6a:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-02-01 18:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.cityofbuckley.com/Calendar.aspx"/>
+    <summary>City of Buckley · 2027-02-01 18:00 (PT) · 811 Main Street Buckley WA 98321</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:fb1877dd8c87:cancelled</id>
+    <title>Cancelled: City Council Study Session Canceled (2027-01-11 18:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.miltonwa.gov/Calendar.aspx"/>
+    <summary>City of Milton · 2027-01-11 18:00 (PT) · City Hall-Council Chambers - 1000 Laurel Street Building E Milton WA 98354</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:37b170e54f85:cancelled</id>
+    <title>Cancelled: Civil Service Commission Meeting (2027-01-11 15:30)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://bonneylakewa.portal.civicclerk.com/event/1266/overview"/>
+    <summary>City of Bonney Lake · 2027-01-11 15:30 (PT) · 9002 Main St. E., Bonney Lake</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:41d3495c4c7e:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-01-04 18:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.cityofbuckley.com/Calendar.aspx"/>
+    <summary>City of Buckley · 2027-01-04 18:00 (PT) · 811 Main Street Buckley WA 98321</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ff94921971f7:new</id>
+    <title>New meeting: Park &amp; Recreation Commission Meeting (2027-01-04 18:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.dupontwa.gov/Calendar.aspx"/>
+    <summary>City of DuPont · 2027-01-04 18:00 (PT) · DuPont WA 98327</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ff94921971f7:cancelled</id>
+    <title>Cancelled: Park &amp; Recreation Commission Meeting (2027-01-04 18:00)</title>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <link href="https://www.dupontwa.gov/Calendar.aspx"/>
+    <summary>City of DuPont · 2027-01-04 18:00 (PT) · DuPont WA 98327</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:0557643f6c12:new</id>
     <title>New meeting: City Council Retreat (2027-01-08 09:00)</title>
     <updated>2026-12-28T12:00:00Z</updated>
     <link href="https://gigharborwa.portal.civicclerk.com/event/915/overview"/>
     <summary>City of Gig Harbor · 2027-01-08 09:00 (PT) · 3510 Grandview St, Gig Harbor</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b6312c30771e:new</id>
+    <title>New meeting: Community Transportation Advisory Group Meeting (2027-02-25 17:30)</title>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <link href="https://piercetransit.org/event/ctag/2027-02-25/"/>
+    <summary>Pierce Transit · 2027-02-25 17:30 (PT) · Pierce Transit Training Center, 3720 96th St. SW, Lakewood</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:c802280b0785:new</id>
@@ -236,5 +285,26 @@
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://sumnerwa.portal.civicclerk.com/event/2121/overview"/>
     <summary>City of Sumner · 2027-02-17 11:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:fc7aa74b29fd:new</id>
+    <title>New meeting: Board of Commissioners Meeting (2027-02-08 16:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://piercetransit.org/event/board-of-commissioners/2027-02-08/"/>
+    <summary>Pierce Transit · 2027-02-08 16:00 (PT) · Pierce Transit Training Center, 3720 96th St. SW, Lakewood</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3d5642b14bb4:new</id>
+    <title>New meeting: Community Transportation Advisory Group Meeting (2027-01-28 17:30)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://piercetransit.org/event/ctag/2027-01-28/"/>
+    <summary>Pierce Transit · 2027-01-28 17:30 (PT) · Pierce Transit Training Center, 3720 96th St. SW, Lakewood</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:7f0673b51b67:new</id>
+    <title>New meeting: Board of Commissioners Meeting (2027-01-11 16:00)</title>
+    <updated>2026-12-18T12:00:00Z</updated>
+    <link href="https://piercetransit.org/event/board-of-commissioners/2027-01-11/"/>
+    <summary>Pierce Transit · 2027-01-11 16:00 (PT) · Pierce Transit Training Center, 3720 96th St. SW, Lakewood</summary>
   </entry>
 </feed>
