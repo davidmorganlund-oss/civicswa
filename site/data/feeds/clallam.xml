@@ -4,8 +4,57 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-30T10:26:11-08:00</updated>
+  <updated>2026-12-31T10:42:10-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:274104044e43:new</id>
+    <title>New meeting: Board Meeting (2027-03-01 17:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.sequimschools.org/"/>
+    <summary>Sequim School District · 2027-03-01 17:00 (PT) · 503 N Sequim Ave, Sequim, WA 98382, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:67603bfede05:new</id>
+    <title>New meeting: Heritage Advisory Board Meeting (2027-03-01 16:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/5048/overview"/>
+    <summary>Clallam County · 2027-03-01 16:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ece88f41c298:new</id>
+    <title>New meeting: Lodging Tax Advisory Committee (LTAC) (2027-03-01 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://sequimwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=393"/>
+    <summary>City of Sequim · 2027-03-01 09:00 (PT) · Burkett Community Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3b78eaeb036c:new</id>
+    <title>New meeting: Commissioner's Work Session (2027-03-01 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/4833/overview"/>
+    <summary>Clallam County · 2027-03-01 09:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:e89f4284e2a4:new</id>
+    <title>New meeting: City Council Meeting (2027-01-05 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.cityofpa.us/Calendar.aspx"/>
+    <summary>City of Port Angeles · 2027-01-05 18:00 (PT) · City Council Chambers - 321 E. 5th St. Port Angeles WA 98362</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:d08437877b01:agenda</id>
+    <title>Agenda posted: Commissioner's Board Meeting (2027-01-05 10:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/4879/files/agenda/7763"/>
+    <summary>Clallam County · 2027-01-05 10:00 (PT) · On the agenda: Selection of Chair and Vice Chair for 2027; Agreement with Port Angeles Youth Basketball for 2027 Hotel/Motel Tax Funds; Agreement with Hurricane Ridge Winter Sports Education Foundation for 2027 Hotel/Motel Tax Funds</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b07ef8d6526b:agenda</id>
+    <title>Agenda posted: Commissioner's Work Session (2027-01-04 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/4825/files/agenda/7759"/>
+    <summary>Clallam County · 2027-01-04 09:00 (PT) · On the agenda: Contract amendment 3 with Washington State Administrative Office of the Courts for payment of document conversion with Tyler Technologies; Commercial sublease agreement with North Olympic Peninsula Resource Conservation and Development Council and Clallam County for Recompete…; Open County position review</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:eeccc16252fc:agenda</id>
     <title>Agenda posted: Planning Commission Meeting (2027-01-06 18:00)</title>
@@ -109,6 +158,6 @@
     <title>Agenda posted: Lodging Tax Advisory Committee Meeting (2027-01-14 14:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://clallamcowa.portal.civicclerk.com/event/4975/files/agenda/7745"/>
-    <summary>Clallam County · 2027-01-14 14:00 (PT)</summary>
+    <summary>Clallam County · 2027-01-14 14:00 (PT) · On the agenda: City of Port Angeles, Sequim, Forks, and Jefferson County Lodging Tax Funding 2027 allocations discussion; Strategic Plan update – Marsha Massey OPVB; Clallam LTAC discussion and notice to call for 2027 Hotel/Motel Funding applications (2nd call)</summary>
   </entry>
 </feed>

@@ -4,7 +4,7 @@ PRODID:-//CivicsWA//Public meetings//EN
 X-WR-CALNAME:CivicsWA Thurston County
 BEGIN:VEVENT
 UID:10cd7d7ae0e3@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270105T023000Z
 DTEND:20270105T040000Z
 SUMMARY:Pizza and Politics: Preparing to Engage in the 2027 Legislative Ses
@@ -14,7 +14,7 @@ URL:https://timberland.bibliocommons.com/events/6b0f55ff6aa6bd003a31cbee
 END:VEVENT
 BEGIN:VEVENT
 UID:071877004180@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270106T003000Z
 DTEND:20270106T013000Z
 SUMMARY:City Council Informational Dinner Meeting (City of Lacey)
@@ -23,7 +23,7 @@ URL:https://laceywa.portal.civicclerk.com/event/1588/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:414794392dae@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:City Council Meeting (City of Lacey)
@@ -32,7 +32,7 @@ URL:https://laceywa.portal.civicclerk.com/event/1570/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:abf890dc9c84@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270106T020000Z
 DTEND:20270106T030000Z
 SUMMARY:City Council study session (City of Yelm)
@@ -41,7 +41,7 @@ URL:https://yelmwa.gov/government/city_council/agendas_minutes.php
 END:VEVENT
 BEGIN:VEVENT
 UID:e701021c05a2@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270106T030000Z
 DTEND:20270106T060000Z
 SUMMARY:City Council (City of Tumwater)
@@ -50,7 +50,7 @@ URL:https://www.ci.tumwater.wa.us/Home/Components/Calendar/Event/9920/
 END:VEVENT
 BEGIN:VEVENT
 UID:3e1b1a569689@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270106T170000Z
 DTEND:20270106T180000Z
 SUMMARY:Site Plan Review Committee (City of Olympia)
@@ -59,37 +59,49 @@ URL:https://olympia.legistar.com/MeetingDetail.aspx?LEGID=7318&GID=218&G=19
  510D34-31FB-48B8-9C02-4D026953451C
 END:VEVENT
 BEGIN:VEVENT
+UID:e433f63427ca@civicswa
+DTSTAMP:20261231T184210Z
+DTSTART:20270107T000000Z
+DTEND:20270107T010000Z
+SUMMARY:Public Health and Safety Committee (City of Tumwater)
+LOCATION:
+URL:https://www.ci.tumwater.wa.us/Home/Components/Calendar/Event/10458/
+END:VEVENT
+BEGIN:VEVENT
 UID:4247b74ce61f@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270107T013000Z
 DTEND:20270107T023000Z
-SUMMARY:Parks\, Culture and Recreation Board Meeting (City of Lacey)
-LOCATION:Lacey City Hall Council Chambers
+SUMMARY:CANCELLED: Parks\, Culture and Recreation Board Meeting Cancelled (
+ City of Lacey)
+LOCATION:
 URL:https://laceywa.portal.civicclerk.com/event/1435/overview
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:c9a7b7ea11f1@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270107T013000Z
 DTEND:20270107T023000Z
 SUMMARY:Commission Meeting (Port of Olympia)
 LOCATION:
 URL:https://portolympia.com/events/https-portolympia-com-wp-content-public-
  archives-commission-commission-agendas-2027-01-06-2027%20commission%20meet
- ing%20packet-pdf_t1798653129/
+ ing%20packet-pdf_t1798655786/
 END:VEVENT
 BEGIN:VEVENT
 UID:5ad94b53d540@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270108T013000Z
 DTEND:20270108T023000Z
-SUMMARY:Human Services Commission (City of Lacey)
+SUMMARY:CANCELLED: Human Services Commission Cancelled (City of Lacey)
 LOCATION:
 URL:https://laceywa.portal.civicclerk.com/event/1531/overview
+STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:c8ff9dadf25b@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270113T000000Z
 DTEND:20270113T010000Z
 SUMMARY:Friends of the Yelm Library Meeting (Timberland Regional Library)
@@ -98,7 +110,7 @@ URL:https://timberland.bibliocommons.com/events/6b19bf6787ef202568062306
 END:VEVENT
 BEGIN:VEVENT
 UID:0258e01345d8@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270113T003000Z
 DTEND:20270113T013000Z
 SUMMARY:TRL Board of Trustees - Policy Committee (Timberland Regional Libra
@@ -108,7 +120,7 @@ URL:https://timberland.bibliocommons.com/events/6b243d06a2cc91003a572987
 END:VEVENT
 BEGIN:VEVENT
 UID:33f56e290b1a@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270113T010000Z
 DTEND:20270113T075900Z
 SUMMARY:City Council Meeting (City of Rainier)
@@ -117,7 +129,7 @@ URL:https://www.cityofrainierwa.org/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:f68935c770dc@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:City Council Worksession (City of Lacey)
@@ -126,7 +138,7 @@ URL:https://laceywa.portal.civicclerk.com/event/1383/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:085d21f6c639@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270113T020000Z
 DTEND:20270113T030000Z
 SUMMARY:City Council meeting (City of Yelm)
@@ -135,7 +147,7 @@ URL:https://yelmwa.gov/government/city_council/agendas_minutes.php
 END:VEVENT
 BEGIN:VEVENT
 UID:e1e26aacbb79@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270113T020000Z
 DTEND:20270113T040000Z
 SUMMARY:Board Meeting @ Timberline High School (North Thurston Public Schoo
@@ -145,7 +157,7 @@ URL:https://www.ntps.org/about/school-board/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:14fab5f804fd@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270113T023000Z
 DTEND:20270113T033000Z
 SUMMARY:City Council meeting (City of Tenino)
@@ -154,7 +166,7 @@ URL:https://www.cityoftenino.us/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:e09d2d93c344@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270113T030000Z
 DTEND:20270113T040000Z
 SUMMARY:Town Council meeting (Town of Bucoda)
@@ -163,7 +175,7 @@ URL:https://bucoda.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:4721fc909a62@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270113T200000Z
 DTEND:20270113T210000Z
 SUMMARY:Regular Meeting (Capital Region ESD 113)
@@ -173,7 +185,7 @@ URL:https://esd113.community.diligentoneplatform.com/Portal/MeetingInformat
 END:VEVENT
 BEGIN:VEVENT
 UID:bc95a829e3f3@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270113T203000Z
 DTEND:20270113T223000Z
 SUMMARY:Friends of the Lacey Library Meeting (Timberland Regional Library)
@@ -182,7 +194,7 @@ URL:https://timberland.bibliocommons.com/events/6adb99a09d27a0004552e1d3
 END:VEVENT
 BEGIN:VEVENT
 UID:d6df20f2e10c@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270114T013000Z
 DTEND:20270114T040000Z
 SUMMARY:Special Board Meeting: District 1 Vacancy Interviews (North Thursto
@@ -192,16 +204,16 @@ URL:https://www.ntps.org/about/school-board/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:1a5f51464bbb@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:Planning Commission Meeting (City of Lacey)
-LOCATION:Lacey City Hall Council Chambers
+LOCATION:Lacey City Hall
 URL:https://laceywa.portal.civicclerk.com/event/1487/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:50ed652dc4ca@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270114T020000Z
 DTEND:20270114T030000Z
 SUMMARY:School Board Study Session (Griffin School District)
@@ -210,7 +222,7 @@ URL:https://www.griffinschool.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:b71376dbca6b@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270114T023000Z
 DTEND:20270114T033000Z
 SUMMARY:Board Work Session (Rochester School District)
@@ -220,16 +232,16 @@ URL:https://www.rochester.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:64b907fefbcf@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270114T201500Z
 DTEND:20270114T211500Z
 SUMMARY:LEOFF-1 Disability Board (City of Lacey)
-LOCATION:Lacey City Hall Council Chambers
+LOCATION:Lacey City Hall
 URL:https://laceywa.portal.civicclerk.com/event/1741/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:386091786614@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:School Board Work Session (Tumwater School District)
@@ -239,7 +251,7 @@ URL:https://tumwaterk12.community.diligentoneplatform.com/Portal/MeetingInf
 END:VEVENT
 BEGIN:VEVENT
 UID:33e341556c0a@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270115T020000Z
 DTEND:20270115T030000Z
 SUMMARY:School Board Meeting (Yelm Community Schools)
@@ -248,7 +260,7 @@ URL:https://www.ycs.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:b255713bef00@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270115T023000Z
 DTEND:20270115T033000Z
 SUMMARY:School Board Regular Meeting (Olympia School District)
@@ -258,7 +270,7 @@ URL:https://www.osd.wednet.edu/board-meeting-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:a99df36f4571@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270120T000000Z
 DTEND:20270120T010000Z
 SUMMARY:Port of Olympia Community Advisory Committee Meeting (Port of Olymp
@@ -270,7 +282,7 @@ URL:https://portolympia.com/events/january-19-2027-port-of-olympia-communit
 END:VEVENT
 BEGIN:VEVENT
 UID:80ec4d060b64@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270120T010000Z
 DTEND:20270120T075900Z
 SUMMARY:Planning Commission Meeting (City of Rainier)
@@ -279,7 +291,7 @@ URL:https://www.cityofrainierwa.org/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:c302476ebe5f@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270120T020000Z
 DTEND:20270120T030000Z
 SUMMARY:City Council Meeting (City of Lacey)
@@ -288,7 +300,7 @@ URL:https://laceywa.portal.civicclerk.com/event/1396/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:230f301fb45a@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270121T013000Z
 DTEND:20270121T023000Z
 SUMMARY:Commission Work Session (Port of Olympia)
@@ -299,16 +311,16 @@ URL:https://portolympia.com/events/https-portolympia-com-wp-content-uploads
 END:VEVENT
 BEGIN:VEVENT
 UID:3fba5a797f55@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270121T020000Z
 DTEND:20270121T030000Z
 SUMMARY:Historical Commission Meeting (City of Lacey)
-LOCATION:Lacey City Hall Council Chambers
+LOCATION:Lacey City Hall
 URL:https://laceywa.portal.civicclerk.com/event/1461/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ea14499cca4e@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270121T020000Z
 DTEND:20270121T030000Z
 SUMMARY:RSD Board Meeting (Rainier School District)
@@ -318,7 +330,7 @@ URL:https://www.rainier.education/
 END:VEVENT
 BEGIN:VEVENT
 UID:29c1dcfd7ca7@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270122T013000Z
 DTEND:20270122T023000Z
 SUMMARY:Library Board (City of Lacey)
@@ -327,7 +339,7 @@ URL:https://laceywa.portal.civicclerk.com/event/1742/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:a9cffd235db1@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270123T000000Z
 DTEND:20270123T013000Z
 SUMMARY:State Civic Engagement Drop-In (Timberland Regional Library)
@@ -336,16 +348,16 @@ URL:https://timberland.bibliocommons.com/events/6b12f1db14ad16002cb86f39
 END:VEVENT
 BEGIN:VEVENT
 UID:d0790a71e1b9@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270126T013000Z
 DTEND:20270126T023000Z
 SUMMARY:Commission on Equity Meeting (City of Lacey)
-LOCATION:Lacey City Hall Council Chambers
+LOCATION:Lacey City Hall
 URL:https://laceywa.portal.civicclerk.com/event/1422/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:e9efcec2d812@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270126T023000Z
 DTEND:20270126T033000Z
 SUMMARY:School Board Regular Meeting (Tenino School District)
@@ -355,7 +367,7 @@ URL:https://go.boarddocs.com/wa/tenino/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:f3e2c0929e98@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270127T020000Z
 DTEND:20270127T030000Z
 SUMMARY:City Council Worksession (City of Lacey)
@@ -364,7 +376,7 @@ URL:https://laceywa.portal.civicclerk.com/event/1409/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:cce3d5665204@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270127T020000Z
 DTEND:20270127T030000Z
 SUMMARY:City Council meeting (City of Yelm)
@@ -373,7 +385,7 @@ URL:https://yelmwa.gov/government/city_council/agendas_minutes.php
 END:VEVENT
 BEGIN:VEVENT
 UID:1c2713f96c92@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270127T023000Z
 DTEND:20270127T033000Z
 SUMMARY:City Council meeting (City of Tenino)
@@ -382,7 +394,7 @@ URL:https://www.cityoftenino.us/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:afa83f59336a@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270128T013000Z
 DTEND:20270128T033000Z
 SUMMARY:TRL Board of Trustees Meeting (Timberland Regional Library)
@@ -390,17 +402,17 @@ LOCATION:TRL Headquarters\, 415 Tumwater Boulevard SW\, Tumwater
 URL:https://timberland.bibliocommons.com/events/6b243ec0821b6e002c13225a
 END:VEVENT
 BEGIN:VEVENT
-UID:d23a2a8ac533@civicswa
-DTSTAMP:20261230T182611Z
+UID:e4a8a0aea230@civicswa
+DTSTAMP:20261231T184210Z
 DTSTART:20270128T020000Z
 DTEND:20270128T030000Z
 SUMMARY:Planning Commission Meeting (City of Lacey)
-LOCATION:Lacey City Hall Council Chambers
-URL:https://laceywa.portal.civicclerk.com/event/1500/overview
+LOCATION:Lacey City Hall
+URL:https://laceywa.portal.civicclerk.com/event/1783/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:be399db92f9f@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270128T020000Z
 DTEND:20270128T030000Z
 SUMMARY:School Board Meeting (Griffin School District)
@@ -409,7 +421,7 @@ URL:https://www.griffinschool.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:2f7303ac13e1@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270128T020000Z
 DTEND:20270128T040000Z
 SUMMARY:Special Board Meeting with Nisqually Tribal Council (North Thurston
@@ -419,7 +431,7 @@ URL:https://www.ntps.org/about/school-board/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:c850e5744e58@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270128T023000Z
 DTEND:20270128T043000Z
 SUMMARY:School Board Business Meeting (Rochester School District)
@@ -429,7 +441,7 @@ URL:https://www.rochester.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:5da4e3491f94@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270129T020000Z
 DTEND:20270129T030000Z
 SUMMARY:School Board Meeting (Yelm Community Schools)
@@ -438,7 +450,7 @@ URL:https://www.ycs.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:f9754546b13c@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270129T023000Z
 DTEND:20270129T033000Z
 SUMMARY:School Board Regular Meeting (Olympia School District)
@@ -448,16 +460,16 @@ URL:https://www.osd.wednet.edu/board-meeting-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:e1aad0e3743d@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270201T200000Z
 DTEND:20270201T210000Z
 SUMMARY:Civil Service Commission Meeting (City of Lacey)
-LOCATION:Lacey City Hall Council Chambers
+LOCATION:Lacey City Hall
 URL:https://laceywa.portal.civicclerk.com/event/1641/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:4c38829fb356@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270203T003000Z
 DTEND:20270203T013000Z
 SUMMARY:City Council Informational Dinner Meeting (City of Lacey)
@@ -466,7 +478,7 @@ URL:https://laceywa.portal.civicclerk.com/event/1723/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:d4a7e238b7dd@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:City Council Meeting (City of Lacey)
@@ -475,7 +487,7 @@ URL:https://laceywa.portal.civicclerk.com/event/1571/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:0df7a101d79e@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270203T020000Z
 DTEND:20270203T030000Z
 SUMMARY:City Council study session (City of Yelm)
@@ -483,17 +495,17 @@ LOCATION:Yelm City Hall\, 106 2nd St. SE\, Yelm
 URL:https://yelmwa.gov/government/city_council/agendas_minutes.php
 END:VEVENT
 BEGIN:VEVENT
-UID:0a390507d533@civicswa
-DTSTAMP:20261230T182611Z
+UID:94e0e6948e71@civicswa
+DTSTAMP:20261231T184210Z
 DTSTART:20270204T013000Z
 DTEND:20270204T023000Z
 SUMMARY:Parks\, Culture and Recreation Board Meeting (City of Lacey)
-LOCATION:Lacey City Hall Council Chambers
-URL:https://laceywa.portal.civicclerk.com/event/1629/overview
+LOCATION:Lacey City Hall
+URL:https://laceywa.portal.civicclerk.com/event/1796/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:0b5a5c48a1ec@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270204T013000Z
 DTEND:20270204T023000Z
 SUMMARY:Commission Meeting (Port of Olympia)
@@ -502,26 +514,26 @@ URL:https://portolympia.com/events/december-14-2026-commission-meeting-400-
  pm-753-944/
 END:VEVENT
 BEGIN:VEVENT
-UID:ab0b5c2ac430@civicswa
-DTSTAMP:20261230T182611Z
+UID:c471ea710bce@civicswa
+DTSTAMP:20261231T184210Z
 DTSTART:20270205T013000Z
 DTEND:20270205T023000Z
 SUMMARY:Human Services Commission (City of Lacey)
-LOCATION:Lacey City Hall Council Chambers
-URL:https://laceywa.portal.civicclerk.com/event/1710/overview
+LOCATION:Lacey City Hall
+URL:https://laceywa.portal.civicclerk.com/event/1809/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:39b9dbe9e1d3@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270209T013000Z
 DTEND:20270209T023000Z
 SUMMARY:Joint Animal Services Commission (City of Lacey)
-LOCATION:Lacey City Hall Council Chambers
+LOCATION:Lacey City Hall
 URL:https://laceywa.portal.civicclerk.com/event/1697/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:5d7814c600f0@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270210T000000Z
 DTEND:20270210T010000Z
 SUMMARY:Friends of the Yelm Library Meeting (Timberland Regional Library)
@@ -530,7 +542,7 @@ URL:https://timberland.bibliocommons.com/events/6b19bf6787ef202568062307
 END:VEVENT
 BEGIN:VEVENT
 UID:56e47a57c47a@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270210T003000Z
 DTEND:20270210T013000Z
 SUMMARY:TRL Board of Trustees - Facilities Committee (Timberland Regional L
@@ -540,7 +552,7 @@ URL:https://timberland.bibliocommons.com/events/6b243d5a821b6e002c132226
 END:VEVENT
 BEGIN:VEVENT
 UID:f6f914e49f05@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270210T010000Z
 DTEND:20270210T075900Z
 SUMMARY:City Council Meeting (City of Rainier)
@@ -549,7 +561,7 @@ URL:https://www.cityofrainierwa.org/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:5516f51ddf30@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270210T020000Z
 DTEND:20270210T030000Z
 SUMMARY:City Council Worksession (City of Lacey)
@@ -558,7 +570,7 @@ URL:https://laceywa.portal.civicclerk.com/event/1603/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ffcebbb26d45@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270210T020000Z
 DTEND:20270210T030000Z
 SUMMARY:City Council meeting (City of Yelm)
@@ -567,7 +579,7 @@ URL:https://yelmwa.gov/government/city_council/agendas_minutes.php
 END:VEVENT
 BEGIN:VEVENT
 UID:5d554600278f@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270210T020000Z
 DTEND:20270210T040000Z
 SUMMARY:Community Conversation (North Thurston Public Schools)
@@ -576,7 +588,7 @@ URL:https://www.ntps.org/about/school-board/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:aead3e93fd63@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270210T023000Z
 DTEND:20270210T033000Z
 SUMMARY:City Council meeting (City of Tenino)
@@ -585,7 +597,7 @@ URL:https://www.cityoftenino.us/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:8a268bc0c5bd@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270210T030000Z
 DTEND:20270210T040000Z
 SUMMARY:Town Council meeting (Town of Bucoda)
@@ -594,7 +606,7 @@ URL:https://bucoda.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:0e414d3800d4@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270210T200000Z
 DTEND:20270210T210000Z
 SUMMARY:Regular Meeting (Capital Region ESD 113)
@@ -603,17 +615,17 @@ URL:https://esd113.community.diligentoneplatform.com/Portal/MeetingInformat
  ion.aspx?Org=Cal&Id=71
 END:VEVENT
 BEGIN:VEVENT
-UID:727b256a9fbb@civicswa
-DTSTAMP:20261230T182611Z
+UID:940f8bc5a9f5@civicswa
+DTSTAMP:20261231T184210Z
 DTSTART:20270211T020000Z
 DTEND:20270211T030000Z
 SUMMARY:Planning Commission Meeting (City of Lacey)
-LOCATION:Lacey City Hall Council Chambers
-URL:https://laceywa.portal.civicclerk.com/event/1672/overview
+LOCATION:Lacey City Hall
+URL:https://laceywa.portal.civicclerk.com/event/1770/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ae654bba08e3@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270211T020000Z
 DTEND:20270211T030000Z
 SUMMARY:School Board Study Session (Griffin School District)
@@ -622,7 +634,7 @@ URL:https://www.griffinschool.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:f86d75f65a48@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270211T023000Z
 DTEND:20270211T033000Z
 SUMMARY:Board Work Session (Rochester School District)
@@ -632,7 +644,7 @@ URL:https://www.rochester.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:2a4c913f9833@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270212T020000Z
 DTEND:20270212T040000Z
 SUMMARY:Board Work Session: Community Conversation Debrief (North Thurston 
@@ -642,7 +654,7 @@ URL:https://www.ntps.org/about/school-board/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:07752168e602@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270212T020000Z
 DTEND:20270212T030000Z
 SUMMARY:School Board Meeting (Yelm Community Schools)
@@ -651,7 +663,7 @@ URL:https://www.ycs.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:bbc0f7738fa6@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270212T023000Z
 DTEND:20270212T033000Z
 SUMMARY:School Board Regular Meeting (Olympia School District)
@@ -661,7 +673,7 @@ URL:https://www.osd.wednet.edu/board-meeting-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:83206c4c278e@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270216T220000Z
 DTEND:20270216T230000Z
 SUMMARY:Friends of the Tumwater Library Meeting (Timberland Regional Librar
@@ -671,7 +683,7 @@ URL:https://timberland.bibliocommons.com/events/6b19c1aa87ef202568062452
 END:VEVENT
 BEGIN:VEVENT
 UID:d6a7588a6de0@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270217T000000Z
 DTEND:20270217T010000Z
 SUMMARY:Port of Olympia Community Advisory Committee Meeting (Port of Olymp
@@ -683,7 +695,7 @@ URL:https://portolympia.com/events/february-16-2027-port-of-olympia-communi
 END:VEVENT
 BEGIN:VEVENT
 UID:29ed38636ec9@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270217T010000Z
 DTEND:20270217T075900Z
 SUMMARY:Planning Commission Meeting (City of Rainier)
@@ -692,7 +704,7 @@ URL:https://www.cityofrainierwa.org/Calendar.aspx
 END:VEVENT
 BEGIN:VEVENT
 UID:49507223ba95@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270217T020000Z
 DTEND:20270217T030000Z
 SUMMARY:City Council Meeting (City of Lacey)
@@ -701,7 +713,7 @@ URL:https://laceywa.portal.civicclerk.com/event/1590/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:aebe844c52d7@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270218T013000Z
 DTEND:20270218T023000Z
 SUMMARY:Commission Work Session (Port of Olympia)
@@ -711,17 +723,17 @@ URL:https://portolympia.com/events/https-portolympia-com-wp-content-uploads
  -2026-11-11-16-2026-commission-work-session-meeting-packet-pdf-937-347/
 END:VEVENT
 BEGIN:VEVENT
-UID:6dd778d5f7d4@civicswa
-DTSTAMP:20261230T182611Z
+UID:416fef2a930e@civicswa
+DTSTAMP:20261231T184210Z
 DTSTART:20270218T020000Z
 DTEND:20270218T030000Z
 SUMMARY:Historical Commission Meeting (City of Lacey)
-LOCATION:Lacey City Hall Council Chambers
-URL:https://laceywa.portal.civicclerk.com/event/1659/overview
+LOCATION:Lacey City Hall
+URL:https://laceywa.portal.civicclerk.com/event/1822/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:4d5552357272@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270218T020000Z
 DTEND:20270218T030000Z
 SUMMARY:RSD Board Meeting (Rainier School District)
@@ -731,7 +743,7 @@ URL:https://www.rainier.education/
 END:VEVENT
 BEGIN:VEVENT
 UID:a7c22a09913d@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270219T010000Z
 DTEND:20270219T030000Z
 SUMMARY:Board Study Session (Yelm Community Schools)
@@ -740,17 +752,17 @@ LOCATION:Yelm School District Office\, 107 1st St NE\, Yelm\, WA 98597\, US
 URL:https://www.ycs.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
-UID:fa24558459a5@civicswa
-DTSTAMP:20261230T182611Z
+UID:3fe055e57d75@civicswa
+DTSTAMP:20261231T184210Z
 DTSTART:20270223T013000Z
 DTEND:20270223T023000Z
 SUMMARY:Commission on Equity Meeting (City of Lacey)
-LOCATION:Lacey City Hall Council Chambers
-URL:https://laceywa.portal.civicclerk.com/event/1646/overview
+LOCATION:Lacey City Hall
+URL:https://laceywa.portal.civicclerk.com/event/1835/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ccf1d8db96b8@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270223T023000Z
 DTEND:20270223T033000Z
 SUMMARY:School Board Regular Meeting (Tenino School District)
@@ -760,7 +772,7 @@ URL:https://go.boarddocs.com/wa/tenino/Board.nsf/Public
 END:VEVENT
 BEGIN:VEVENT
 UID:5ade425493cc@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270224T020000Z
 DTEND:20270224T030000Z
 SUMMARY:City Council Worksession (City of Lacey)
@@ -769,7 +781,7 @@ URL:https://laceywa.portal.civicclerk.com/event/1616/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ebd0ebb439c7@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270224T020000Z
 DTEND:20270224T030000Z
 SUMMARY:City Council meeting (City of Yelm)
@@ -778,7 +790,7 @@ URL:https://yelmwa.gov/government/city_council/agendas_minutes.php
 END:VEVENT
 BEGIN:VEVENT
 UID:ed12fc4bd8cc@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270224T020000Z
 DTEND:20270224T040000Z
 SUMMARY:Board Meeting @ Woodland Elementary (North Thurston Public Schools)
@@ -787,7 +799,7 @@ URL:https://www.ntps.org/about/school-board/calendar
 END:VEVENT
 BEGIN:VEVENT
 UID:1c6c0f4ce271@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270224T023000Z
 DTEND:20270224T033000Z
 SUMMARY:City Council meeting (City of Tenino)
@@ -796,7 +808,7 @@ URL:https://www.cityoftenino.us/meetings
 END:VEVENT
 BEGIN:VEVENT
 UID:04c29a51517f@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270225T013000Z
 DTEND:20270225T033000Z
 SUMMARY:TRL Board of Trustees Meeting (Timberland Regional Library)
@@ -804,17 +816,17 @@ LOCATION:TRL Headquarters\, 415 Tumwater Boulevard SW\, Tumwater
 URL:https://timberland.bibliocommons.com/events/6b243ec0821b6e002c13225b
 END:VEVENT
 BEGIN:VEVENT
-UID:bd8d9ffd2afa@civicswa
-DTSTAMP:20261230T182611Z
+UID:2d04e2faa319@civicswa
+DTSTAMP:20261231T184210Z
 DTSTART:20270225T020000Z
 DTEND:20270225T030000Z
 SUMMARY:Planning Commission Meeting (City of Lacey)
-LOCATION:Lacey City Hall Council Chambers
-URL:https://laceywa.portal.civicclerk.com/event/1685/overview
+LOCATION:Lacey City Hall
+URL:https://laceywa.portal.civicclerk.com/event/1784/overview
 END:VEVENT
 BEGIN:VEVENT
 UID:ba63a2ab169d@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270225T020000Z
 DTEND:20270225T030000Z
 SUMMARY:School Board Meeting (Griffin School District)
@@ -823,7 +835,7 @@ URL:https://www.griffinschool.us/
 END:VEVENT
 BEGIN:VEVENT
 UID:64fdcf22f4b9@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270225T023000Z
 DTEND:20270225T043000Z
 SUMMARY:School Board Business Meeting (Rochester School District)
@@ -833,7 +845,7 @@ URL:https://www.rochester.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:7ab399815b91@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270226T020000Z
 DTEND:20270226T030000Z
 SUMMARY:School Board Meeting (Yelm Community Schools)
@@ -842,7 +854,7 @@ URL:https://www.ycs.wednet.edu/
 END:VEVENT
 BEGIN:VEVENT
 UID:3ae64ee32dec@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270226T023000Z
 DTEND:20270226T033000Z
 SUMMARY:School Board Regular Meeting (Olympia School District)
@@ -852,7 +864,7 @@ URL:https://www.osd.wednet.edu/board-meeting-schedule
 END:VEVENT
 BEGIN:VEVENT
 UID:9cef3e57afde@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270227T000000Z
 DTEND:20270227T013000Z
 SUMMARY:State Civic Engagement Drop-In (Timberland Regional Library)

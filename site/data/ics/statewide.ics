@@ -3,8 +3,18 @@ VERSION:2.0
 PRODID:-//CivicsWA//Public meetings//EN
 X-WR-CALNAME:CivicsWA Washington Legislature
 BEGIN:VEVENT
+UID:979231c90cf2@civicswa
+DTSTAMP:20261231T184210Z
+DTSTART:20270106T180000Z
+DTEND:20270106T190000Z
+SUMMARY:Committee to Hear SAO Performance Audits (Washington State Legislat
+ ure)
+LOCATION:Senate Hearing Rm 2 and Virtual\, J.A. Cherberg\, Olympia
+URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34349
+END:VEVENT
+BEGIN:VEVENT
 UID:61d1a03400d4@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270107T180000Z
 DTEND:20270107T190000Z
 SUMMARY:Senate Business\, Trade & Economic Development and House State Gove
@@ -14,7 +24,7 @@ URL:https://app.leg.wa.gov/committeeschedules/Home/Agenda/34329
 END:VEVENT
 BEGIN:VEVENT
 UID:76432e413e64@civicswa
-DTSTAMP:20261230T182611Z
+DTSTAMP:20261231T184210Z
 DTSTART:20270111T170000Z
 DTEND:20270111T180000Z
 SUMMARY:Joint Committee on Employment Relations (Washington State Legislatu

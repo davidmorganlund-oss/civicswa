@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-30T10:26:11-08:00</updated>
+  <updated>2026-12-31T10:42:10-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:341cdda45c7a:new</id>
+    <title>New meeting: County Commissioner Meeting (2027-03-01 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.asotincountywa.gov/Calendar.aspx"/>
+    <summary>Asotin County · 2027-03-01 09:00 (PT) · Asotin County Annex Chambers - 95 2nd Street Asotin WA 99402</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:9a96e0e9ba18:new</id>
     <title>New meeting: County Commissioner Meeting (2027-02-23 09:00)</title>

@@ -4,14 +4,63 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-30T10:26:11-08:00</updated>
+  <updated>2026-12-31T10:42:10-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
   <entry>
-    <id>tag:civicswa.org,2026:4bea10906482:new</id>
-    <title>New meeting: School Connections (2027-02-28 13:30)</title>
-    <updated>2026-12-30T12:00:00Z</updated>
-    <link href="https://nkschools.community.diligentoneplatform.com/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=10012"/>
-    <summary>North Kitsap School District · 2027-02-28 13:30 (PT)</summary>
+    <id>tag:civicswa.org,2026:b04bc6a5855e:new</id>
+    <title>New meeting: Design Review Board Regular Meeting - 1st Monday (2027-03-01 14:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://bainbridgeislandwa.portal.civicclerk.com/event/8062/overview"/>
+    <summary>City of Bainbridge Island · 2027-03-01 14:00 (PT) · 280 Madison Ave. N, Bainbridge Island</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:68265313dcc1:cancelled</id>
+    <title>Cancelled: Mobility Advisory Committee Meeting (2027-02-03 16:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://bainbridgeislandwa.portal.civicclerk.com/event/8021/overview"/>
+    <summary>City of Bainbridge Island · 2027-02-03 16:00 (PT) · 280 Madison Ave N, Council Conference Room, Bainbridge Island</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:567dbc7149cc:new</id>
+    <title>New meeting: LEOFF 1 Fire Pension Board Meeting (2027-01-12 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.bremertonwa.gov/Calendar.aspx"/>
+    <summary>City of Bremerton · 2027-01-12 09:00 (PT) · Norm Dicks Government Center - Council Conference Room 345 6th Street, Suite 600 Bremerton WA 98337</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:510cea26e039:cancelled</id>
+    <title>Cancelled: Mobility Advisory Committee Meeting (2027-01-06 16:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://bainbridgeislandwa.portal.civicclerk.com/event/8020/overview"/>
+    <summary>City of Bainbridge Island · 2027-01-06 16:00 (PT) · 280 Madison Ave N, Council Conference Room, Bainbridge Island</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:71847cedfb10:new</id>
+    <title>New meeting: City Council (2027-01-06)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://cityofpoulsbo.granicus.com/AgendaViewer.php?view_id=1&amp;event_id=552"/>
+    <summary>City of Poulsbo · 2027-01-06 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b00dd566e841:agenda</id>
+    <title>Agenda posted: Special City Council Meeting - Council Retreat (2027-01-05 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://bainbridgeislandwa.portal.civicclerk.com/event/8181/files/agenda/11816"/>
+    <summary>City of Bainbridge Island · 2027-01-05 09:00 (PT) · Bainbridge BARN, 8890 Three Tree Ln NE, Bainbridge Island · On the agenda: 9:00 Breakfast / Meet and Greet (Optional); 12:30 MORNING SESSION; Welcome / Session Overview</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:912a33bf3fcb:agenda</id>
+    <title>Agenda posted: Design Review Board Regular Meeting - 1st Monday (2027-01-04 14:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://bainbridgeislandwa.portal.civicclerk.com/event/8060/files/agenda/11811"/>
+    <summary>City of Bainbridge Island · 2027-01-04 14:00 (PT) · 280 Madison Ave. N, Bainbridge Island · On the agenda: Approve Meeting Minutes</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2898a5f328a5:new</id>
+    <title>New meeting: LEOFF 1 Police Pension Board Meeting (2027-01-04 11:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.bremertonwa.gov/Calendar.aspx"/>
+    <summary>City of Bremerton · 2027-01-04 11:00 (PT) · Norm Dicks Government Center - Council Conference Room 345 6th Street, Suite 600 Bremerton WA 98337</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:750b6041d5d1:new</id>
@@ -130,20 +179,6 @@
     <title>New meeting: Special City Council Meeting - Council Retreat (2027-01-05 09:00)</title>
     <updated>2026-12-18T12:00:00Z</updated>
     <link href="https://bainbridgeislandwa.portal.civicclerk.com/event/8181/overview"/>
-    <summary>City of Bainbridge Island · 2027-01-05 09:00 (PT) · Bainbridge BARN, 8890 Three Tree Ln NE, Bainbridge Island</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:2cf384debd2f:new</id>
-    <title>New meeting: NO MEETING - City Council Fifth Wednesday (2026-12-30 17:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.bremertonwa.gov/Calendar.aspx"/>
-    <summary>City of Bremerton · 2026-12-30 17:30 (PT)</summary>
-  </entry>
-  <entry>
-    <id>tag:civicswa.org,2026:2cf384debd2f:cancelled</id>
-    <title>Cancelled: NO MEETING - City Council Fifth Wednesday (2026-12-30 17:30)</title>
-    <updated>2026-12-18T12:00:00Z</updated>
-    <link href="https://www.bremertonwa.gov/Calendar.aspx"/>
-    <summary>City of Bremerton · 2026-12-30 17:30 (PT)</summary>
+    <summary>City of Bainbridge Island · 2027-01-05 09:00 (PT) · Bainbridge BARN, 8890 Three Tree Ln NE, Bainbridge Island · On the agenda: 9:00 Breakfast / Meet and Greet (Optional); 12:30 MORNING SESSION; Welcome / Session Overview</summary>
   </entry>
 </feed>

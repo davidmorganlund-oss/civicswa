@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-30T10:26:11-08:00</updated>
+  <updated>2026-12-31T10:42:10-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:3c301243478f:new</id>
+    <title>New meeting: City Council Meeting (2027-03-01 19:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://lyndenwa.portal.civicclerk.com/event/788/overview"/>
+    <summary>City of Lynden · 2027-03-01 19:00 (PT) · City Hall Annex, 205 4th Street, Lynden</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:98e23ed7968e:new</id>
+    <title>New meeting: City Council Meeting (2027-03-01 17:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.cityofferndale.org/Calendar.aspx"/>
+    <summary>City of Ferndale · 2027-03-01 17:00 (PT) · City Hall Annex and Council Chambers - 5694 Second Avenue Ferndale WA 98248</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:c5a668d2d271:agenda</id>
+    <title>Agenda posted: City Council Meeting (2027-01-04 19:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://lyndenwa.portal.civicclerk.com/event/786/files/agenda/1840"/>
+    <summary>City of Lynden · 2027-01-04 19:00 (PT) · City Hall Annex, 205 4th Street, Lynden · On the agenda: Appoint Mayor Korthuis as representative to Whatcom Council of Government (WCOG) Board for 2027; Appoint Mayor Korthuis to Whatcom Transportation Authority (WTA) Board of Directors for 2027; Select Mayor Pro Tem for 2027</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:df7f317d8ddb:agenda</id>
     <title>Agenda posted: Public Works Committee (2027-01-06 16:00)</title>

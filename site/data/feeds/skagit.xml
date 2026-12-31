@@ -4,8 +4,50 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-30T10:26:11-08:00</updated>
+  <updated>2026-12-31T10:42:10-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:19961087d53a:new</id>
+    <title>New meeting: City Council Meeting (2027-03-01 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://anacorteswa.portal.civicclerk.com/event/1645/overview"/>
+    <summary>City of Anacortes · 2027-03-01 18:00 (PT) · 904 6th Street, Anacortes</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:9c4d4094a3a5:agenda</id>
+    <title>Agenda posted: City Council Study Session (2027-01-06 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://sedrowoolleywa.portal.civicclerk.com/event/581/files/agenda/1318"/>
+    <summary>City of Sedro-Woolley · 2027-01-06 18:00 (PT) · City Council Chambers, Sedro-Woolley · On the agenda: Recognition for Councilmember Nick Lavacca for Five Years of Public Service; State Legislative Agenda - Meeting with Legislators; Appointment of Mayor Pro Tempore</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:c23f53dd87a5:cancelled</id>
+    <title>Cancelled: Public Safety Committee (2027-01-06 15:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://mountvernonwa.gov/Calendar.aspx"/>
+    <summary>City of Mount Vernon · 2027-01-06 15:00 (PT) · Mount Vernon WA 98273</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2967ba1d360c:new</id>
+    <title>New meeting: Record of the Proceedings - Tuesday Session (2027-01-05)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://skagit.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1081"/>
+    <summary>Skagit County · 2027-01-05 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:41dbda0e5299:agenda</id>
+    <title>Agenda posted: City Council Meeting (2027-01-04 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://anacorteswa.portal.civicclerk.com/event/1469/files/agenda/4407"/>
+    <summary>City of Anacortes · 2027-01-04 18:00 (PT) · 904 6th Street, Anacortes · On the agenda: ​ Participation Rules and Procedures ​​​; Designation of Councilmember Hunt as the City's Representative to the Skagit Transit Board of Directors; South Commercial Avenue Pavement Project Update</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:1eaebb32344b:new</id>
+    <title>New meeting: Record of the Proceedings - Monday Session (2027-01-04)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://skagit.granicus.com/AgendaViewer.php?view_id=2&amp;event_id=1080"/>
+    <summary>Skagit County · 2027-01-04 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:6dba381fbb03:new</id>
     <title>New meeting: City Council Meeting (2027-02-25 19:00)</title>

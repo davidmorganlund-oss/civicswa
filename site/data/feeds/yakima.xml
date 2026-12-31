@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-30T10:26:11-08:00</updated>
+  <updated>2026-12-31T10:42:10-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:bba4aa4a67f0:new</id>
+    <title>New meeting: City Council Study Session (2027-03-01 17:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://toppenishwa.portal.civicclerk.com/event/1196/overview"/>
+    <summary>City of Toppenish · 2027-03-01 17:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:9146e1080d3b:new</id>
+    <title>New meeting: Board of Yakima County Commissioners Work Session (2027-01-11)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter"/>
+    <summary>Yakima County · 2027-01-11 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:9146e1080d3b:agenda</id>
+    <title>Agenda posted: Board of Yakima County Commissioners Work Session (2027-01-11)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.yakimacounty.us/AgendaCenter/ViewFile/Agenda/_01112027-2023?html=true"/>
+    <summary>Yakima County · 2027-01-11 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:ca107d783f27:new</id>
     <title>New meeting: Board of Yakima County Commissioners Regular Agenda meeting (2027-01-05)</title>
@@ -77,7 +98,7 @@
     <summary>City of Toppenish · 2027-02-22 19:00 (PT) · Council Chambers, 21 West 1st Ave., Toppenish</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:55de9c5819b2:new</id>
+    <id>tag:civicswa.org,2026:60298ad5c601:new</id>
     <title>New meeting: Board Regular Session Meeting (2027-02-22 19:00)</title>
     <updated>2026-12-24T12:00:00Z</updated>
     <link href="https://nachesvalley.org"/>

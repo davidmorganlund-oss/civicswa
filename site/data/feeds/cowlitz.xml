@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-30T10:26:11-08:00</updated>
+  <updated>2026-12-31T10:42:10-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:8d7054c2fd99:agenda</id>
+    <title>Agenda posted: City Council Meeting (2027-01-05 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://kelsowa.portal.civicclerk.com/event/296/files/agenda/4731"/>
+    <summary>City of Kelso · 2027-01-05 18:00 (PT) · 203 S. Pacific Ave, Kelso · On the agenda: Invocation - Pastor Jay, Reign Church; Vote to Approve or Amend the Agenda; Final Draft of the City's Active Transportation Plan</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:3bd561c6fd5c:new</id>
     <title>New meeting: City Council Regular Meeting - Thursday (2027-02-25 18:00)</title>

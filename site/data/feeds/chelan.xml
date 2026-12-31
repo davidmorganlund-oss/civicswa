@@ -4,8 +4,22 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-30T10:26:11-08:00</updated>
+  <updated>2026-12-31T10:42:10-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:847793d0a797:new</id>
+    <title>New meeting: Historic Preservation Board (2027-01-06 17:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.wenatcheewa.gov/Home/Components/Calendar/Event/13643/"/>
+    <summary>City of Wenatchee · 2027-01-06 17:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:c0b247e34b9b:agenda</id>
+    <title>Agenda posted: City Council Workshop (2027-01-05 17:15)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://chelanwa.portal.civicclerk.com/event/3251/files/agenda/4606"/>
+    <summary>City of Chelan · 2027-01-05 17:15 (PT) · Chelan City Hall, 135 E Johnson Ave, Chelan · On the agenda: Law Enforcement Appreciation Day Proclamation (Mayor McCardle); Association of Washington Cities Review of Applicants for the Chelan High School Scholarship (Finance Director Evans); Council Committee Liaison Assignment Discussion (Mayor McCardle)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:3fb6532ec8d9:new</id>
     <title>New meeting: City Offices Early Closure - New Year's Eve (2026-12-31)</title>

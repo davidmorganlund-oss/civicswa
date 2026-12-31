@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-30T10:26:11-08:00</updated>
+  <updated>2026-12-31T10:42:10-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:05da9ed728a2:new</id>
+    <title>New meeting: City Council Meeting (2027-03-01 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.toledowa.us/Calendar.aspx"/>
+    <summary>City of Toledo · 2027-03-01 18:00 (PT) · City Hall Chambers 130 N 2nd St - 130 N Second Street Toledo WA 98591</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:8e2ad2b3b5f1:new</id>
     <title>New meeting: City Council Meeting (2027-02-15 18:00)</title>

@@ -4,8 +4,36 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-30T10:26:11-08:00</updated>
+  <updated>2026-12-31T10:42:10-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:a0da28c1a9da:new</id>
+    <title>New meeting: San Juan Island Library Board of Trustees (2027-01-12 13:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://sanjuancowa.portal.civicclerk.com/event/4514/overview"/>
+    <summary>San Juan County · 2027-01-12 13:00 (PT) · 1010 Guard Street, Friday Harbor</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3e14356ca87b:agenda</id>
+    <title>Agenda posted: Eastsound Planning Review Committee (2027-01-07 15:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://sanjuancowa.portal.civicclerk.com/event/3746/files/agenda/6480"/>
+    <summary>San Juan County · 2027-01-07 15:00 (PT) · 147 Schoen Ln, Eastsound</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:76b17409c0fd:new</id>
+    <title>New meeting: Board of Equalization (2027-01-05 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://sanjuancowa.portal.civicclerk.com/event/4515/overview"/>
+    <summary>San Juan County · 2027-01-05 09:00 (PT) · On the agenda: Island Updates and Issues</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:76b17409c0fd:agenda</id>
+    <title>Agenda posted: Board of Equalization (2027-01-05 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://sanjuancowa.portal.civicclerk.com/event/4515/files/agenda/6479"/>
+    <summary>San Juan County · 2027-01-05 09:00 (PT) · On the agenda: Island Updates and Issues</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:b7c2f43dec31:agenda</id>
     <title>Agenda posted: Town Council Meeting (2027-01-07 12:00)</title>

@@ -4,8 +4,43 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-30T10:26:11-08:00</updated>
+  <updated>2026-12-31T10:42:10-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:5ad94b53d540:cancelled</id>
+    <title>Cancelled: Human Services Commission Cancelled (2027-01-07 17:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://laceywa.portal.civicclerk.com/event/1531/overview"/>
+    <summary>City of Lacey · 2027-01-07 17:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:4247b74ce61f:cancelled</id>
+    <title>Cancelled: Parks, Culture and Recreation Board Meeting Cancelled (2027-01-06 17:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://laceywa.portal.civicclerk.com/event/1435/overview"/>
+    <summary>City of Lacey · 2027-01-06 17:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:e433f63427ca:new</id>
+    <title>New meeting: Public Health and Safety Committee (2027-01-06 16:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://www.ci.tumwater.wa.us/Home/Components/Calendar/Event/10458/"/>
+    <summary>City of Tumwater · 2027-01-06 16:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:414794392dae:agenda</id>
+    <title>Agenda posted: City Council Meeting (2027-01-05 18:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://laceywa.portal.civicclerk.com/event/1570/files/agenda/4421"/>
+    <summary>City of Lacey · 2027-01-05 18:00 (PT) · Lacey City Hall Council Chambers · On the agenda: Proclamation: Korean-American Day; Proclamation: Dr. Martin Luther King, Jr. Day; Lacey Night Market</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:071877004180:agenda</id>
+    <title>Agenda posted: City Council Informational Dinner Meeting (2027-01-05 16:30)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://laceywa.portal.civicclerk.com/event/1588/files/agenda/4416"/>
+    <summary>City of Lacey · 2027-01-05 16:30 (PT) · Lacey City Hall Community Room</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:e701021c05a2:new</id>
     <title>New meeting: City Council (2027-01-05 19:00)</title>
@@ -63,11 +98,11 @@
     <summary>Griffin School District · 2027-02-24 18:00 (PT) · Griffin Cafeteria</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:bd8d9ffd2afa:new</id>
+    <id>tag:civicswa.org,2026:2d04e2faa319:new</id>
     <title>New meeting: Planning Commission Meeting (2027-02-24 18:00)</title>
     <updated>2026-12-26T12:00:00Z</updated>
-    <link href="https://laceywa.portal.civicclerk.com/event/1685/overview"/>
-    <summary>City of Lacey · 2027-02-24 18:00 (PT) · Lacey City Hall Council Chambers</summary>
+    <link href="https://laceywa.portal.civicclerk.com/event/1784/overview"/>
+    <summary>City of Lacey · 2027-02-24 18:00 (PT) · Lacey City Hall</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:04c29a51517f:new</id>
@@ -91,11 +126,11 @@
     <summary>North Thurston Public Schools · 2027-02-23 18:00 (PT) · Woodland Elementary, 4630 Carpenter Rd SE</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:fa24558459a5:new</id>
+    <id>tag:civicswa.org,2026:3fe055e57d75:new</id>
     <title>New meeting: Commission on Equity Meeting (2027-02-22 17:30)</title>
     <updated>2026-12-24T12:00:00Z</updated>
-    <link href="https://laceywa.portal.civicclerk.com/event/1646/overview"/>
-    <summary>City of Lacey · 2027-02-22 17:30 (PT) · Lacey City Hall Council Chambers</summary>
+    <link href="https://laceywa.portal.civicclerk.com/event/1835/overview"/>
+    <summary>City of Lacey · 2027-02-22 17:30 (PT) · Lacey City Hall</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:386091786614:new</id>
@@ -116,7 +151,7 @@
     <title>New meeting: LEOFF-1 Disability Board (2027-01-14 12:15)</title>
     <updated>2026-12-22T12:00:00Z</updated>
     <link href="https://laceywa.portal.civicclerk.com/event/1741/overview"/>
-    <summary>City of Lacey · 2027-01-14 12:15 (PT) · Lacey City Hall Council Chambers</summary>
+    <summary>City of Lacey · 2027-01-14 12:15 (PT) · Lacey City Hall</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:d6df20f2e10c:new</id>
@@ -140,11 +175,11 @@
     <summary>Rainier School District · 2027-02-17 18:00 (PT) · Rainier School District Administration, 207 Centre St S, Rainier, WA 98576, USA</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:6dd778d5f7d4:new</id>
+    <id>tag:civicswa.org,2026:416fef2a930e:new</id>
     <title>New meeting: Historical Commission Meeting (2027-02-17 18:00)</title>
     <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://laceywa.portal.civicclerk.com/event/1659/overview"/>
-    <summary>City of Lacey · 2027-02-17 18:00 (PT) · Lacey City Hall Council Chambers</summary>
+    <link href="https://laceywa.portal.civicclerk.com/event/1822/overview"/>
+    <summary>City of Lacey · 2027-02-17 18:00 (PT) · Lacey City Hall</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:aebe844c52d7:new</id>

@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-30T10:27:41-08:00",
- "date": "2026-12-30",
+ "generated": "2026-12-31T10:43:44-08:00",
+ "date": "2026-12-31",
  "session": "2027",
  "bills": [
   {
@@ -16,7 +16,7 @@
    "status": "H Prefiled",
    "companions": [],
    "requested_by": "",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "next": [],
    "changed": ""
   },
@@ -33,7 +33,7 @@
    "status": "S Prefiled",
    "companions": [],
    "requested_by": "",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "next": [],
    "changed": ""
   },
@@ -50,7 +50,7 @@
    "status": "S Prefiled",
    "companions": [],
    "requested_by": "",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "next": [],
    "changed": ""
   },
@@ -69,7 +69,7 @@
     "SB 5136"
    ],
    "requested_by": "",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "next": [],
    "changed": ""
   },
@@ -88,7 +88,7 @@
     "HB 1033"
    ],
    "requested_by": "",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "next": [],
    "changed": ""
   },
@@ -105,7 +105,7 @@
    "status": "S Prefiled",
    "companions": [],
    "requested_by": "",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "next": [],
    "changed": ""
   },
@@ -122,7 +122,7 @@
    "status": "H Prefiled",
    "companions": [],
    "requested_by": "",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "next": [],
    "changed": ""
   },
@@ -139,7 +139,7 @@
    "status": "H Prefiled",
    "companions": [],
    "requested_by": "",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "next": [],
    "changed": ""
   },
@@ -156,7 +156,7 @@
    "status": "H Prefiled",
    "companions": [],
    "requested_by": "",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "next": [],
    "changed": ""
   },
@@ -173,7 +173,7 @@
    "status": "S Prefiled",
    "companions": [],
    "requested_by": "",
-   "checked": "2026-12-30",
+   "checked": "2026-12-31",
    "next": [],
    "changed": ""
   }
@@ -512,7 +512,31 @@
    "HB 1166",
    "HB 1167",
    "SB 5162",
-   "SB 5163"
+   "SB 5163",
+   "HB 1168",
+   "HB 1169",
+   "HB 1170",
+   "HB 1171",
+   "HB 1172",
+   "HB 1173",
+   "HB 1174",
+   "HB 1175",
+   "HB 1176",
+   "HB 1177",
+   "HB 1178",
+   "HB 1179",
+   "HB 1180",
+   "HB 1181",
+   "HB 1182",
+   "HB 1183",
+   "SB 5164",
+   "SB 5165",
+   "SB 5166",
+   "SB 5167",
+   "SB 5168",
+   "SB 5169",
+   "SB 5170",
+   "SB 5171"
   ],
   "found": []
  }
