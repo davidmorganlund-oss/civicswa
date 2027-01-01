@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-31T10:42:10-08:00</updated>
+  <updated>2027-01-01T10:50:47-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:64d39a10d2ec:new</id>
+    <title>New meeting: Special City Council Meeting (2027-01-06 15:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://mountvernonwa.gov/Calendar.aspx"/>
+    <summary>City of Mount Vernon · 2027-01-06 15:00 (PT) · Mount Vernon Police Court Campus - 1805 Continental Place Mount Vernon WA 98273</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:19961087d53a:new</id>
     <title>New meeting: City Council Meeting (2027-03-01 18:00)</title>

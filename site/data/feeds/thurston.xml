@@ -4,8 +4,50 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-31T10:42:10-08:00</updated>
+  <updated>2027-01-01T10:50:47-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:d9f2bc577077:new</id>
+    <title>New meeting: City Council Meeting (2027-03-02 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://laceywa.portal.civicclerk.com/event/1572/overview"/>
+    <summary>City of Lacey · 2027-03-02 18:00 (PT) · Lacey City Hall Council Chambers</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:07d03eb89bef:new</id>
+    <title>New meeting: City Council Informational Dinner Meeting (2027-03-02 16:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://laceywa.portal.civicclerk.com/event/1724/overview"/>
+    <summary>City of Lacey · 2027-03-02 16:30 (PT) · Lacey City Hall, Community Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:127644a8207e:new</id>
+    <title>New meeting: Cultural Access Program Advisory Board (2027-01-07 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://olympia.legistar.com/MeetingDetail.aspx?LEGID=7416&amp;GID=218&amp;G=19510D34-31FB-48B8-9C02-4D026953451C"/>
+    <summary>City of Olympia · 2027-01-07 18:00 (PT) · Room 212 · On the agenda: Approval of Inspire Olympia Annual Report 2025-26; 2027 Inspire Olympia Work Plan; 2027 Application Review Process</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:127644a8207e:agenda</id>
+    <title>Agenda posted: Cultural Access Program Advisory Board (2027-01-07 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://legistar.granicus.com/olympia/meetings/2027/1/7416_A_Cultural_Access_Program_Advisory_Board_27-01-07_Meeting_Agenda.pdf"/>
+    <summary>City of Olympia · 2027-01-07 18:00 (PT) · Room 212 · On the agenda: Approval of Inspire Olympia Annual Report 2025-26; 2027 Inspire Olympia Work Plan; 2027 Application Review Process</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b0cda6aa0d69:new</id>
+    <title>New meeting: Public Works Committee (2027-01-07 11:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.ci.tumwater.wa.us/Home/Components/Calendar/Event/10233/"/>
+    <summary>City of Tumwater · 2027-01-07 11:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b0cda6aa0d69:cancelled</id>
+    <title>Cancelled: Public Works Committee (2027-01-07 11:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.ci.tumwater.wa.us/Home/Components/Calendar/Event/10233/"/>
+    <summary>City of Tumwater · 2027-01-07 11:00 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:5ad94b53d540:cancelled</id>
     <title>Cancelled: Human Services Commission Cancelled (2027-01-07 17:30)</title>
@@ -91,18 +133,18 @@
     <summary>Rochester School District · 2027-02-24 18:30 (PT) · Rochester School District 401, 10140 US-12, Rochester, WA 98579, USA</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:ba63a2ab169d:new</id>
-    <title>New meeting: School Board Meeting (2027-02-24 18:00)</title>
-    <updated>2026-12-26T12:00:00Z</updated>
-    <link href="https://www.griffinschool.us/"/>
-    <summary>Griffin School District · 2027-02-24 18:00 (PT) · Griffin Cafeteria</summary>
-  </entry>
-  <entry>
     <id>tag:civicswa.org,2026:2d04e2faa319:new</id>
     <title>New meeting: Planning Commission Meeting (2027-02-24 18:00)</title>
     <updated>2026-12-26T12:00:00Z</updated>
     <link href="https://laceywa.portal.civicclerk.com/event/1784/overview"/>
     <summary>City of Lacey · 2027-02-24 18:00 (PT) · Lacey City Hall</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ba63a2ab169d:new</id>
+    <title>New meeting: School Board Meeting (2027-02-24 18:00)</title>
+    <updated>2026-12-26T12:00:00Z</updated>
+    <link href="https://www.griffinschool.us/"/>
+    <summary>Griffin School District · 2027-02-24 18:00 (PT) · Griffin Cafeteria</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:04c29a51517f:new</id>
@@ -168,18 +210,18 @@
     <summary>Yelm Community Schools · 2027-02-18 17:00 (PT) · Yelm School District Office, 107 1st St NE, Yelm, WA 98597, USA</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:4d5552357272:new</id>
-    <title>New meeting: RSD Board Meeting (2027-02-17 18:00)</title>
-    <updated>2026-12-19T12:00:00Z</updated>
-    <link href="https://www.rainier.education/"/>
-    <summary>Rainier School District · 2027-02-17 18:00 (PT) · Rainier School District Administration, 207 Centre St S, Rainier, WA 98576, USA</summary>
-  </entry>
-  <entry>
     <id>tag:civicswa.org,2026:416fef2a930e:new</id>
     <title>New meeting: Historical Commission Meeting (2027-02-17 18:00)</title>
     <updated>2026-12-19T12:00:00Z</updated>
     <link href="https://laceywa.portal.civicclerk.com/event/1822/overview"/>
     <summary>City of Lacey · 2027-02-17 18:00 (PT) · Lacey City Hall</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:4d5552357272:new</id>
+    <title>New meeting: RSD Board Meeting (2027-02-17 18:00)</title>
+    <updated>2026-12-19T12:00:00Z</updated>
+    <link href="https://www.rainier.education/"/>
+    <summary>Rainier School District · 2027-02-17 18:00 (PT) · Rainier School District Administration, 207 Centre St S, Rainier, WA 98576, USA</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:aebe844c52d7:new</id>

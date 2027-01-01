@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-31T10:42:10-08:00</updated>
+  <updated>2027-01-01T10:50:47-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:db603bc35632:new</id>
+    <title>New meeting: Adams County Commissioners Meeting (2027-03-02 09:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://adamscowa.portal.civicclerk.com/event/940/overview"/>
+    <summary>Adams County · 2027-03-02 09:00 (PT) · Adams County Courthouse, 210 W. Broadway, Room 202, Ritzville</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:666b5c29bbae:agenda</id>
+    <title>Agenda posted: Adams County Commissioners Workshop (2027-01-06 09:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://adamscowa.portal.civicclerk.com/event/872/files/agenda/491"/>
+    <summary>Adams County · 2027-01-06 09:00 (PT) · Adams County Courthouse, 210 W. Broadway, Room 202, Ritzville · On the agenda: Tiffany Cutforth - Coroner; Andie Lorenz - Building &amp; Planning; Sandi Duffey - Emergency Management</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:7a2e8fbf34ee:agenda</id>
+    <title>Agenda posted: Adams County Commissioners Meeting (2027-01-05 09:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://adamscowa.portal.civicclerk.com/event/932/files/agenda/489"/>
+    <summary>Adams County · 2027-01-05 09:00 (PT) · Adams County Courthouse, 210 W. Broadway, Room 202, Ritzville · On the agenda: Public Records; Human Resources; Public Works</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:9ae7e70d637d:new</id>
     <title>New meeting: Adams County Commissioners Workshop (2027-02-24 09:00)</title>

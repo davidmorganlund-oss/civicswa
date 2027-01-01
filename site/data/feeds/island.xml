@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-31T10:42:10-08:00</updated>
+  <updated>2027-01-01T10:50:47-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:d8d1fe3702d0:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-01-05 17:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://oakharbor.gov/Calendar.aspx"/>
+    <summary>City of Oak Harbor · 2027-01-05 17:30 (PT)</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:693b5d472add:new</id>
     <title>New meeting: IRTPO Executive Board (2027-02-24 10:00)</title>

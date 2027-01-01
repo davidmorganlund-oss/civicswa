@@ -4,8 +4,50 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-31T10:42:10-08:00</updated>
+  <updated>2027-01-01T10:50:47-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:594efd4ac27b:new</id>
+    <title>New meeting: Parks and Recreation Advisory Board Meeting (2027-03-02 17:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/5220/overview"/>
+    <summary>Clallam County · 2027-03-02 17:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:bcb0017ebea5:new</id>
+    <title>New meeting: Animal Solutions Advisory Committee Meeting (2027-03-02 14:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/3642/overview"/>
+    <summary>Clallam County · 2027-03-02 14:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:74b577ef0c6f:new</id>
+    <title>New meeting: Commissioner's Board Meeting (2027-03-02 10:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/4887/overview"/>
+    <summary>Clallam County · 2027-03-02 10:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:28efb3ab69ac:new</id>
+    <title>New meeting: Civil Service Commission (2027-03-02 08:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://sequimwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=446"/>
+    <summary>City of Sequim · 2027-03-02 08:30 (PT) · Burkett Conference Room</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:6d2703e7eff4:new</id>
+    <title>New meeting: BOCC Executive Session (2027-01-05 15:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/5331/overview"/>
+    <summary>Clallam County · 2027-01-05 15:30 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:7b9825d8c51c:agenda</id>
+    <title>Agenda posted: Animal Solutions Advisory Committee Meeting (2027-01-05 14:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://clallamcowa.portal.civicclerk.com/event/3640/files/agenda/7765"/>
+    <summary>Clallam County · 2027-01-05 14:00 (PT) · On the agenda: Membership Seats; Spay-neuter clinics; Community shelter needs/issues</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:274104044e43:new</id>
     <title>New meeting: Board Meeting (2027-03-01 17:00)</title>
@@ -21,18 +63,18 @@
     <summary>Clallam County · 2027-03-01 16:30 (PT)</summary>
   </entry>
   <entry>
-    <id>tag:civicswa.org,2026:ece88f41c298:new</id>
-    <title>New meeting: Lodging Tax Advisory Committee (LTAC) (2027-03-01 09:00)</title>
-    <updated>2026-12-31T12:00:00Z</updated>
-    <link href="https://sequimwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=393"/>
-    <summary>City of Sequim · 2027-03-01 09:00 (PT) · Burkett Community Room</summary>
-  </entry>
-  <entry>
     <id>tag:civicswa.org,2026:3b78eaeb036c:new</id>
     <title>New meeting: Commissioner's Work Session (2027-03-01 09:00)</title>
     <updated>2026-12-31T12:00:00Z</updated>
     <link href="https://clallamcowa.portal.civicclerk.com/event/4833/overview"/>
     <summary>Clallam County · 2027-03-01 09:00 (PT)</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:ece88f41c298:new</id>
+    <title>New meeting: Lodging Tax Advisory Committee (LTAC) (2027-03-01 09:00)</title>
+    <updated>2026-12-31T12:00:00Z</updated>
+    <link href="https://sequimwa.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=393"/>
+    <summary>City of Sequim · 2027-03-01 09:00 (PT) · Burkett Community Room</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:e89f4284e2a4:new</id>

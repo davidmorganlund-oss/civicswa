@@ -4,8 +4,15 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-31T10:42:10-08:00</updated>
+  <updated>2027-01-01T10:50:47-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:24bc08684bfa:new</id>
+    <title>New meeting: Regular Session Council Meeting (2027-03-02 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.wilburwa.gov/Calendar.aspx"/>
+    <summary>City of Wilbur · 2027-03-02 18:00 (PT) · 14 NW Division St Wilbur WA 99185</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:f8804b896efa:new</id>
     <title>New meeting: 6:30 School Board Meeting (2027-01-27 18:30)</title>

@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-31T10:42:10-08:00</updated>
+  <updated>2027-01-01T10:50:47-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:58b2649fcf63:new</id>
+    <title>New meeting: Bingen City Council Meeting (2027-03-02 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.bingenwashington.org/Calendar.aspx"/>
+    <summary>Town of Bingen · 2027-03-02 18:00 (PT) · City Hall, 112 N. Ash Street or Online Via Zoom - Bingen WA 98605</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:b16af2930010:new</id>
+    <title>New meeting: Board of County Commissioners (2027-03-02 09:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://klickitatcowa.portal.civicclerk.com/event/1128/overview"/>
+    <summary>Klickitat County · 2027-03-02 09:30 (PT) · 115 West Court, Room 201, Goldendale</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:933adb9c8a83:agenda</id>
+    <title>Agenda posted: Board of County Commissioners (2027-01-05 09:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://klickitatcowa.portal.civicclerk.com/event/1120/files/agenda/1951"/>
+    <summary>Klickitat County · 2027-01-05 09:30 (PT) · 115 West Court, Room 201, Goldendale · On the agenda: Resolution in the Matter of Reorganization of the Klicktiat County Board of Commissioners and Election of Chairman and Vice-Chairman for…; To consider the proposed Franchise Agreement between Klickitat County and Avangrid Power, LLC; 2027 BOCC Board and Committee Assignments</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:d536fcc452b4:new</id>
     <title>New meeting: School Board Meeting (2027-02-25 18:00)</title>

@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-31T10:42:10-08:00</updated>
+  <updated>2027-01-01T10:50:47-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:06796d6bf1f2:new</id>
+    <title>New meeting: City Council Study Session (2027-03-02 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://bainbridgeislandwa.portal.civicclerk.com/event/8118/overview"/>
+    <summary>City of Bainbridge Island · 2027-03-02 18:00 (PT) · Council Chambers, 280 Madison Avenue N., Bainbridge Island</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:c29c91d2422e:new</id>
+    <title>New meeting: Planning Commission Meeting (2027-03-02 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://portorchardwa.portal.civicclerk.com/event/2617/overview"/>
+    <summary>City of Port Orchard · 2027-03-02 18:00 (PT) · City Hall, Council Chambers, 216 Prospect Street, Port Orchard</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:c8c1da6d2041:new</id>
+    <title>New meeting: Regular Commission Meeting (2027-01-27 18:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://portofkingston.org/event/regular-commission-meeting-6/"/>
+    <summary>Port of Kingston · 2027-01-27 18:30 (PT) · Village Green Community Center, 26159 Dulay Road NE, Kingston, WA, 98346, United States</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:b04bc6a5855e:new</id>
     <title>New meeting: Design Review Board Regular Meeting - 1st Monday (2027-03-01 14:00)</title>

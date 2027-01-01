@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-31T10:42:10-08:00</updated>
+  <updated>2027-01-01T10:50:47-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:b192c89b824f:new</id>
+    <title>New meeting: City Council Meeting (2027-03-02 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://kelsowa.portal.civicclerk.com/event/343/overview"/>
+    <summary>City of Kelso · 2027-03-02 18:00 (PT) · 203 S. Pacific Ave, Kelso</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:f22c5d473131:new</id>
+    <title>New meeting: City Council Regular Meeting (2027-01-04 19:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://woodland.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=5964"/>
+    <summary>City of Woodland · 2027-01-04 19:00 (PT) · 200 East Scott Avenue - Woodland, Washington</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:f22c5d473131:agenda</id>
+    <title>Agenda posted: City Council Regular Meeting (2027-01-04 19:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://woodland.civicweb.net/Portal/MeetingInformation.aspx?Org=Cal&amp;Id=5964"/>
+    <summary>City of Woodland · 2027-01-04 19:00 (PT) · 200 East Scott Avenue - Woodland, Washington</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:8d7054c2fd99:agenda</id>
     <title>Agenda posted: City Council Meeting (2027-01-05 18:00)</title>

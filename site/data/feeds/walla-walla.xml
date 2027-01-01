@@ -4,8 +4,29 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-31T10:42:10-08:00</updated>
+  <updated>2027-01-01T10:50:47-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:4001ad6444cf:new</id>
+    <title>New meeting: City Council Workshop Meeting (2027-03-02 17:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://collegeplacewa.portal.civicclerk.com/event/75/overview"/>
+    <summary>City of College Place · 2027-03-02 17:30 (PT) · 625 South College Avenue, College Place</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:3a4f69c821e9:new</id>
+    <title>New meeting: School Board Study Meeting (2027-03-02 17:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://www.wwps.org/"/>
+    <summary>Walla Walla Public Schools · 2027-03-02 17:30 (PT) · Walla Walla Public Schools Administration Office, 364 S Park St, Walla Walla, WA 99362, USA</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2db612885a7b:cancelled</id>
+    <title>Cancelled: City Council Workshop Meeting (2027-01-05 17:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://collegeplacewa.portal.civicclerk.com/event/73/overview"/>
+    <summary>City of College Place · 2027-01-05 17:30 (PT) · 625 South College Avenue, College Place</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:520b47d3da4d:new</id>
     <title>New meeting: Board Meeting (2027-02-25 18:00)</title>

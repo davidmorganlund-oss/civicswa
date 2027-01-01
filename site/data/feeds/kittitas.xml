@@ -4,8 +4,64 @@
   <subtitle>New meetings, newly posted agendas and cancellations, from CivicsWA</subtitle>
   <id>https://civicswa.org/</id>
   <link href="https://civicswa.org/"/>
-  <updated>2026-12-31T10:42:10-08:00</updated>
+  <updated>2027-01-01T10:50:47-08:00</updated>
   <author><name>CivicsWA (BarNone)</name></author>
+  <entry>
+    <id>tag:civicswa.org,2026:dec11154a864:new</id>
+    <title>New meeting: Planning Commission (2027-03-02 18:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://cleelumwa.portal.civicclerk.com/event/1282/overview"/>
+    <summary>City of Cle Elum · 2027-03-02 18:00 (PT) · City Council Chambers, 119 West First Street, Cle Elum</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:39ee374b33e0:new</id>
+    <title>New meeting: Landmarks &amp; Design Commission Meeting (2027-03-02 17:45)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://ellensburgwa.portal.civicclerk.com/event/1795/overview"/>
+    <summary>City of Ellensburg · 2027-03-02 17:45 (PT) · 501 N Anderson Street, Council Chambers, Ellensburg</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:cad1deda89fc:new</id>
+    <title>New meeting: Civil Service Commission Meeting (2027-03-02 16:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://ellensburgwa.portal.civicclerk.com/event/1736/overview"/>
+    <summary>City of Ellensburg · 2027-03-02 16:00 (PT) · 501 N Anderson Street, Council Conference Room, Ellensburg</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:2600bd6390c6:new</id>
+    <title>New meeting: Public Works &amp; Community Development (2027-03-02 13:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://cleelumwa.portal.civicclerk.com/event/1007/overview"/>
+    <summary>City of Cle Elum · 2027-03-02 13:00 (PT) · 119 West First Street, City Council Chambers, Cle Elum</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:be0d9261bae6:agenda</id>
+    <title>Agenda posted: Library Board (2027-01-07 08:30)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://cleelumwa.portal.civicclerk.com/event/1307/files/agenda/4050"/>
+    <summary>City of Cle Elum · 2027-01-07 08:30 (PT) · 119 West First Street, Cle Elum · On the agenda: Discussion study session regarding library facilities and future plans; Librarian Report</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:40960c8db67b:agenda</id>
+    <title>Agenda posted: Landmarks &amp; Design Commission Meeting (2027-01-05 17:45)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://ellensburgwa.portal.civicclerk.com/event/1793/files/agenda/5231"/>
+    <summary>City of Ellensburg · 2027-01-05 17:45 (PT) · 501 N Anderson Street, Council Chambers, Ellensburg · On the agenda: Elect Chair &amp; Vice Chair; Public Hearing for the Consideration of a Certificate of Appropriateness (COA) for the Replacement of a Section of Damaged Glass Storefront…; Public Hearing for the Consideration of a Certificate of Appropriateness (COA) for the Installation of a New Wall Sign at 407 &amp; 409 N Pine…</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:7d0fdba967be:agenda</id>
+    <title>Agenda posted: Coal Mines Trail Commission Meeting (Roslyn City Hall) (2027-01-04 16:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://cleelumwa.portal.civicclerk.com/event/1047/files/agenda/4048"/>
+    <summary>City of Cle Elum · 2027-01-04 16:00 (PT) · 201 S 1st Street, Roslyn · On the agenda: Budget report from the City of Cle Elum; Erosion control on the Cle Elum side of the coal mines trail; #9 Spur Rd. connection to the coal mines trail</summary>
+  </entry>
+  <entry>
+    <id>tag:civicswa.org,2026:14dbe0b37f02:agenda</id>
+    <title>Agenda posted: Local Board of Trustees (2027-01-04 09:00)</title>
+    <updated>2027-01-01T12:00:00Z</updated>
+    <link href="https://cleelumwa.portal.civicclerk.com/event/1350/files/agenda/4046"/>
+    <summary>City of Cle Elum · 2027-01-04 09:00 (PT) · 119 West First Street, Cle Elum · On the agenda: Board for Volunteer Firefighters Annual Pension</summary>
+  </entry>
   <entry>
     <id>tag:civicswa.org,2026:b41a6c1a73cb:new</id>
     <title>New meeting: City Council Meeting (2027-03-01 19:00)</title>
@@ -102,7 +158,7 @@
     <title>New meeting: Local Board of Trustees (2027-01-04 09:00)</title>
     <updated>2026-12-23T12:00:00Z</updated>
     <link href="https://cleelumwa.portal.civicclerk.com/event/1350/overview"/>
-    <summary>City of Cle Elum · 2027-01-04 09:00 (PT) · 119 West First Street, Cle Elum</summary>
+    <summary>City of Cle Elum · 2027-01-04 09:00 (PT) · 119 West First Street, Cle Elum · On the agenda: Board for Volunteer Firefighters Annual Pension</summary>
   </entry>
   <entry>
     <id>tag:civicswa.org,2026:b7d94ddab311:new</id>
